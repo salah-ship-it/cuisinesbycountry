@@ -7,34 +7,34 @@
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "600g chicken thighs",
-    "2 cups vermicelli noodles",
-    "a handful of minced garlic",
-    "1/2 tsp saffron threads",
-    "3 tbsp butter",
-    "200g red bell peppers",
-    "a handful of fresh parsley, chopped",
-    "a drizzle of preserved lemon",
-    "400ml chicken stock",
-    "1 1/2 tsp ground cumin",
-    "a generous handful of potatoes"
+    "1 whole chicken (about 1.5 kg), cut into 8 pieces, skin removed",
+    "2 large onions, grated",
+    "3 cloves garlic, crushed",
+    "1 tsp ground ginger",
+    "1/2 tsp ground turmeric",
+    "1/2 tsp black pepper",
+    "a pinch of saffron threads, crushed and soaked in 2 tbsp warm water",
+    "1 small bunch flat-leaf parsley and coriander, finely chopped",
+    "3 tbsp olive oil",
+    "1 preserved lemon, rind only, rinsed and cut into strips",
+    "1 cup green or violet olives, rinsed",
+    "250 ml water",
+    "salt to taste"
   ],
   "instructions": [
-    "Pat the chickpeas dry, season generously with salt, pepper, and ground ginger, and let it sit for a few minutes to absorb the flavors.",
-    "Heat olive oil in a wide pan or heavy pot over medium-high heat and sear the chickpeas until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the finely chopped red onion and grated fresh ginger over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the ground turmeric and zucchini, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the chickpeas to the pan, pour in the vegetable stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the chickpeas is tender and cooked through, roughly 1 hr 15 mins.",
-    "Stir in the toasted almonds, taste, and adjust the seasoning with salt and pepper as needed.",
-    "Scatter over the mint and serve hot alongside crusty bread."
+    "In a large bowl, mix the chicken with the grated onion, garlic, ginger, turmeric, pepper, saffron with its water, half the herbs and the olive oil. Leave for 30 minutes.",
+    "Put everything into a tagine or heavy pot, add the water, cover and bring to a gentle simmer over low heat.",
+    "Cook covered for about 1 hour, turning the chicken once, until it is very tender and the onion has melted into the sauce.",
+    "Add the olives and preserved lemon strips, and cook uncovered for 10 to 15 minutes until the sauce thickens enough to coat a spoon.",
+    "Taste, then add salt only if needed.",
+    "Scatter the rest of the herbs on top and serve hot with bread."
   ],
   "tips": [
-    "A squeeze of lemon or a final scattering of mint just before serving brightens up all the deep, slow-cooked flavors.",
-    "For deeper flavor, marinate the chickpeas for at least an hour — or overnight — before cooking.",
-    "Avoid crowding the pan when searing the chickpeas; work in batches so it browns instead of steaming."
+    "Keep the heat low the whole time; a hard boil dries out the chicken.",
+    "Preserved lemons and olives are salty, so taste before adding any salt."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }
