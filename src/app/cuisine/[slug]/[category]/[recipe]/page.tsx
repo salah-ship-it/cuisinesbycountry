@@ -15,6 +15,7 @@ type RecipeDetail = {
   ingredients: string[];
   instructions: string[];
   tips?: string[];
+  updatedAt?: string;
 };
 
 function getRecipeDetail(
@@ -119,6 +120,13 @@ export default async function RecipePage({
     recipeCategory: category.name,
     keywords: recipe.difficulty,
     ...(recipeDetail ? { recipeIngredient: recipeDetail.ingredients } : {}),
+    ...(recipeDetail?.updatedAt
+      ? {
+          recipeInstructions: recipeDetail.instructions.map((text) => ({ '@type': 'HowToStep', text })),
+          dateModified: recipeDetail.updatedAt,
+        }
+      : {}),
+    author: { '@type': 'Organization', name: 'Cuisines By Country Kitchen', url: 'https://cuisinesbycountry.com' },
   };
 
   return (

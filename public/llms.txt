@@ -1,0 +1,11 @@
+# Cuisines By Country
+
+> Traditional recipes from 10 world cuisines (Moroccan, Italian, Japanese, Indian, Mexican, Turkish, French, Thai, Chinese, Indonesian), organised by country and course, with guides to ingredients, techniques and the stories behind each dish.
+
+- [All cuisines](https://cuisinesbycountry.com/): start here
+- [Blog](https://cuisinesbycountry.com/blog): cuisine guides, dish stories, techniques
+- [Sitemap](https://cuisinesbycountry.com/sitemap.xml)
+
+## How recipes are written
+- Each recipe lists ingredients and steps for the traditional version of the dish.
+- Updated recipes carry an updatedAt date.
