@@ -1,37 +1,40 @@
 {
   "slug": "ful-medames",
   "name": "Ful Medames",
-  "description": "Simmered fava beans seasoned with cumin, lemon, and olive oil, a protein-rich Moroccan morning staple.",
-  "prepTime": "10 mins",
-  "cookTime": "30 mins",
+  "description": "Slow-simmered fava beans are seasoned with garlic, cumin, lemon, and olive oil, then finished with fresh tomato, onion, and parsley.",
+  "prepTime": "8 hrs",
+  "cookTime": "2 hrs",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "1 kg white fish fillets",
-    "1 cup vermicelli noodles",
-    "2 tbsp minced garlic",
-    "1/2 tsp ground cinnamon",
-    "1/4 cup olive oil",
-    "2 red onions, chopped",
-    "a handful of fresh cilantro, chopped",
-    "a drizzle of dried apricots",
-    "2 cups vegetable stock",
-    "2 tsp ground turmeric",
-    "200g butternut squash"
+    "300 g (1½ cups) dried fava beans",
+    "1.5 L (6 cups) water, plus more for soaking",
+    "2 garlic cloves, finely minced",
+    "1 tsp ground cumin",
+    "1 tsp salt, or to taste",
+    "¼ tsp black pepper",
+    "3 tbsp (45 ml) extra-virgin olive oil",
+    "2 tbsp (30 ml) fresh lemon juice",
+    "1 medium tomato, diced",
+    "½ small red onion, finely diced",
+    "2 tbsp chopped fresh parsley"
   ],
   "instructions": [
-    "Gather and prep the flatbread and white fish fillets, measuring everything out so it is ready to go.",
-    "Heat butter in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced shallots and butternut squash, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the white fish fillets, season with ground cinnamon, and cook until just done, about 30 mins.",
-    "Warm the flatbread alongside, turning once, until heated through and lightly toasted.",
-    "Plate the flatbread and spoon the cooked mixture over the top."
+    "Rinse the fava beans, cover them generously with cool water, and soak for 8 hours or overnight. Drain and rinse.",
+    "Put the beans in a large pot and cover with 1.5 L fresh water. Bring to a boil, skim any foam, then reduce the heat to low.",
+    "Cover partially and simmer gently for 1½ to 2 hours, until the beans are very tender. Add a little hot water if needed to keep them covered.",
+    "Stir in the garlic, cumin, salt, and black pepper. Simmer uncovered for 5 minutes.",
+    "Mash some of the beans against the side of the pot to thicken the mixture, leaving plenty whole.",
+    "Stir in the lemon juice and 2 tablespoons of the olive oil. Taste and adjust the seasoning.",
+    "Spoon into bowls and top with the tomato, red onion, parsley, and remaining olive oil. Serve warm."
   ],
   "tips": [
-    "A squeeze of citrus or a sprinkle of parsley just before serving brightens up the whole plate.",
-    "Keep the heat moderate so the white fish fillets cooks through gently without drying out or turning rubbery."
+    "Keep the beans at a gentle simmer so they cook evenly and remain intact.",
+    "For a thicker texture, mash more beans; for a looser texture, stir in a splash of hot water.",
+    "Add the lemon juice near the end of cooking to keep the beans tender."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

@@ -1,39 +1,39 @@
 {
   "slug": "simit-with-cheese",
   "name": "Simit with White Cheese",
-  "description": "A sesame-encrusted bread ring broken and eaten alongside slices of creamy beyaz peynir and sliced tomatoes.",
-  "prepTime": "5 mins",
-  "cookTime": "0 mins",
-  "difficulty": "Easy",
-  "servings": 2,
+  "description": "Turkish sesame-crusted simit rings are served with briny white cheese for a satisfying breakfast.",
+  "prepTime": "30 mins",
+  "cookTime": "20 mins",
+  "difficulty": "Medium",
+  "servings": 6,
   "ingredients": [
-    "400g chicken thighs",
-    "400g pide bread",
-    "2 tsp finely chopped red onion",
-    "1/2 tsp sweet paprika",
-    "3 tbsp unsalted butter",
-    "200g eggplant",
-    "a handful of fresh mint, chopped",
-    "a drizzle of pomegranate molasses",
-    "400ml beef stock",
-    "a pinch of cracked black pepper"
+    "500 g (4 cups) bread flour, plus extra for shaping",
+    "7 g (2¼ tsp) instant yeast",
+    "10 g (2 tsp) granulated sugar",
+    "10 g (1¾ tsp) fine salt",
+    "300 ml (1¼ cups) warm water",
+    "30 ml (2 tbsp) olive oil",
+    "60 ml (¼ cup) grape molasses",
+    "60 ml (¼ cup) water, for thinning the molasses",
+    "150 g (1 cup) sesame seeds",
+    "250 g (9 oz) Turkish white cheese or feta, to serve"
   ],
   "instructions": [
-    "Gather and prep the bulgur wheat and ground lamb, measuring everything out so it is ready to go.",
-    "Heat unsalted butter in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and baby potatoes, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the ground lamb, season with cracked black pepper, and cook until just done, about 0 mins.",
-    "Warm the bulgur wheat alongside, turning once, until heated through and lightly toasted.",
-    "Plate the bulgur wheat and spoon the cooked mixture over the top.",
-    "Drizzle with toasted pine nuts and finish with a sprinkle of dill.",
-    "Serve immediately while everything is warm."
+    "Stir the flour, yeast, sugar, and salt together in a large bowl. Add the warm water and olive oil, then mix until a shaggy dough forms.",
+    "Knead for 8–10 minutes, until smooth and elastic. Cover and let rise in a warm place for about 1 hour, or until doubled in size.",
+    "Toast the sesame seeds in a dry skillet over medium heat, stirring often, until lightly golden. Tip them onto a wide plate.",
+    "Divide the dough into 6 equal pieces. Roll each piece into a long rope, fold it in half, twist the strands together, and join the ends to make a ring.",
+    "Mix the grape molasses with 60 ml water in a shallow bowl. Dip each ring into the mixture, letting excess drip off, then coat it generously with sesame seeds.",
+    "Arrange the rings on a parchment-lined baking sheet, cover loosely, and let them rest for 15 minutes. Heat the oven to 220°C (425°F).",
+    "Bake for 15–20 minutes, until deeply golden and crisp. Cool briefly and serve with the white cheese."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "A squeeze of citrus or a sprinkle of dill just before serving brightens up the whole plate.",
-    "Prep the bulgur wheat and ground lamb the night before to make busy mornings much easier."
+    "If the dough feels sticky while shaping, dust your hands and work surface lightly with flour.",
+    "Press the sesame seeds gently onto each ring so the coating stays in place during baking.",
+    "Serve the cheese at room temperature for a softer texture and fuller flavor."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

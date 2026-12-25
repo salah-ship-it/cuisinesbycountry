@@ -1,35 +1,40 @@
 {
   "slug": "kaeng-lueang",
   "name": "Kaeng Lueang",
-  "description": "A sour southern Thai yellow curry soup with fish, bamboo shoots, and turmeric-heavy paste and no coconut milk.",
-  "prepTime": "15 mins",
-  "cookTime": "25 mins",
+  "description": "Kaeng Lueang is a bright, turmeric-rich Thai sour curry with tender fish and vegetables simmered in a fragrant broth.",
+  "prepTime": "25 mins",
+  "cookTime": "30 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "600g large prawns",
-    "2 cups rice vermicelli",
-    "1 tbsp torn kaffir lime leaves",
-    "a pinch of white pepper",
-    "1/4 cup coconut oil",
-    "2 Thai eggplant, chopped",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of tamarind paste"
+    "8 dried red chilies, seeded and soaked in warm water",
+    "3 shallots, peeled",
+    "4 garlic cloves, peeled",
+    "2 tbsp chopped fresh turmeric",
+    "1 tsp halal-certified shrimp paste",
+    "1.2 L water (5 cups)",
+    "2 tbsp tamarind paste",
+    "1 tbsp halal-certified fish sauce",
+    "300 g green papaya, peeled and sliced (about 3 cups)",
+    "500 g firm white fish, cut into large chunks (about 1 lb)",
+    "1 tsp palm sugar"
   ],
   "instructions": [
-    "Heat coconut oil in a large pot over medium heat and cook the sliced lemongrass and sliced galangal gently until soft and fragrant.",
-    "Stir in the white pepper and ground turmeric, toasting briefly until the kitchen fills with their aroma.",
-    "Add the firm tofu and Thai eggplant, stirring well to coat everything in the spiced base.",
-    "Pour in the chicken stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the firm tofu is tender, about 25 mins.",
-    "Stir in the roti dough and continue simmering for a few minutes more, until heated through."
+    "Drain the soaked chilies. Pound or blend them with the shallots, garlic, turmeric, and shrimp paste into a smooth curry paste.",
+    "Bring the water to a simmer in a large pot.",
+    "Stir the curry paste into the simmering water until evenly dispersed, then simmer for 5 minutes.",
+    "Add the tamarind paste, fish sauce, and palm sugar; stir to combine.",
+    "Add the papaya and simmer for 10–12 minutes, until nearly tender.",
+    "Gently add the fish and simmer for 5–7 minutes, until just cooked through. Avoid stirring vigorously so the fish stays intact.",
+    "Taste the broth and adjust the balance with a little more tamarind or fish sauce if needed. Serve hot."
   ],
   "tips": [
-    "Taste and adjust the seasoning right at the end — the chicken stock reduces as it simmers, concentrating the flavor.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving."
+    "Use a firm fish that holds its shape during simmering, such as snapper or cod.",
+    "For a smoother curry paste, pound the ingredients in a mortar in batches, starting with the chilies and turmeric.",
+    "Keep the broth at a gentle simmer after adding the fish to prevent the pieces from breaking apart."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

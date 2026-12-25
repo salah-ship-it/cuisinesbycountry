@@ -1,40 +1,41 @@
 {
   "slug": "chaat",
   "name": "Papdi Chaat",
-  "description": "Crunchy fried papdi wafers piled with chickpeas, potato, yogurt, tamarind, and green chutney in every bite.",
-  "prepTime": "20 mins",
-  "cookTime": "10 mins",
-  "difficulty": "Easy",
+  "description": "Crisp papdi are topped with potatoes, chickpeas, creamy yogurt, tangy chutneys, and crunchy sev for a lively Indian street-food snack.",
+  "prepTime": "25 mins",
+  "cookTime": "20 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "400g lamb shoulder",
-    "300g naan bread",
-    "2 tbsp minced garlic",
-    "1 1/2 tsp mustard seeds",
-    "2 tbsp neutral vegetable oil",
-    "a generous handful of potatoes",
-    "a handful of fresh cilantro, chopped",
-    "a drizzle of tamarind paste",
-    "2 cups water",
-    "1/2 tsp ground turmeric",
-    "2 yellow onions, chopped",
-    "a generous spoonful of plain yogurt"
+    "24 plain papdi (about 150 g)",
+    "2 medium potatoes (about 300 g), boiled, peeled, and diced",
+    "1 cup cooked chickpeas (about 165 g), drained",
+    "1 cup plain whole-milk yogurt (240 g), whisked",
+    "3 tbsp tamarind paste (45 g)",
+    "6 soft dates (about 60 g), pitted and chopped",
+    "1 cup packed fresh cilantro leaves (30 g)",
+    "½ cup fresh mint leaves (15 g)",
+    "1 small green chili, seeded if desired",
+    "1 tsp ground cumin, divided",
+    "1 tsp chaat masala",
+    "½ tsp black salt, or to taste",
+    "1 cup fine sev (30 g), plus 2 tbsp pomegranate seeds for garnish"
   ],
   "instructions": [
-    "Prepare the flattened rice (poha) base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the large prawns, potatoes, crushed green cardamom pods, and ground turmeric, mixing well so everything is evenly seasoned.",
-    "Heat ghee in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the flattened rice (poha) until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the large prawns mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the flattened rice (poha) with the filling, a spoonful of plain yogurt, and a scattering of cilantro.",
-    "Add a final touch of lemon wedges for extra flavor and texture."
+    "For the sweet chutney, simmer the tamarind paste, dates, and ½ cup water in a small saucepan for 10 minutes, stirring until the dates soften. Cool, then blend smooth with a little extra water if needed.",
+    "For the green chutney, blend the cilantro, mint, green chili, and 2–3 tbsp water until smooth.",
+    "Arrange the papdi on a large serving platter. Divide the diced potatoes and chickpeas among them.",
+    "Spoon whisked yogurt over the papdi, then drizzle with both chutneys.",
+    "Sprinkle with chaat masala, black salt, and the remaining ground cumin.",
+    "Finish with sev and pomegranate seeds, and serve immediately while the papdi are crisp."
   ],
   "tips": [
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Double the plain yogurt so you have plenty for dipping — it tends to disappear fast.",
-    "Keep the ghee hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "Keep the chutneys and toppings ready, then assemble just before serving so the papdi stay crisp.",
+    "Adjust the green chili and chutney amounts to suit your preferred level of heat and sweetness.",
+    "For a smoother yogurt topping, whisk in a tablespoon or two of water until it is easy to drizzle."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

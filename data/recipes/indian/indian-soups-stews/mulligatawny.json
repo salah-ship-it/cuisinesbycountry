@@ -1,35 +1,43 @@
 {
   "slug": "mulligatawny",
   "name": "Mulligatawny Soup",
-  "description": "An Anglo-Indian lentil and chicken soup spiced with curry powder, enriched with coconut milk and apple.",
-  "prepTime": "15 mins",
-  "cookTime": "40 mins",
-  "difficulty": "Easy",
+  "description": "A warming spiced soup of halal chicken, red lentils, rice, and apple, finished with lemon.",
+  "prepTime": "20 mins",
+  "cookTime": "45 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "700g red lentils",
-    "300g basmati rice",
-    "a handful of curry leaves",
-    "2 tsp mustard seeds",
-    "1/4 cup neutral vegetable oil",
-    "2 potatoes, chopped",
-    "a handful of fresh cilantro, chopped",
-    "roasted cashews, for serving"
+    "30 g ghee (2 tbsp)",
+    "1 medium onion, finely chopped",
+    "1 carrot, finely diced",
+    "2 garlic cloves, minced",
+    "1 tbsp curry powder",
+    "1 tsp ground cumin",
+    "150 g red lentils, rinsed (¾ cup)",
+    "1 medium apple, peeled, cored, and diced",
+    "500 g halal chicken thighs, boneless and skinless, cut into bite-size pieces (1 lb)",
+    "1.2 litres halal chicken stock (5 cups)",
+    "100 g cooked rice (about ½ cup)",
+    "120 ml coconut milk (½ cup)",
+    "1 tbsp lemon juice",
+    "Salt and black pepper, to taste"
   ],
   "instructions": [
-    "Heat ghee in a large pot over medium heat and cook the crushed green cardamom pods and curry leaves gently until soft and fragrant.",
-    "Stir in the ground turmeric and dried fenugreek leaves, toasting briefly until the kitchen fills with their aroma.",
-    "Add the chicken thighs and potatoes, stirring well to coat everything in the spiced base.",
-    "Pour in the coconut milk, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the chicken thighs is tender, about 40 mins.",
-    "Stir in the naan bread and continue simmering for a few minutes more, until heated through.",
-    "Finish with the tamarind paste and adjust the seasoning to taste."
+    "Melt the ghee in a large pot over medium heat. Add the onion and carrot and cook for 5–7 minutes, stirring, until softened.",
+    "Stir in the garlic, curry powder, and cumin; cook for 30 seconds until fragrant.",
+    "Add the lentils, apple, chicken, and stock. Bring to a gentle boil, then reduce the heat.",
+    "Cover partially and simmer for 25–30 minutes, stirring occasionally, until the lentils are tender and the chicken is cooked through.",
+    "Remove the chicken, shred or chop it, then return it to the pot.",
+    "Stir in the cooked rice and coconut milk. Simmer uncovered for 5 minutes, until warmed through.",
+    "Add the lemon juice and season with salt and black pepper. Serve hot."
   ],
   "tips": [
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later.",
-    "Taste and adjust the seasoning right at the end — the coconut milk reduces as it simmers, concentrating the flavor."
+    "For a smoother soup, blend a portion of the lentils before returning the chicken to the pot.",
+    "Add a little extra stock when reheating, as the lentils will thicken the soup.",
+    "Taste for lemon and seasoning just before serving."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

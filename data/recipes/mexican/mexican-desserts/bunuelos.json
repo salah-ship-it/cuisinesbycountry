@@ -1,39 +1,38 @@
 {
   "slug": "bunuelos",
   "name": "Buñuelos",
-  "description": "Thin, crispy fried dough discs dusted with sugar and cinnamon, a traditional Christmas and Day of the Dead sweet.",
-  "prepTime": "20 mins",
-  "cookTime": "15 mins",
+  "description": "Buñuelos are crisp, thin Mexican fried pastries coated in fragrant cinnamon sugar.",
+  "prepTime": "45 mins",
+  "cookTime": "25 mins",
   "difficulty": "Medium",
-  "servings": 10,
+  "servings": 8,
   "ingredients": [
-    "700g white fish fillets",
-    "2 cups pinto beans",
-    "a handful of finely chopped white onion",
-    "1 1/2 tsp dried oregano",
-    "1/4 cup olive oil",
-    "1 cup tomatillos, sliced",
-    "a handful of fresh epazote, chopped",
-    "a generous spoonful of Mexican crema",
-    "2 cups beef stock",
-    "2 tsp ground cumin",
-    "1 cup avocado, sliced"
+    "500 g (4 cups) all-purpose flour",
+    "8 g (2 tsp) baking powder",
+    "3 g (½ tsp) fine salt",
+    "25 g (2 tbsp) granulated sugar",
+    "30 ml (2 tbsp) neutral oil, plus more for frying",
+    "280 ml (1 cup plus 2 tbsp) warm water",
+    "150 g (¾ cup) granulated sugar, for coating",
+    "6 g (2 tbsp) ground cinnamon"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with olive oil.",
-    "In a large bowl, whisk together the pinto beans and ground cinnamon until evenly combined.",
-    "In a separate bowl, blend the lime wedges with the orange juice until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 15 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with cilantro or a dusting of crumbled cotija cheese.",
-    "Slice or portion into servings and serve."
+    "Whisk the flour, baking powder, salt, and 25 g sugar in a large bowl.",
+    "Stir in 30 ml oil and the warm water until a shaggy dough forms. Knead for 8–10 minutes, until smooth and elastic.",
+    "Cover the dough and let it rest for 30 minutes.",
+    "Divide the dough into 8 equal pieces and roll each into a ball. Cover them while you work.",
+    "On a lightly floured surface, roll each ball into a very thin round, about 20–22 cm (8–9 inches) wide.",
+    "Heat 3–4 cm (1½ inches) of neutral oil in a heavy pan to 175°C (350°F). Fry one round at a time for about 30–45 seconds per side, until golden and crisp.",
+    "Drain each buñuelo on a wire rack or paper towels.",
+    "Mix the remaining sugar and cinnamon in a shallow dish, then coat the warm buñuelos on both sides."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "Bring your lime wedges to room temperature before mixing for a smoother, more even texture."
+    "Roll the dough as thinly and evenly as possible for a crisp result.",
+    "Keep the oil near 175°C (350°F) so the pastries cook through without becoming greasy.",
+    "For easier handling, drape each rolled round over your hands as you lower it gently into the oil."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

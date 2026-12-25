@@ -1,38 +1,34 @@
 {
   "slug": "menenggic-coffee",
   "name": "Menengiç Coffee",
-  "description": "A caffeine-free coffee substitute brewed from wild terebinth berries, nutty and aromatic from southeast Turkey.",
+  "description": "Menengiç coffee is a creamy Turkish drink made by gently simmering ground terebinth berries with milk and water.",
   "prepTime": "5 mins",
   "cookTime": "10 mins",
   "difficulty": "Easy",
   "servings": 2,
   "ingredients": [
-    "600g fresh mussels",
-    "2 cups pide bread",
-    "2 tbsp sliced scallions",
-    "1 1/2 tsp dried mint",
-    "1/4 cup unsalted butter",
-    "a generous handful of eggplant",
-    "a handful of fresh mint, chopped",
-    "toasted pine nuts, for serving",
-    "1 cup beef stock"
+    "30 g menengiç coffee powder (about 3 tbsp)",
+    "400 ml whole milk (1⅔ cups)",
+    "100 ml water (scant ½ cup)",
+    "2 tsp granulated sugar, or to taste",
+    "2 tbsp warm milk, for serving",
+    "¼ tsp ground cinnamon, optional"
   ],
   "instructions": [
-    "Combine the yufka pastry and chicken stock in a saucepan, blender, or pitcher, stirring well.",
-    "Add the sweet paprika and plain yogurt, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 10 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with pomegranate molasses, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with dill just before serving.",
-    "Pour into your favorite glass or cup and enjoy."
+    "Whisk the menengiç coffee powder with the water in a small saucepan or Turkish coffee pot until smooth.",
+    "Stir in the milk and sugar.",
+    "Warm over low heat, stirring gently, until the drink is steaming and a light foam begins to form; do not let it boil over.",
+    "Spoon some foam into two cups.",
+    "Pour the hot drink slowly into the cups and top with the warm milk.",
+    "Sprinkle with cinnamon if desired, and serve immediately."
   ],
   "tips": [
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours.",
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil.",
-    "Serve in a chilled glass for the most refreshing result on a hot day."
+    "Keep the heat low to help the drink foam without scorching the milk.",
+    "Stir the powder thoroughly before heating to prevent clumps.",
+    "Adjust the sugar to taste, or leave it out for an unsweetened drink."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

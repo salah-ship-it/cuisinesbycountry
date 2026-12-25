@@ -1,37 +1,36 @@
 {
   "slug": "putu",
   "name": "Putu",
-  "description": "Cylindrical steamed rice flour cakes with a palm sugar center, cooked in bamboo tubes with a whistle of steam.",
-  "prepTime": "15 mins",
-  "cookTime": "10 mins",
+  "description": "Putu is a steamed Indonesian rice-flour cake with a soft palm-sugar center, pandan fragrance, and freshly grated coconut.",
+  "prepTime": "25 mins",
+  "cookTime": "20 mins",
   "difficulty": "Medium",
   "servings": 6,
   "ingredients": [
-    "400g firm tofu",
-    "300g fried shallot crackers (krupuk)",
-    "1 tbsp minced garlic",
-    "1 tsp palm sugar",
-    "3 tbsp coconut oil",
-    "1 cup shallots, sliced",
-    "a handful of fresh kaffir lime leaves, chopped",
-    "coconut cream, to taste",
-    "500ml tamarind water",
-    "1/2 tsp crushed candlenuts",
-    "1 cup long beans, sliced"
+    "300 g rice flour (about 2½ cups)",
+    "180 ml pandan-infused water (¾ cup), cooled",
+    "150 g finely chopped palm sugar (¾ cup, packed)",
+    "200 g freshly grated coconut (about 2 cups)",
+    "¼ tsp fine salt",
+    "2 pandan leaves, tied in a knot",
+    "Water, as needed for steaming"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with neutral vegetable oil.",
-    "In a large bowl, whisk together the rice noodles and ground turmeric until evenly combined.",
-    "In a separate bowl, blend the crispy fried shallots with the tamarind water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 10 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Mix the grated coconut with the salt and steam it for 10 minutes; set aside.",
+    "Place the rice flour in a bowl and sprinkle in the pandan water a little at a time, rubbing it through the flour with your fingertips until it resembles damp, loose crumbs.",
+    "Sift the moistened flour through a coarse sieve to remove lumps and keep the mixture light.",
+    "Bring water and the pandan leaves to a simmer in a steamer.",
+    "Partly fill putu molds or small heatproof cups with the flour mixture, add a spoonful of palm sugar to the center, then cover with more flour mixture without packing it down.",
+    "Set the molds upright in the steamer and steam for 8–10 minutes, until the cakes hold together.",
+    "Carefully unmold the putu and serve warm with the steamed grated coconut."
   ],
   "tips": [
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack."
+    "Add the pandan water gradually; the flour should feel like damp sand, not a paste.",
+    "Keep the flour mixture loose when filling the molds so the cakes stay tender.",
+    "If using cups instead of putu molds, line them with a small piece of perforated parchment for easier unmolding."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

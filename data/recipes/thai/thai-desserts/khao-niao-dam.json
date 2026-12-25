@@ -1,40 +1,37 @@
 {
   "slug": "khao-niao-dam",
   "name": "Khao Niao Dam",
-  "description": "Black glutinous rice cooked with coconut milk and palm sugar into a rich purple pudding served warm.",
-  "prepTime": "10 mins",
-  "cookTime": "40 mins",
+  "description": "Khao Niao Dam is a sweet, softly chewy Thai black sticky rice pudding served with rich coconut cream.",
+  "prepTime": "8 hrs 15 mins",
+  "cookTime": "1 hr 15 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "500g firm tofu",
-    "2 cups glutinous rice",
-    "2 tsp sliced lemongrass",
-    "1/2 tsp white pepper",
-    "1/4 cup coconut oil",
-    "2 snake beans, chopped",
-    "a handful of fresh cilantro, chopped",
-    "roasted peanuts, for serving",
-    "1 cup coconut milk",
-    "2 tsp red curry paste",
-    "a generous handful of baby corn",
-    "a drizzle of lime wedges"
+    "200 g (1 cup) black glutinous rice",
+    "100 g (½ cup) white glutinous rice",
+    "1.5 L (6 cups) water, plus extra for soaking",
+    "2 pandan leaves, knotted (optional)",
+    "100 g (½ cup) sugar",
+    "½ tsp fine salt",
+    "250 ml (1 cup) coconut milk",
+    "200 ml (¾ cup) thick coconut cream, for serving"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with coconut oil.",
-    "In a large bowl, whisk together the rice noodles and dried shrimp until evenly combined.",
-    "In a separate bowl, blend the fish sauce with the tamarind water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 40 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with mint or a dusting of coconut cream.",
-    "Slice or portion into servings and serve."
+    "Rinse both kinds of rice until the water runs mostly clear. Cover with plenty of water and soak for at least 8 hours or overnight, then drain.",
+    "Put the drained rice and 1.5 L fresh water in a heavy pot. Add the knotted pandan leaves if using.",
+    "Bring to a gentle boil, then lower the heat and simmer uncovered, stirring often so the rice does not stick.",
+    "Cook for 50–65 minutes, adding a little hot water if needed, until the grains are tender and the mixture is thick and porridge-like.",
+    "Stir in the sugar, salt, and coconut milk. Simmer gently for 5–8 minutes, stirring until the sugar dissolves and the pudding is creamy.",
+    "Remove the pandan leaves. Let the pudding rest for 5 minutes; it will thicken as it cools.",
+    "Serve warm or at room temperature with thick coconut cream spooned over each portion."
   ],
   "tips": [
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "Bring your fish sauce to room temperature before mixing for a smoother, more even texture."
+    "Soaking the rice well helps it cook evenly and become tender without losing its chewy texture.",
+    "Stir frequently near the end of cooking, when the pudding thickens, to prevent it sticking to the pot.",
+    "For a looser pudding, stir in a splash of warm water or coconut milk just before serving."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

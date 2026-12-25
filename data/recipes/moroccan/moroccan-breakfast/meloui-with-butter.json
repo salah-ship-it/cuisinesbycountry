@@ -1,37 +1,39 @@
 {
   "slug": "meloui-with-butter",
   "name": "Meloui with Butter and Jam",
-  "description": "Spiral Moroccan flatbreads served warm with salted butter and homemade fig or apricot jam.",
+  "description": "Soft, spiraled Moroccan flatbreads are griddled until golden and served warm with butter and jam.",
   "prepTime": "25 mins",
   "cookTime": "20 mins",
   "difficulty": "Medium",
-  "servings": 4,
+  "servings": 6,
   "ingredients": [
-    "1 kg white fish fillets",
-    "400g crusty bread",
-    "2 tsp minced garlic",
-    "1 1/2 tsp ras el hanout",
-    "1/4 cup butter",
-    "200g red bell peppers",
-    "a handful of fresh cilantro, chopped",
-    "dried apricots, for serving",
-    "2 cups chicken stock",
-    "2 tsp ground cinnamon"
+    "300 g all-purpose flour (about 2½ cups)",
+    "200 g fine semolina (about 1⅔ cups)",
+    "1 tsp fine salt",
+    "350 ml warm water (about 1½ cups), as needed",
+    "60 ml neutral oil (¼ cup), for shaping and folding",
+    "60 g unsalted butter, melted (4 tbsp), for folding",
+    "60 g fine semolina (about ½ cup), for sprinkling",
+    "30 g unsalted butter (2 tbsp), for serving",
+    "120 g jam (about ⅓ cup), for serving"
   ],
   "instructions": [
-    "Gather and prep the couscous and lamb shoulder, measuring everything out so it is ready to go.",
-    "Heat smen (preserved butter) in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the finely chopped red onion and carrots, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the lamb shoulder, season with harissa paste, and cook until just done, about 20 mins.",
-    "Warm the couscous alongside, turning once, until heated through and lightly toasted.",
-    "Plate the couscous and spoon the cooked mixture over the top.",
-    "Drizzle with honey and finish with a sprinkle of cilantro."
+    "Combine the flour, 200 g semolina, and salt in a large bowl.",
+    "Gradually add warm water, mixing until a soft dough forms. Knead for 8–10 minutes until smooth and elastic, adding a little water or flour if needed.",
+    "Divide the dough into 6 equal balls. Lightly coat them with oil, cover, and rest for 15 minutes.",
+    "Mix the melted butter with the remaining oil. Lightly oil a clean work surface and flatten one dough ball into a very thin round.",
+    "Brush the dough with the butter-oil mixture and sprinkle with a little of the remaining semolina. Fold opposite edges toward the center, then fold the other edges in to form a square. Turn seam-side down and gently flatten into a thick round.",
+    "Repeat with the remaining dough balls and let the folded rounds rest for 5 minutes.",
+    "Heat a griddle or heavy skillet over medium heat. Cook each round for 3–4 minutes per side, turning as needed, until puffed and golden and cooked through.",
+    "Serve warm with butter and jam."
   ],
   "tips": [
-    "Keep the heat moderate so the lamb shoulder cooks through gently without drying out or turning rubbery.",
-    "Prep the couscous and lamb shoulder the night before to make busy mornings much easier."
+    "Keep the dough covered while shaping so its surface stays soft and easy to stretch.",
+    "Stretch each dough ball as thinly as you can without tearing it for distinct, flaky layers.",
+    "Adjust the heat as needed so the breads brown evenly without scorching before the centers cook."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

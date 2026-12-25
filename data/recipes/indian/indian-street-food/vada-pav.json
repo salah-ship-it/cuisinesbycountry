@@ -1,37 +1,44 @@
 {
   "slug": "vada-pav",
   "name": "Vada Pav",
-  "description": "Mumbai's beloved street burger of spiced mashed potato fritter tucked into a soft pav bun with chutneys.",
-  "prepTime": "20 mins",
-  "cookTime": "20 mins",
+  "description": "Spiced mashed-potato fritters are dipped in chickpea batter, fried until crisp, and served in soft pav with chutneys.",
+  "prepTime": "25 mins",
+  "cookTime": "30 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "500g large prawns",
-    "1 cup flattened rice (poha)",
-    "1 tbsp crushed green cardamom pods",
-    "1/2 tsp red chili powder",
-    "2 tbsp ghee",
-    "1 cup cauliflower florets, sliced",
-    "a handful of fresh mint, chopped",
-    "a drizzle of tamarind paste"
+    "500 g (1.1 lb) potatoes",
+    "150 g (1½ cups) chickpea flour (besan)",
+    "180 ml (¾ cup) water, plus more as needed",
+    "1 tsp mustard seeds",
+    "10 curry leaves",
+    "2 green chilies, finely chopped",
+    "2 garlic cloves, finely chopped",
+    "1 tsp grated fresh ginger",
+    "½ tsp ground turmeric",
+    "½ tsp red chili powder",
+    "¼ tsp asafoetida",
+    "1 tsp salt, or to taste",
+    "500 ml (2 cups) neutral oil, for frying, plus 1 tbsp for tempering",
+    "4 soft pav rolls, green chutney, and dry garlic chutney, for serving"
   ],
   "instructions": [
-    "Prepare the basmati rice base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the chicken thighs, cauliflower florets, crushed green cardamom pods, and ground cumin, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the basmati rice until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the chicken thighs mixture until cooked through and lightly charred at the edges, about 20 mins.",
-    "Assemble by layering the basmati rice with the filling, a spoonful of tamarind paste, and a scattering of cilantro.",
-    "Add a final touch of ghee for extra flavor and texture.",
-    "Serve immediately while hot, with extra tamarind paste on the side for dipping or drizzling."
+    "Boil the potatoes until tender. Drain, cool slightly, peel, and mash roughly.",
+    "Heat 1 tbsp oil in a pan. Add the mustard seeds and let them pop, then stir in the curry leaves, green chilies, garlic, and ginger.",
+    "Add the turmeric and asafoetida, then stir in the mashed potatoes and half the salt. Mix well and let the filling cool.",
+    "Whisk the chickpea flour with the remaining salt, red chili powder, and water until smooth. The batter should coat a spoon; add a little water if needed.",
+    "Divide the potato mixture into 8 portions and shape into balls. Heat the frying oil in a deep pan to about 175°C (350°F).",
+    "Dip each potato ball in the batter, coat completely, and carefully fry in batches until golden and crisp, about 3–4 minutes. Drain on a rack or paper towels.",
+    "Split the pav rolls and lightly toast the cut sides in a pan.",
+    "Spread green chutney and dry garlic chutney inside each pav, tuck in two vadas, and serve warm."
   ],
   "tips": [
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Keep the neutral vegetable oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "Let the potato filling cool before shaping so the vadas hold together.",
+    "Keep the frying oil at a steady temperature; crowded batches can make the coating greasy.",
+    "Adjust the chutneys to taste, adding more green chutney for freshness or dry garlic chutney for a stronger savory flavor."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

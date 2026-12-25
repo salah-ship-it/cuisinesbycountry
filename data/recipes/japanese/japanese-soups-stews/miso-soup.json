@@ -1,38 +1,35 @@
 {
   "slug": "miso-soup",
   "name": "Miso Soup",
-  "description": "A daily Japanese staple of dashi broth enriched with miso paste, silken tofu, wakame, and sliced spring onion.",
-  "prepTime": "5 mins",
-  "cookTime": "10 mins",
+  "description": "A savory Japanese soup with kombu-shiitake broth, miso, tofu, wakame, and scallions.",
+  "prepTime": "10 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "700g large prawns",
-    "1 cup short-grain rice",
-    "a handful of sliced scallion whites",
-    "1/2 tsp cracked black pepper",
-    "1/4 cup toasted sesame oil",
-    "1 cup napa cabbage, sliced",
-    "a handful of fresh chives, chopped",
-    "soy sauce, to taste",
-    "500ml chicken stock",
-    "1 1/2 tsp wasabi paste",
-    "a generous handful of carrots"
+    "1.2 L (5 cups) water",
+    "1 piece dried kombu, about 10 g",
+    "3 dried shiitake mushrooms",
+    "60 g (¼ cup) halal-certified miso paste",
+    "200 g (7 oz) firm tofu, cut into cubes",
+    "5 g (2 tsp) dried wakame",
+    "2 scallions, thinly sliced"
   ],
   "instructions": [
-    "Heat neutral vegetable oil in a large pot over medium heat and cook the minced garlic and sliced scallion whites gently until soft and fragrant.",
-    "Stir in the wasabi paste and cracked black pepper, toasting briefly until the kitchen fills with their aroma.",
-    "Add the sushi-grade tuna and carrots, stirring well to coat everything in the spiced base.",
-    "Pour in the chicken stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the sushi-grade tuna is tender, about 10 mins.",
-    "Stir in the ramen noodles and continue simmering for a few minutes more, until heated through."
+    "Add the water, kombu, and dried shiitake mushrooms to a saucepan and let them soak for 10 minutes.",
+    "Warm the saucepan over medium heat until small bubbles form around the edges; do not let the broth boil.",
+    "Remove the kombu. Simmer the shiitake for 5 minutes, then lift them out, slice thinly, and return them to the broth.",
+    "Add the tofu and wakame and simmer gently for 3 minutes.",
+    "Place the miso in a small bowl, whisk in a ladleful of hot broth until smooth, then stir it into the saucepan.",
+    "Warm gently without boiling, then serve topped with sliced scallions."
   ],
   "tips": [
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth.",
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving."
+    "Choose miso with halal certification and a flavor you enjoy; white miso is mild, while red miso is more robust.",
+    "Avoid boiling the soup after adding miso to preserve its delicate flavor.",
+    "Add the wakame sparingly because it expands as it rehydrates."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

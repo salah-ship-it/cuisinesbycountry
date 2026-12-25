@@ -1,36 +1,41 @@
 {
   "slug": "tom-kha-gai",
   "name": "Tom Kha Gai",
-  "description": "Chicken simmered in a coconut milk broth perfumed with galangal, lemongrass, and lime for a mellow, creamy soup.",
-  "prepTime": "10 mins",
-  "cookTime": "20 mins",
-  "difficulty": "Easy",
+  "description": "Tom Kha Gai is a fragrant Thai coconut soup with tender halal chicken, mushrooms, galangal, lemongrass, lime leaves, and fresh lime.",
+  "prepTime": "20 mins",
+  "cookTime": "25 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "600g white fish fillets",
-    "2 cups jasmine rice",
-    "a handful of torn kaffir lime leaves",
+    "500 g halal chicken thighs, thinly sliced (about 1 lb)",
+    "400 ml coconut milk (1⅔ cups)",
+    "500 ml halal chicken stock (2 cups)",
+    "150 g oyster mushrooms, torn into bite-size pieces (5 oz)",
+    "40 g fresh galangal, thinly sliced (about 1½ oz)",
+    "2 lemongrass stalks, bruised and cut into 5 cm pieces",
+    "5 makrut lime leaves, torn",
+    "2 shallots, thinly sliced",
+    "2–3 Thai bird’s-eye chilies, lightly bruised",
+    "2 tbsp halal-certified fish sauce",
     "1 tsp palm sugar",
-    "3 tbsp neutral vegetable oil",
-    "2 Thai eggplant, chopped",
-    "a handful of fresh Thai basil, chopped",
-    "fish sauce, for serving"
+    "2 tbsp fresh lime juice",
+    "10 g fresh cilantro, roughly chopped (⅓ cup)"
   ],
   "instructions": [
-    "Heat coconut oil in a large pot over medium heat and cook the sliced shallots and sliced lemongrass gently until soft and fragrant.",
-    "Stir in the white pepper and ground turmeric, toasting briefly until the kitchen fills with their aroma.",
-    "Add the large prawns and Thai bird's eye chilies, stirring well to coat everything in the spiced base.",
-    "Pour in the chicken stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the large prawns is tender, about 20 mins.",
-    "Stir in the rice vermicelli and continue simmering for a few minutes more, until heated through.",
-    "Finish with the lime wedges and adjust the seasoning to taste.",
-    "Ladle into bowls, scatter over the Thai basil, and serve piping hot."
+    "Combine the chicken stock, galangal, lemongrass, lime leaves, shallots, and chilies in a pot. Bring to a gentle simmer and cook for 8 minutes.",
+    "Add the chicken and simmer gently for 8–10 minutes, until cooked through.",
+    "Stir in the coconut milk and mushrooms. Simmer gently for 5–7 minutes, until the mushrooms are tender; do not let the soup boil vigorously.",
+    "Stir in the fish sauce and palm sugar.",
+    "Remove from the heat and mix in the lime juice.",
+    "Taste and adjust the balance with a little more lime juice or fish sauce if needed. Ladle into bowls and top with cilantro."
   ],
   "tips": [
-    "Taste and adjust the seasoning right at the end — the chicken stock reduces as it simmers, concentrating the flavor.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving."
+    "Keep the soup at a gentle simmer after adding coconut milk to help it stay smooth.",
+    "Galangal, lemongrass, and lime leaves are mainly for fragrance; diners can leave the firm pieces in the bowl.",
+    "Add the lime juice after cooking to keep its fresh, bright flavor."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

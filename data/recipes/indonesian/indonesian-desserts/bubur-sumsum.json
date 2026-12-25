@@ -1,38 +1,35 @@
 {
   "slug": "bubur-sumsum",
   "name": "Bubur Sumsum",
-  "description": "White rice flour porridge cooked smooth in coconut milk and served with liquid palm sugar poured over the top.",
-  "prepTime": "5 mins",
-  "cookTime": "15 mins",
+  "description": "Bubur sumsum is a soft, silky rice-flour pudding served with fragrant palm sugar syrup.",
+  "prepTime": "10 mins",
+  "cookTime": "25 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "1 kg firm tofu",
-    "2 cups rice noodles",
-    "2 tbsp minced garlic",
-    "1 tsp palm sugar",
-    "1/4 cup neutral vegetable oil",
-    "200g shallots",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of sambal",
-    "1 cup tamarind water",
-    "2 tsp crushed candlenuts",
-    "1 cup cabbage, sliced",
-    "a generous spoonful of roasted peanuts"
+    "100 g rice flour (about ¾ cup)",
+    "800 ml coconut milk (about 3⅓ cups), divided",
+    "300 ml water (about 1¼ cups)",
+    "½ tsp fine salt",
+    "2 pandan leaves, tied in knots",
+    "200 g Indonesian palm sugar, finely chopped",
+    "150 ml water (about ⅔ cup), for the syrup"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with neutral vegetable oil.",
-    "In a large bowl, whisk together the compressed rice cakes (lontong) and palm sugar until evenly combined.",
-    "In a separate bowl, blend the sambal with the chicken stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 15 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Whisk the rice flour with 300 ml of the coconut milk until smooth and lump-free.",
+    "Combine the remaining coconut milk, 300 ml water, salt, and one pandan leaf in a saucepan. Warm over medium heat until steaming, stirring occasionally.",
+    "Slowly pour in the rice-flour mixture while whisking. Cook over low heat, stirring constantly, until thick, smooth, and glossy, about 8–12 minutes.",
+    "In a separate saucepan, combine the palm sugar, 150 ml water, and the remaining pandan leaf. Simmer for 5–8 minutes, stirring until the sugar dissolves and the syrup lightly thickens.",
+    "Strain the syrup and discard the pandan leaves.",
+    "Spoon the warm pudding into bowls and serve with palm sugar syrup."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight."
+    "Whisk the rice flour with cool coconut milk before heating to help prevent lumps.",
+    "Keep stirring the pudding over low heat so it cooks evenly and stays smooth.",
+    "Adjust the syrup with a little water if it thickens more than you prefer."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

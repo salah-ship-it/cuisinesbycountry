@@ -1,35 +1,35 @@
 {
   "slug": "thai-toast",
   "name": "Khanom Pang Khai",
-  "description": "Thick-cut toast spread with kaya coconut jam and salted butter, a Bangkok café breakfast staple.",
-  "prepTime": "5 mins",
-  "cookTime": "5 mins",
+  "description": "Khanom Pang Khai is Thai-style egg bread, with slices of bread dipped in a lightly sweetened egg mixture and pan-fried until golden.",
+  "prepTime": "10 mins",
+  "cookTime": "10 mins",
   "difficulty": "Easy",
   "servings": 2,
   "ingredients": [
-    "600g chicken thighs",
-    "400g glutinous rice",
-    "a handful of sliced shallots",
-    "1 1/2 tsp ground turmeric",
-    "3 tbsp neutral vegetable oil",
-    "200g bean sprouts",
-    "a handful of fresh mint, chopped",
-    "a generous spoonful of tamarind paste",
-    "500ml chicken stock"
+    "4 slices soft white bread",
+    "2 large eggs",
+    "60 ml (¼ cup) whole milk",
+    "15 g (1 tbsp) sugar",
+    "1 pinch fine salt",
+    "15 g (1 tbsp) unsalted butter",
+    "1 tsp pandan water, optional"
   ],
   "instructions": [
-    "Gather and prep the rice noodles and white fish fillets, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced galangal and Thai bird's eye chilies, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the white fish fillets, season with red curry paste, and cook until just done, about 5 mins.",
-    "Warm the rice noodles alongside, turning once, until heated through and lightly toasted.",
-    "Plate the rice noodles and spoon the cooked mixture over the top."
+    "Whisk the eggs, milk, sugar, salt, and pandan water, if using, in a shallow bowl.",
+    "Dip each bread slice into the egg mixture, turning to coat both sides without letting the bread become soggy.",
+    "Melt half the butter in a nonstick frying pan over medium-low heat.",
+    "Fry two slices at a time until golden underneath, about 2 minutes, then turn and cook the other side.",
+    "Add the remaining butter and cook the remaining slices in the same way.",
+    "Serve warm."
   ],
   "tips": [
-    "Keep the heat moderate so the white fish fillets cooks through gently without drying out or turning rubbery.",
-    "A squeeze of citrus or a sprinkle of mint just before serving brightens up the whole plate."
+    "Use day-old bread if you have it; it absorbs the egg mixture while keeping its shape.",
+    "Keep the heat moderate so the outside browns without leaving the center undercooked.",
+    "For a less sweet version, reduce the sugar or leave it out."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

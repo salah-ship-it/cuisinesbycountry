@@ -1,38 +1,38 @@
 {
   "slug": "msemen-with-honey",
   "name": "Msemen with Honey and Butter",
-  "description": "Warm, flaky square flatbreads drizzled with rich artisanal honey and fresh country butter.",
-  "prepTime": "20 mins",
+  "description": "Tender, layered Moroccan flatbreads are cooked until golden and served warm with honey and melted butter.",
+  "prepTime": "25 mins",
   "cookTime": "20 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "600g white fish fillets",
-    "2 cups crusty bread",
-    "a handful of sliced shallots",
-    "1/2 tsp harissa paste",
-    "2 tbsp butter",
-    "a generous handful of zucchini",
-    "a handful of fresh mint, chopped",
-    "a generous spoonful of toasted almonds",
-    "2 cups vegetable stock",
-    "2 tsp sweet paprika"
+    "300 g all-purpose flour (2½ cups)",
+    "150 g fine semolina (¾ cup)",
+    "1 tsp fine salt",
+    "300 ml warm water (1¼ cups), plus a little more if needed",
+    "60 ml neutral oil (¼ cup), for shaping and folding",
+    "50 g melted butter (3½ tbsp), for folding",
+    "80 g honey (¼ cup)",
+    "40 g butter (3 tbsp), for serving"
   ],
   "instructions": [
-    "Gather and prep the couscous and chicken thighs, measuring everything out so it is ready to go.",
-    "Heat olive oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and red onions, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the chicken thighs, season with ground cumin, and cook until just done, about 20 mins.",
-    "Warm the couscous alongside, turning once, until heated through and lightly toasted.",
-    "Plate the couscous and spoon the cooked mixture over the top.",
-    "Drizzle with green olives and finish with a sprinkle of cilantro."
+    "Mix the flour, semolina, and salt in a large bowl. Gradually add the warm water, mixing until a soft dough forms.",
+    "Knead for 8–10 minutes until smooth and elastic. Cover and rest for 20 minutes.",
+    "With oiled hands, divide the dough into 8 equal balls. Coat them lightly with oil, cover, and rest for another 10 minutes.",
+    "Oil a clean work surface and gently stretch one ball into a very thin square.",
+    "Brush the square with melted butter and a little oil. Fold the top and bottom edges toward the center, then fold in the sides to make a smaller square.",
+    "Repeat with the remaining dough balls, keeping the folded squares covered as you work.",
+    "Heat a skillet or griddle over medium heat and lightly oil it. Flatten each square gently and cook for 2–3 minutes per side, turning until golden and cooked through.",
+    "Warm the serving butter and honey together until the butter melts. Drizzle over the msemen and serve warm."
   ],
   "tips": [
-    "Prep the couscous and chicken thighs the night before to make busy mornings much easier.",
-    "A squeeze of citrus or a sprinkle of cilantro just before serving brightens up the whole plate.",
-    "Keep the heat moderate so the chicken thighs cooks through gently without drying out or turning rubbery."
+    "Keep the dough covered during resting and shaping so it stays supple and does not dry out.",
+    "Stretch the dough gradually on a well-oiled surface to help prevent tearing.",
+    "Cook over medium heat so the layers cook through before the outside becomes too dark."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

@@ -1,41 +1,33 @@
 {
   "slug": "nam-dok-anchan",
   "name": "Nam Dok Anchan",
-  "description": "Butterfly pea flower tea that turns from deep blue to violet with a squeeze of lime, naturally caffeine-free.",
+  "description": "Nam Dok Anchan is a refreshing Thai drink made with butterfly pea flower tea, sweetened with sugar and brightened with lime juice.",
   "prepTime": "5 mins",
-  "cookTime": "5 mins",
+  "cookTime": "10 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "600g white fish fillets",
-    "2 cups jasmine rice",
-    "2 tsp minced garlic",
-    "2 tsp ground turmeric",
-    "2 tbsp coconut oil",
-    "1 cup Thai eggplant, sliced",
-    "a handful of fresh mint, chopped",
-    "tamarind paste, for serving",
-    "500ml chicken stock",
-    "2 tsp red curry paste",
-    "2 baby corn, chopped",
-    "crispy fried shallots, for serving"
+    "1 litre water (4¼ cups)",
+    "15 g dried butterfly pea flowers (about ½ oz)",
+    "60 g sugar (¼ cup)",
+    "60 ml fresh lime juice (¼ cup)",
+    "2 cups ice"
   ],
   "instructions": [
-    "Combine the rice vermicelli and coconut milk in a saucepan, blender, or pitcher, stirring well.",
-    "Add the ground turmeric and lime wedges, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 5 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with roasted peanuts, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with Thai basil just before serving.",
-    "Pour into your favorite glass or cup and enjoy."
+    "Bring the water to a boil in a saucepan.",
+    "Remove the pan from the heat, add the butterfly pea flowers, and steep for 5 minutes.",
+    "Strain the tea into a heatproof jug and stir in the sugar until dissolved.",
+    "Let the tea cool, then refrigerate until chilled.",
+    "Divide the ice among four glasses and pour in the tea.",
+    "Stir in lime juice to taste; the tea will change from blue to purple."
   ],
   "tips": [
-    "Serve in a chilled glass for the most refreshing result on a hot day.",
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil.",
-    "Adjust the sweetness gradually, tasting as you go — you can always add more roasted peanuts, but you cannot take it away."
+    "Steep the flowers for a little longer for a deeper blue color.",
+    "Adjust the sugar and lime to taste, adding the lime just before serving for the color change.",
+    "Chill the tea before serving so the ice does not dilute it quickly."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

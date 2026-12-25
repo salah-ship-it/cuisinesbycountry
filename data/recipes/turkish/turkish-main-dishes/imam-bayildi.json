@@ -1,36 +1,38 @@
 {
   "slug": "imam-bayildi",
   "name": "İmam Bayıldı",
-  "description": "Whole aubergine slow-braised in olive oil and stuffed with a fragrant mixture of onion, tomato, and garlic.",
-  "prepTime": "20 mins",
-  "cookTime": "45 mins",
+  "description": "İmam Bayıldı is tender eggplant filled with onions, garlic, tomatoes, and parsley, gently cooked in olive oil.",
+  "prepTime": "25 mins",
+  "cookTime": "1 hr 15 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "500g beef sirloin",
-    "300g yufka pastry",
-    "1 tbsp finely chopped red onion",
-    "a pinch of Aleppo pepper",
-    "3 tbsp unsalted butter",
-    "1 cup baby potatoes, sliced",
-    "a handful of fresh parsley, chopped",
-    "pomegranate molasses, for serving",
-    "1 cup beef stock"
+    "4 small eggplants (about 1 kg / 2.2 lb total)",
+    "120 ml olive oil (½ cup), divided",
+    "3 medium onions (about 450 g / 1 lb), thinly sliced",
+    "5 garlic cloves, thinly sliced",
+    "4 ripe tomatoes (about 500 g / 1.1 lb), chopped",
+    "15 g fresh parsley (½ oz), chopped",
+    "1 tsp salt, or to taste",
+    "½ tsp black pepper",
+    "120 ml water (½ cup)",
+    "1 tsp sugar"
   ],
   "instructions": [
-    "Pat the fresh mussels dry, season generously with salt, pepper, and Aleppo pepper, and let it sit for a few minutes to absorb the flavors.",
-    "Heat olive oil in a wide pan or heavy pot over medium-high heat and sear the fresh mussels until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the minced garlic and finely chopped red onion over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the dried mint and red onions, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the fresh mussels to the pan, pour in the water, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the fresh mussels is tender and cooked through, roughly 45 mins."
+    "Trim the eggplant stems, leaving the caps attached. Peel alternating lengthwise strips of skin, then make a deep lengthwise slit in each eggplant without cutting all the way through.",
+    "Heat 2 tablespoons of the olive oil in a large skillet over medium heat. Brown the eggplants on all sides in batches, then transfer them to a baking dish.",
+    "Add the remaining olive oil to the skillet. Cook the onions over medium-low heat until very soft and lightly golden, about 15 minutes.",
+    "Stir in the garlic and cook for 1 minute. Add the tomatoes, parsley, salt, pepper, and sugar; cook for 8–10 minutes, until the mixture softens and thickens.",
+    "Carefully open each eggplant slit and spoon the onion-tomato mixture inside, dividing it evenly. Spoon any remaining mixture around the eggplants.",
+    "Pour the water into the baking dish, cover tightly with foil, and bake at 180°C (350°F) for 45 minutes.",
+    "Uncover and bake for another 10–15 minutes, until the eggplants are very tender. Let cool to room temperature before serving."
   ],
   "tips": [
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "Avoid crowding the pan when searing the fresh mussels; work in batches so it browns instead of steaming.",
-    "For deeper flavor, marinate the fresh mussels for at least an hour — or overnight — before cooking."
+    "Choose small, slim eggplants that fit snugly in the baking dish and soften evenly.",
+    "This dish is often served at room temperature; chilling it overnight lets the flavors deepen."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

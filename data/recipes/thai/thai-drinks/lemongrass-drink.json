@@ -1,39 +1,34 @@
 {
   "slug": "lemongrass-drink",
   "name": "Nam Takrai",
-  "description": "A chilled lemongrass and pandan infusion sweetened with palm sugar, clean and refreshingly aromatic.",
+  "description": "Nam Takrai is a refreshing Thai drink made by simmering lemongrass and pandan, then serving the fragrant infusion chilled with lime.",
   "prepTime": "10 mins",
-  "cookTime": "10 mins",
+  "cookTime": "15 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "500g large prawns",
-    "2 cups rice noodles",
-    "a handful of torn kaffir lime leaves",
-    "a pinch of white pepper",
-    "2 tbsp neutral vegetable oil",
-    "2 cherry tomatoes, chopped",
-    "a handful of fresh Thai basil, chopped",
-    "fish sauce, for serving",
-    "1 cup tamarind water",
-    "1 tsp dried shrimp",
-    "1 cup bean sprouts, sliced",
-    "roasted peanuts, for serving"
+    "4 stalks lemongrass, trimmed and lightly crushed",
+    "2 pandan leaves, tied in a knot",
+    "1.5 litres (6 cups) water",
+    "60 g (¼ cup) sugar, or to taste",
+    "2 tbsp fresh lime juice, or to taste",
+    "2 cups ice"
   ],
   "instructions": [
-    "Combine the roti dough and chicken stock in a saucepan, blender, or pitcher, stirring well.",
-    "Add the ground turmeric and tamarind paste, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 10 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with crispy fried shallots, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot."
+    "Rinse the lemongrass and pandan leaves. Cut the lemongrass into short lengths and lightly crush the pieces to release their aroma.",
+    "Add the water, lemongrass and pandan to a saucepan.",
+    "Bring to a boil, then reduce the heat and simmer gently for 10 minutes.",
+    "Stir in the sugar until dissolved, then remove the pan from the heat and let the infusion cool.",
+    "Strain into a jug and stir in the lime juice.",
+    "Chill until cold, then pour over ice to serve."
   ],
   "tips": [
-    "Adjust the sweetness gradually, tasting as you go — you can always add more crispy fried shallots, but you cannot take it away.",
-    "Serve in a chilled glass for the most refreshing result on a hot day.",
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil."
+    "Taste before chilling and adjust the sugar and lime to your liking.",
+    "For a stronger lemongrass flavour, steep the infusion for an additional 5 minutes before straining.",
+    "Keep chilled in a covered jug and serve within 2 days."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

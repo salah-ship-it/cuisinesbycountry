@@ -1,36 +1,39 @@
 {
   "slug": "seblak",
   "name": "Seblak",
-  "description": "Wet crackers cooked in a spicy kencur and chili broth with egg and vegetables, a bold Sundanese morning staple.",
-  "prepTime": "10 mins",
+  "description": "Seblak is a spicy, savory Indonesian dish of chewy tapioca crackers cooked with egg, vegetables, and fragrant kencur.",
+  "prepTime": "15 mins",
   "cookTime": "15 mins",
   "difficulty": "Easy",
   "servings": 2,
   "ingredients": [
-    "1 kg chicken thighs",
-    "2 cups fried shallot crackers (krupuk)",
-    "2 tbsp minced garlic",
-    "1 1/2 tsp ground turmeric",
-    "2 tbsp coconut oil",
-    "200g cherry tomatoes",
-    "a handful of fresh Thai basil, chopped",
-    "crispy fried shallots, for serving",
-    "1 cup water",
-    "1 tsp coriander seeds"
+    "100 g plain tapioca crackers (about 3½ oz)",
+    "2 tbsp neutral cooking oil",
+    "3 shallots, roughly chopped",
+    "3 garlic cloves, roughly chopped",
+    "2 cm fresh kencur, peeled and roughly chopped (¾ in)",
+    "2–5 red chilies, to taste",
+    "750 ml water (3 cups)",
+    "2 eggs",
+    "100 g green cabbage, thinly sliced (about 3½ oz)",
+    "2 scallions, sliced",
+    "½ tsp salt, or to taste"
   ],
   "instructions": [
-    "Gather and prep the rice noodles and firm tofu, measuring everything out so it is ready to go.",
-    "Heat coconut oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced galangal and bean sprouts, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the firm tofu, season with crushed candlenuts, and cook until just done, about 15 mins.",
-    "Warm the rice noodles alongside, turning once, until heated through and lightly toasted.",
-    "Plate the rice noodles and spoon the cooked mixture over the top."
+    "Cover the tapioca crackers with hot water and soak until pliable, about 10 minutes. Drain well.",
+    "Pound or blend the shallots, garlic, kencur, and chilies into a coarse paste.",
+    "Heat the oil in a pan over medium heat. Add the paste and cook, stirring, until fragrant, about 2–3 minutes.",
+    "Pour in the water and bring it to a simmer. Add the drained crackers and cabbage; cook for 4–6 minutes, stirring, until the crackers are soft and chewy.",
+    "Push the crackers to one side. Crack the eggs into the pan and stir until just set, then mix them through the dish.",
+    "Season with salt, fold in the scallions, and serve hot."
   ],
   "tips": [
-    "Prep the rice noodles and firm tofu the night before to make busy mornings much easier.",
-    "A squeeze of citrus or a sprinkle of cilantro just before serving brightens up the whole plate."
+    "Soak the crackers only until pliable; they will soften further as they simmer.",
+    "Adjust the chilies to suit your preferred heat level.",
+    "For a thicker, saucier result, simmer briefly; add a splash of water if the pan gets too dry."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

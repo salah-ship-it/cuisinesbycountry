@@ -1,41 +1,34 @@
 {
   "slug": "nam-manao",
   "name": "Nam Manao",
-  "description": "Fresh Thai lime juice soda with salt and sugar syrup, a sharp and intensely refreshing roadside drink.",
-  "prepTime": "5 mins",
-  "cookTime": "0 mins",
+  "description": "Nam manao is a refreshing Thai lime drink made with fresh lime juice, lightly sweetened water, and a touch of salt.",
+  "prepTime": "10 mins",
+  "cookTime": "5 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "400g chicken thighs",
-    "300g roti dough",
-    "1 tbsp minced garlic",
-    "1/2 tsp red curry paste",
-    "2 tbsp coconut oil",
-    "1 cup baby corn, sliced",
-    "a handful of fresh Thai basil, chopped",
-    "a generous spoonful of tamarind paste",
-    "2 cups water",
-    "2 tsp dried shrimp",
-    "1 cup bean sprouts, sliced",
-    "lime wedges, to taste"
+    "120 ml fresh lime juice (½ cup), from about 6–8 limes",
+    "100 g granulated sugar (½ cup)",
+    "120 ml water (½ cup), for the syrup",
+    "750 ml cold water (3 cups)",
+    "¼ tsp fine salt",
+    "500 g ice cubes (about 4 cups)",
+    "Lime slices, for serving (optional)"
   ],
   "instructions": [
-    "Combine the glutinous rice and tamarind water in a saucepan, blender, or pitcher, stirring well.",
-    "Add the white pepper and coconut cream, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 0 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with fish sauce, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with Thai basil just before serving.",
-    "Pour into your favorite glass or cup and enjoy."
+    "Combine the sugar and 120 ml water in a small saucepan.",
+    "Warm over low heat, stirring until the sugar dissolves, about 3–5 minutes. Let the syrup cool.",
+    "Stir the lime juice, cooled syrup, cold water, and salt together in a pitcher.",
+    "Taste and adjust with more lime juice or syrup as desired.",
+    "Serve over ice, garnished with lime slices if using."
   ],
   "tips": [
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours.",
-    "Adjust the sweetness gradually, tasting as you go — you can always add more fish sauce, but you cannot take it away.",
-    "Serve in a chilled glass for the most refreshing result on a hot day."
+    "Roll the limes firmly on the counter before juicing to help release more juice.",
+    "Chill the drink before serving for a brighter, more refreshing taste.",
+    "For individual servings, add the ice to each glass rather than the pitcher to keep the drink from diluting."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

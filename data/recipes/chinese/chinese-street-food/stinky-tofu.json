@@ -1,37 +1,37 @@
 {
   "slug": "stinky-tofu",
   "name": "Stinky Tofu",
-  "description": "Fermented tofu deep-fried until the outside crisps while the pungent interior turns custard-soft, served with chili sauce.",
-  "prepTime": "5 mins",
-  "cookTime": "10 mins",
+  "description": "Crisp-fried fermented tofu is served hot with a punchy garlic, chili, and pickled-cabbage sauce.",
+  "prepTime": "15 mins",
+  "cookTime": "15 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "500g firm tofu",
-    "2 cups glutinous rice",
-    "a handful of sliced scallion whites",
-    "a pinch of doubanjiang (chili bean paste)",
-    "3 tbsp toasted sesame oil",
-    "2 carrots, chopped",
-    "a handful of fresh cilantro, chopped",
-    "black vinegar, for serving",
-    "2 cups water",
-    "a pinch of five-spice powder"
+    "500 g (1.1 lb) halal-certified fermented tofu blocks",
+    "750 ml (3 cups) neutral oil, for frying",
+    "100 g (3.5 oz) pickled mustard greens, finely chopped",
+    "3 garlic cloves, minced",
+    "2 tbsp halal-certified soy sauce",
+    "1 tbsp rice vinegar",
+    "1 tsp chili oil",
+    "2 tbsp water",
+    "2 scallions, thinly sliced"
   ],
   "instructions": [
-    "Prepare the wonton wrappers base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the whole duck, napa cabbage, minced garlic, and star anise, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the wonton wrappers until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the whole duck mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the wonton wrappers with the filling, a spoonful of toasted sesame oil, and a scattering of scallion greens."
+    "Drain the tofu and gently pat the pieces dry with kitchen paper.",
+    "Combine the pickled mustard greens, garlic, soy sauce, rice vinegar, chili oil, and water in a small bowl.",
+    "Heat the oil in a deep, heavy saucepan to 175°C (350°F).",
+    "Fry the tofu in small batches for 4–6 minutes, turning as needed, until deeply golden and crisp.",
+    "Transfer the tofu to a rack or paper-lined plate to drain briefly.",
+    "Serve hot with the pickled-greens sauce and sliced scallions."
   ],
   "tips": [
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Keep the neutral vegetable oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling."
+    "Choose fermented tofu with halal certification and a clearly listed ingredient panel.",
+    "Dry the tofu well before frying to help it crisp and reduce oil splatter.",
+    "Keep the oil temperature steady and avoid crowding the pan."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

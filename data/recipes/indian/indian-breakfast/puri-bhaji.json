@@ -1,41 +1,42 @@
 {
   "slug": "puri-bhaji",
   "name": "Puri Bhaji",
-  "description": "Deep-fried puffed wheat puris served alongside a dry potato subzi seasoned with mustard seeds and turmeric.",
-  "prepTime": "20 mins",
-  "cookTime": "25 mins",
+  "description": "Puri Bhaji pairs crisp, golden whole-wheat puris with a warmly spiced potato and onion bhaji.",
+  "prepTime": "25 mins",
+  "cookTime": "35 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "400g large prawns",
-    "2 cups naan bread",
-    "a handful of crushed green cardamom pods",
-    "1 tsp red chili powder",
-    "3 tbsp ghee",
-    "2 cauliflower florets, chopped",
-    "a handful of fresh cilantro, chopped",
-    "lemon wedges, for serving",
-    "2 cups coconut milk",
-    "a pinch of garam masala",
-    "200g green chilies",
-    "plain yogurt, for serving"
+    "300 g (2½ cups) whole-wheat flour",
+    "20 g (2 tbsp) fine semolina",
+    "1½ tsp salt, divided",
+    "170 ml (¾ cup) water, plus a little more if needed",
+    "1 tbsp oil for the dough, plus about 750 ml (3 cups) for frying",
+    "600 g (1⅓ lb) potatoes",
+    "2 tbsp neutral cooking oil for the bhaji",
+    "1 tsp mustard seeds",
+    "½ tsp cumin seeds",
+    "10 curry leaves",
+    "2 green chilies, finely chopped, and 1 tsp grated fresh ginger",
+    "1 medium onion, thinly sliced",
+    "½ tsp ground turmeric",
+    "2 tbsp chopped fresh cilantro and 1 tbsp lemon juice"
   ],
   "instructions": [
-    "Gather and prep the flattened rice (poha) and lamb shoulder, measuring everything out so it is ready to go.",
-    "Heat ghee in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the grated fresh ginger and cauliflower florets, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the lamb shoulder, season with ground coriander, and cook until just done, about 25 mins.",
-    "Warm the flattened rice (poha) alongside, turning once, until heated through and lightly toasted.",
-    "Plate the flattened rice (poha) and spoon the cooked mixture over the top.",
-    "Drizzle with heavy cream and finish with a sprinkle of curry leaves.",
-    "Serve immediately while everything is warm."
+    "Boil the potatoes until tender, about 15–20 minutes. Drain, cool slightly, peel, and break into rough chunks.",
+    "Mix the flour, semolina, and ½ teaspoon salt. Add 1 tablespoon oil and gradually mix in the water to form a firm dough. Knead for 5 minutes, cover, and rest for 15 minutes.",
+    "Heat 2 tablespoons oil in a pan. Add the mustard seeds; when they begin to pop, stir in the cumin, curry leaves, chilies, and ginger.",
+    "Add the onion and cook until softened. Stir in the turmeric and remaining salt, then add the potatoes and about 120 ml (½ cup) water. Simmer for 5–7 minutes, gently mashing some potatoes to thicken the bhaji. Stir in the cilantro and lemon juice.",
+    "Divide the dough into 12 balls. Roll each into a thin round about 12 cm (5 inches) wide, keeping the rounds covered as you work.",
+    "Heat frying oil in a deep, heavy pan to about 180°C (350°F). Fry one puri at a time, gently pressing it with a slotted spoon so it puffs. Turn once and fry until lightly golden, then drain. Serve hot with the bhaji."
   ],
   "tips": [
-    "Prep the flattened rice (poha) and lamb shoulder the night before to make busy mornings much easier.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Keep the heat moderate so the lamb shoulder cooks through gently without drying out or turning rubbery."
+    "Keep the dough firm and knead it well so the puris puff rather than absorb excess oil.",
+    "Fry the puris soon after rolling, and maintain a steady oil temperature between batches.",
+    "For a thicker bhaji, mash more of the potatoes; for a looser one, stir in a little extra water."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

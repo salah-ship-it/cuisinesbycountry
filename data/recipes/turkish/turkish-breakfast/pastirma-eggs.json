@@ -1,39 +1,34 @@
 {
   "slug": "pastirma-eggs",
   "name": "Pastırmalı Yumurta",
-  "description": "Spiced air-dried beef pastırma slices fried and served with runny eggs, a rich and aromatic Turkish breakfast.",
+  "description": "Pastırmalı Yumurta is a Turkish breakfast of eggs gently cooked with spiced halal beef pastırma in butter.",
   "prepTime": "5 mins",
   "cookTime": "10 mins",
   "difficulty": "Easy",
   "servings": 2,
   "ingredients": [
-    "400g ground lamb",
-    "300g yufka pastry",
-    "1 tbsp sliced scallions",
-    "1/2 tsp Aleppo pepper",
-    "1/4 cup unsalted butter",
-    "1 cup red onions, sliced",
-    "a handful of fresh parsley, chopped",
-    "pomegranate molasses, for serving",
-    "400ml water",
-    "1/2 tsp sweet paprika",
-    "a generous handful of cucumber"
+    "100 g halal beef pastırma, thinly sliced (3½ oz)",
+    "25 g unsalted butter (2 tbsp)",
+    "4 large eggs",
+    "¼ tsp pul biber or Aleppo pepper",
+    "Freshly ground black pepper, to taste",
+    "1 tbsp chopped flat-leaf parsley (optional)"
   ],
   "instructions": [
-    "Gather and prep the simit rings and chicken thighs, measuring everything out so it is ready to go.",
-    "Heat olive oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced scallions and ripe tomatoes, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the chicken thighs, season with ground sumac, and cook until just done, about 10 mins.",
-    "Warm the simit rings alongside, turning once, until heated through and lightly toasted.",
-    "Plate the simit rings and spoon the cooked mixture over the top.",
-    "Drizzle with crumbled feta and finish with a sprinkle of mint."
+    "Warm the butter in a small skillet over low heat until melted and foaming gently.",
+    "Add the pastırma slices in a single layer and cook gently for 1–2 minutes, turning once, until warmed and fragrant.",
+    "Make four small spaces among the slices and crack an egg into each one.",
+    "Sprinkle with pul biber and a little black pepper; go lightly, as pastırma is already salty.",
+    "Cover the skillet and cook over low heat until the whites are set and the yolks are cooked to your liking, about 3–5 minutes.",
+    "Scatter with parsley if using, and serve hot from the skillet."
   ],
   "tips": [
-    "Prep the simit rings and chicken thighs the night before to make busy mornings much easier.",
-    "A squeeze of citrus or a sprinkle of mint just before serving brightens up the whole plate.",
-    "Keep the heat moderate so the chicken thighs cooks through gently without drying out or turning rubbery."
+    "Keep the heat low so the pastırma warms without becoming tough and the butter does not brown.",
+    "For runny yolks, remove the skillet from the heat as soon as the whites have set; residual heat will continue cooking the eggs.",
+    "Serve with crusty bread to scoop up the eggs and buttery pan juices."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

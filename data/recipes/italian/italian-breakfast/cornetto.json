@@ -1,39 +1,39 @@
 {
   "slug": "cornetto",
   "name": "Cornetto",
-  "description": "Italy's beloved crescent pastry, lighter and sweeter than a croissant, enjoyed plain or filled with jam or custard.",
-  "prepTime": "30 mins",
-  "cookTime": "20 mins",
+  "description": "A lightly sweet, buttery Italian breakfast pastry with a soft, tender crumb and golden crescent shape.",
+  "prepTime": "4 hrs 30 mins",
+  "cookTime": "18 mins",
   "difficulty": "Hard",
   "servings": 8,
   "ingredients": [
-    "1 kg fresh mozzarella",
-    "1 cup ladyfingers",
-    "1 tbsp minced garlic",
-    "2 tsp fennel seeds",
-    "3 tbsp extra-virgin olive oil",
-    "1 cup carrots, sliced",
-    "a handful of fresh rosemary, chopped",
-    "mascarpone, to taste",
-    "1 cup whole milk",
-    "2 tsp cracked black pepper",
-    "a generous handful of zucchini"
+    "500 g (4 cups) bread flour",
+    "80 g (⅓ cup) sugar",
+    "7 g (2¼ tsp) instant yeast",
+    "8 g (1¼ tsp) fine salt",
+    "180 ml (¾ cup) lukewarm milk",
+    "1 large egg, for the dough",
+    "50 g (3½ tbsp) unsalted butter, softened",
+    "200 g (14 tbsp) cold unsalted butter, for laminating",
+    "Finely grated zest of 1 orange",
+    "1 large egg, beaten with 1 tbsp milk, for brushing"
   ],
   "instructions": [
-    "Gather and prep the arborio rice and chicken thighs, measuring everything out so it is ready to go.",
-    "Heat extra-virgin olive oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and zucchini, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the chicken thighs, season with grated nutmeg, and cook until just done, about 20 mins.",
-    "Warm the arborio rice alongside, turning once, until heated through and lightly toasted.",
-    "Plate the arborio rice and spoon the cooked mixture over the top.",
-    "Drizzle with extra-virgin olive oil and finish with a sprinkle of parsley."
+    "Mix the flour, sugar, yeast, and salt in a large bowl. Add the lukewarm milk, egg, softened butter, and orange zest. Knead for 8–10 minutes, until smooth and elastic.",
+    "Shape the dough into a rectangle, cover, and chill for 30 minutes. Meanwhile, place the cold butter between sheets of baking paper and roll it into a rectangle about 15 × 20 cm; chill until firm but pliable.",
+    "Roll the dough into a rectangle about 20 × 30 cm. Set the butter in the center and fold the dough over it to enclose it completely, pinching the edges closed.",
+    "Roll the dough into a long rectangle, then fold it into thirds like a letter. Wrap and chill for 30 minutes. Repeat the rolling, folding, and chilling two more times.",
+    "Roll the dough into a rectangle about 30 × 40 cm and cut it into 8 long triangles. Stretch each triangle gently, then roll from the wide end toward the tip to form a crescent.",
+    "Arrange the pastries tip-side down on a lined baking tray, curve the ends slightly, cover loosely, and let rise in a warm place until puffy, about 1½–2 hours.",
+    "Heat the oven to 190°C (375°F). Brush the pastries with the egg-and-milk mixture and bake for 16–18 minutes, until deeply golden. Cool briefly before serving."
   ],
   "tips": [
-    "Prep the arborio rice and chicken thighs the night before to make busy mornings much easier.",
-    "A squeeze of citrus or a sprinkle of parsley just before serving brightens up the whole plate.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast."
+    "Keep the dough and butter cool while rolling; if the butter softens or starts to break through, chill the dough before continuing.",
+    "For an even rise, leave space between the shaped pastries and avoid placing them somewhere hot.",
+    "The baked cornetti are best on the day they are made; rewarm leftovers briefly in a low oven."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

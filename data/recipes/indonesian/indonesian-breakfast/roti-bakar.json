@@ -1,39 +1,35 @@
 {
   "slug": "roti-bakar",
   "name": "Roti Bakar",
-  "description": "Indonesian toast griddled in butter and spread with kaya jam, chocolate sprinkles, or cheese and condensed milk.",
-  "prepTime": "5 mins",
-  "cookTime": "5 mins",
+  "description": "Roti bakar is crisp, griddled white bread filled with chocolate sprinkles, grated cheese, and sweetened condensed milk.",
+  "prepTime": "10 mins",
+  "cookTime": "8 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "1 kg firm tofu",
-    "400g compressed rice cakes (lontong)",
-    "a handful of sliced galangal",
-    "1/2 tsp ground turmeric",
-    "2 tbsp neutral vegetable oil",
-    "200g chayote",
-    "a handful of fresh Thai basil, chopped",
-    "lime wedges, for serving",
-    "1 cup tamarind water",
-    "1 1/2 tsp crushed candlenuts"
+    "8 slices white sandwich bread (about 240 g; 8 oz)",
+    "30 g unsalted butter, softened (2 tbsp)",
+    "60 g chocolate sprinkles (about ½ cup)",
+    "80 g mild cheddar cheese, finely grated (about ¾ cup)",
+    "60 ml sweetened condensed milk (¼ cup)",
+    "1 tsp icing sugar, for serving (optional)"
   ],
   "instructions": [
-    "Gather and prep the rice noodles and tempeh, measuring everything out so it is ready to go.",
-    "Heat coconut oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced lemongrass and long beans, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the tempeh, season with coriander seeds, and cook until just done, about 5 mins.",
-    "Warm the rice noodles alongside, turning once, until heated through and lightly toasted.",
-    "Plate the rice noodles and spoon the cooked mixture over the top.",
-    "Drizzle with lime wedges and finish with a sprinkle of kaffir lime leaves.",
-    "Serve immediately while everything is warm."
+    "Spread a thin layer of butter on one side of each slice of bread.",
+    "Place 4 slices butter-side down on a board.",
+    "Divide the chocolate sprinkles and grated cheese among the slices, then drizzle each with condensed milk.",
+    "Top with the remaining bread slices, butter-side up, and press gently to hold the fillings in place.",
+    "Heat a large nonstick pan or griddle over medium-low heat.",
+    "Cook the sandwiches for 2–4 minutes per side, turning once, until golden and crisp and the cheese has softened.",
+    "Cut each sandwich in half and dust lightly with icing sugar, if desired. Serve warm."
   ],
   "tips": [
-    "Keep the heat moderate so the tempeh cooks through gently without drying out or turning rubbery.",
-    "A squeeze of citrus or a sprinkle of kaffir lime leaves just before serving brightens up the whole plate.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast."
+    "Keep the heat at medium-low so the bread browns evenly before the filling gets too hot.",
+    "Use finely grated cheese so it softens quickly inside the sandwich.",
+    "Cook in batches if needed, and wipe the pan between batches if melted filling spills out."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

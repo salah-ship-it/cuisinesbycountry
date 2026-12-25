@@ -1,38 +1,36 @@
 {
   "slug": "wajik",
   "name": "Wajik",
-  "description": "Diamond-shaped glutinous rice cakes cooked with palm sugar, coconut milk, and pandan until sticky and shiny.",
-  "prepTime": "10 mins",
-  "cookTime": "30 mins",
-  "difficulty": "Easy",
-  "servings": 12,
+  "description": "Wajik is a chewy Indonesian sweet made with glutinous rice cooked in a fragrant palm-sugar and coconut-milk mixture.",
+  "prepTime": "2 hrs 15 mins",
+  "cookTime": "1 hr",
+  "difficulty": "Medium",
+  "servings": 10,
   "ingredients": [
-    "400g whole mackerel",
-    "1 cup compressed rice cakes (lontong)",
-    "2 tsp minced garlic",
-    "1 1/2 tsp crushed candlenuts",
-    "2 tbsp coconut oil",
-    "200g long beans",
-    "a handful of fresh Thai basil, chopped",
-    "coconut cream, to taste",
-    "500ml water",
-    "1 tsp palm sugar",
-    "a generous handful of chayote"
+    "500 g glutinous rice",
+    "400 ml coconut milk",
+    "300 g palm sugar, finely chopped",
+    "100 ml water",
+    "2 pandan leaves, knotted",
+    "1/2 tsp salt",
+    "1 tsp neutral oil, for greasing the pan"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with neutral vegetable oil.",
-    "In a large bowl, whisk together the rice noodles and coriander seeds until evenly combined.",
-    "In a separate bowl, blend the sambal with the water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 30 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Rinse the glutinous rice until the water runs mostly clear. Cover with fresh water and soak for 2 hours, then drain well.",
+    "Prepare a steamer. Spread the rice in a shallow heatproof tray or on a clean steamer liner and steam for 25–30 minutes, until tender. Transfer to a large bowl.",
+    "In a saucepan, combine the coconut milk, palm sugar, water, pandan leaves, and salt. Heat gently, stirring until the sugar dissolves.",
+    "Simmer the mixture for 10–15 minutes, stirring often, until slightly thickened. Remove the pandan leaves.",
+    "Add the steamed rice to the saucepan. Cook over low heat, stirring and folding continuously, until the liquid is absorbed and the mixture is thick, glossy, and pulls away from the sides of the pan, about 20–30 minutes.",
+    "Lightly oil a shallow square pan. Transfer the mixture into it and press firmly into an even layer with a lightly oiled spatula.",
+    "Cool completely until set, then cut into squares or diamonds and serve."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "Bring your sambal to room temperature before mixing for a smoother, more even texture."
+    "Stir continuously over low heat near the end of cooking to prevent scorching and help the rice absorb the syrup evenly.",
+    "For neater pieces, let the wajik cool fully before cutting with a lightly oiled knife.",
+    "Palm sugar varies in sweetness and moisture; adjust the simmering time until the mixture is thick and glossy."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

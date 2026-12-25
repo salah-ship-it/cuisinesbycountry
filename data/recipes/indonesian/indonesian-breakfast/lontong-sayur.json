@@ -1,39 +1,43 @@
 {
   "slug": "lontong-sayur",
   "name": "Lontong Sayur",
-  "description": "Compressed rice cakes in a rich coconut milk vegetable curry of chayote and boiled egg.",
-  "prepTime": "20 mins",
-  "cookTime": "30 mins",
+  "description": "Lontong Sayur pairs banana-leaf-wrapped rice cakes with chayote, long beans, tofu, and eggs simmered in a fragrant coconut curry.",
+  "prepTime": "35 mins",
+  "cookTime": "2 hrs 15 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "400g tempeh",
-    "2 cups jasmine rice",
-    "2 tsp sliced lemongrass",
-    "1 tsp tamarind paste",
-    "1/4 cup coconut oil",
-    "200g cabbage",
-    "a handful of fresh cilantro, chopped",
-    "a drizzle of roasted peanuts",
-    "2 cups chicken stock",
-    "1 1/2 tsp ground turmeric",
-    "1 cup cherry tomatoes, sliced"
+    "300 g (1½ cups) uncooked rice, rinsed",
+    "4 large banana-leaf sheets, softened over a flame or in hot water",
+    "2 medium chayotes (about 500 g), peeled and cut into strips",
+    "150 g (5 oz) long beans, cut into 4 cm (1½-inch) lengths",
+    "200 g (7 oz) firm tofu, cubed",
+    "4 eggs",
+    "400 ml (1⅔ cups) coconut milk",
+    "6 shallots, 4 garlic cloves, 3 candlenuts, and 2 cm (¾ inch) fresh turmeric, blended into a paste",
+    "1 stalk lemongrass, bruised",
+    "3 cm (1¼ inches) galangal, bruised, and 2 Indonesian bay leaves",
+    "2 tbsp neutral cooking oil",
+    "1 tsp salt, or to taste",
+    "1.5 litres (6 cups) water, plus extra for boiling"
   ],
   "instructions": [
-    "Gather and prep the compressed rice cakes (lontong) and firm tofu, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced galangal and bean sprouts, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the firm tofu, season with tamarind paste, and cook until just done, about 30 mins.",
-    "Warm the compressed rice cakes (lontong) alongside, turning once, until heated through and lightly toasted.",
-    "Plate the compressed rice cakes (lontong) and spoon the cooked mixture over the top.",
-    "Drizzle with sambal and finish with a sprinkle of cilantro.",
-    "Serve immediately while everything is warm."
+    "Divide the rinsed rice among the banana-leaf sheets. Fold each sheet into a tight, sealed packet, securing it with a strip of banana leaf or kitchen twine.",
+    "Place the packets in a large pot, cover with plenty of water, and simmer gently for 2 hours, keeping them submerged. Remove and cool completely before unwrapping and slicing.",
+    "Meanwhile, boil the eggs for 9–10 minutes, cool them in water, peel, and set aside. Pan-fry the tofu in a little oil until lightly golden, if desired.",
+    "Heat the cooking oil in a pot. Fry the blended paste over medium heat for 5–7 minutes, stirring, until fragrant.",
+    "Add the lemongrass, galangal, and bay leaves. Stir in the chayote and long beans, then add the coconut milk, measured water, and salt.",
+    "Bring to a gentle simmer and cook for 15–20 minutes, until the vegetables are tender. Stir occasionally and keep the curry at a gentle simmer.",
+    "Add the tofu and simmer for 3 minutes. Taste and adjust the salt.",
+    "Serve the sliced rice cakes topped with the vegetable curry and a halved boiled egg."
   ],
   "tips": [
-    "Prep the compressed rice cakes (lontong) and firm tofu the night before to make busy mornings much easier.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast."
+    "Seal the rice packets tightly and keep them submerged while simmering so the rice cooks evenly.",
+    "Let the rice cakes cool fully before slicing; they will hold their shape better.",
+    "Stir the curry regularly and avoid a hard boil to keep the coconut milk smooth."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

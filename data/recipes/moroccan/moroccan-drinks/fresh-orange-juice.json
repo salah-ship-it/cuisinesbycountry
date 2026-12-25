@@ -1,40 +1,33 @@
 {
   "slug": "fresh-orange-juice",
   "name": "Fresh Orange Juice",
-  "description": "Freshly squeezed Moroccan navel oranges, famously sweet and pressed to order at every Jemaa el-Fna stall.",
-  "prepTime": "5 mins",
+  "description": "Fresh Moroccan orange juice is bright and citrusy, lightly sweetened and scented with orange blossom water.",
+  "prepTime": "10 mins",
   "cookTime": "0 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "600g chickpeas",
-    "400g couscous",
-    "a handful of finely chopped red onion",
-    "2 tsp ras el hanout",
-    "2 tbsp smen (preserved butter)",
-    "a generous handful of butternut squash",
-    "a handful of fresh cilantro, chopped",
-    "a drizzle of green olives",
-    "2 cups water",
-    "1 1/2 tsp saffron threads",
-    "a generous handful of carrots"
+    "1.2 kg ripe oranges (about 8 medium)",
+    "15 ml orange blossom water (1 tbsp)",
+    "20 g sugar (about 1½ tbsp), or to taste",
+    "120 ml cold water (½ cup), optional for a lighter juice",
+    "250 g ice cubes (about 2 cups)",
+    "4 small fresh mint sprigs, optional"
   ],
   "instructions": [
-    "Combine the flatbread and water in a saucepan, blender, or pitcher, stirring well.",
-    "Add the ground ginger and honey, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 0 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with green olives, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with parsley just before serving.",
-    "Pour into your favorite glass or cup and enjoy."
+    "Wash the oranges and cut them in half.",
+    "Squeeze the oranges into a jug, removing any seeds.",
+    "Stir in the orange blossom water and sugar until the sugar dissolves.",
+    "Add cold water if you prefer a lighter juice, then taste and adjust the sweetness.",
+    "Serve over ice, garnished with mint if desired."
   ],
   "tips": [
-    "Serve in a chilled glass for the most refreshing result on a hot day.",
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil.",
-    "Adjust the sweetness gradually, tasting as you go — you can always add more green olives, but you cannot take it away."
+    "Chill the oranges before juicing for a refreshingly cold drink.",
+    "Add the orange blossom water gradually so its floral flavor stays delicate.",
+    "For a smooth juice, strain it before serving."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

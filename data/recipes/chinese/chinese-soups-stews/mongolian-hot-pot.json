@@ -1,38 +1,42 @@
 {
   "slug": "mongolian-hot-pot",
   "name": "Mongolian Hot Pot",
-  "description": "A divided simmering broth of clear chicken and spicy Sichuan at the table for dipping paper-thin lamb and vegetables.",
-  "prepTime": "30 mins",
-  "cookTime": "20 mins",
+  "description": "Mongolian hot pot features thin slices of halal lamb and vegetables cooked at the table in a fragrant broth, served with a savory sesame dipping sauce.",
+  "prepTime": "25 mins",
+  "cookTime": "30 mins",
   "difficulty": "Medium",
-  "servings": 6,
+  "servings": 4,
   "ingredients": [
-    "700g large prawns",
-    "1 cup wonton wrappers",
-    "1 tbsp grated fresh ginger",
-    "1/2 tsp five-spice powder",
-    "1/4 cup neutral vegetable oil",
-    "2 shiitake mushrooms, chopped",
-    "a handful of fresh chives, chopped",
-    "a drizzle of oyster sauce",
-    "500ml chicken stock",
-    "a pinch of star anise"
+    "1.5 litres (6 cups) water",
+    "4 thin slices fresh ginger",
+    "2 scallions, cut into pieces",
+    "1 teaspoon whole Sichuan peppercorns",
+    "500 g (1.1 lb) halal lamb leg or shoulder, very thinly sliced",
+    "250 g (9 oz) napa cabbage, cut into bite-size pieces",
+    "200 g (7 oz) firm tofu, cubed",
+    "150 g (5 oz) shiitake or enoki mushrooms, trimmed",
+    "100 g (3.5 oz) dried glass noodles, soaked until pliable",
+    "4 tablespoons Chinese sesame paste or tahini",
+    "2 tablespoons halal soy sauce",
+    "2 tablespoons warm water",
+    "2 scallions, finely chopped, for serving",
+    "1 teaspoon chili oil, optional"
   ],
   "instructions": [
-    "Heat toasted sesame oil in a large pot over medium heat and cook the crushed Sichuan peppercorns and grated fresh ginger gently until soft and fragrant.",
-    "Stir in the five-spice powder and star anise, toasting briefly until the kitchen fills with their aroma.",
-    "Add the large prawns and bamboo shoots, stirring well to coat everything in the spiced base.",
-    "Pour in the water, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the large prawns is tender, about 20 mins.",
-    "Stir in the wonton wrappers and continue simmering for a few minutes more, until heated through.",
-    "Finish with the soy sauce and adjust the seasoning to taste."
+    "Place the water, ginger, scallion pieces, and Sichuan peppercorns in a pot. Bring to a boil, then simmer for 15 minutes to flavor the broth.",
+    "Meanwhile, stir the sesame paste, soy sauce, and warm water together until smooth. Divide among four small dipping bowls and top with chopped scallions and chili oil if desired.",
+    "Transfer the hot broth to a tabletop hot-pot cooker and keep it at a steady simmer. Set out the lamb, cabbage, tofu, mushrooms, and drained noodles on separate plates.",
+    "Add a small amount of cabbage, tofu, and mushrooms to the simmering broth. Cook until the vegetables are tender and the tofu is hot.",
+    "Swish the lamb slices through the simmering broth in small batches until fully cooked, with no raw areas remaining.",
+    "Cook the glass noodles in the broth until tender. Serve the cooked ingredients with bowls of broth and the sesame dipping sauce."
   ],
   "tips": [
-    "Taste and adjust the seasoning right at the end — the water reduces as it simmers, concentrating the flavor.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth.",
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later."
+    "Partially freeze the lamb before slicing, or ask a butcher to slice it very thinly for quick, even cooking.",
+    "Keep the broth gently simmering and cook ingredients in batches so the pot stays hot.",
+    "Add extra water as needed during the meal and adjust the dipping sauce with warm water to reach your preferred consistency."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

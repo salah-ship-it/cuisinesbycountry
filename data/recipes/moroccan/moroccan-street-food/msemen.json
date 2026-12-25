@@ -1,38 +1,36 @@
 {
   "slug": "msemen",
   "name": "Msemen",
-  "description": "Square-folded Moroccan flatbreads with a flaky, layered texture, best enjoyed warm with honey or argan oil.",
-  "prepTime": "20 mins",
+  "description": "Msemen is a flaky Moroccan square flatbread made by folding and griddling thin layers of dough brushed with oil and butter.",
+  "prepTime": "1 hr 15 mins",
   "cookTime": "20 mins",
   "difficulty": "Medium",
   "servings": 8,
   "ingredients": [
-    "400g chicken thighs",
-    "2 cups couscous",
-    "a handful of grated fresh ginger",
-    "1 tsp ras el hanout",
-    "2 tbsp butter",
-    "1 cup red onions, sliced",
-    "a handful of fresh mint, chopped",
-    "a drizzle of preserved lemon",
-    "2 cups water",
-    "2 tsp ground cinnamon",
-    "a generous handful of ripe tomatoes",
-    "toasted almonds, to taste"
+    "300 g all-purpose flour (about 2½ cups)",
+    "200 g fine semolina (about 1⅔ cups), plus extra for shaping",
+    "1 tsp fine salt",
+    "350 ml lukewarm water (about 1½ cups), as needed",
+    "80 ml neutral oil (⅓ cup), divided",
+    "80 g unsalted butter, melted (about ⅓ cup)"
   ],
   "instructions": [
-    "Prepare the couscous base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the lamb shoulder, butternut squash, minced garlic, and saffron threads, mixing well so everything is evenly seasoned.",
-    "Heat smen (preserved butter) in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the couscous until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the lamb shoulder mixture until cooked through and lightly charred at the edges, about 20 mins.",
-    "Assemble by layering the couscous with the filling, a spoonful of dried apricots, and a scattering of parsley."
+    "Mix the flour, semolina, and salt in a large bowl. Gradually add the water, mixing until a soft dough forms.",
+    "Knead for 8–10 minutes until smooth and elastic. If the dough feels dry, add a little water; if sticky, knead in a small amount of flour.",
+    "Divide the dough into 8 equal balls. Lightly coat them with oil, cover, and rest for 30 minutes.",
+    "Mix the melted butter with the remaining oil. Oil a clean work surface and your hands.",
+    "Working with one ball at a time, stretch the dough into a very thin square. Brush with the butter mixture and sprinkle lightly with semolina.",
+    "Fold the top and bottom edges toward the center, brushing the folds lightly with butter mixture, then fold the sides inward to make a smaller square.",
+    "Rest the folded squares for 5 minutes, then gently flatten each one.",
+    "Cook in a lightly oiled skillet over medium heat for 2–3 minutes per side, turning until golden and cooked through. Serve warm."
   ],
   "tips": [
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Keep the dough balls covered while you work so their surfaces do not dry out.",
+    "Stretch the dough gradually with oiled hands to help prevent tearing.",
+    "Adjust the heat as needed so the layers cook through without browning too quickly."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

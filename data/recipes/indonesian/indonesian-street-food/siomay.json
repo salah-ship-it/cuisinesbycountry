@@ -1,38 +1,43 @@
 {
   "slug": "siomay",
   "name": "Siomay",
-  "description": "Steamed fish and prawn dumplings served with potato, tofu, and boiled egg, all drenched in peanut sauce.",
-  "prepTime": "25 mins",
-  "cookTime": "20 mins",
+  "description": "Indonesian siomay are tender steamed fish dumplings served with vegetables, boiled egg, and a savory peanut sauce.",
+  "prepTime": "35 mins",
+  "cookTime": "35 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "1 kg firm tofu",
-    "300g fried shallot crackers (krupuk)",
-    "2 tbsp grated fresh ginger",
-    "1/2 tsp coriander seeds",
-    "3 tbsp coconut oil",
-    "a generous handful of shallots",
-    "a handful of fresh cilantro, chopped",
-    "roasted peanuts, to taste",
-    "400ml tamarind water"
+    "400 g boneless mackerel or other firm white fish, finely minced (14 oz)",
+    "120 g tapioca flour (1 cup)",
+    "1 large egg",
+    "3 cloves garlic, minced, divided",
+    "2 shallots, finely minced",
+    "1 tsp fine salt, divided",
+    "½ tsp ground white pepper",
+    "200 g firm tofu, cut into 4 pieces (7 oz)",
+    "2 medium potatoes, peeled and halved",
+    "4 cabbage leaves",
+    "1 small bitter melon, cut into thick rings",
+    "2 large eggs",
+    "150 g roasted peanuts (1 cup)",
+    "3 tbsp kecap manis, 2 tbsp lime juice, 1 red chili, and 180 ml water (¾ cup)"
   ],
   "instructions": [
-    "Prepare the jasmine rice base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the beef shin, shallots, grated fresh ginger, and tamarind paste, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the jasmine rice until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the beef shin mixture until cooked through and lightly charred at the edges, about 20 mins.",
-    "Assemble by layering the jasmine rice with the filling, a spoonful of roasted peanuts, and a scattering of kaffir lime leaves.",
-    "Add a final touch of lime wedges for extra flavor and texture.",
-    "Serve immediately while hot, with extra roasted peanuts on the side for dipping or drizzling."
+    "Bring a large steamer of water to a simmer. Line the steamer basket with cabbage leaves or lightly oil it.",
+    "Mix the minced fish with tapioca flour, the large egg, shallots, half the garlic, half the salt, and white pepper until sticky and evenly combined.",
+    "Shape the fish mixture into small ovals. Arrange them in the steamer alongside the tofu, potatoes, cabbage, and bitter melon, leaving space for steam to circulate.",
+    "Steam the fish dumplings and vegetables for 20–25 minutes, until the dumplings are firm and cooked through. Remove pieces as they finish; the potatoes may need a few extra minutes.",
+    "Meanwhile, boil the two eggs for about 10 minutes, then cool, peel, and halve them.",
+    "Grind the peanuts with the remaining garlic and salt. Stir in kecap manis, lime juice, and chili, then gradually mix in the water until the sauce is smooth and pourable.",
+    "Serve the steamed dumplings with the vegetables and egg, generously drizzled with peanut sauce."
   ],
   "tips": [
-    "Double the roasted peanuts so you have plenty for dipping — it tends to disappear fast.",
-    "Keep the neutral vegetable oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling."
+    "Keep the fish mixture cold while shaping so the dumplings hold together well.",
+    "If the peanut sauce is too thick, loosen it with a little warm water; add lime juice to brighten the flavor.",
+    "Check the dumplings are cooked through by cutting one open; the center should be opaque and firm."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

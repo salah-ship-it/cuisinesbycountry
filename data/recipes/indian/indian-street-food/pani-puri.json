@@ -1,38 +1,42 @@
 {
   "slug": "pani-puri",
   "name": "Pani Puri",
-  "description": "Hollow, crispy semolina spheres filled with spiced potato and dunked in tangy tamarind and mint water.",
+  "description": "Crisp semolina puris are filled with spiced potato and chickpeas, then served with cool, tangy mint-tamarind water.",
   "prepTime": "30 mins",
-  "cookTime": "20 mins",
-  "difficulty": "Hard",
-  "servings": 6,
+  "cookTime": "25 mins",
+  "difficulty": "Medium",
+  "servings": 4,
   "ingredients": [
-    "500g chickpeas",
-    "1 cup basmati rice",
-    "2 tsp grated fresh ginger",
-    "1 tsp ground coriander",
-    "2 tbsp neutral vegetable oil",
-    "200g yellow onions",
-    "a handful of fresh cilantro, chopped",
-    "tamarind paste, for serving",
-    "1 cup water",
-    "1 tsp ground turmeric"
+    "1 cup (160 g) fine semolina",
+    "2 tbsp (16 g) all-purpose flour",
+    "⅓ cup (80 ml) warm water, plus more as needed",
+    "Vegetable oil, for deep-frying",
+    "2 medium (300 g) potatoes",
+    "1 cup (165 g) cooked chickpeas",
+    "1 cup (25 g) fresh mint leaves",
+    "½ cup (15 g) fresh cilantro leaves and tender stems",
+    "1–2 green chilies, to taste",
+    "2 tbsp (30 g) tamarind paste",
+    "1 tsp ground cumin",
+    "1 tsp chaat masala",
+    "½ tsp black salt, or to taste",
+    "3 cups (720 ml) cold water"
   ],
   "instructions": [
-    "Prepare the semolina base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the red lentils, green chilies, minced garlic, and ground cumin, mixing well so everything is evenly seasoned.",
-    "Heat ghee in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the semolina until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the red lentils mixture until cooked through and lightly charred at the edges, about 20 mins.",
-    "Assemble by layering the semolina with the filling, a spoonful of plain yogurt, and a scattering of mint.",
-    "Add a final touch of lemon wedges for extra flavor and texture."
+    "Mix the semolina and flour. Add warm water gradually and knead into a firm, smooth dough. Cover and rest for 20 minutes.",
+    "Boil the potatoes until tender, about 15–20 minutes. Cool, peel, and mash roughly; mix with the chickpeas and a pinch of the cumin and chaat masala.",
+    "Blend the mint, cilantro, green chilies, tamarind paste, remaining cumin, chaat masala, black salt, and cold water until smooth. Taste and adjust the seasoning, then chill.",
+    "Divide the dough into small balls. Roll each very thinly on a lightly oiled surface and cut into circles about 5 cm (2 inches) wide.",
+    "Heat 4–5 cm (1½–2 inches) of vegetable oil in a deep pan over medium-high heat. Fry the dough circles in batches, gently pressing each with a slotted spoon so it puffs. Turn once and fry until crisp and lightly golden; drain and cool.",
+    "Make a small opening in each puri, spoon in the potato-chickpea filling, and serve immediately with the chilled pani for dipping or pouring."
   ],
   "tips": [
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Double the plain yogurt so you have plenty for dipping — it tends to disappear fast."
+    "Keep the dough covered while shaping so it does not dry out, and roll the puris evenly thin for reliable puffing.",
+    "Test the oil with a small piece of dough: it should rise quickly without browning immediately.",
+    "Fill the puris just before serving to keep them crisp."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

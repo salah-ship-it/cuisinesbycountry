@@ -1,41 +1,38 @@
 {
   "slug": "tavuk-corbasi",
   "name": "Tavuk Çorbası",
-  "description": "A nourishing chicken and vermicelli soup made from a golden homemade broth with vegetables and lemon.",
+  "description": "Tavuk Çorbası is a comforting Turkish chicken soup with tender shredded chicken, orzo, and a bright hint of lemon.",
   "prepTime": "15 mins",
-  "cookTime": "45 mins",
+  "cookTime": "1 hr",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "600g fresh mussels",
-    "300g bulgur wheat",
-    "2 tbsp minced garlic",
-    "1 tsp cracked black pepper",
-    "2 tbsp unsalted butter",
-    "a generous handful of green peppers",
-    "a handful of fresh mint, chopped",
-    "butter-fried pita, for serving",
-    "1 cup beef stock",
-    "1 1/2 tsp Aleppo pepper",
-    "2 red onions, chopped",
-    "a generous spoonful of plain yogurt"
+    "600 g halal chicken thighs (about 1⅓ lb)",
+    "1.5 litres water (6¼ cups)",
+    "30 g butter (2 tbsp)",
+    "20 g all-purpose flour (2 tbsp)",
+    "80 g orzo or Turkish şehriye (about ½ cup)",
+    "1 medium carrot, finely diced",
+    "1 garlic clove, minced",
+    "30 ml fresh lemon juice (2 tbsp)",
+    "1 tsp dried mint",
+    "Salt and black pepper, to taste"
   ],
   "instructions": [
-    "Heat olive oil in a large pot over medium heat and cook the sliced scallions and finely chopped red onion gently until soft and fragrant.",
-    "Stir in the cracked black pepper and sweet paprika, toasting briefly until the kitchen fills with their aroma.",
-    "Add the lamb shoulder and baby potatoes, stirring well to coat everything in the spiced base.",
-    "Pour in the beef stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the lamb shoulder is tender, about 45 mins.",
-    "Stir in the bulgur wheat and continue simmering for a few minutes more, until heated through.",
-    "Finish with the lemon wedges and adjust the seasoning to taste.",
-    "Ladle into bowls, scatter over the parsley, and serve piping hot."
+    "Put the chicken thighs in a pot with the water and a pinch of salt. Bring to a gentle boil, skim the surface, then cover and simmer for 35–40 minutes, until the chicken is cooked through.",
+    "Lift out the chicken and set it aside to cool. Strain the broth if desired, then return it to the pot.",
+    "Melt the butter in a small pan over medium heat. Stir in the flour and cook for 1–2 minutes, stirring constantly, without letting it brown.",
+    "Whisk a ladle of warm broth into the flour mixture until smooth, then stir it into the pot. Add the carrot, garlic, and orzo.",
+    "Simmer for 8–10 minutes, stirring occasionally, until the orzo and carrot are tender.",
+    "Shred the chicken, discard the bones, and add the meat to the soup. Stir in the lemon juice and dried mint, season with salt and pepper, and warm through for 2 minutes."
   ],
   "tips": [
-    "Taste and adjust the seasoning right at the end — the beef stock reduces as it simmers, concentrating the flavor.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth."
+    "Keep the broth at a gentle simmer so the chicken stays tender and the soup remains clear.",
+    "Add a little hot broth to the flour mixture gradually and whisk until smooth to prevent lumps.",
+    "If the soup thickens as it stands, stir in a splash of hot water or broth before serving."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

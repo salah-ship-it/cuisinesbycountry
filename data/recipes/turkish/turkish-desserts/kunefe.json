@@ -1,36 +1,38 @@
 {
   "slug": "kunefe",
   "name": "Künefe",
-  "description": "Shredded kadayif pastry sandwiching molten unsalted cheese, baked in a copper pan and drenched in syrup.",
+  "description": "Künefe is a crisp, buttery dessert of shredded kadayıf layered with stretchy cheese, soaked in lemon-scented syrup and topped with pistachios.",
   "prepTime": "20 mins",
-  "cookTime": "20 mins",
-  "difficulty": "Hard",
-  "servings": 4,
+  "cookTime": "25 mins",
+  "difficulty": "Medium",
+  "servings": 6,
   "ingredients": [
-    "700g ground lamb",
-    "300g yufka pastry",
-    "2 tsp sliced scallions",
-    "1 1/2 tsp Aleppo pepper",
-    "2 tbsp unsalted butter",
-    "2 green peppers, chopped",
-    "a handful of fresh mint, chopped",
-    "butter-fried pita, to taste",
-    "500ml beef stock",
-    "a pinch of dried mint"
+    "250 g kadayıf (shredded phyllo dough)",
+    "125 g unsalted butter, melted (½ cup)",
+    "300 g unsalted künefe cheese or low-moisture mozzarella, shredded",
+    "250 g granulated sugar (1¼ cups)",
+    "240 ml water (1 cup)",
+    "1 tsp fresh lemon juice",
+    "30 g finely chopped pistachios (¼ cup)",
+    "1 tsp tahini, for greasing the pan (optional)"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with unsalted butter.",
-    "In a large bowl, whisk together the yufka pastry and cracked black pepper until evenly combined.",
-    "In a separate bowl, blend the lemon wedges with the chicken stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 20 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Combine the sugar and water in a small saucepan. Bring to a boil, then simmer for 8 minutes. Stir in the lemon juice and set the syrup aside to cool.",
+    "Separate the kadayıf strands with your fingers and cut them into shorter lengths. Pour over the melted butter and toss until evenly coated.",
+    "Grease a 25 cm (10-inch) heavy skillet or round baking pan with tahini, if using, or a little butter.",
+    "Press half of the kadayıf firmly into the pan. Spread the cheese evenly over it, leaving a narrow edge clear, then cover with the remaining kadayıf and press down firmly.",
+    "Cook over low heat for 8–10 minutes, gently rotating the pan so the base browns evenly. Check the underside when the edges look crisp.",
+    "Place a large plate over the pan and carefully invert the künefe onto it. Slide it back into the pan browned-side up and cook the other side for 6–8 minutes.",
+    "Transfer the hot künefe to a serving plate. Pour the cooled syrup evenly over it and scatter the pistachios on top.",
+    "Rest for 2–3 minutes, then serve warm while the cheese is stretchy."
   ],
   "tips": [
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "Bring your lemon wedges to room temperature before mixing for a smoother, more even texture."
+    "Keep the heat low so the kadayıf turns crisp and golden without burning before the cheese melts.",
+    "If using mozzarella, choose a low-moisture variety and pat it dry to help keep the pastry crisp.",
+    "For neat portions, cut the künefe soon after adding the syrup and serve while warm."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

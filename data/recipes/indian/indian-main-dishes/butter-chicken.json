@@ -1,35 +1,40 @@
 {
   "slug": "butter-chicken",
   "name": "Butter Chicken",
-  "description": "Tandoor-roasted chicken simmered in a velvety tomato, cream, and butter sauce scented with fenugreek leaves.",
-  "prepTime": "20 mins",
-  "cookTime": "45 mins",
+  "description": "Tender marinated halal chicken is simmered in a creamy tomato, butter, and spice sauce.",
+  "prepTime": "25 mins",
+  "cookTime": "40 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "1 kg chicken thighs",
-    "300g naan bread",
-    "2 tbsp grated fresh ginger",
-    "1 1/2 tsp dried fenugreek leaves",
-    "3 tbsp ghee",
-    "a generous handful of cauliflower florets",
-    "a handful of fresh curry leaves, chopped",
-    "heavy cream, to taste"
+    "700 g halal boneless chicken thighs, cut into bite-size pieces (1½ lb)",
+    "120 g plain full-fat yogurt (½ cup)",
+    "15 ml lemon juice (1 tbsp)",
+    "15 g fresh ginger, finely grated (1 tbsp)",
+    "4 garlic cloves, finely grated",
+    "2 tsp garam masala, divided",
+    "1 tsp ground cumin",
+    "1 tsp Kashmiri chili powder or mild paprika",
+    "45 g unsalted butter (3 tbsp)",
+    "400 g crushed tomatoes (14 oz)",
+    "120 ml heavy cream (½ cup)",
+    "1 tsp dried fenugreek leaves, crushed, plus salt to taste"
   ],
   "instructions": [
-    "Pat the chickpeas dry, season generously with salt, pepper, and red chili powder, and let it sit for a few minutes to absorb the flavors.",
-    "Heat ghee in a wide pan or heavy pot over medium-high heat and sear the chickpeas until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the curry leaves and grated fresh ginger over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the mustard seeds and cauliflower florets, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the chickpeas to the pan, pour in the chicken stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the chickpeas is tender and cooked through, roughly 45 mins."
+    "Mix the yogurt, lemon juice, ginger, garlic, 1 tsp garam masala, cumin, chili powder, and ½ tsp salt. Coat the chicken and refrigerate for at least 20 minutes.",
+    "Melt half the butter in a large pan over medium-high heat. Cook the chicken in batches until browned and nearly cooked through, about 5–7 minutes per batch. Set aside.",
+    "Add the remaining butter to the pan. Stir in the tomatoes and remaining garam masala, scraping up the browned bits.",
+    "Simmer the sauce uncovered for 12–15 minutes, stirring occasionally, until thickened.",
+    "Stir in the cream and fenugreek leaves. Return the chicken and any juices to the pan.",
+    "Simmer gently for 5–8 minutes, until the chicken is fully cooked and the sauce is creamy. Season to taste and serve hot."
   ],
   "tips": [
-    "Avoid crowding the pan when searing the chickpeas; work in batches so it browns instead of steaming.",
-    "A squeeze of lemon or a final scattering of curry leaves just before serving brightens up all the deep, slow-cooked flavors.",
-    "For deeper flavor, marinate the chickpeas for at least an hour — or overnight — before cooking."
+    "For deeper flavor, marinate the chicken for up to 8 hours in the refrigerator.",
+    "Brown the chicken in batches so it sears instead of steaming.",
+    "Keep the sauce at a gentle simmer after adding the cream to maintain its smooth texture."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

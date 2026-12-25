@@ -1,36 +1,37 @@
 {
   "slug": "kheer",
   "name": "Kheer",
-  "description": "Creamy slow-cooked rice pudding simmered in whole milk with sugar, cardamom, saffron, and scattered rose petals.",
+  "description": "Kheer is a creamy Indian rice pudding gently simmered with milk, sugar, cardamom, and nuts.",
   "prepTime": "10 mins",
-  "cookTime": "45 mins",
+  "cookTime": "1 hr",
   "difficulty": "Easy",
   "servings": 6,
   "ingredients": [
-    "700g paneer cubes",
-    "2 cups naan bread",
-    "1 tbsp minced garlic",
-    "a pinch of ground coriander",
-    "2 tbsp neutral vegetable oil",
-    "2 green chilies, chopped",
-    "a handful of fresh curry leaves, chopped",
-    "a drizzle of lemon wedges"
+    "1.5 litres whole milk (6 cups)",
+    "50 g basmati rice (¼ cup)",
+    "75 g sugar (⅓ cup)",
+    "4 green cardamom pods, lightly crushed",
+    "A pinch of saffron threads (optional)",
+    "20 g blanched almonds, slivered (about ¼ cup)",
+    "20 g unsalted pistachios, chopped (about ¼ cup)",
+    "20 g raisins (about 2 tablespoons)"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with ghee.",
-    "In a large bowl, whisk together the semolina and mustard seeds until evenly combined.",
-    "In a separate bowl, blend the tamarind paste with the water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 45 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with cilantro or a dusting of heavy cream."
+    "Rinse the rice until the water runs mostly clear, then soak it in fresh water for 15 minutes. Drain well.",
+    "Pour the milk into a heavy-bottomed saucepan and bring it to a gentle simmer over medium heat, stirring occasionally.",
+    "Add the drained rice and crushed cardamom. Reduce the heat to low and simmer uncovered, stirring often so the milk does not catch on the bottom.",
+    "Cook for 45–55 minutes, until the rice is very soft and the milk has thickened. Stir and lightly mash some of the rice against the side of the pan for a creamier texture.",
+    "Stir in the sugar and saffron, if using, and cook for another 5 minutes.",
+    "Add the almonds, pistachios, and raisins. Stir, then remove from the heat.",
+    "Serve warm, or cool and refrigerate until chilled. The kheer will thicken further as it cools."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "Bring your tamarind paste to room temperature before mixing for a smoother, more even texture."
+    "Keep the heat low and stir frequently, especially along the base and corners of the pan.",
+    "If the chilled kheer becomes too thick, loosen it with a little cold milk before serving.",
+    "For a richer flavor, lightly toast the nuts in a dry pan before adding them."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

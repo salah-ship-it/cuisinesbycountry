@@ -1,36 +1,39 @@
 {
   "slug": "doner-kebab",
   "name": "Döner Kebab",
-  "description": "Seasoned lamb and veal stacked on a vertical spit, slowly roasted and shaved to order into flatbread with salad.",
-  "prepTime": "30 mins",
-  "cookTime": "2 hrs",
-  "difficulty": "Hard",
-  "servings": 8,
+  "description": "Thinly sliced halal lamb and beef are seasoned with yogurt and warm spices, roasted until tender, then browned for a savory Turkish-style döner kebab.",
+  "prepTime": "25 mins",
+  "cookTime": "1 hr 15 mins",
+  "difficulty": "Medium",
+  "servings": 6,
   "ingredients": [
-    "1 kg lamb shoulder",
-    "2 cups rice pilaf",
-    "a handful of sliced scallions",
-    "1 1/2 tsp dried mint",
-    "3 tbsp olive oil",
-    "200g ripe tomatoes",
-    "a handful of fresh dill, chopped",
-    "plain yogurt, for serving",
-    "2 cups beef stock"
+    "700 g halal lamb leg, sliced very thin (1½ lb)",
+    "300 g halal beef sirloin, sliced very thin (10½ oz)",
+    "120 g plain yogurt (½ cup)",
+    "1 medium onion, finely grated and squeezed, about 100 g (3½ oz)",
+    "30 ml olive oil (2 tbsp)",
+    "2 tsp ground paprika",
+    "1 tsp ground cumin",
+    "1 tsp dried oregano",
+    "1 tsp fine salt",
+    "½ tsp ground black pepper"
   ],
   "instructions": [
-    "Pat the lamb shoulder dry, season generously with salt, pepper, and Aleppo pepper, and let it sit for a few minutes to absorb the flavors.",
-    "Heat unsalted butter in a wide pan or heavy pot over medium-high heat and sear the lamb shoulder until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the minced garlic and finely chopped red onion over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the ground cumin and green peppers, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the lamb shoulder to the pan, pour in the water, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the lamb shoulder is tender and cooked through, roughly 2 hrs."
+    "Whisk together the yogurt, squeezed onion, olive oil, paprika, cumin, oregano, salt, and pepper.",
+    "Toss the lamb and beef with the marinade until evenly coated. Cover and refrigerate for at least 2 hours, or overnight.",
+    "Heat the oven to 180°C (350°F). Line a small loaf tin with baking paper, leaving enough overhang to lift the meat out.",
+    "Layer the marinated slices tightly in the tin, alternating lamb and beef. Press firmly to remove gaps, then cover the tin with foil.",
+    "Bake for 55 minutes, then uncover and bake for 15–20 minutes more, until cooked through and browned at the edges.",
+    "Rest the meat for 10 minutes, lift it from the tin, and slice it thinly across the layers.",
+    "For crisp edges, briefly sear the slices in a hot pan before serving."
   ],
   "tips": [
-    "For deeper flavor, marinate the lamb shoulder for at least an hour — or overnight — before cooking.",
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "A squeeze of lemon or a final scattering of mint just before serving brightens up all the deep, slow-cooked flavors."
+    "Ask the butcher to slice the meat very thinly, or chill it until firm before slicing at home.",
+    "Pack the layers tightly so the cooked meat holds together for neat, thin slices.",
+    "Serve with flatbread, sliced tomato, onion, and a spoonful of plain yogurt."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

@@ -1,37 +1,37 @@
 {
   "slug": "batbout",
   "name": "Batbout",
-  "description": "Soft pita-like Moroccan rolls cooked on a griddle, perfect for stuffing with kefta or cheese.",
-  "prepTime": "20 mins",
-  "cookTime": "15 mins",
-  "difficulty": "Easy",
+  "description": "Batbout is a soft Moroccan stovetop bread that puffs into a pocket and is served warm or filled.",
+  "prepTime": "1 hr 15 mins",
+  "cookTime": "20 mins",
+  "difficulty": "Medium",
   "servings": 8,
   "ingredients": [
-    "500g ground beef",
-    "2 cups flatbread",
-    "2 tsp grated fresh ginger",
-    "1/2 tsp ground turmeric",
-    "2 tbsp olive oil",
-    "2 ripe tomatoes, chopped",
-    "a handful of fresh parsley, chopped",
-    "a generous spoonful of toasted almonds",
-    "1 cup water"
+    "300 g all-purpose flour (2 ½ cups)",
+    "150 g fine semolina (1 cup)",
+    "7 g instant yeast (2 ¼ tsp)",
+    "5 g sugar (1 tsp)",
+    "7 g salt (1 ¼ tsp)",
+    "300 ml warm water (1 ¼ cups), plus more as needed",
+    "15 ml olive oil (1 tbsp)"
   ],
   "instructions": [
-    "Prepare the crusty bread base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the chicken thighs, butternut squash, finely chopped red onion, and ras el hanout, mixing well so everything is evenly seasoned.",
-    "Heat olive oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the crusty bread until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the chicken thighs mixture until cooked through and lightly charred at the edges, about 15 mins.",
-    "Assemble by layering the crusty bread with the filling, a spoonful of dried apricots, and a scattering of cilantro.",
-    "Add a final touch of preserved lemon for extra flavor and texture."
+    "Combine the flour, semolina, yeast, sugar, and salt in a large bowl.",
+    "Add the warm water and olive oil. Mix until a shaggy dough forms.",
+    "Knead for 8–10 minutes, until smooth and elastic. Add a little water if the dough feels dry.",
+    "Cover and let rise in a warm place for about 1 hour, until doubled in size.",
+    "Turn the dough onto a lightly floured surface and divide into 8 equal pieces. Shape each into a ball.",
+    "Roll each ball into a round about 1 cm (⅜ inch) thick. Cover and rest for 10 minutes.",
+    "Heat a dry skillet over medium heat. Cook each round for 2–3 minutes per side, turning as it puffs and develops golden spots.",
+    "Keep the cooked batbout covered with a clean towel and serve warm."
   ],
   "tips": [
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Keep the olive oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "Keep the dough soft and slightly tacky for a tender bread that puffs well.",
+    "Use medium heat so the centers cook through before the outside browns too quickly.",
+    "Avoid pressing the rounds while cooking, which can prevent them from puffing."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

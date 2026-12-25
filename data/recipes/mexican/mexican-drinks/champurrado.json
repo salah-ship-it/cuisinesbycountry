@@ -1,38 +1,36 @@
 {
   "slug": "champurrado",
   "name": "Champurrado",
-  "description": "A thick, warming Mexican hot chocolate thickened with masa harina and spiced with cinnamon and piloncillo.",
+  "description": "Champurrado is a thick, warming Mexican drink made with masa harina, chocolate, cinnamon, and milk.",
   "prepTime": "5 mins",
-  "cookTime": "15 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "400g chicken thighs",
-    "400g pinto beans",
-    "2 tsp finely chopped white onion",
-    "a pinch of smoked paprika",
-    "1/4 cup olive oil",
-    "a generous handful of ripe tomatoes",
-    "a handful of fresh cilantro, chopped",
-    "a drizzle of lime wedges",
-    "400ml beef stock"
+    "80 g masa harina (about ¾ cup)",
+    "500 ml water (2 cups), divided",
+    "750 ml whole milk (3 cups)",
+    "100 g piloncillo, grated, or dark brown sugar (½ cup packed)",
+    "90 g plain Mexican chocolate with halal-suitable ingredients, chopped (about 3 oz)",
+    "1 cinnamon stick",
+    "1 pinch fine salt"
   ],
   "instructions": [
-    "Combine the white rice and water in a saucepan, blender, or pitcher, stirring well.",
-    "Add the chili powder and lime wedges, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 15 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with salsa verde, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with cilantro just before serving.",
-    "Pour into your favorite glass or cup and enjoy."
+    "Whisk the masa harina with 250 ml (1 cup) of the water until smooth, with no lumps.",
+    "Combine the remaining water, milk, piloncillo, cinnamon stick, and salt in a saucepan.",
+    "Warm over medium heat, stirring until the piloncillo dissolves; do not let the mixture boil.",
+    "Add the chopped chocolate and stir until fully melted.",
+    "Whisk the masa mixture again, then slowly pour it into the saucepan while whisking constantly.",
+    "Simmer gently for 8–10 minutes, stirring often, until thick and smooth.",
+    "Remove the cinnamon stick and serve hot."
   ],
   "tips": [
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours.",
-    "Adjust the sweetness gradually, tasting as you go — you can always add more salsa verde, but you cannot take it away.",
-    "Serve in a chilled glass for the most refreshing result on a hot day."
+    "Keep whisking as you add the masa mixture to help prevent lumps.",
+    "For a thinner drink, whisk in a little warm milk before serving.",
+    "Use finely grated piloncillo so it dissolves quickly."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

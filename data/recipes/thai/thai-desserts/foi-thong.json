@@ -1,37 +1,33 @@
 {
   "slug": "foi-thong",
   "name": "Foi Thong",
-  "description": "Golden egg yolk threads drawn through sugar syrup into thin strands, a delicate Thai-Portuguese confection.",
-  "prepTime": "20 mins",
-  "cookTime": "20 mins",
-  "difficulty": "Hard",
-  "servings": 8,
+  "description": "Foi Thong is a Thai dessert of fine golden egg-yolk threads cooked in pandan-scented sugar syrup.",
+  "prepTime": "15 mins",
+  "cookTime": "25 mins",
+  "difficulty": "Medium",
+  "servings": 6,
   "ingredients": [
-    "1 kg large prawns",
-    "400g roti dough",
-    "1 tbsp minced garlic",
-    "1 tsp palm sugar",
-    "1/4 cup neutral vegetable oil",
-    "1 cup cherry tomatoes, sliced",
-    "a handful of fresh cilantro, chopped",
-    "lime wedges, for serving",
-    "2 cups coconut milk"
+    "8 duck egg yolks",
+    "300 g granulated sugar (1½ cups)",
+    "360 ml water (1½ cups)",
+    "1 pandan leaf, tied in a knot"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with neutral vegetable oil.",
-    "In a large bowl, whisk together the jasmine rice and ground turmeric until evenly combined.",
-    "In a separate bowl, blend the crispy fried shallots with the tamarind water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 20 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with Thai basil or a dusting of roasted peanuts.",
-    "Slice or portion into servings and serve."
+    "Separate the duck egg yolks and strain them through a fine sieve into a small bowl. Stir gently to combine without incorporating air.",
+    "Combine the sugar and water in a wide saucepan. Add the pandan leaf and heat, stirring until the sugar dissolves.",
+    "Bring the syrup to a gentle boil, then lower the heat so it bubbles steadily.",
+    "Pour the yolks into a foi thong funnel or a small piping bag with a very fine opening.",
+    "Hold the funnel above the bubbling syrup and move it in small circles, letting the yolk fall in thin threads. Cook each batch for about 30 seconds, until the threads set.",
+    "Gather the threads gently with a skimmer and place them briefly in a bowl of warm syrup from the pan.",
+    "Repeat with the remaining yolk, keeping the syrup at a steady gentle boil. Remove the pandan leaf and serve the threads warm or at room temperature."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "Bring your crispy fried shallots to room temperature before mixing for a smoother, more even texture."
+    "Straining the yolks helps create smooth, even threads.",
+    "If the syrup boils too vigorously, the threads can tangle; lower the heat to maintain gentle bubbling.",
+    "Work in small batches and avoid crowding the pan so the threads cook evenly."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

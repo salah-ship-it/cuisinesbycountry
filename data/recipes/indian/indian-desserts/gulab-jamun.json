@@ -1,40 +1,38 @@
 {
   "slug": "gulab-jamun",
   "name": "Gulab Jamun",
-  "description": "Soft milk-solid dumplings deep-fried until dark golden and soaked in rose and cardamom-scented sugar syrup.",
-  "prepTime": "20 mins",
-  "cookTime": "30 mins",
+  "description": "Soft, golden milk-solid dumplings are fried gently and soaked in fragrant cardamom and rose syrup.",
+  "prepTime": "25 mins",
+  "cookTime": "35 mins",
   "difficulty": "Medium",
-  "servings": 12,
+  "servings": 6,
   "ingredients": [
-    "1 kg paneer cubes",
-    "2 cups naan bread",
-    "a handful of grated fresh ginger",
-    "2 tsp ground coriander",
-    "2 tbsp neutral vegetable oil",
-    "2 ripe tomatoes, chopped",
-    "a handful of fresh mint, chopped",
-    "a generous spoonful of lemon wedges",
-    "1 cup coconut milk",
-    "2 tsp ground cumin",
-    "200g fresh spinach",
-    "a drizzle of roasted cashews"
+    "200 g khoya (milk solids), finely crumbled",
+    "40 g all-purpose flour (⅓ cup)",
+    "¼ tsp baking soda",
+    "2 tbsp milk, plus more as needed",
+    "1 tbsp ghee, melted",
+    "300 g granulated sugar (1½ cups)",
+    "360 ml water (1½ cups)",
+    "4 green cardamom pods, lightly crushed",
+    "1 tsp rose water",
+    "700 ml ghee, for frying"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with ghee.",
-    "In a large bowl, whisk together the flattened rice (poha) and garam masala until evenly combined.",
-    "In a separate bowl, blend the tamarind paste with the whole milk until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 30 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with curry leaves or a dusting of heavy cream."
+    "Combine the sugar, water, and crushed cardamom in a saucepan. Bring to a simmer, stirring until the sugar dissolves, then cook for 5 minutes. Remove from the heat and stir in the rose water; keep the syrup warm.",
+    "Mix the khoya, flour, and baking soda in a bowl. Add the melted ghee and 2 tablespoons of milk, then gently bring the mixture together into a soft dough. Add a little more milk if it feels dry.",
+    "Rest the dough for 5 minutes, then divide it into 18 portions. Roll each portion gently between your palms into a smooth ball, without cracks.",
+    "Warm the frying ghee in a deep, heavy pan over low heat. Fry the balls in batches, turning gently, until evenly deep golden brown, about 8–10 minutes per batch.",
+    "Lift the dumplings out with a slotted spoon and let excess ghee drain briefly. Add them to the warm syrup.",
+    "Let the dumplings soak for at least 1 hour before serving, spooning syrup over them occasionally."
   ],
   "tips": [
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Keep the dough soft and handle it gently; overworking can make the dumplings dense.",
+    "Fry over low heat so the centers cook through before the outsides become too dark.",
+    "Keep the syrup warm, not boiling, while the dumplings soak."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

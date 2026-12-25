@@ -1,38 +1,35 @@
 {
   "slug": "kaymak-with-honey",
   "name": "Kaymak with Honey",
-  "description": "Thick clotted cream from water buffalo milk drizzled with amber raw honey and eaten with warm simit.",
-  "prepTime": "5 mins",
-  "cookTime": "0 mins",
-  "difficulty": "Easy",
-  "servings": 2,
+  "description": "Thick, gently cooked cream is chilled until spoonable, then served with honey, walnuts, and fresh bread.",
+  "prepTime": "10 mins",
+  "cookTime": "2 hrs",
+  "difficulty": "Medium",
+  "servings": 4,
   "ingredients": [
-    "700g fresh mussels",
-    "1 cup bulgur wheat",
-    "2 tsp minced garlic",
-    "2 tsp ground cumin",
-    "1/4 cup olive oil",
-    "200g ripe tomatoes",
-    "a handful of fresh mint, chopped",
-    "pomegranate molasses, for serving",
-    "400ml beef stock",
-    "1 1/2 tsp dried mint",
-    "1 cup eggplant, sliced",
-    "a generous spoonful of crumbled feta"
+    "1 litre whole milk (4 cups)",
+    "500 ml heavy cream (2 cups)",
+    "4 tbsp honey (60 ml)",
+    "40 g walnuts, roughly chopped (⅓ cup)",
+    "4 slices fresh bread",
+    "A pinch of fine salt"
   ],
   "instructions": [
-    "Gather and prep the bulgur wheat and chicken thighs, measuring everything out so it is ready to go.",
-    "Heat olive oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and ripe tomatoes, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the chicken thighs, season with ground sumac, and cook until just done, about 0 mins.",
-    "Warm the bulgur wheat alongside, turning once, until heated through and lightly toasted.",
-    "Plate the bulgur wheat and spoon the cooked mixture over the top."
+    "Combine the milk and cream in a wide, heavy-bottomed saucepan.",
+    "Warm over low heat until steaming, without letting the mixture boil.",
+    "Keep it at a very gentle simmer for about 2 hours, uncovered; avoid stirring so a thick layer can form on top.",
+    "Remove from the heat and let the pan cool to room temperature.",
+    "Cover and refrigerate for at least 8 hours, or overnight, until thoroughly chilled.",
+    "Carefully lift the thick cream layer from the surface and transfer it to a serving dish. Stir in a small pinch of salt if desired.",
+    "Drizzle with honey and scatter the walnuts over the top. Serve chilled with fresh bread."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Keep the heat moderate so the chicken thighs cooks through gently without drying out or turning rubbery."
+    "Use the widest pan you have to encourage a thicker cream layer.",
+    "Keep the heat very low; boiling can prevent the cream from setting smoothly.",
+    "Chill the serving dish before transferring the kaymak to help it stay cool at the table."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

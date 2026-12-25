@@ -1,39 +1,37 @@
 {
   "slug": "adana-kebab",
   "name": "Adana Kebab",
-  "description": "Hand-minced spicy lamb kofta pressed onto wide flat skewers and grilled over charcoal, served with bulgur pilav.",
-  "prepTime": "20 mins",
-  "cookTime": "15 mins",
+  "description": "Adana kebab is a boldly seasoned skewer of halal lamb and lamb tail fat, grilled until charred outside and juicy within.",
+  "prepTime": "30 mins",
+  "cookTime": "12 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "600g beef sirloin",
-    "300g bulgur wheat",
-    "1 tbsp finely chopped red onion",
-    "1/2 tsp cracked black pepper",
-    "1/4 cup unsalted butter",
-    "1 cup green peppers, sliced",
-    "a handful of fresh parsley, chopped",
-    "plain yogurt, for serving",
-    "500ml chicken stock",
-    "a pinch of dried mint"
+    "800 g halal lamb shoulder, finely minced (1 lb 12 oz)",
+    "200 g halal lamb tail fat, finely minced (7 oz)",
+    "12 g fine salt (2 tsp)",
+    "2 tsp Aleppo pepper or mild red pepper flakes",
+    "1 tsp hot red pepper flakes, or to taste",
+    "4 long flat metal skewers",
+    "4 ripe tomatoes, halved, for grilling",
+    "4 long green peppers, for grilling"
   ],
   "instructions": [
-    "Pat the lamb shoulder dry, season generously with salt, pepper, and Aleppo pepper, and let it sit for a few minutes to absorb the flavors.",
-    "Heat unsalted butter in a wide pan or heavy pot over medium-high heat and sear the lamb shoulder until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the minced garlic and finely chopped red onion over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the sweet paprika and red onions, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the lamb shoulder to the pan, pour in the chicken stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the lamb shoulder is tender and cooked through, roughly 15 mins.",
-    "Stir in the crumbled feta, taste, and adjust the seasoning with salt and pepper as needed.",
-    "Scatter over the parsley and serve hot alongside bulgur wheat."
+    "Chill the minced lamb and tail fat until very cold. Combine them in a large bowl with the salt and both kinds of pepper.",
+    "Knead the mixture firmly for 5–7 minutes, until it becomes sticky and holds together well.",
+    "Divide into 8 equal portions. Press each portion around a flat skewer, shaping it into a long, even kebab.",
+    "Refrigerate the skewers for 20 minutes to help them hold their shape.",
+    "Heat a charcoal grill or grill pan to high. Grill the kebabs, turning regularly, for about 8–12 minutes until browned and cooked through.",
+    "Grill the tomato halves and green peppers alongside the kebabs until softened and lightly charred.",
+    "Serve the kebabs hot with the grilled vegetables."
   ],
   "tips": [
-    "Avoid crowding the pan when searing the lamb shoulder; work in batches so it browns instead of steaming.",
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "A squeeze of lemon or a final scattering of parsley just before serving brightens up all the deep, slow-cooked flavors."
+    "Keep the meat and fat cold while mixing and shaping so the kebabs stay firm on the skewers.",
+    "Use flat skewers and press the meat on evenly to help it cook uniformly.",
+    "Avoid packing the meat too thickly; a fairly even, slender shape cooks more reliably."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

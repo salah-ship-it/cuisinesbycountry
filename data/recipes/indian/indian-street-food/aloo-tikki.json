@@ -1,38 +1,38 @@
 {
   "slug": "aloo-tikki",
   "name": "Aloo Tikki",
-  "description": "Pan-fried potato and pea patties seasoned with chaat masala, served with yogurt and sweet-sour chutney.",
-  "prepTime": "20 mins",
-  "cookTime": "15 mins",
+  "description": "Crisp, golden potato patties seasoned with warming spices and fresh herbs, with a tender potato-and-pea center.",
+  "prepTime": "25 mins",
+  "cookTime": "25 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "500g lamb shoulder",
-    "300g naan bread",
-    "2 tbsp curry leaves",
-    "1 1/2 tsp garam masala",
-    "2 tbsp neutral vegetable oil",
-    "200g green chilies",
-    "a handful of fresh cilantro, chopped",
-    "tamarind paste, to taste",
-    "1 cup coconut milk",
-    "1 tsp mustard seeds",
-    "2 fresh spinach, chopped"
+    "700 g potatoes (about 1½ lb), peeled",
+    "100 g green peas (about ¾ cup), fresh or thawed",
+    "25 g cornstarch (3 tbsp)",
+    "2 tbsp chopped fresh coriander leaves",
+    "1 tsp ground cumin",
+    "½ tsp garam masala",
+    "½ tsp amchur (dried mango powder)",
+    "¼ tsp red chili powder",
+    "1 tsp salt, or to taste",
+    "4 tbsp vegetable oil, for shallow-frying"
   ],
   "instructions": [
-    "Prepare the idli batter base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the chickpeas, fresh spinach, grated fresh ginger, and mustard seeds, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the idli batter until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the chickpeas mixture until cooked through and lightly charred at the edges, about 15 mins.",
-    "Assemble by layering the idli batter with the filling, a spoonful of plain yogurt, and a scattering of mint."
+    "Boil the potatoes until tender, about 15–20 minutes. Drain well and let them cool until easy to handle.",
+    "Cook the peas in boiling water for 2–3 minutes, then drain and lightly mash them.",
+    "Mash the potatoes until smooth. Mix in the peas, cornstarch, coriander, cumin, garam masala, amchur, chili powder, and salt.",
+    "Divide the mixture into 8 portions. Shape each into a firm patty about 1 cm (½ inch) thick.",
+    "Heat the oil in a skillet over medium heat. Fry the patties in batches for 3–4 minutes per side, until crisp and golden.",
+    "Transfer to a plate lined with paper towel and serve hot."
   ],
   "tips": [
-    "Double the plain yogurt so you have plenty for dipping — it tends to disappear fast.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling."
+    "Drain the potatoes thoroughly after boiling so the mixture is firm enough to shape.",
+    "If the mixture feels sticky, mix in a little extra cornstarch before forming the patties.",
+    "Keep the oil at medium heat so the patties crisp evenly without browning too quickly."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

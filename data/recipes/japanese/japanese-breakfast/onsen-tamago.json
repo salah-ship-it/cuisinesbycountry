@@ -1,38 +1,36 @@
 {
   "slug": "onsen-tamago",
   "name": "Onsen Tamago",
-  "description": "Eggs slow-cooked in hot spring-temperature water until the white is barely set and the yolk remains silken.",
-  "prepTime": "5 mins",
-  "cookTime": "15 mins",
-  "difficulty": "Easy",
-  "servings": 2,
+  "description": "Onsen tamago is a gently cooked Japanese egg with a silky, softly set white and a creamy yolk, served with a light kombu and bonito broth.",
+  "prepTime": "10 mins",
+  "cookTime": "30 mins",
+  "difficulty": "Medium",
+  "servings": 4,
   "ingredients": [
-    "1 kg fresh salmon fillets",
-    "300g ramen noodles",
-    "2 tsp minced garlic",
-    "2 tsp cracked black pepper",
-    "1/4 cup neutral vegetable oil",
-    "a generous handful of napa cabbage",
-    "a handful of fresh chives, chopped",
-    "a drizzle of bonito flakes",
-    "500ml chicken stock",
-    "1 tsp white sesame seeds"
+    "4 large eggs, preferably at room temperature",
+    "1.5 litres (6¼ cups) water, for cooking the eggs",
+    "250 ml (1 cup) water, for the broth",
+    "5 g (about 2 inches) dried kombu",
+    "5 g (about ½ cup) bonito flakes",
+    "15 ml (1 tbsp) halal-certified soy sauce",
+    "2 g (½ tsp) sugar"
   ],
   "instructions": [
-    "Gather and prep the nori sheets and fresh salmon fillets, measuring everything out so it is ready to go.",
-    "Heat toasted sesame oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the grated fresh ginger and shiitake mushrooms, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the fresh salmon fillets, season with cracked black pepper, and cook until just done, about 15 mins.",
-    "Warm the nori sheets alongside, turning once, until heated through and lightly toasted.",
-    "Plate the nori sheets and spoon the cooked mixture over the top.",
-    "Drizzle with toasted sesame oil and finish with a sprinkle of shiso leaves.",
-    "Serve immediately while everything is warm."
+    "Place the eggs on the counter while you prepare the broth. Add 250 ml water and the kombu to a small saucepan and leave to steep for 10 minutes.",
+    "Warm the kombu water over low heat until small bubbles begin to appear, then remove the kombu. Stir in the bonito flakes, turn off the heat, and steep for 5 minutes.",
+    "Strain the broth into a clean saucepan. Stir in the soy sauce and sugar, warm briefly to dissolve the sugar, then set aside.",
+    "Bring 1.5 litres of water to a boil in a heavy pot. Remove the pot from the heat and add 250 ml cool water.",
+    "Carefully lower the eggs into the hot water, cover the pot, and leave undisturbed for 25 to 30 minutes.",
+    "Transfer the eggs to a bowl of cool water for 1 minute, then crack each egg into a small serving bowl.",
+    "Spoon a little warm broth around each egg and serve immediately."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Keep the heat moderate so the fresh salmon fillets cooks through gently without drying out or turning rubbery."
+    "Use a heavy, lidded pot to help the water hold a steady temperature while the eggs cook.",
+    "For a softer white, use room-temperature eggs and keep the covered cooking time closer to 25 minutes.",
+    "Prepare the broth ahead and gently rewarm it just before serving."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

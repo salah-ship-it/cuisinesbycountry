@@ -1,40 +1,35 @@
 {
   "slug": "es-kelapa-muda",
   "name": "Es Kelapa Muda",
-  "description": "Young green coconut water poured over ice with scoops of the tender jelly flesh, refreshing and replenishing.",
-  "prepTime": "5 mins",
-  "cookTime": "0 mins",
+  "description": "Es Kelapa Muda is a refreshing Indonesian drink of tender young coconut flesh and water served over ice with pandan sugar syrup.",
+  "prepTime": "15 mins",
+  "cookTime": "5 mins",
   "difficulty": "Easy",
-  "servings": 1,
+  "servings": 4,
   "ingredients": [
-    "700g chicken thighs",
-    "2 cups rice noodles",
-    "2 tbsp grated fresh ginger",
-    "a pinch of ground turmeric",
-    "3 tbsp neutral vegetable oil",
-    "200g cherry tomatoes",
-    "a handful of fresh Thai basil, chopped",
-    "a drizzle of lime wedges",
-    "2 cups tamarind water",
-    "1/2 tsp coriander seeds",
-    "a generous handful of bean sprouts"
+    "2 young coconuts",
+    "100 g granulated sugar (½ cup)",
+    "120 ml water (½ cup)",
+    "1 pandan leaf, tied in a knot",
+    "1 lime, cut into wedges",
+    "400 g ice cubes (about 4 cups)"
   ],
   "instructions": [
-    "Combine the jasmine rice and chicken stock in a saucepan, blender, or pitcher, stirring well.",
-    "Add the ground cumin and sambal, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 0 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with roasted peanuts, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with kaffir lime leaves just before serving.",
-    "Pour into your favorite glass or cup and enjoy."
+    "Carefully open the coconuts and pour the coconut water into a jug; scoop out the tender flesh and slice it into strips.",
+    "Combine the sugar, water, and pandan leaf in a small saucepan.",
+    "Bring the mixture to a gentle simmer, stirring until the sugar dissolves, then cook for 2 minutes.",
+    "Remove the syrup from the heat and let it cool; discard the pandan leaf.",
+    "Divide the coconut flesh and ice among four glasses.",
+    "Pour the coconut water and cooled syrup into the glasses, adjusting the sweetness to taste.",
+    "Serve with lime wedges for squeezing in."
   ],
   "tips": [
-    "Serve in a chilled glass for the most refreshing result on a hot day.",
-    "Adjust the sweetness gradually, tasting as you go — you can always add more roasted peanuts, but you cannot take it away.",
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours."
+    "Chill the coconut water and syrup before assembling for a colder drink with less dilution.",
+    "Add the syrup gradually, since young coconut water varies in sweetness.",
+    "Use a sturdy spoon to scoop the tender flesh without scraping the firm inner shell."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

@@ -1,38 +1,36 @@
 {
   "slug": "matcha-ice-cream",
   "name": "Matcha Ice Cream",
-  "description": "Intensely flavored green tea ice cream made with ceremonial-grade matcha for a bittersweet, creamy finish.",
-  "prepTime": "15 mins",
-  "cookTime": "0 mins",
-  "difficulty": "Easy",
-  "servings": 4,
+  "description": "Creamy Japanese-style ice cream infused with vibrant matcha and balanced sweetness.",
+  "prepTime": "20 mins",
+  "cookTime": "10 mins",
+  "difficulty": "Medium",
+  "servings": 6,
   "ingredients": [
-    "500g fresh salmon fillets",
-    "1 cup panko breadcrumbs",
-    "a handful of grated fresh ginger",
-    "a pinch of white sesame seeds",
-    "2 tbsp neutral vegetable oil",
-    "200g napa cabbage",
-    "a handful of fresh chives, chopped",
-    "a generous spoonful of toasted sesame oil",
-    "400ml dashi stock",
-    "1 tsp shichimi togarashi",
-    "1 cup carrots, sliced"
+    "500 ml whole milk (2 cups)",
+    "250 ml heavy cream (1 cup)",
+    "150 g granulated sugar (¾ cup)",
+    "5 large egg yolks",
+    "12 g culinary-grade matcha powder (about 2 tbsp)",
+    "30 ml hot water (2 tbsp)",
+    "1 vanilla bean, split and scraped"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with neutral vegetable oil.",
-    "In a large bowl, whisk together the soba noodles and white sesame seeds until evenly combined.",
-    "In a separate bowl, blend the bonito flakes with the dashi stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 0 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Whisk the matcha with the hot water until smooth, with no lumps. Set aside.",
+    "Warm the milk, cream, half the sugar, and vanilla bean and seeds in a saucepan over medium heat until steaming; do not let it boil.",
+    "In a bowl, whisk the egg yolks with the remaining sugar until pale. Slowly whisk in a ladleful of the warm milk mixture.",
+    "Pour the yolk mixture back into the saucepan. Cook over low heat, stirring constantly, until the custard lightly coats the back of a spoon.",
+    "Remove the pan from the heat. Whisk in the matcha mixture, then strain the custard into a clean bowl and remove the vanilla bean.",
+    "Cool the custard, cover, and refrigerate until thoroughly chilled, at least 4 hours.",
+    "Churn in an ice cream maker according to its instructions. Transfer to a lidded container and freeze until firm, about 2 hours."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Sift the matcha before whisking to make it easier to blend smoothly.",
+    "Stir the custard constantly over low heat to keep it silky and prevent the eggs from curdling.",
+    "Let the ice cream stand at room temperature for 5 minutes before scooping."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

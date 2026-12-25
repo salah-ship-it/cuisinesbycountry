@@ -1,34 +1,39 @@
 {
   "slug": "muhallebi",
   "name": "Muhallebi",
-  "description": "A silky chilled milk pudding set with rice flour and perfumed with rose water, garnished with crushed pistachios.",
+  "description": "Muhallebi is a smooth Turkish milk pudding lightly scented with rose water and topped with pistachios.",
   "prepTime": "10 mins",
-  "cookTime": "15 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
   "servings": 6,
   "ingredients": [
-    "700g lamb shoulder",
-    "2 cups bulgur wheat",
-    "1 tbsp sliced scallions",
-    "a pinch of ground sumac",
-    "2 tbsp unsalted butter",
-    "200g red onions",
-    "a handful of fresh dill, chopped",
-    "toasted pine nuts, for serving"
+    "1 litre whole milk (4¼ cups)",
+    "100 g granulated sugar (½ cup)",
+    "40 g rice flour (⅓ cup)",
+    "30 g cornstarch (¼ cup)",
+    "60 ml cold water (¼ cup)",
+    "1 tablespoon rose water",
+    "A pinch of salt",
+    "25 g finely chopped pistachios (¼ cup), for garnish",
+    "½ teaspoon ground cinnamon, for garnish"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with unsalted butter.",
-    "In a large bowl, whisk together the pide bread and ground cumin until evenly combined.",
-    "In a separate bowl, blend the lemon wedges with the beef stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 15 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Whisk the rice flour and cornstarch with the cold water in a small bowl until smooth.",
+    "Pour the milk into a saucepan and stir in the sugar and salt.",
+    "Warm the milk over medium heat, stirring until the sugar dissolves; do not let it boil.",
+    "Whisk the flour mixture again, then slowly pour it into the warm milk while stirring continuously.",
+    "Cook over medium-low heat, stirring constantly, until the pudding thickens and turns smooth, about 8–12 minutes.",
+    "Remove from the heat and stir in the rose water.",
+    "Pour into serving bowls and let cool, then refrigerate until chilled and set.",
+    "Garnish with chopped pistachios and a light dusting of cinnamon before serving."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Keep stirring as the pudding thickens to prevent lumps and scorching.",
+    "For the smoothest texture, whisk the flour mixture thoroughly before adding it to the milk.",
+    "Cover the pudding surfaces while chilling if you prefer not to have a skin form."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

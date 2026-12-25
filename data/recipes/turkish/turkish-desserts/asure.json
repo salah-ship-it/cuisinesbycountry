@@ -1,39 +1,42 @@
 {
   "slug": "asure",
   "name": "Aşure",
-  "description": "A thick biblical pudding of boiled grains, legumes, dried fruits, and nuts shared generously on Muharram.",
+  "description": "Aşure is a thick, gently sweet Turkish pudding of wheat, beans, chickpeas, dried fruit, and nuts.",
   "prepTime": "20 mins",
-  "cookTime": "1 hr",
+  "cookTime": "1 hr 30 mins",
   "difficulty": "Medium",
-  "servings": 12,
+  "servings": 8,
   "ingredients": [
-    "500g beef sirloin",
-    "1 cup simit rings",
-    "1 tbsp sliced scallions",
-    "2 tsp ground cumin",
-    "2 tbsp unsalted butter",
-    "2 green peppers, chopped",
-    "a handful of fresh parsley, chopped",
-    "a drizzle of toasted pine nuts",
-    "400ml beef stock",
-    "1/2 tsp ground sumac",
-    "1 cup baby potatoes, sliced"
+    "200 g hulled wheat berries (about 1 cup)",
+    "100 g dried chickpeas (about ½ cup)",
+    "100 g dried white beans (about ½ cup)",
+    "50 g short-grain rice (¼ cup)",
+    "100 g dried apricots, chopped (about ¾ cup)",
+    "75 g dried figs, chopped (about ½ cup)",
+    "75 g raisins (about ½ cup)",
+    "250 g sugar (about 1¼ cups)",
+    "Finely grated zest of 1 orange",
+    "2.5 litres water (about 10½ cups), plus extra for soaking and cooking",
+    "Seeds from 1 pomegranate",
+    "60 g chopped hazelnuts (about ½ cup)",
+    "1 tsp ground cinnamon"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with olive oil.",
-    "In a large bowl, whisk together the bulgur wheat and dried mint until evenly combined.",
-    "In a separate bowl, blend the crumbled feta with the chicken stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 1 hr.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with mint or a dusting of plain yogurt."
+    "The night before, rinse the wheat, chickpeas, and beans. Soak them separately in plenty of water.",
+    "Drain and rinse the chickpeas and beans. Cook them separately in fresh water until tender, then drain.",
+    "Drain the wheat, place it in a large pot with 2.5 litres fresh water, and simmer until very soft, about 45–60 minutes. Stir occasionally and add water if needed.",
+    "Rinse the rice and stir it into the wheat. Simmer until the rice is tender, about 15 minutes.",
+    "Stir in the cooked chickpeas and beans, apricots, figs, raisins, and orange zest. Simmer gently for 15 minutes, stirring often.",
+    "Add the sugar and stir until dissolved. Cook for another 5–10 minutes, until thick and creamy; add a little hot water if it becomes too thick.",
+    "Spoon into serving bowls and let cool. Garnish with pomegranate seeds, hazelnuts, and cinnamon before serving."
   ],
   "tips": [
-    "Bring your crumbled feta to room temperature before mixing for a smoother, more even texture.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Soak the wheat, chickpeas, and beans separately, and cook the legumes until tender before adding them to the pot.",
+    "Stir frequently after adding the dried fruit and sugar to prevent sticking.",
+    "Aşure thickens as it cools; loosen it with a splash of hot water if needed before serving."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

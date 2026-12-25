@@ -1,35 +1,43 @@
 {
   "slug": "gado-gado",
   "name": "Gado-Gado",
-  "description": "Blanched vegetables, tofu, and hard-boiled egg dressed in a rich peanut and kecap manis sauce with prawn crackers.",
-  "prepTime": "20 mins",
-  "cookTime": "20 mins",
-  "difficulty": "Easy",
+  "description": "Gado-gado is an Indonesian main dish of tender vegetables, tofu, tempeh, and egg served with a rich, sweet-savory peanut sauce.",
+  "prepTime": "25 mins",
+  "cookTime": "25 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "600g large prawns",
-    "2 cups jasmine rice",
-    "a handful of grated fresh ginger",
-    "1 tsp ground turmeric",
-    "1/4 cup neutral vegetable oil",
-    "200g shallots",
-    "a handful of fresh Thai basil, chopped",
-    "lime wedges, to taste",
-    "2 cups coconut milk"
+    "200 g (7 oz) potatoes, peeled and cut into chunks",
+    "150 g (5 oz) green beans, trimmed",
+    "200 g (7 oz) cabbage, cut into bite-size pieces",
+    "150 g (5 oz) bean sprouts",
+    "1 cucumber, about 250 g (9 oz), sliced",
+    "200 g (7 oz) firm tofu, cubed",
+    "200 g (7 oz) tempeh, sliced",
+    "4 eggs",
+    "2 tbsp neutral cooking oil",
+    "150 g (1 cup) roasted peanuts, unsalted",
+    "2 garlic cloves, peeled",
+    "1 small red chili, stem removed",
+    "2 tbsp tamarind paste, 75 g (⅓ cup) palm sugar, 2 tbsp halal-certified kecap manis, and ½ tsp salt",
+    "180 ml (¾ cup) water, plus more as needed"
   ],
   "instructions": [
-    "Pat the firm tofu dry, season generously with salt, pepper, and coriander seeds, and let it sit for a few minutes to absorb the flavors.",
-    "Heat coconut oil in a wide pan or heavy pot over medium-high heat and sear the firm tofu until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the minced garlic and sliced lemongrass over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the ground turmeric and chayote, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the firm tofu to the pan, pour in the chicken stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the firm tofu is tender and cooked through, roughly 20 mins."
+    "Boil the potatoes until tender, about 12–15 minutes. Drain and set aside.",
+    "Boil the eggs for 9–10 minutes, cool under running water, peel, and halve.",
+    "Steam or briefly blanch the green beans and cabbage until tender-crisp. Blanch the bean sprouts for about 30 seconds. Drain well and arrange with the cucumber and potatoes on a serving platter.",
+    "Heat the oil in a pan over medium heat. Fry the tofu and tempeh until golden on both sides, then drain and add to the platter.",
+    "Grind the peanuts, garlic, and chili into a coarse paste. Transfer to a saucepan and stir in the tamarind paste, palm sugar, kecap manis, salt, and water.",
+    "Simmer the sauce gently, stirring often, until smooth and pourable, about 5 minutes. Add a little water if it becomes too thick.",
+    "Arrange the egg halves over the vegetables, tofu, and tempeh. Spoon the peanut sauce over everything or serve it on the side."
   ],
   "tips": [
-    "Avoid crowding the pan when searing the firm tofu; work in batches so it browns instead of steaming.",
-    "For deeper flavor, marinate the firm tofu for at least an hour — or overnight — before cooking."
+    "Cook the vegetables separately so each stays tender-crisp and keeps its color.",
+    "For a smoother sauce, blend the peanuts and other sauce ingredients with the water before simmering.",
+    "Serve the sauce warm and adjust its thickness with small splashes of water."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

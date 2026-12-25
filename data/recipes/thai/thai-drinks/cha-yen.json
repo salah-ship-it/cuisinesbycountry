@@ -1,36 +1,34 @@
 {
   "slug": "cha-yen",
   "name": "Cha Yen",
-  "description": "Thai iced tea brewed strong from Ceylon tea with condensed and evaporated milk poured over a glass of crushed ice.",
-  "prepTime": "5 mins",
+  "description": "Cha Yen is a sweet, creamy Thai iced tea made with strong brewed tea, condensed milk, and evaporated milk.",
+  "prepTime": "10 mins",
   "cookTime": "5 mins",
   "difficulty": "Easy",
   "servings": 2,
   "ingredients": [
-    "500g large prawns",
-    "2 cups glutinous rice",
-    "2 tsp sliced lemongrass",
-    "a pinch of dried shrimp",
-    "1/4 cup coconut oil",
-    "2 baby corn, chopped",
-    "a handful of fresh mint, chopped",
-    "a drizzle of roasted peanuts"
+    "500 ml water (2 cups)",
+    "4 tbsp Thai tea mix (about 20 g)",
+    "2 tbsp sugar (25 g)",
+    "60 ml sweetened condensed milk (¼ cup)",
+    "60 ml evaporated milk (¼ cup)",
+    "300 g ice cubes (about 2 cups)"
   ],
   "instructions": [
-    "Combine the rice vermicelli and chicken stock in a saucepan, blender, or pitcher, stirring well.",
-    "Add the dried shrimp and fish sauce, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 5 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with lime wedges, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with mint just before serving."
+    "Bring the water to a boil in a small saucepan, then remove it from the heat.",
+    "Stir in the Thai tea mix and steep for 5 minutes.",
+    "Strain the tea into a heatproof jug and stir in the sugar until dissolved.",
+    "Let the tea cool, then stir in the sweetened condensed milk.",
+    "Fill two glasses with ice and pour the tea over it.",
+    "Drizzle evaporated milk over each glass and serve."
   ],
   "tips": [
-    "Adjust the sweetness gradually, tasting as you go — you can always add more lime wedges, but you cannot take it away.",
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours.",
-    "Serve in a chilled glass for the most refreshing result on a hot day."
+    "Steep for up to 7 minutes for a stronger tea flavor.",
+    "Chill the brewed tea before pouring it over the ice to keep the drink from becoming diluted.",
+    "Adjust the condensed milk to suit your preferred sweetness."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

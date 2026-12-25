@@ -1,38 +1,40 @@
 {
   "slug": "thai-roti",
   "name": "Roti",
-  "description": "A flaky fried roti stretched paper-thin on a hot griddle, folded with egg and banana and drizzled with condensed milk.",
-  "prepTime": "20 mins",
-  "cookTime": "10 mins",
+  "description": "Thai street-style roti is a thin, flaky pan-fried flatbread filled with banana and egg and finished with sweetened condensed milk.",
+  "prepTime": "1 hr 20 mins",
+  "cookTime": "20 mins",
   "difficulty": "Medium",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "500g chicken thighs",
-    "400g jasmine rice",
-    "2 tbsp sliced lemongrass",
-    "a pinch of palm sugar",
-    "3 tbsp coconut oil",
-    "a generous handful of Thai eggplant",
-    "a handful of fresh Thai basil, chopped",
-    "fish sauce, to taste",
-    "500ml water",
-    "1 tsp ground turmeric"
+    "300 g all-purpose flour (2 1/2 cups)",
+    "1 large egg",
+    "150 ml warm water (2/3 cup)",
+    "30 g granulated sugar (2 tbsp)",
+    "5 g fine salt (1 tsp)",
+    "30 g unsalted butter, melted (2 tbsp)",
+    "60 ml neutral vegetable oil (1/4 cup), plus extra for frying",
+    "2 medium bananas, thinly sliced",
+    "2 large eggs, beaten",
+    "120 ml sweetened condensed milk (1/2 cup), for serving"
   ],
   "instructions": [
-    "Prepare the roti dough base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the firm tofu, Thai bird's eye chilies, sliced galangal, and white pepper, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the roti dough until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the firm tofu mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the roti dough with the filling, a spoonful of crispy fried shallots, and a scattering of cilantro.",
-    "Add a final touch of lime wedges for extra flavor and texture."
+    "Whisk the warm water, egg, sugar, and salt in a large bowl. Add the flour and melted butter, then mix until a dough forms.",
+    "Knead the dough for 8–10 minutes until smooth and elastic. Divide into 4 balls and coat each lightly with vegetable oil.",
+    "Cover and rest the dough balls at room temperature for at least 1 hour.",
+    "Lightly oil a clean work surface. Press and stretch one dough ball into a very thin, roughly 25 cm (10-inch) square.",
+    "Place a quarter of the banana slices and beaten egg in the center. Fold the edges over the filling to make a neat square parcel.",
+    "Heat a little oil in a skillet over medium heat. Cook the parcel seam-side down for 2–3 minutes until golden, then turn and cook until the other side is golden and the egg is set.",
+    "Repeat with the remaining dough and filling, adding a little oil to the skillet as needed.",
+    "Cut each roti into pieces and drizzle with sweetened condensed milk. Serve warm."
   ],
   "tips": [
-    "Keep the neutral vegetable oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling."
+    "Resting the oiled dough makes it easier to stretch thin without tearing.",
+    "Keep the work surface and your hands lightly oiled so the dough stays supple.",
+    "Use medium heat so the pastry turns crisp and golden while the filling cooks through."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

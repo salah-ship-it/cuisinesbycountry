@@ -1,36 +1,38 @@
 {
   "slug": "kazandibi",
   "name": "Kazandibi",
-  "description": "A deliberately scorched milk pudding with a caramelized underside, rolled and dusted with cinnamon.",
-  "prepTime": "10 mins",
-  "cookTime": "20 mins",
+  "description": "Kazandibi is a silky Turkish milk pudding with a gently caramelized, toasted underside.",
+  "prepTime": "25 mins",
+  "cookTime": "35 mins",
   "difficulty": "Medium",
   "servings": 6,
   "ingredients": [
-    "400g chicken thighs",
-    "2 cups rice pilaf",
-    "a handful of finely chopped red onion",
-    "2 tsp Aleppo pepper",
-    "1/4 cup unsalted butter",
-    "2 eggplant, chopped",
-    "a handful of fresh mint, chopped",
-    "plain yogurt, for serving"
+    "1 litre whole milk (4¼ cups)",
+    "150 g halal chicken breast, skinless",
+    "180 g granulated sugar (¾ cup plus 2 tbsp)",
+    "50 g rice flour (⅓ cup)",
+    "35 g cornstarch (¼ cup)",
+    "20 g unsalted butter (1½ tbsp), for the pan",
+    "30 g powdered sugar (¼ cup), for the pan",
+    "½ vanilla bean, seeds scraped"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with unsalted butter.",
-    "In a large bowl, whisk together the pide bread and cracked black pepper until evenly combined.",
-    "In a separate bowl, blend the toasted pine nuts with the water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 20 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with mint or a dusting of plain yogurt.",
-    "Slice or portion into servings and serve."
+    "Simmer the chicken breast in water until fully cooked, about 15–18 minutes. Drain, cool, then pull it into very fine fibers and pound or rub them until soft and threadlike.",
+    "Whisk the rice flour and cornstarch with about 250 ml (1 cup) of the cold milk until smooth.",
+    "Pour the remaining milk into a heavy saucepan. Whisk in the sugar and vanilla seeds, then the flour mixture.",
+    "Cook over medium heat, stirring constantly, until the pudding thickens and bubbles gently, about 10–15 minutes.",
+    "Stir in the finely shredded chicken and cook for 2–3 minutes more, until evenly incorporated.",
+    "Butter a wide, heavy-bottomed nonstick pan or shallow metal tray suitable for stovetop use. Sprinkle the powdered sugar evenly over the base.",
+    "Pour in the pudding and cook over low to medium-low heat, rotating the pan as needed, until the underside is deeply golden in patches and smells toasted, about 8–12 minutes. Keep the heat low to avoid scorching.",
+    "Let cool, then refrigerate until fully set, at least 3 hours. Cut into portions and serve with the caramelized side facing up."
   ],
   "tips": [
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack."
+    "Shred and pound the chicken very finely so it blends smoothly into the pudding.",
+    "Use a wide, heavy pan and keep the heat moderate for an evenly toasted base.",
+    "Run a thin spatula around the edges before cutting and lifting the portions."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

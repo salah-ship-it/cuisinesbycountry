@@ -1,37 +1,36 @@
 {
   "slug": "crepe",
   "name": "Crêpe",
-  "description": "A paper-thin Breton buckwheat or sweet flour crêpe cooked on a billig griddle and filled to order on the street.",
-  "prepTime": "10 mins",
-  "cookTime": "5 mins",
+  "description": "Thin, tender French crêpes made from a simple batter of flour, eggs, milk, and butter, ready for sweet or savory fillings.",
+  "prepTime": "40 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
-  "servings": 4,
+  "servings": 8,
   "ingredients": [
-    "700g beef chuck",
-    "1 cup baguette",
-    "2 tsp sliced shallots",
-    "2 tsp bay leaves",
-    "3 tbsp extra-virgin olive oil",
-    "1 cup pearl onions, sliced",
-    "a handful of fresh chives, chopped",
-    "lemon zest, for serving"
+    "125 g all-purpose flour (1 cup)",
+    "2 large eggs",
+    "300 ml whole milk (1¼ cups)",
+    "30 g unsalted butter, melted (2 tbsp)",
+    "15 g granulated sugar (1 tbsp), optional for sweet crêpes",
+    "1 g fine salt (¼ tsp)",
+    "5 ml neutral oil, for greasing the pan (1 tsp)"
   ],
   "instructions": [
-    "Prepare the baguette base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the sea bass fillets, ripe tomatoes, sliced shallots, and cracked black peppercorns, mixing well so everything is evenly seasoned.",
-    "Heat extra-virgin olive oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the baguette until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the sea bass fillets mixture until cooked through and lightly charred at the edges, about 5 mins.",
-    "Assemble by layering the baguette with the filling, a spoonful of Dijon mustard, and a scattering of chives.",
-    "Add a final touch of crème fraîche for extra flavor and texture.",
-    "Serve immediately while hot, with extra Dijon mustard on the side for dipping or drizzling."
+    "Whisk the flour, sugar if using, and salt together in a bowl.",
+    "Make a well in the center, add the eggs, and whisk while gradually pouring in the milk until the batter is smooth.",
+    "Whisk in the melted butter. Cover and rest the batter for 30 minutes.",
+    "Heat a lightly oiled nonstick skillet over medium heat.",
+    "Pour in about 60 ml (¼ cup) batter and immediately tilt the skillet to spread it into a thin, even layer.",
+    "Cook for about 1 minute, until the edges lift and the underside is lightly golden. Flip and cook the other side for 20 to 30 seconds.",
+    "Transfer to a plate and repeat with the remaining batter, lightly oiling the skillet as needed."
   ],
   "tips": [
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Double the Dijon mustard so you have plenty for dipping — it tends to disappear fast."
+    "If the batter has small lumps, strain it before resting.",
+    "Keep cooked crêpes stacked under a clean towel to prevent them from drying out.",
+    "For savory crêpes, omit the sugar and serve with a preferred savory filling."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

@@ -1,37 +1,31 @@
 {
   "slug": "kluay-buat-chi",
   "name": "Kluay Buat Chi",
-  "description": "Plump banana pieces gently poached in sweet, lightly salted coconut milk—simple, creamy, and comforting.",
-  "prepTime": "5 mins",
-  "cookTime": "10 mins",
+  "description": "Kluay Buat Chi is a Thai dessert of tender banana pieces simmered in creamy coconut milk with a touch of sweetness and salt.",
+  "prepTime": "10 mins",
+  "cookTime": "15 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "700g chicken thighs",
-    "1 cup rice vermicelli",
-    "1 tbsp minced garlic",
-    "a pinch of dried shrimp",
-    "1/4 cup coconut oil",
-    "a generous handful of bean sprouts",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of tamarind paste",
-    "500ml chicken stock",
-    "a pinch of ground turmeric"
+    "600 g ripe but firm bananas, peeled and cut into bite-size pieces (about 1 lb 5 oz)",
+    "800 ml coconut milk (about 3⅓ cups)",
+    "120 ml water (½ cup)",
+    "70 g granulated sugar (⅓ cup)",
+    "½ tsp fine salt",
+    "1 pandan leaf, knotted (optional)"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with coconut oil.",
-    "In a large bowl, whisk together the rice noodles and dried shrimp until evenly combined.",
-    "In a separate bowl, blend the roasted peanuts with the chicken stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 10 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Combine the coconut milk, water, sugar, salt, and pandan leaf in a saucepan.",
+    "Warm over medium-low heat, stirring until the sugar dissolves. Do not let the coconut milk boil vigorously.",
+    "Add the banana pieces and simmer gently for 5–8 minutes, until tender but still holding their shape.",
+    "Remove the pandan leaf and serve warm, or let the dessert cool and serve at room temperature."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "Bring your roasted peanuts to room temperature before mixing for a smoother, more even texture."
+    "Choose bananas that are ripe and fragrant but still firm so they keep their shape while cooking.",
+    "Keep the coconut milk at a gentle simmer to help prevent it from separating."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

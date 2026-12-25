@@ -1,39 +1,34 @@
 {
   "slug": "bissap",
   "name": "Bissap",
-  "description": "A deep crimson herbal drink brewed from dried hibiscus flowers, sweetened and chilled over ice.",
-  "prepTime": "5 mins",
-  "cookTime": "15 mins",
+  "description": "Bissap is a tart, ruby-red hibiscus drink sweetened with sugar and brightened with mint and citrus.",
+  "prepTime": "10 mins",
+  "cookTime": "0 mins",
   "difficulty": "Easy",
   "servings": 6,
   "ingredients": [
-    "600g chickpeas",
-    "1 cup couscous",
-    "a handful of sliced shallots",
-    "1/2 tsp sweet paprika",
-    "1/4 cup smen (preserved butter)",
-    "2 ripe tomatoes, chopped",
-    "a handful of fresh parsley, chopped",
-    "a generous spoonful of honey",
-    "500ml vegetable stock",
-    "1 tsp harissa paste"
+    "40 g dried hibiscus flowers (about 1½ oz)",
+    "1.5 L water (6¼ cups)",
+    "100 g sugar (½ cup), or to taste",
+    "10 g fresh mint (about ½ cup loosely packed)",
+    "30 ml fresh lemon juice (2 tbsp)",
+    "5 ml orange blossom water (1 tsp), optional"
   ],
   "instructions": [
-    "Combine the flatbread and chicken stock in a saucepan, blender, or pitcher, stirring well.",
-    "Add the ground cinnamon and orange blossom water, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 15 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with preserved lemon, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with cilantro just before serving.",
-    "Pour into your favorite glass or cup and enjoy."
+    "Rinse the dried hibiscus flowers briefly under cool water and drain.",
+    "Bring the water to a boil, then pour it over the hibiscus in a heatproof bowl or jug.",
+    "Stir in the mint and steep for 10 minutes.",
+    "Strain the drink into a clean jug, pressing the flowers gently to extract their color and flavor.",
+    "Stir in the sugar while the liquid is warm, then add the lemon juice and orange blossom water, if using.",
+    "Cool, then refrigerate until thoroughly chilled. Serve over ice."
   ],
   "tips": [
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours.",
-    "Serve in a chilled glass for the most refreshing result on a hot day.",
-    "Adjust the sweetness gradually, tasting as you go — you can always add more preserved lemon, but you cannot take it away."
+    "Adjust the sugar and lemon juice after chilling, since cold drinks can taste less sweet.",
+    "For a clearer drink, strain it through a fine-mesh sieve.",
+    "Keep refrigerated and enjoy within 3 days."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

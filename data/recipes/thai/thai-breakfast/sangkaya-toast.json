@@ -1,34 +1,37 @@
 {
   "slug": "sangkaya-toast",
   "name": "Sangkaya Toast",
-  "description": "Thick white bread toasted and spread with homemade pandan coconut egg jam, a Thai café morning favourite.",
-  "prepTime": "5 mins",
-  "cookTime": "5 mins",
-  "difficulty": "Easy",
-  "servings": 2,
+  "description": "Crisp butter-toasted bread is served with a smooth pandan and coconut custard for dipping.",
+  "prepTime": "15 mins",
+  "cookTime": "20 mins",
+  "difficulty": "Medium",
+  "servings": 4,
   "ingredients": [
-    "600g beef sirloin",
-    "300g roti dough",
-    "a handful of sliced lemongrass",
-    "2 tsp white pepper",
-    "3 tbsp neutral vegetable oil",
-    "1 cup bean sprouts, sliced",
-    "a handful of fresh mint, chopped",
-    "a drizzle of crispy fried shallots"
+    "8 slices white bread",
+    "30 g unsalted butter (2 tbsp), softened",
+    "400 ml coconut milk (1⅔ cups)",
+    "3 large eggs",
+    "100 g granulated sugar (½ cup)",
+    "4 pandan leaves, tied in a knot",
+    "20 g cornstarch (2 tbsp)",
+    "1 g fine salt (¼ tsp)"
   ],
   "instructions": [
-    "Gather and prep the glutinous rice and large prawns, measuring everything out so it is ready to go.",
-    "Heat coconut oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced lemongrass and Thai eggplant, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the large prawns, season with dried shrimp, and cook until just done, about 5 mins.",
-    "Warm the glutinous rice alongside, turning once, until heated through and lightly toasted.",
-    "Plate the glutinous rice and spoon the cooked mixture over the top."
+    "Whisk the eggs, sugar, cornstarch, and salt in a heatproof bowl until smooth.",
+    "Warm the coconut milk with the pandan leaves in a saucepan over medium-low heat until steaming; do not boil. Remove the leaves.",
+    "Slowly whisk the warm coconut milk into the egg mixture.",
+    "Set the bowl over a saucepan of gently simmering water, making sure the bowl does not touch the water. Stir constantly for 8–12 minutes, until the custard is thick and smooth.",
+    "Remove the custard from the heat and pour it into a serving bowl. Keep it warm.",
+    "Spread butter over the bread slices and toast them in a skillet over medium heat until golden and crisp on both sides.",
+    "Cut the toast into fingers and serve warm with the pandan custard for dipping."
   ],
   "tips": [
-    "Keep the heat moderate so the large prawns cooks through gently without drying out or turning rubbery.",
-    "A squeeze of citrus or a sprinkle of mint just before serving brightens up the whole plate."
+    "Stir the custard continuously over gentle heat to keep it smooth.",
+    "If the custard thickens too much, whisk in a little warm coconut milk.",
+    "Toast the bread just before serving so it stays crisp."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

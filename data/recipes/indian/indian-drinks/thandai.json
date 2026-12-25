@@ -1,37 +1,39 @@
 {
   "slug": "thandai",
   "name": "Thandai",
-  "description": "A festive chilled milk drink blended with almonds, poppy seeds, rose petals, and saffron for Holi celebrations.",
-  "prepTime": "15 mins",
+  "description": "Thandai is a chilled, creamy milk drink flavored with nuts, seeds, cardamom, saffron, and rose petals.",
+  "prepTime": "25 mins",
   "cookTime": "0 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "400g large prawns",
-    "1 cup flattened rice (poha)",
-    "2 tsp minced garlic",
-    "1 1/2 tsp ground cumin",
-    "2 tbsp ghee",
-    "2 fresh spinach, chopped",
-    "a handful of fresh cilantro, chopped",
-    "roasted cashews, for serving",
-    "500ml coconut milk",
-    "1 tsp red chili powder"
+    "1 L (4 cups) whole milk",
+    "50 g (⅓ cup) blanched almonds",
+    "25 g (¼ cup) raw cashews",
+    "2 tbsp melon seeds",
+    "1 tbsp fennel seeds",
+    "6 green cardamom pods, seeds removed",
+    "6 black peppercorns",
+    "2 tbsp dried edible rose petals",
+    "A pinch of saffron",
+    "60 g (¼ cup) sugar, or to taste"
   ],
   "instructions": [
-    "Combine the naan bread and coconut milk in a saucepan, blender, or pitcher, stirring well.",
-    "Add the mustard seeds and tamarind paste, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 0 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with lemon wedges, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot."
+    "Soak the almonds, cashews, and melon seeds in warm water for 20 minutes, then drain.",
+    "Grind the fennel seeds, cardamom seeds, peppercorns, and rose petals into a fine powder.",
+    "Add the drained nuts and seeds with a splash of milk, and grind into a smooth paste.",
+    "Whisk the paste and ground spices into the remaining milk until evenly combined.",
+    "Stir in the saffron and sugar until the sugar dissolves.",
+    "Cover and chill for at least 2 hours so the flavors infuse.",
+    "Stir well, strain if desired, and serve cold."
   ],
   "tips": [
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours.",
-    "Adjust the sweetness gradually, tasting as you go — you can always add more lemon wedges, but you cannot take it away.",
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil."
+    "For a smoother drink, strain it through a fine sieve before serving.",
+    "Adjust the sugar to taste after chilling, since cold drinks can taste less sweet.",
+    "Garnish with a few crushed rose petals or slivered almonds."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

@@ -1,35 +1,40 @@
 {
   "slug": "sambar",
   "name": "Sambar",
-  "description": "A South Indian toor lentil stew with seasonal vegetables and tamarind, tempered with mustard seeds and curry leaves.",
-  "prepTime": "15 mins",
-  "cookTime": "35 mins",
-  "difficulty": "Easy",
-  "servings": 6,
+  "description": "A hearty South Indian lentil stew simmered with vegetables, tamarind, and aromatic spices.",
+  "prepTime": "20 mins",
+  "cookTime": "45 mins",
+  "difficulty": "Medium",
+  "servings": 4,
   "ingredients": [
-    "1 kg chickpeas",
-    "300g basmati rice",
-    "2 tbsp crushed green cardamom pods",
-    "1 1/2 tsp red chili powder",
-    "1/4 cup neutral vegetable oil",
-    "200g yellow onions",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of tamarind paste"
+    "200 g (1 cup) toor dal (split pigeon peas), rinsed",
+    "750 ml (3 cups) water, plus more as needed",
+    "1/2 tsp ground turmeric",
+    "250 g (about 2 cups) mixed vegetables, such as carrot, pumpkin, and green beans, cut into bite-size pieces",
+    "100 g (about 1 cup) small shallots, peeled",
+    "1 tbsp tamarind paste, or to taste",
+    "2 tbsp sambar powder",
+    "2 tbsp neutral vegetable oil",
+    "1 tsp mustard seeds",
+    "1/4 tsp asafoetida",
+    "10 fresh curry leaves",
+    "1 tsp salt, or to taste"
   ],
   "instructions": [
-    "Heat neutral vegetable oil in a large pot over medium heat and cook the crushed green cardamom pods and curry leaves gently until soft and fragrant.",
-    "Stir in the ground cumin and red chili powder, toasting briefly until the kitchen fills with their aroma.",
-    "Add the red lentils and potatoes, stirring well to coat everything in the spiced base.",
-    "Pour in the whole milk, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the red lentils is tender, about 35 mins.",
-    "Stir in the flattened rice (poha) and continue simmering for a few minutes more, until heated through.",
-    "Finish with the roasted cashews and adjust the seasoning to taste."
+    "Put the rinsed toor dal, water, and turmeric in a pot. Bring to a boil, then reduce the heat, cover, and simmer until the dal is very soft, about 25–30 minutes.",
+    "Mash the cooked dal until mostly smooth. Add water if needed to make it pourable.",
+    "In a separate pot, add the vegetables, shallots, and enough water to just cover them. Simmer until tender, about 12–15 minutes.",
+    "Stir the tamarind paste and sambar powder into the vegetables, then add the mashed dal and salt. Simmer gently for 8–10 minutes, stirring occasionally.",
+    "Heat the oil in a small pan. Add the mustard seeds and cook until they begin to pop, then stir in the asafoetida and curry leaves.",
+    "Pour the sizzling seasoning over the sambar, stir, and simmer for 2 minutes. Taste and adjust the salt or tamarind before serving."
   ],
   "tips": [
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth."
+    "Cut the vegetables into similar-sized pieces so they cook evenly.",
+    "Add hot water a little at a time if the sambar becomes thicker than you like.",
+    "Serve with steamed rice or idli, and make extra for an easy next-day meal."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

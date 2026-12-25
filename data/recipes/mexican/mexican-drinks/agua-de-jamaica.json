@@ -1,37 +1,34 @@
 {
   "slug": "agua-de-jamaica",
   "name": "Agua de Jamaica",
-  "description": "Tart, jewel-red hibiscus flower tea sweetened with sugar and served over ice, a staple at every Mexican market.",
-  "prepTime": "5 mins",
+  "description": "Agua de Jamaica is a bright, tart Mexican drink made by steeping dried hibiscus flowers and sweetening the ruby-red infusion.",
+  "prepTime": "10 mins",
   "cookTime": "10 mins",
   "difficulty": "Easy",
   "servings": 6,
   "ingredients": [
-    "400g chicken thighs",
-    "400g white rice",
-    "2 tsp finely chopped white onion",
-    "1/2 tsp dried oregano",
-    "3 tbsp olive oil",
-    "200g red bell peppers",
-    "a handful of fresh cilantro, chopped",
-    "salsa verde, to taste",
-    "500ml water",
-    "a pinch of ground cumin",
-    "2 tomatillos, chopped"
+    "50 g dried hibiscus flowers (about 1¾ oz)",
+    "1.5 L water, divided (6¼ cups)",
+    "100 g granulated sugar (½ cup), or to taste",
+    "30 ml fresh lime juice (2 tbsp)",
+    "1 lime, thinly sliced",
+    "300 g ice cubes (about 3 cups)"
   ],
   "instructions": [
-    "Combine the pinto beans and chicken stock in a saucepan, blender, or pitcher, stirring well.",
-    "Add the chili powder and Mexican crema, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 10 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with toasted pumpkin seeds, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot."
+    "Bring 750 ml (3 cups) of the water to a boil in a saucepan.",
+    "Stir in the dried hibiscus flowers, lower the heat, and simmer gently for 5 minutes.",
+    "Remove the saucepan from the heat and let the flowers steep for 10 minutes.",
+    "Strain the infusion into a pitcher and discard the flowers.",
+    "Stir in the sugar while the infusion is warm, then add the remaining 750 ml (3 cups) of water and the lime juice.",
+    "Chill until cold, or serve over ice with lime slices."
   ],
   "tips": [
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil.",
-    "Adjust the sweetness gradually, tasting as you go — you can always add more toasted pumpkin seeds, but you cannot take it away."
+    "Adjust the sugar to taste after adding the lime juice.",
+    "For a stronger, tarter drink, steep the flowers a few minutes longer.",
+    "Store covered in the refrigerator and stir before serving."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

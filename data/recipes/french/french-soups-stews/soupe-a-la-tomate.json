@@ -1,39 +1,41 @@
 {
   "slug": "soupe-a-la-tomate",
   "name": "Soupe à la Tomate",
-  "description": "Slow-roasted French tomatoes blended with shallots, tarragon, and a touch of cream into a velvety red soup.",
-  "prepTime": "10 mins",
+  "description": "A smooth French tomato soup made with ripe tomatoes, aromatic vegetables, herbs, and a touch of cream.",
+  "prepTime": "15 mins",
   "cookTime": "40 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "500g beef chuck",
-    "300g puff pastry",
-    "2 tsp sliced leeks",
-    "1 tsp cracked black peppercorns",
-    "2 tbsp extra-virgin olive oil",
-    "200g carrots",
-    "a handful of fresh chives, chopped",
-    "unsalted butter, to taste",
-    "1 cup beef stock",
-    "1 tsp herbes de Provence",
-    "1 cup leeks, sliced",
-    "crème fraîche, to taste"
+    "1 kg ripe tomatoes, roughly chopped (2.2 lb)",
+    "1 medium onion, finely chopped",
+    "2 garlic cloves, minced",
+    "30 g unsalted butter (2 tbsp)",
+    "20 g plain flour (2 tbsp)",
+    "750 ml halal vegetable stock (3 cups)",
+    "1 small bay leaf",
+    "2 sprigs fresh thyme",
+    "1 tsp sugar",
+    "100 ml heavy cream (scant ½ cup)",
+    "½ tsp fine salt, plus more to taste",
+    "¼ tsp black pepper"
   ],
   "instructions": [
-    "Heat extra-virgin olive oil in a large pot over medium heat and cook the minced garlic and sliced leeks gently until soft and fragrant.",
-    "Stir in the herbes de Provence and bay leaves, toasting briefly until the kitchen fills with their aroma.",
-    "Add the sea bass fillets and pearl onions, stirring well to coat everything in the spiced base.",
-    "Pour in the whole milk, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the sea bass fillets is tender, about 40 mins.",
-    "Stir in the puff pastry and continue simmering for a few minutes more, until heated through.",
-    "Finish with the crème fraîche and adjust the seasoning to taste."
+    "Melt the butter in a large saucepan over medium heat. Add the onion and cook for 6–8 minutes, stirring occasionally, until soft.",
+    "Stir in the garlic and cook for 30 seconds.",
+    "Sprinkle in the flour and stir for 1 minute to make a smooth base.",
+    "Gradually pour in the stock, stirring to prevent lumps. Add the tomatoes, bay leaf, thyme, sugar, salt, and pepper.",
+    "Bring to a gentle simmer. Cover partially and cook for 25–30 minutes, until the tomatoes are very soft.",
+    "Remove the bay leaf and thyme stems. Blend the soup until smooth, working in batches if needed.",
+    "Return the soup to the pan, stir in the cream, and warm gently without boiling. Taste and adjust the seasoning before serving."
   ],
   "tips": [
-    "Taste and adjust the seasoning right at the end — the whole milk reduces as it simmers, concentrating the flavor.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving."
+    "Use fully ripe tomatoes for the best flavor; if they are especially tart, add a little more sugar to taste.",
+    "For a silkier texture, pass the blended soup through a fine-mesh sieve.",
+    "Stir in the cream over low heat to keep the soup smooth."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

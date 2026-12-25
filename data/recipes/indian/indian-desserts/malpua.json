@@ -1,37 +1,39 @@
 {
   "slug": "malpua",
   "name": "Malpua",
-  "description": "Fluffy semolina pancakes fried in ghee and soaked in sugar syrup, garnished with chopped nuts and cream.",
-  "prepTime": "15 mins",
-  "cookTime": "20 mins",
-  "difficulty": "Easy",
-  "servings": 8,
+  "description": "Malpua are soft-centered, golden Indian pancakes flavored with fennel and cardamom, then dipped in fragrant sugar syrup.",
+  "prepTime": "35 mins",
+  "cookTime": "30 mins",
+  "difficulty": "Medium",
+  "servings": 4,
   "ingredients": [
-    "600g paneer cubes",
-    "1 cup flattened rice (poha)",
-    "a handful of crushed green cardamom pods",
-    "a pinch of ground cumin",
-    "2 tbsp ghee",
-    "1 cup green chilies, sliced",
-    "a handful of fresh curry leaves, chopped",
-    "a generous spoonful of roasted cashews",
-    "500ml coconut milk",
-    "a pinch of garam masala",
-    "2 potatoes, chopped"
+    "150 g all-purpose flour (1¼ cups)",
+    "30 g fine semolina (3 tbsp)",
+    "250 ml whole milk (1 cup)",
+    "½ tsp fennel seeds, lightly crushed",
+    "¼ tsp ground cardamom",
+    "150 g sugar (¾ cup)",
+    "180 ml water (¾ cup)",
+    "A few saffron strands",
+    "300 ml ghee, for frying (about 1¼ cups)",
+    "15 g chopped pistachios (2 tbsp), for garnish"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with ghee.",
-    "In a large bowl, whisk together the naan bread and red chili powder until evenly combined.",
-    "In a separate bowl, blend the lemon wedges with the water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 20 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Whisk the flour, semolina, fennel, and half the cardamom in a bowl. Gradually whisk in the milk until smooth, then rest the batter for 30 minutes.",
+    "Meanwhile, combine the sugar, water, saffron, and remaining cardamom in a small saucepan. Bring to a simmer, stirring until the sugar dissolves, then cook gently for 5 minutes. Keep warm.",
+    "Stir the rested batter. It should be thick but pourable; add a little milk if needed.",
+    "Heat the ghee in a small, deep pan over medium heat. Drop in a small spoonful of batter to check that it sizzles gently.",
+    "Pour about 2 tablespoons of batter into the ghee for each malpua. Fry a few at a time, turning once, until golden on both sides.",
+    "Lift out the malpua and let excess ghee drain briefly, then dip each one in the warm syrup for about 30 seconds.",
+    "Arrange on a serving plate, spoon over a little extra syrup, and garnish with chopped pistachios. Serve warm."
   ],
   "tips": [
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack."
+    "Keep the ghee at a steady medium heat so the malpua cook through without browning too quickly.",
+    "Fry in small batches to maintain an even temperature.",
+    "For a lighter syrup coating, let each malpua drain for a few seconds after dipping."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

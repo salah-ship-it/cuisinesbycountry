@@ -1,39 +1,44 @@
 {
   "slug": "soto-ayam",
   "name": "Soto Ayam",
-  "description": "A golden turmeric chicken soup with rice vermicelli, boiled egg, and crispy shallots—Indonesia's beloved comfort food.",
-  "prepTime": "20 mins",
-  "cookTime": "40 mins",
+  "description": "Soto Ayam is Indonesian chicken soup with a fragrant turmeric-spiced broth, shredded chicken, rice vermicelli, and fresh garnishes.",
+  "prepTime": "25 mins",
+  "cookTime": "1 hr",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "500g beef shin",
-    "300g compressed rice cakes (lontong)",
-    "2 tbsp sliced shallots",
-    "2 tsp ground turmeric",
-    "1/4 cup neutral vegetable oil",
-    "200g cherry tomatoes",
-    "a handful of fresh cilantro, chopped",
-    "a drizzle of lime wedges",
-    "2 cups chicken stock",
-    "2 tsp coriander seeds",
-    "1 cup shallots, sliced"
+    "700 g halal chicken thighs (about 1½ lb), bone-in",
+    "1.8 L water (7½ cups)",
+    "200 g rice vermicelli (about 7 oz)",
+    "5 shallots, peeled",
+    "4 garlic cloves, peeled",
+    "3 candlenuts",
+    "2 tsp ground coriander",
+    "1 tsp ground turmeric",
+    "2 cm fresh ginger (¾ in), peeled",
+    "3 cm galangal (1¼ in), peeled and sliced",
+    "2 stalks lemongrass, bruised",
+    "4 kaffir lime leaves",
+    "1½ tsp salt, or to taste",
+    "To serve: 2 hard-boiled eggs, 150 g shredded cabbage, 100 g bean sprouts, 2 limes, and 3 tbsp fried shallots"
   ],
   "instructions": [
-    "Pat the firm tofu dry, season generously with salt, pepper, and ground cumin, and let it sit for a few minutes to absorb the flavors.",
-    "Heat coconut oil in a wide pan or heavy pot over medium-high heat and sear the firm tofu until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the sliced galangal and sliced shallots over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the crushed candlenuts and bean sprouts, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the firm tofu to the pan, pour in the coconut milk, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the firm tofu is tender and cooked through, roughly 40 mins.",
-    "Stir in the roasted peanuts, taste, and adjust the seasoning with salt and pepper as needed."
+    "Blend the shallots, garlic, candlenuts, coriander, turmeric, and ginger with a splash of water into a smooth spice paste.",
+    "Put the chicken and water in a large pot. Bring to a gentle boil, skimming any foam, then lower the heat and simmer for 30–35 minutes until the chicken is cooked through.",
+    "Lift out the chicken and set aside to cool. Strain the broth if desired, then return it to the pot.",
+    "Heat a little oil in a pan and cook the spice paste over medium heat for 5–7 minutes, stirring, until fragrant and darker in color.",
+    "Add the cooked paste, galangal, lemongrass, kaffir lime leaves, and salt to the broth. Simmer gently for 20 minutes.",
+    "Shred the chicken, discarding the bones, and return the meat to the broth. Taste and adjust the salt.",
+    "Prepare the rice vermicelli according to its package instructions, then drain. Divide it among serving bowls with cabbage and bean sprouts.",
+    "Ladle the hot broth and chicken into the bowls. Serve with halved boiled eggs, lime wedges, and fried shallots."
   ],
   "tips": [
-    "Avoid crowding the pan when searing the firm tofu; work in batches so it browns instead of steaming.",
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "A squeeze of lemon or a final scattering of cilantro just before serving brightens up all the deep, slow-cooked flavors."
+    "Toast the candlenuts in a dry pan for a minute or two before blending to deepen their flavor.",
+    "Keep the broth at a gentle simmer after adding the spice paste so it stays clear and aromatic.",
+    "Add the vermicelli to bowls just before serving to keep it from soaking up too much broth."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

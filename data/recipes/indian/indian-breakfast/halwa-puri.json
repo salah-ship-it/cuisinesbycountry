@@ -1,39 +1,38 @@
 {
   "slug": "halwa-puri",
   "name": "Halwa Puri",
-  "description": "A festive Pakistani-influenced breakfast of semolina halwa, fluffy puris, spiced chickpeas, and pickled mango.",
+  "description": "Halwa puri pairs crisp, golden wheat puris with warm, sweet semolina halwa flavored with cardamom.",
   "prepTime": "25 mins",
-  "cookTime": "30 mins",
+  "cookTime": "35 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "600g large prawns",
-    "1 cup basmati rice",
-    "a handful of curry leaves",
-    "a pinch of dried fenugreek leaves",
-    "3 tbsp ghee",
-    "2 fresh spinach, chopped",
-    "a handful of fresh cilantro, chopped",
-    "a drizzle of plain yogurt",
-    "500ml water",
-    "1 1/2 tsp ground cumin",
-    "200g ripe tomatoes",
-    "roasted cashews, to taste"
+    "200 g (1 cup) semolina",
+    "150 g (¾ cup) sugar",
+    "600 ml (2½ cups) water",
+    "75 g (⅓ cup) ghee",
+    "½ tsp ground cardamom",
+    "25 g (¼ cup) sliced almonds or raisins",
+    "250 g (2 cups) whole-wheat flour",
+    "½ tsp salt",
+    "15 ml (1 tbsp) vegetable oil, plus more for frying",
+    "130 ml (½ cup) water, approximately, for the puri dough"
   ],
   "instructions": [
-    "Gather and prep the naan bread and lamb shoulder, measuring everything out so it is ready to go.",
-    "Heat ghee in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the grated fresh ginger and potatoes, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the lamb shoulder, season with ground turmeric, and cook until just done, about 30 mins.",
-    "Warm the naan bread alongside, turning once, until heated through and lightly toasted.",
-    "Plate the naan bread and spoon the cooked mixture over the top."
+    "Mix the flour and salt in a bowl. Add 1 tablespoon oil and rub it into the flour, then gradually add water and knead into a firm, smooth dough. Cover and rest for 15 minutes.",
+    "For the halwa, heat the ghee in a saucepan over medium-low heat. Add the semolina and stir continuously until fragrant and lightly golden, about 8–10 minutes.",
+    "Carefully add the water and sugar to the semolina, stirring to prevent lumps. Cook over low heat, stirring, until thick and glossy, about 8–10 minutes.",
+    "Stir the cardamom and almonds or raisins into the halwa. Cover and keep warm over very low heat.",
+    "Divide the dough into 8 equal balls. Roll each into a thin circle, about 12 cm (5 inches) wide.",
+    "Heat vegetable oil in a deep, heavy pan to 180°C (350°F). Fry each puri one at a time, gently pressing it with a slotted spoon so it puffs; turn once and cook until golden. Drain well and serve hot with the halwa."
   ],
   "tips": [
-    "Keep the heat moderate so the lamb shoulder cooks through gently without drying out or turning rubbery.",
-    "A squeeze of citrus or a sprinkle of mint just before serving brightens up the whole plate.",
-    "Prep the naan bread and lamb shoulder the night before to make busy mornings much easier."
+    "Keep the puri dough firm rather than sticky so the rounds roll and fry cleanly.",
+    "Fry one puri first to check the oil temperature; it should puff quickly without browning too fast.",
+    "Stir the semolina constantly as it toasts to prevent scorching."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

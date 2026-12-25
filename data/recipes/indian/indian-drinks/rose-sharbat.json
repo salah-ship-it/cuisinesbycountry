@@ -1,35 +1,34 @@
 {
   "slug": "rose-sharbat",
   "name": "Rose Sharbat",
-  "description": "A fragrant chilled drink of rose syrup, milk or water, and basil seeds, poured over ice for a floral refresher.",
-  "prepTime": "5 mins",
-  "cookTime": "0 mins",
+  "description": "A fragrant Indian rose drink made by steeping rose petals in a lightly spiced sugar syrup and diluting it with chilled water.",
+  "prepTime": "10 mins",
+  "cookTime": "15 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 6,
   "ingredients": [
-    "600g chicken thighs",
-    "1 cup roti",
-    "2 tbsp grated fresh ginger",
-    "1/2 tsp mustard seeds",
-    "2 tbsp neutral vegetable oil",
-    "2 yellow onions, chopped",
-    "a handful of fresh curry leaves, chopped",
-    "plain yogurt, for serving"
+    "100 g fresh fragrant rose petals, rinsed and with the white bases trimmed",
+    "400 g granulated sugar",
+    "500 ml water, plus chilled water for serving",
+    "2 green cardamom pods, lightly crushed",
+    "2 tbsp lemon juice",
+    "1 tbsp food-grade rose water",
+    "Ice cubes, for serving"
   ],
   "instructions": [
-    "Combine the basmati rice and whole milk in a saucepan, blender, or pitcher, stirring well.",
-    "Add the garam masala and roasted cashews, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 0 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with lemon wedges, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot."
+    "Combine the sugar, 500 ml water, and crushed cardamom in a saucepan. Warm over medium heat, stirring until the sugar dissolves.",
+    "Add the rose petals and bring the mixture to a gentle simmer. Cook for 5 minutes, then remove from the heat.",
+    "Cover and let the petals steep in the syrup for 30 minutes.",
+    "Strain the syrup through a fine sieve, pressing the petals gently. Stir in the lemon juice and rose water, then cool completely.",
+    "To serve, pour about 60 ml syrup into each glass, top with chilled water to taste, and add ice."
   ],
   "tips": [
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours.",
-    "Serve in a chilled glass for the most refreshing result on a hot day.",
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil."
+    "Use fragrant, unsprayed petals intended for food; avoid petals from florist bouquets.",
+    "Keep the strained syrup in a clean, sealed container in the refrigerator and dilute each glass just before serving.",
+    "Adjust the syrup-to-water ratio to taste, adding more chilled water for a lighter drink."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

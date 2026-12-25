@@ -1,39 +1,33 @@
 {
   "slug": "filter-coffee",
   "name": "Filter Coffee",
-  "description": "South Indian decoction coffee brewed in a traditional filter, blended with hot milk and frothed between tumblers.",
-  "prepTime": "10 mins",
-  "cookTime": "5 mins",
-  "difficulty": "Medium",
+  "description": "South Indian filter coffee is a strong, aromatic coffee decoction mixed with hot milk and sugar.",
+  "prepTime": "5 mins",
+  "cookTime": "15 mins",
+  "difficulty": "Easy",
   "servings": 2,
   "ingredients": [
-    "500g chickpeas",
-    "2 cups roti",
-    "2 tbsp grated fresh ginger",
-    "1 1/2 tsp dried fenugreek leaves",
-    "2 tbsp neutral vegetable oil",
-    "2 fresh spinach, chopped",
-    "a handful of fresh cilantro, chopped",
-    "ghee, to taste",
-    "500ml chicken stock",
-    "1/2 tsp ground turmeric",
-    "1 cup ripe tomatoes, sliced"
+    "20 g finely ground coffee",
+    "5 g chicory",
+    "250 ml freshly boiled water",
+    "250 ml whole milk",
+    "20 g sugar, or to taste",
+    "30 ml hot water, for adjusting the decoction strength if needed"
   ],
   "instructions": [
-    "Combine the semolina and whole milk in a saucepan, blender, or pitcher, stirring well.",
-    "Add the ground cumin and roasted cashews, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 5 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with heavy cream, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with cilantro just before serving.",
-    "Pour into your favorite glass or cup and enjoy."
+    "Combine the ground coffee and chicory, then place the mixture in the upper chamber of a South Indian coffee filter.",
+    "Pour the freshly boiled water evenly over the grounds, fit the lid, and let the decoction drip into the lower chamber for 10–15 minutes.",
+    "Warm the milk in a small saucepan until steaming; do not let it boil over.",
+    "Add sugar to two cups, pour in the decoction, and top with hot milk. Add a little reserved hot water if you prefer a milder coffee.",
+    "Pour the coffee between the cups and a small metal tumbler a few times to combine and create a light froth, then serve hot."
   ],
   "tips": [
-    "Serve in a chilled glass for the most refreshing result on a hot day.",
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil."
+    "Use a fine grind intended for South Indian filter coffee so the water extracts steadily.",
+    "Let the decoction finish dripping before removing the upper chamber for a fuller flavor.",
+    "Adjust the milk, sugar, and decoction to suit your preferred strength."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

@@ -1,37 +1,39 @@
 {
   "slug": "mercimek-corbasi",
   "name": "Mercimek Çorbası",
-  "description": "Velvety red lentil soup seasoned with cumin and paprika, finished with a drizzle of butter and dried mint.",
-  "prepTime": "10 mins",
-  "cookTime": "30 mins",
+  "description": "Mercimek Çorbası is a smooth Turkish red lentil soup seasoned with cumin and served with lemon.",
+  "prepTime": "15 mins",
+  "cookTime": "35 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "400g ground lamb",
-    "2 cups pide bread",
-    "1 tbsp minced garlic",
-    "1/2 tsp ground cumin",
-    "1/4 cup olive oil",
-    "2 cucumber, chopped",
-    "a handful of fresh dill, chopped",
-    "pomegranate molasses, for serving",
-    "400ml chicken stock"
+    "200 g (1 cup) red lentils, rinsed",
+    "1 medium onion (about 150 g), chopped",
+    "1 medium carrot (about 100 g), chopped",
+    "1 tbsp olive oil",
+    "1 tbsp butter",
+    "1 tbsp tomato paste",
+    "1 tsp ground cumin",
+    "1.2 L (5 cups) water or vegetable broth",
+    "1 tsp salt, or to taste",
+    "1 lemon, cut into wedges"
   ],
   "instructions": [
-    "Heat unsalted butter in a large pot over medium heat and cook the sliced scallions and finely chopped red onion gently until soft and fragrant.",
-    "Stir in the ground sumac and dried mint, toasting briefly until the kitchen fills with their aroma.",
-    "Add the red lentils and ripe tomatoes, stirring well to coat everything in the spiced base.",
-    "Pour in the beef stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the red lentils is tender, about 30 mins.",
-    "Stir in the rice pilaf and continue simmering for a few minutes more, until heated through.",
-    "Finish with the butter-fried pita and adjust the seasoning to taste."
+    "Warm the olive oil and butter in a pot over medium heat.",
+    "Add the onion and carrot and cook for 5–7 minutes, stirring occasionally, until softened.",
+    "Stir in the tomato paste and cumin and cook for 1 minute.",
+    "Add the rinsed lentils and water or vegetable broth. Bring to a boil.",
+    "Reduce the heat, cover partly, and simmer for 25–30 minutes, until the lentils and carrot are very tender.",
+    "Blend until smooth with an immersion blender, or carefully blend in batches.",
+    "Season with salt and serve hot with lemon wedges."
   ],
   "tips": [
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving.",
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later.",
-    "Taste and adjust the seasoning right at the end — the beef stock reduces as it simmers, concentrating the flavor."
+    "Rinse the lentils until the water runs mostly clear for a cleaner-tasting soup.",
+    "Add a splash of hot water or broth if the soup becomes thicker than you like.",
+    "Serve lemon on the side so everyone can adjust the brightness to taste."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

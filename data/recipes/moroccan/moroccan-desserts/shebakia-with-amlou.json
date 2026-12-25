@@ -1,36 +1,43 @@
 {
   "slug": "shebakia-with-amlou",
   "name": "Shebakia with Amlou Dip",
-  "description": "Crispy fried sesame cookies served alongside amlou, a luscious dip of argan oil, almonds, and honey.",
-  "prepTime": "40 mins",
-  "cookTime": "20 mins",
-  "difficulty": "Medium",
-  "servings": 12,
+  "description": "Crisp, sesame-spiced Moroccan pastries are coated in honey and served with a rich almond, argan oil, and honey amlou dip.",
+  "prepTime": "45 mins",
+  "cookTime": "1 hr",
+  "difficulty": "Hard",
+  "servings": 8,
   "ingredients": [
-    "500g ground beef",
-    "1 cup vermicelli noodles",
-    "2 tsp grated fresh ginger",
-    "1 tsp ground turmeric",
-    "1/4 cup butter",
-    "2 butternut squash, chopped",
-    "a handful of fresh cilantro, chopped",
-    "preserved lemon, for serving"
+    "500 g all-purpose flour (about 4 cups)",
+    "100 g toasted sesame seeds, finely ground (about 1 cup)",
+    "1 tsp ground anise, 1 tsp ground cinnamon, a pinch of saffron, 1/2 tsp baking powder, and 1/2 tsp salt",
+    "1 large egg",
+    "80 g unsalted butter, melted (about 5 1/2 tbsp)",
+    "2 tbsp neutral oil",
+    "3 tbsp orange blossom water",
+    "2 tbsp white vinegar",
+    "120–160 ml warm water (1/2–2/3 cup), as needed",
+    "1 litre neutral oil, for frying (about 4 cups)",
+    "400 g honey (about 1 1/4 cups), divided",
+    "200 g whole almonds (about 1 1/2 cups)",
+    "120 ml argan oil (1/2 cup)",
+    "2 tbsp warm water, for steeping the saffron"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with smen (preserved butter).",
-    "In a large bowl, whisk together the vermicelli noodles and saffron threads until evenly combined.",
-    "In a separate bowl, blend the pitted dates with the water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 20 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with parsley or a dusting of green olives."
+    "Steep the saffron in 2 tbsp warm water for 10 minutes. Mix the flour, ground sesame, anise, cinnamon, baking powder, and salt in a large bowl.",
+    "Add the egg, melted butter, neutral oil, orange blossom water, vinegar, and saffron water. Mix, then add warm water a little at a time until a firm, pliable dough forms.",
+    "Knead the dough for about 8 minutes until smooth. Cover and rest for 20 minutes.",
+    "Meanwhile, toast the almonds in a dry pan over medium-low heat until golden and fragrant. Cool, then grind to a fine paste. Gradually mix in the argan oil and 100 g honey to make the amlou dip.",
+    "Roll the dough thinly on a lightly floured surface. Cut into rectangles, make several lengthwise slits in each, and weave the strips into the traditional flower shape, pressing the ends to secure them.",
+    "Heat the frying oil to 170°C (340°F). Fry the pastries in batches, turning once, until evenly deep golden. Drain briefly.",
+    "Warm the remaining 300 g honey gently until fluid. Dip each hot pastry in the honey, turn to coat, and lift out to drain. Serve with the amlou."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "Bring your pitted dates to room temperature before mixing for a smoother, more even texture."
+    "Keep the dough covered while shaping so it does not dry out or crack.",
+    "Fry a small piece of dough first to check the oil temperature; it should bubble steadily without browning too quickly.",
+    "If the amlou thickens, stir in a little more argan oil until it is easy to dip."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

@@ -1,39 +1,39 @@
 {
   "slug": "turkish-delight",
   "name": "Turkish Delight",
-  "description": "Soft, jewel-like squares of gel-set confection flavored with rose water or mastic, dusted in powdered sugar.",
-  "prepTime": "15 mins",
-  "cookTime": "45 mins",
+  "description": "Soft, chewy rose-scented Turkish delight is coated in a light dusting of sugar and starch.",
+  "prepTime": "20 mins",
+  "cookTime": "1 hr 15 mins",
   "difficulty": "Medium",
-  "servings": 30,
+  "servings": 12,
   "ingredients": [
-    "400g red lentils",
-    "300g yufka pastry",
-    "2 tsp finely chopped red onion",
-    "1 tsp dried mint",
-    "2 tbsp olive oil",
-    "a generous handful of cucumber",
-    "a handful of fresh parsley, chopped",
-    "a drizzle of toasted pine nuts",
-    "500ml beef stock",
-    "1/2 tsp sweet paprika",
-    "a generous handful of ripe tomatoes",
-    "a generous spoonful of lemon wedges"
+    "400 g granulated sugar",
+    "480 ml water, divided",
+    "120 g cornstarch",
+    "1/4 tsp cream of tartar",
+    "1 tbsp lemon juice",
+    "1 tbsp rose water",
+    "75 g unsalted pistachios, roughly chopped",
+    "60 g powdered sugar",
+    "30 g cornstarch, for coating"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with unsalted butter.",
-    "In a large bowl, whisk together the yufka pastry and dried mint until evenly combined.",
-    "In a separate bowl, blend the pomegranate molasses with the water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 45 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with parsley or a dusting of crumbled feta."
+    "Line a 20 cm square pan with parchment paper and lightly dust it with cornstarch.",
+    "In a saucepan, combine the sugar, 180 ml water, and lemon juice. Bring to a boil, stirring until the sugar dissolves, then cook without stirring until the syrup reaches 115°C.",
+    "Meanwhile, whisk the remaining 300 ml water with 120 g cornstarch and the cream of tartar in a large, heavy-based saucepan until smooth.",
+    "Cook the cornstarch mixture over medium heat, whisking, until thick and paste-like.",
+    "Carefully pour the hot syrup into the starch paste in a slow stream, whisking until combined.",
+    "Reduce the heat to low and cook, stirring frequently, for 45–60 minutes, until the mixture is very thick, glossy, and pale golden.",
+    "Stir in the rose water and pistachios, then spread the mixture evenly in the prepared pan.",
+    "Let set uncovered at room temperature for at least 6 hours, or overnight. Mix the powdered sugar with 30 g cornstarch, dust a board with some of it, turn out the delight, cut into small squares, and coat the pieces in the remaining mixture."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Use a heavy-based saucepan and keep the heat low during the long cooking stage to prevent scorching.",
+    "A candy thermometer helps you bring the syrup to the right temperature for a chewy texture.",
+    "Store the pieces in an airtight container with a little coating mixture between layers."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

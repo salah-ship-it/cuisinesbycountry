@@ -1,35 +1,37 @@
 {
   "slug": "kue-lapis",
   "name": "Kue Lapis",
-  "description": "A steamed layer cake of rice flour and coconut milk set in alternating pink and white stripes, slippery and sweet.",
-  "prepTime": "20 mins",
-  "cookTime": "40 mins",
+  "description": "Kue lapis is a soft, chewy Indonesian steamed cake made with alternating layers of coconut milk batter and fragrant pandan batter.",
+  "prepTime": "25 mins",
+  "cookTime": "1 hr 10 mins",
   "difficulty": "Medium",
-  "servings": 12,
+  "servings": 8,
   "ingredients": [
-    "600g large prawns",
-    "400g rice noodles",
-    "a handful of minced garlic",
-    "1 tsp crushed candlenuts",
-    "2 tbsp coconut oil",
-    "2 chayote, chopped",
-    "a handful of fresh cilantro, chopped",
-    "roasted peanuts, for serving"
+    "700 ml coconut milk (about 3 cups)",
+    "200 g granulated sugar (1 cup)",
+    "2 pandan leaves, knotted",
+    "200 g rice flour (1⅔ cups)",
+    "100 g tapioca starch (¾ cup)",
+    "¼ tsp fine salt",
+    "8 pandan leaves, blended with 60 ml water and strained",
+    "1 tsp neutral oil, for greasing the pan"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with coconut oil.",
-    "In a large bowl, whisk together the compressed rice cakes (lontong) and palm sugar until evenly combined.",
-    "In a separate bowl, blend the kecap manis (sweet soy sauce) with the tamarind water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 40 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with cilantro or a dusting of crispy fried shallots."
+    "Gently heat the coconut milk, sugar, knotted pandan leaves, and salt, stirring until the sugar dissolves. Do not boil. Remove from the heat and cool completely.",
+    "Remove the pandan leaves. Whisk the rice flour and tapioca starch together in a large bowl, then gradually whisk in the cooled coconut milk mixture until smooth.",
+    "Divide the batter evenly between two bowls. Stir the strained pandan juice into one bowl; leave the other batter plain.",
+    "Lightly grease a 20 cm (8-inch) round cake pan. Set it in a steamer over gently simmering water and preheat the pan for a few minutes.",
+    "Pour a thin layer of plain batter into the pan. Cover and steam for 5–7 minutes, until the surface is set.",
+    "Pour an equally thin layer of pandan batter over the first layer. Cover and steam until set. Continue alternating the batters, steaming each layer until set before adding the next.",
+    "After the final layer, steam for 20 minutes. Remove the pan and cool the cake completely before loosening the edges and slicing."
   ],
   "tips": [
-    "Bring your kecap manis (sweet soy sauce) to room temperature before mixing for a smoother, more even texture.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Keep the steamer water at a steady simmer and check that it does not run dry.",
+    "Stir each bowl of batter before pouring, as the flour can settle while you work.",
+    "For neat slices, cool the cake fully and wipe the knife clean between cuts."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

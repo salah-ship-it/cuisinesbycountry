@@ -1,39 +1,41 @@
 {
   "slug": "iskembe-corbasi",
   "name": "İşkembe Çorbası",
-  "description": "A restorative tripe soup thickened with egg yolk and vinegar, traditionally eaten late at night in Istanbul.",
-  "prepTime": "20 mins",
+  "description": "İşkembe Çorbası is a comforting Turkish soup of tender halal beef tripe in a gently thickened, lemony broth, served with garlic and paprika butter.",
+  "prepTime": "25 mins",
   "cookTime": "2 hrs",
-  "difficulty": "Hard",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "500g red lentils",
-    "1 cup rice pilaf",
-    "2 tsp sliced scallions",
-    "1 tsp cracked black pepper",
-    "2 tbsp olive oil",
-    "1 cup baby potatoes, sliced",
-    "a handful of fresh dill, chopped",
-    "toasted pine nuts, to taste",
-    "2 cups chicken stock",
-    "a pinch of dried mint",
-    "a generous handful of eggplant"
+    "500 g cleaned halal beef tripe, cut into bite-size pieces",
+    "1.8 L water",
+    "1 small onion, peeled and halved",
+    "1 bay leaf",
+    "1 tsp salt, or to taste",
+    "1 tbsp plain flour",
+    "1 egg yolk",
+    "2 tbsp lemon juice",
+    "3 garlic cloves, finely grated",
+    "2 tbsp white vinegar",
+    "30 g butter",
+    "1 tsp sweet paprika"
   ],
   "instructions": [
-    "Heat unsalted butter in a large pot over medium heat and cook the sliced scallions and finely chopped red onion gently until soft and fragrant.",
-    "Stir in the dried mint and ground sumac, toasting briefly until the kitchen fills with their aroma.",
-    "Add the chicken thighs and red onions, stirring well to coat everything in the spiced base.",
-    "Pour in the beef stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the chicken thighs is tender, about 2 hrs.",
-    "Stir in the pide bread and continue simmering for a few minutes more, until heated through.",
-    "Finish with the butter-fried pita and adjust the seasoning to taste."
+    "Rinse the tripe well under cold water and cut it into bite-size pieces.",
+    "Put the tripe, water, onion, and bay leaf in a large pot. Bring to a boil, skim the surface, then cover and simmer gently until very tender, about 1½ to 2 hours.",
+    "Discard the onion and bay leaf. If needed, lift out the tripe, chop it smaller, and return it to the broth.",
+    "Whisk the flour with a little cold water until smooth. In a separate bowl, whisk the egg yolk with the lemon juice, then slowly whisk in a ladle of hot broth to warm it.",
+    "Stir the flour mixture into the pot and simmer for 5 minutes. Slowly stir in the warmed egg mixture, add the salt, and heat gently without boiling.",
+    "Mix the garlic with the vinegar. Melt the butter in a small pan, stir in the paprika, and remove from the heat.",
+    "Serve the soup hot, with the garlic-vinegar mixture and paprika butter offered at the table."
   ],
   "tips": [
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving.",
-    "Taste and adjust the seasoning right at the end — the beef stock reduces as it simmers, concentrating the flavor.",
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later."
+    "Ask the butcher for thoroughly cleaned tripe, and rinse it again before cooking.",
+    "Keep the soup at a gentle simmer after adding the egg mixture to help it stay smooth.",
+    "Add the garlic-vinegar mixture to each bowl a little at a time, adjusting to taste."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

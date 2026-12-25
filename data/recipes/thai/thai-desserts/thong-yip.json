@@ -1,36 +1,34 @@
 {
   "slug": "thong-yip",
   "name": "Thong Yip",
-  "description": "Pinched golden cups of sweetened egg yolk simmered in fragrant syrup—a royal Thai confection of Portuguese origin.",
-  "prepTime": "30 mins",
-  "cookTime": "20 mins",
-  "difficulty": "Hard",
-  "servings": 16,
+  "description": "Thong Yip is a Thai dessert of tender egg-yolk petals folded into golden flowers and lightly coated in fragrant syrup.",
+  "prepTime": "20 mins",
+  "cookTime": "25 mins",
+  "difficulty": "Medium",
+  "servings": 10,
   "ingredients": [
-    "500g beef sirloin",
-    "1 cup rice noodles",
-    "a handful of sliced galangal",
-    "1/2 tsp red curry paste",
-    "1/4 cup coconut oil",
-    "a generous handful of cherry tomatoes",
-    "a handful of fresh cilantro, chopped",
-    "fish sauce, to taste"
+    "10 duck egg yolks (about 180 g)",
+    "300 g granulated sugar",
+    "250 ml water",
+    "2 pandan leaves, tied in a knot",
+    "1 tsp food-grade jasmine water",
+    "A small bowl of cool water, for shaping"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with neutral vegetable oil.",
-    "In a large bowl, whisk together the glutinous rice and red curry paste until evenly combined.",
-    "In a separate bowl, blend the fish sauce with the tamarind water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 20 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with mint or a dusting of roasted peanuts."
+    "Separate the duck egg yolks carefully, removing any white strands. Beat the yolks until thick, pale, and able to fall from the whisk in ribbons, about 8–10 minutes.",
+    "Combine the sugar and water in a saucepan. Stir over low heat until the sugar dissolves, then add the pandan leaves.",
+    "Bring the syrup to a gentle boil and cook for 8–10 minutes, until slightly thickened. Stir in the jasmine water and lower the heat so the syrup simmers gently.",
+    "Spoon a small pool of beaten yolk into the simmering syrup. Cook until set and puffed, about 1–2 minutes, turning once if needed. Cook in batches without crowding the pan.",
+    "Lift each piece out with a slotted spoon and let excess syrup drain briefly. While still warm, use damp fingertips to fold the edges into five or six petals, pinching the base to hold the flower shape.",
+    "Return the shaped flowers to the warm syrup for about 30 seconds, then transfer to a plate to cool. Remove the pandan leaves before serving."
   ],
   "tips": [
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack."
+    "Beat the yolks until thick and ribbon-like so the pieces hold their shape in the syrup.",
+    "Keep the syrup at a gentle simmer; a vigorous boil can make the yolk pieces ragged.",
+    "Shape the flowers while warm, dipping your fingertips in cool water between pieces to prevent sticking."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

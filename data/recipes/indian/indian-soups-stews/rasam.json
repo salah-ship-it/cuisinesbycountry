@@ -1,36 +1,42 @@
 {
   "slug": "rasam",
   "name": "Rasam",
-  "description": "A thin, intensely peppery and tamarind-soured South Indian broth drunk as a digestive or served over rice.",
-  "prepTime": "10 mins",
-  "cookTime": "20 mins",
+  "description": "A tangy, peppery South Indian soup with tomato, tamarind, lentils, and fragrant spices.",
+  "prepTime": "15 mins",
+  "cookTime": "25 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "500g red lentils",
-    "1 cup semolina",
-    "1 tbsp crushed green cardamom pods",
-    "1 tsp dried fenugreek leaves",
-    "1/4 cup neutral vegetable oil",
-    "2 fresh spinach, chopped",
-    "a handful of fresh mint, chopped",
-    "lemon wedges, for serving",
-    "1 cup chicken stock",
-    "1 tsp garam masala"
+    "60 g (⅓ cup) toor dal, rinsed",
+    "1.2 litres (5 cups) water, divided",
+    "2 medium tomatoes, chopped",
+    "20 g (1 tbsp) tamarind paste",
+    "1 tsp ground turmeric",
+    "2 tsp rasam powder",
+    "1 tsp fine salt, or to taste",
+    "1 tbsp ghee",
+    "1 tsp mustard seeds",
+    "1 tsp cumin seeds",
+    "½ tsp coarsely ground black pepper",
+    "2 dried red chilies",
+    "10 fresh curry leaves",
+    "2 tbsp chopped fresh cilantro"
   ],
   "instructions": [
-    "Heat ghee in a large pot over medium heat and cook the minced garlic and curry leaves gently until soft and fragrant.",
-    "Stir in the ground coriander and garam masala, toasting briefly until the kitchen fills with their aroma.",
-    "Add the basmati rice and potatoes, stirring well to coat everything in the spiced base.",
-    "Pour in the water, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the basmati rice is tender, about 20 mins.",
-    "Stir in the idli batter and continue simmering for a few minutes more, until heated through."
+    "Put the rinsed toor dal and 500 ml (2 cups) water in a saucepan. Simmer until very soft, about 20 minutes, then mash until smooth.",
+    "In a second saucepan, combine the tomatoes, tamarind paste, turmeric, rasam powder, salt, and remaining 700 ml (3 cups) water.",
+    "Bring the tomato mixture to a gentle boil, then simmer for 10 minutes, until the tomatoes soften.",
+    "Stir in the mashed dal and bring the soup back to a gentle simmer. Remove it from the heat when it begins to foam; avoid a prolonged boil.",
+    "Heat the ghee in a small pan. Add the mustard seeds and, when they begin to pop, add the cumin, black pepper, dried chilies, and curry leaves.",
+    "Pour the spiced ghee into the soup and stir. Finish with chopped cilantro and serve hot."
   ],
   "tips": [
-    "Taste and adjust the seasoning right at the end — the water reduces as it simmers, concentrating the flavor.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving."
+    "For a smoother soup, whisk the cooked dal with a little cooking water before adding it.",
+    "Adjust the tamarind to taste, adding a little more for extra tang.",
+    "Keep the soup at a gentle simmer after adding the dal to preserve its light texture."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

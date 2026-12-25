@@ -1,38 +1,39 @@
 {
   "slug": "zaalouk",
   "name": "Zaalouk",
-  "description": "A smoky cooked salad of roasted eggplant and tomatoes seasoned with cumin, paprika, and olive oil.",
-  "prepTime": "10 mins",
-  "cookTime": "30 mins",
+  "description": "Zaalouk is a smoky Moroccan eggplant and tomato dish seasoned with garlic, cumin, paprika, and fresh herbs.",
+  "prepTime": "15 mins",
+  "cookTime": "45 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "700g lamb shanks",
-    "2 cups flatbread",
-    "2 tbsp finely chopped red onion",
-    "1/2 tsp sweet paprika",
-    "2 tbsp butter",
-    "200g butternut squash",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of honey",
-    "400ml vegetable stock",
-    "1/2 tsp ground cumin"
+    "2 medium eggplants (about 700 g / 1½ lb), peeled and cut into chunks",
+    "4 ripe tomatoes (about 500 g / 1 lb), grated or finely chopped",
+    "3 garlic cloves, minced",
+    "3 tbsp olive oil (45 ml)",
+    "1 tsp ground cumin (2 g)",
+    "1 tsp sweet paprika (2 g)",
+    "½ tsp ground black pepper (1 g)",
+    "¾ tsp salt (4 g), or to taste",
+    "3 tbsp chopped fresh cilantro (about 10 g)",
+    "2 tbsp chopped fresh flat-leaf parsley (about 8 g)",
+    "1 tbsp lemon juice (15 ml)"
   ],
   "instructions": [
-    "Pat the chicken thighs dry, season generously with salt, pepper, and ras el hanout, and let it sit for a few minutes to absorb the flavors.",
-    "Heat butter in a wide pan or heavy pot over medium-high heat and sear the chicken thighs until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the sliced shallots and finely chopped red onion over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the ground cumin and ripe tomatoes, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the chicken thighs to the pan, pour in the vegetable stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the chicken thighs is tender and cooked through, roughly 30 mins.",
-    "Stir in the green olives, taste, and adjust the seasoning with salt and pepper as needed."
+    "Put the eggplant in a pot with a splash of water, cover, and cook over medium heat for 12–15 minutes, stirring occasionally, until very tender. Drain well.",
+    "Heat the olive oil in a wide pan over medium heat. Add the garlic and cook for about 30 seconds, stirring so it does not brown.",
+    "Add the tomatoes, cumin, paprika, pepper, and salt. Cook uncovered for 10–12 minutes, stirring now and then, until the tomatoes soften and their liquid reduces.",
+    "Add the drained eggplant. Mash it into the tomatoes with a spoon or potato masher, leaving some texture.",
+    "Cook uncovered for 15–20 minutes, stirring often, until thick and most of the liquid has evaporated.",
+    "Stir in the cilantro, parsley, and lemon juice. Taste and adjust the seasoning, then serve warm or at room temperature."
   ],
   "tips": [
-    "For deeper flavor, marinate the chicken thighs for at least an hour — or overnight — before cooking.",
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "A squeeze of lemon or a final scattering of mint just before serving brightens up all the deep, slow-cooked flavors."
+    "For a smokier flavor, char the whole eggplants over a grill or gas flame until the skins are blackened and the flesh is soft; peel, drain, and add the flesh to the tomato mixture.",
+    "Stir frequently near the end of cooking to keep the mixture from sticking as it thickens.",
+    "Serve with warm bread, or alongside grains for a more substantial meal."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

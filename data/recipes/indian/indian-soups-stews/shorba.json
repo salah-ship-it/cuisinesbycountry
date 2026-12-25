@@ -1,38 +1,43 @@
 {
   "slug": "shorba",
   "name": "Shorba",
-  "description": "An aromatic spiced broth of chicken or lamb simmered with ginger, coriander, and warming whole spices.",
-  "prepTime": "10 mins",
-  "cookTime": "30 mins",
+  "description": "Indian chicken shorba is a light, warmly spiced soup simmered with chicken, aromatics and fresh herbs.",
+  "prepTime": "15 mins",
+  "cookTime": "50 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "500g chickpeas",
-    "300g idli batter",
-    "2 tsp crushed green cardamom pods",
-    "1 tsp red chili powder",
-    "2 tbsp ghee",
-    "a generous handful of potatoes",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of heavy cream",
-    "1 cup water",
-    "2 tsp ground coriander"
+    "600 g halal bone-in chicken pieces (1⅓ lb)",
+    "1 tbsp ghee or vegetable oil",
+    "1 medium onion, finely chopped (about 150 g)",
+    "2 tomatoes, chopped (about 250 g)",
+    "1 tbsp grated fresh ginger",
+    "3 garlic cloves, finely chopped",
+    "1 tsp cumin seeds",
+    "1 tsp ground coriander",
+    "¼ tsp ground turmeric",
+    "¼ tsp freshly ground black pepper",
+    "1.5 litres water or halal chicken stock (6¼ cups)",
+    "1 tsp salt, or to taste",
+    "2 tbsp chopped fresh coriander",
+    "1 tbsp lemon juice"
   ],
   "instructions": [
-    "Heat neutral vegetable oil in a large pot over medium heat and cook the curry leaves and grated fresh ginger gently until soft and fragrant.",
-    "Stir in the red chili powder and ground cumin, toasting briefly until the kitchen fills with their aroma.",
-    "Add the chickpeas and ripe tomatoes, stirring well to coat everything in the spiced base.",
-    "Pour in the whole milk, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the chickpeas is tender, about 30 mins.",
-    "Stir in the flattened rice (poha) and continue simmering for a few minutes more, until heated through.",
-    "Finish with the heavy cream and adjust the seasoning to taste.",
-    "Ladle into bowls, scatter over the curry leaves, and serve piping hot."
+    "Heat the ghee or oil in a large pot over medium heat. Add the cumin seeds and stir for about 30 seconds, until fragrant.",
+    "Add the onion and cook for 5–7 minutes, stirring, until softened and lightly golden.",
+    "Stir in the ginger and garlic and cook for 1 minute. Add the tomatoes, ground coriander, turmeric and black pepper; cook for 4–5 minutes until the tomatoes soften.",
+    "Add the chicken and salt, turning the pieces to coat them in the spices. Pour in the water or stock and bring to a gentle boil.",
+    "Lower the heat, cover partly and simmer for 35–40 minutes, until the chicken is cooked through and tender. Skim any foam from the surface as needed.",
+    "Lift out the chicken, remove the bones and shred or chop the meat. Return the meat to the pot and simmer uncovered for 3–5 minutes.",
+    "Stir in the coriander and lemon juice. Taste and adjust the salt before serving hot."
   ],
   "tips": [
-    "Taste and adjust the seasoning right at the end — the whole milk reduces as it simmers, concentrating the flavor.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving."
+    "Bone-in chicken gives the broth a fuller flavor; keep the simmer gentle for a clear, light soup.",
+    "For a smoother broth, strain it before returning the shredded chicken to the pot.",
+    "Serve with extra lemon and chopped coriander so each person can adjust the brightness to taste."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

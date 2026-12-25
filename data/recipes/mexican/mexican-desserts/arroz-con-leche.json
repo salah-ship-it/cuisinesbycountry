@@ -1,38 +1,37 @@
 {
   "slug": "arroz-con-leche",
   "name": "Arroz con Leche",
-  "description": "Creamy Mexican rice pudding cooked with cinnamon stick and lemon peel in whole milk until thick and fragrant.",
-  "prepTime": "5 mins",
-  "cookTime": "35 mins",
+  "description": "Creamy Mexican rice pudding gently simmered with milk, cinnamon, sugar, and a hint of vanilla.",
+  "prepTime": "10 mins",
+  "cookTime": "50 mins",
   "difficulty": "Easy",
   "servings": 6,
   "ingredients": [
-    "700g black beans",
-    "2 cups bolillo rolls",
-    "2 tbsp rehydrated dried chilies",
-    "2 tsp ground cinnamon",
-    "3 tbsp neutral vegetable oil",
-    "a generous handful of jalapeños",
-    "a handful of fresh cilantro, chopped",
-    "pickled red onions, for serving",
-    "500ml beef stock",
-    "1 1/2 tsp chili powder"
+    "200 g (1 cup) long-grain white rice, rinsed",
+    "500 ml (2 cups) water",
+    "1 cinnamon stick",
+    "1.2 litres (5 cups) whole milk",
+    "100 g (½ cup) granulated sugar",
+    "1 strip lemon peel",
+    "¼ tsp vanilla powder",
+    "40 g (¼ cup) raisins, optional",
+    "Ground cinnamon, for serving"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with neutral vegetable oil.",
-    "In a large bowl, whisk together the white rice and ground cinnamon until evenly combined.",
-    "In a separate bowl, blend the pickled red onions with the orange juice until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 35 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with epazote or a dusting of salsa verde.",
-    "Slice or portion into servings and serve."
+    "Put the rinsed rice, water, and cinnamon stick in a saucepan. Bring to a boil over medium heat.",
+    "Reduce the heat, cover partially, and simmer for 12–15 minutes, until most of the water has been absorbed.",
+    "Stir in the milk, sugar, and lemon peel.",
+    "Simmer uncovered over low heat for 30–35 minutes, stirring often so the rice does not stick, until tender and creamy.",
+    "Stir in the vanilla powder and raisins, if using. Cook for 2 minutes more.",
+    "Remove the cinnamon stick and lemon peel. Serve warm, or chill and serve cold with ground cinnamon."
   ],
   "tips": [
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Stir frequently near the end of cooking, when the pudding thickens quickly.",
+    "For a looser consistency, stir in a little extra milk before serving.",
+    "The pudding thickens as it cools, so stop cooking while it is slightly softer than you want to serve."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

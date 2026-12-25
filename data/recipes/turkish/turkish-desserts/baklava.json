@@ -1,35 +1,37 @@
 {
   "slug": "baklava",
   "name": "Baklava",
-  "description": "Dozens of butter-brushed filo layers packed with pistachios or walnuts and soaked in a fragrant sugar syrup.",
-  "prepTime": "45 mins",
-  "cookTime": "45 mins",
-  "difficulty": "Hard",
-  "servings": 24,
+  "description": "Crisp layers of buttery filo pastry filled with chopped nuts and finished with a fragrant lemon syrup.",
+  "prepTime": "30 mins",
+  "cookTime": "1 hr",
+  "difficulty": "Medium",
+  "servings": 16,
   "ingredients": [
-    "1 kg lamb shoulder",
-    "1 cup bulgur wheat",
-    "2 tsp sliced scallions",
-    "a pinch of sweet paprika",
-    "1/4 cup unsalted butter",
-    "2 baby potatoes, chopped",
-    "a handful of fresh parsley, chopped",
-    "a drizzle of crumbled feta",
-    "1 cup beef stock"
+    "500 g filo pastry, thawed according to package directions",
+    "250 g unsalted butter, melted",
+    "350 g walnuts or pistachios, finely chopped",
+    "1 tsp ground cinnamon",
+    "250 g granulated sugar",
+    "180 ml water",
+    "1 tbsp lemon juice"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with olive oil.",
-    "In a large bowl, whisk together the rice pilaf and Aleppo pepper until evenly combined.",
-    "In a separate bowl, blend the lemon wedges with the chicken stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 45 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Heat the oven to 175°C (350°F). Mix the chopped nuts with the cinnamon.",
+    "Brush a 23 × 33 cm (9 × 13 in) baking pan with melted butter. Layer about half the filo sheets in the pan, brushing each sheet lightly with butter.",
+    "Spread the nut mixture evenly over the pastry.",
+    "Layer the remaining filo sheets on top, brushing each sheet with butter. Brush the top generously.",
+    "Cut the pastry into diamond or square portions with a sharp knife, cutting through to the bottom of the pan.",
+    "Bake for 50–60 minutes, until deeply golden and crisp.",
+    "Meanwhile, combine the sugar and water in a saucepan. Bring to a boil, then simmer for 8–10 minutes. Stir in the lemon juice and remove from the heat.",
+    "Pour the warm syrup evenly over the hot baklava. Let it cool completely before serving."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight."
+    "Keep unused filo covered with a clean, slightly damp towel so it does not dry out.",
+    "For distinct crisp layers, pour the syrup evenly over the baklava as soon as it comes out of the oven.",
+    "Let the baklava rest for several hours so the syrup can soak in."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

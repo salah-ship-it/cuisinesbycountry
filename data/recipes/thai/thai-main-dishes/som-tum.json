@@ -1,37 +1,39 @@
 {
   "slug": "som-tum",
   "name": "Som Tum",
-  "description": "A fiery green papaya salad pounded in a mortar with dried shrimp, tomatoes, long beans, and a lime-fish sauce dressing.",
-  "prepTime": "15 mins",
+  "description": "Som Tum is a crisp, spicy Thai green papaya salad tossed with lime, fish sauce, palm sugar, peanuts, and dried shrimp.",
+  "prepTime": "25 mins",
   "cookTime": "0 mins",
-  "difficulty": "Easy",
+  "difficulty": "Medium",
   "servings": 2,
   "ingredients": [
-    "400g beef sirloin",
-    "400g roti dough",
-    "2 tsp torn kaffir lime leaves",
-    "1/2 tsp palm sugar",
-    "1/4 cup coconut oil",
-    "2 Thai eggplant, chopped",
-    "a handful of fresh Thai basil, chopped",
-    "a generous spoonful of lime wedges",
-    "1 cup chicken stock",
-    "2 tsp dried shrimp"
+    "400 g unripe green papaya, peeled and shredded (about 4 cups)",
+    "2 garlic cloves",
+    "2–4 Thai bird’s-eye chilies",
+    "100 g green beans, cut into 4 cm pieces (about 1 cup)",
+    "150 g cherry tomatoes, halved (about 1 cup)",
+    "2 tbsp dried shrimp",
+    "2 tbsp roasted peanuts",
+    "2 tbsp halal-certified fish sauce",
+    "3 tbsp fresh lime juice",
+    "1½ tbsp grated palm sugar"
   ],
   "instructions": [
-    "Pat the beef sirloin dry, season generously with salt, pepper, and palm sugar, and let it sit for a few minutes to absorb the flavors.",
-    "Heat coconut oil in a wide pan or heavy pot over medium-high heat and sear the beef sirloin until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the minced garlic and sliced lemongrass over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the ground turmeric and bean sprouts, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the beef sirloin to the pan, pour in the tamarind water, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the beef sirloin is tender and cooked through, roughly 0 mins."
+    "Peel the papaya, remove the seeds, and shred it into thin strips. Rinse the strips in cold water and drain well.",
+    "Pound the garlic and chilies in a large mortar until roughly crushed.",
+    "Add the green beans and lightly pound until they are bruised but still crisp.",
+    "Add the palm sugar, fish sauce, and lime juice. Stir and pound gently until the sugar dissolves.",
+    "Add the tomatoes and dried shrimp, then lightly pound to release the tomato juices.",
+    "Add the shredded papaya and toss with a spoon while gently pounding until evenly coated.",
+    "Fold in the peanuts and serve promptly."
   ],
   "tips": [
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "A squeeze of lemon or a final scattering of Thai basil just before serving brightens up all the deep, slow-cooked flavors.",
-    "Avoid crowding the pan when searing the beef sirloin; work in batches so it browns instead of steaming."
+    "Adjust the chilies to suit your preferred heat level.",
+    "For the best crunch, shred the papaya just before mixing and drain it thoroughly.",
+    "Taste the dressing before adding the papaya and adjust the lime, fish sauce, or palm sugar to balance it."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

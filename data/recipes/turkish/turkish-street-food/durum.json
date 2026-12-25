@@ -1,35 +1,42 @@
 {
   "slug": "durum",
   "name": "Dürüm",
-  "description": "Thin lavash bread tightly rolled around grilled meat, salad, and spicy ezme sauce for a portable Turkish wrap.",
-  "prepTime": "10 mins",
-  "cookTime": "10 mins",
+  "description": "Tender spiced halal beef, crisp vegetables, and garlicky yogurt are wrapped in warm lavash for a satisfying Turkish street-food dürüm.",
+  "prepTime": "20 mins",
+  "cookTime": "15 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "400g lamb shoulder",
-    "400g pide bread",
-    "a handful of minced garlic",
-    "a pinch of dried mint",
-    "2 tbsp unsalted butter",
-    "a generous handful of green peppers",
-    "a handful of fresh dill, chopped",
-    "plain yogurt, to taste"
+    "500 g halal beef steak, thinly sliced",
+    "2 tbsp olive oil",
+    "1 tsp paprika",
+    "1 tsp ground cumin",
+    "½ tsp ground black pepper",
+    "1 tsp salt",
+    "1 red onion, thinly sliced",
+    "1 tsp sumac",
+    "4 large lavash breads",
+    "150 g plain yogurt",
+    "1 garlic clove, finely grated",
+    "1 tbsp lemon juice",
+    "2 tomatoes, thinly sliced",
+    "4 lettuce leaves, shredded"
   ],
   "instructions": [
-    "Prepare the rice pilaf base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the beef sirloin, red onions, minced garlic, and dried mint, mixing well so everything is evenly seasoned.",
-    "Heat unsalted butter in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the rice pilaf until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the beef sirloin mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the rice pilaf with the filling, a spoonful of toasted pine nuts, and a scattering of parsley.",
-    "Add a final touch of butter-fried pita for extra flavor and texture."
+    "Toss the sliced red onion with sumac and set aside.",
+    "Stir together the yogurt, grated garlic, and lemon juice in a small bowl.",
+    "Season the beef with paprika, cumin, black pepper, and salt.",
+    "Heat the olive oil in a large skillet over high heat. Cook the beef in batches for 2–3 minutes per batch, turning until browned and cooked through.",
+    "Warm the lavash briefly in a dry skillet or microwave until soft and pliable.",
+    "Spread yogurt sauce over each lavash. Add lettuce, tomatoes, sumac onion, and beef, then fold in the sides and roll up tightly."
   ],
   "tips": [
-    "Double the toasted pine nuts so you have plenty for dipping — it tends to disappear fast.",
-    "Keep the unsalted butter hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "Slice the beef as thinly as possible so it cooks quickly and stays tender.",
+    "Warm the lavash just before filling to help prevent it from cracking.",
+    "Keep the cooked beef covered while preparing the wraps so it stays warm."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

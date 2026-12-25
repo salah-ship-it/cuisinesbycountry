@@ -1,39 +1,41 @@
 {
   "slug": "tahu-tempe-bacem",
   "name": "Tahu Tempe Bacem",
-  "description": "Tofu and tempeh slow-braised in sweet soy sauce, palm sugar, and galangal until they absorb a caramel glaze.",
-  "prepTime": "10 mins",
-  "cookTime": "40 mins",
+  "description": "Tahu Tempe Bacem is tofu and tempeh gently simmered in a fragrant, sweet-savory spiced broth, then browned until richly glazed.",
+  "prepTime": "20 mins",
+  "cookTime": "45 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "700g tempeh",
-    "2 cups rice noodles",
-    "a handful of minced garlic",
-    "1 1/2 tsp ground cumin",
-    "1/4 cup neutral vegetable oil",
-    "200g bean sprouts",
-    "a handful of fresh kaffir lime leaves, chopped",
-    "coconut cream, to taste",
-    "2 cups tamarind water",
-    "2 tsp ground turmeric",
-    "a generous handful of cabbage"
+    "400 g firm tofu, cut into thick pieces (14 oz)",
+    "400 g tempeh, cut into thick pieces (14 oz)",
+    "500 ml coconut water (2 cups)",
+    "4 tbsp Indonesian sweet soy sauce",
+    "60 g palm sugar, grated (about ¼ cup packed)",
+    "4 shallots, finely chopped",
+    "3 garlic cloves, finely chopped",
+    "1 tsp ground coriander",
+    "3 cm fresh galangal, lightly bruised (1¼ in)",
+    "2 Indonesian bay leaves",
+    "½ tsp salt",
+    "2 tbsp neutral cooking oil, for browning"
   ],
   "instructions": [
-    "Gather and prep the compressed rice cakes (lontong) and whole mackerel, measuring everything out so it is ready to go.",
-    "Heat coconut oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the grated fresh ginger and cherry tomatoes, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the whole mackerel, season with tamarind paste, and cook until just done, about 40 mins.",
-    "Warm the compressed rice cakes (lontong) alongside, turning once, until heated through and lightly toasted.",
-    "Plate the compressed rice cakes (lontong) and spoon the cooked mixture over the top.",
-    "Drizzle with crispy fried shallots and finish with a sprinkle of cilantro.",
-    "Serve immediately while everything is warm."
+    "Arrange the tofu and tempeh in a wide, heavy-based pan in a single layer where possible.",
+    "Add the coconut water, sweet soy sauce, palm sugar, shallots, garlic, coriander, galangal, bay leaves, and salt.",
+    "Bring to a gentle simmer over medium heat, then lower the heat and partially cover the pan.",
+    "Simmer for 30–35 minutes, carefully turning the pieces once, until they have absorbed the seasoned broth and the liquid is nearly gone.",
+    "Lift out the tofu and tempeh and let them drain briefly; discard the galangal and bay leaves.",
+    "Heat the oil in a nonstick skillet over medium heat and brown the pieces in batches, turning gently until glazed on both sides.",
+    "Serve warm, with rice or other breakfast accompaniments."
   ],
   "tips": [
-    "Keep the heat moderate so the whole mackerel cooks through gently without drying out or turning rubbery.",
-    "Prep the compressed rice cakes (lontong) and whole mackerel the night before to make busy mornings much easier."
+    "Keep the broth at a gentle simmer so the tofu and tempeh take on the seasoning without breaking apart.",
+    "For deeper flavor, prepare the braised pieces ahead, refrigerate them, and brown them just before serving.",
+    "Watch closely while browning because the sweet glaze can darken quickly."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

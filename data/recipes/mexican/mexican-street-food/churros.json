@@ -1,40 +1,41 @@
 {
   "slug": "churros",
   "name": "Churros con Chocolate",
-  "description": "Ridged fried choux pastry dusted in cinnamon sugar, served with a thick dark Mexican chocolate dipping sauce.",
-  "prepTime": "15 mins",
-  "cookTime": "20 mins",
+  "description": "Crisp, ridged churros are fried until golden, coated in cinnamon sugar, and served with warm, thick chocolate for dipping.",
+  "prepTime": "20 mins",
+  "cookTime": "25 mins",
   "difficulty": "Medium",
-  "servings": 6,
+  "servings": 4,
   "ingredients": [
-    "1 kg white fish fillets",
-    "300g bolillo rolls",
-    "1 tbsp minced garlic",
-    "1 tsp chili powder",
-    "2 tbsp neutral vegetable oil",
-    "2 red bell peppers, chopped",
-    "a handful of fresh epazote, chopped",
-    "a drizzle of salsa verde",
-    "1 cup chicken stock",
-    "1/2 tsp dried oregano",
-    "a generous handful of jalapeños",
-    "a generous spoonful of lime wedges"
+    "250 ml (1 cup) water",
+    "30 g (2 tbsp) unsalted butter",
+    "15 g (1 tbsp) sugar",
+    "¼ tsp salt",
+    "125 g (1 cup) all-purpose flour",
+    "1 litre (4 cups) neutral frying oil",
+    "100 g (½ cup) sugar, for coating",
+    "1 tsp ground cinnamon",
+    "250 ml (1 cup) whole milk",
+    "100 g (3½ oz) dark chocolate, finely chopped",
+    "1 tsp cornstarch mixed with 1 tbsp cold water"
   ],
   "instructions": [
-    "Prepare the white rice base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the ground beef, ripe tomatoes, rehydrated dried chilies, and ground cumin, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the white rice until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the ground beef mixture until cooked through and lightly charred at the edges, about 20 mins.",
-    "Assemble by layering the white rice with the filling, a spoonful of crumbled cotija cheese, and a scattering of cilantro.",
-    "Add a final touch of Mexican crema for extra flavor and texture."
+    "Combine the water, butter, sugar, and salt in a saucepan. Bring to a boil over medium heat.",
+    "Remove the pan from the heat and stir in the flour until a smooth, firm dough forms. Let it cool for 5 minutes.",
+    "Spoon the dough into a piping bag fitted with a large star-shaped nozzle.",
+    "Heat the frying oil in a deep, heavy pan to 175°C (350°F). Mix the coating sugar and cinnamon in a shallow dish.",
+    "Pipe 10–12 cm (4–5 inch) lengths of dough into the oil, cutting each length with kitchen scissors. Fry in batches for 2–3 minutes per side until crisp and golden.",
+    "Lift the churros out with a slotted spoon and drain briefly. Toss them in the cinnamon sugar while still warm.",
+    "For the chocolate, warm the milk in a small saucepan until steaming. Stir in the chopped chocolate until melted.",
+    "Whisk in the cornstarch mixture and cook gently, stirring, until the chocolate is smooth and thickened. Serve warm with the churros."
   ],
   "tips": [
-    "Keep the neutral vegetable oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Use a sturdy star-shaped nozzle and pipe carefully to help the churros cook evenly.",
+    "Keep the oil near 175°C (350°F); frying too many churros at once can cool the oil.",
+    "Serve the churros soon after frying for the crispest texture."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

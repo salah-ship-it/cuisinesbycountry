@@ -1,38 +1,36 @@
 {
   "slug": "ochazuke",
   "name": "Ochazuke",
-  "description": "Leftover rice revived by pouring hot green tea or dashi over it, topped with pickles, nori, and sesame.",
-  "prepTime": "5 mins",
-  "cookTime": "5 mins",
+  "description": "Ochazuke is a comforting bowl of rice topped with savory garnishes and hot green tea.",
+  "prepTime": "10 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
-  "servings": 1,
+  "servings": 2,
   "ingredients": [
-    "1 kg chicken thighs",
-    "400g short-grain rice",
-    "2 tbsp grated fresh ginger",
-    "1 1/2 tsp cracked black pepper",
-    "3 tbsp neutral vegetable oil",
-    "a generous handful of scallions",
-    "a handful of fresh chives, chopped",
-    "toasted sesame oil, for serving",
-    "500ml dashi stock",
-    "1/2 tsp white sesame seeds",
-    "200g napa cabbage",
-    "a generous spoonful of pickled ginger"
+    "300 g (1½ cups) short-grain Japanese rice",
+    "250 g (9 oz) salmon fillet",
+    "1 g (¼ tsp) fine salt",
+    "500 ml (2 cups) water",
+    "4 g (2 tsp) loose-leaf green tea",
+    "2 g (1 sheet) toasted nori, cut into thin strips",
+    "10 g (1 tbsp) toasted sesame seeds",
+    "15 g (1) scallion, thinly sliced",
+    "5 g (1 tsp) fresh wasabi, optional"
   ],
   "instructions": [
-    "Gather and prep the panko breadcrumbs and thinly sliced beef, measuring everything out so it is ready to go.",
-    "Heat toasted sesame oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced scallion whites and napa cabbage, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the thinly sliced beef, season with shichimi togarashi, and cook until just done, about 5 mins.",
-    "Warm the panko breadcrumbs alongside, turning once, until heated through and lightly toasted.",
-    "Plate the panko breadcrumbs and spoon the cooked mixture over the top."
+    "Rinse the rice until the water runs mostly clear. Cook according to the package directions.",
+    "Sprinkle the salmon with salt. Bake at 200°C (400°F) for 12–15 minutes, until cooked through, then flake it into bite-size pieces.",
+    "Bring the water to a boil, then let it cool for 2 minutes. Steep the green tea for 2 minutes and strain.",
+    "Divide the hot rice between two bowls and arrange the salmon on top.",
+    "Add the nori, sesame seeds, scallion, and wasabi if using. Pour the hot tea over the rice and serve immediately."
   ],
   "tips": [
-    "A squeeze of citrus or a sprinkle of chives just before serving brightens up the whole plate.",
-    "Prep the panko breadcrumbs and thinly sliced beef the night before to make busy mornings much easier."
+    "Use freshly cooked rice, or reheat leftover rice until steaming before serving.",
+    "Steep the tea briefly to keep its flavor fresh and avoid bitterness.",
+    "Add the tea at the table so each bowl can be adjusted to taste."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

@@ -1,38 +1,39 @@
 {
   "slug": "jal-jeera",
   "name": "Jal Jeera",
-  "description": "A zesty spiced water of roasted cumin, tamarind, black salt, and mint, served iced as a digestive aperitif.",
-  "prepTime": "10 mins",
+  "description": "Jal jeera is a tangy, refreshing Indian drink flavored with mint, coriander, roasted cumin, and tamarind.",
+  "prepTime": "15 mins",
   "cookTime": "0 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "500g chicken thighs",
-    "300g flattened rice (poha)",
-    "2 tsp minced garlic",
-    "a pinch of ground coriander",
-    "1/4 cup ghee",
-    "a generous handful of fresh spinach",
-    "a handful of fresh curry leaves, chopped",
-    "lemon wedges, for serving",
-    "500ml chicken stock",
-    "a pinch of garam masala"
+    "20 g fresh mint leaves (about 1 packed cup)",
+    "15 g fresh coriander leaves and tender stems (about 1 packed cup)",
+    "15 g fresh ginger, peeled and chopped",
+    "1 small green chili, seeded if desired",
+    "30 g tamarind pulp",
+    "2 tbsp roasted ground cumin",
+    "1 tsp black salt",
+    "½ tsp ground black pepper",
+    "2 tbsp lemon juice",
+    "1 litre cold water (about 4 cups)",
+    "60 g plain boondi, for garnish (optional)"
   ],
   "instructions": [
-    "Combine the flattened rice (poha) and coconut milk in a saucepan, blender, or pitcher, stirring well.",
-    "Add the dried fenugreek leaves and ghee, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 0 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with tamarind paste, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with mint just before serving."
+    "Soak the tamarind pulp in 120 ml warm water for 10 minutes, then press it through a fine sieve and discard the solids.",
+    "Blend the mint, coriander, ginger, green chili, roasted cumin, black salt, black pepper, lemon juice, and strained tamarind until smooth.",
+    "Pour the mixture into a jug and stir in the cold water.",
+    "Taste and adjust the lemon juice, salt, or water to your preference.",
+    "Chill for at least 20 minutes so the flavors can meld.",
+    "Stir well, pour into glasses over ice if desired, and garnish with boondi just before serving."
   ],
   "tips": [
-    "Serve in a chilled glass for the most refreshing result on a hot day.",
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours.",
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil."
+    "For a smoother drink, strain the blended mixture through a fine sieve before adding the water.",
+    "Keep the boondi separate until serving so it stays crisp.",
+    "Make the spiced concentrate ahead and mix it with cold water shortly before serving."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

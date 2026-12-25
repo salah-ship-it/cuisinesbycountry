@@ -1,40 +1,40 @@
 {
   "slug": "flautas",
   "name": "Flautas",
-  "description": "Tightly rolled corn tortillas filled with chicken or potato, deep-fried until crispy and served with guacamole.",
+  "description": "Crisp rolled corn tortillas filled with seasoned shredded chicken and served with fresh toppings.",
   "prepTime": "20 mins",
-  "cookTime": "15 mins",
+  "cookTime": "40 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "500g chicken thighs",
-    "1 cup white rice",
-    "2 tbsp finely chopped white onion",
-    "a pinch of ground cinnamon",
-    "3 tbsp neutral vegetable oil",
-    "200g tomatillos",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of salsa verde",
-    "500ml water",
-    "1 1/2 tsp ground cumin",
-    "a generous handful of ripe tomatoes"
+    "600 g halal chicken thighs (about 1⅓ lb), boneless",
+    "1 small white onion (about 100 g / 3½ oz), halved",
+    "2 garlic cloves, peeled",
+    "1 tsp salt, plus more to taste",
+    "½ tsp ground cumin",
+    "12 corn tortillas",
+    "500 ml neutral vegetable oil (about 2 cups), for frying",
+    "100 g shredded lettuce (about 3½ oz)",
+    "120 g queso fresco, crumbled (about 4 oz)",
+    "120 ml Mexican crema (½ cup)",
+    "180 ml salsa (¾ cup)"
   ],
   "instructions": [
-    "Prepare the white rice base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the black beans, jalapeños, finely chopped white onion, and chili powder, mixing well so everything is evenly seasoned.",
-    "Heat olive oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the white rice until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the black beans mixture until cooked through and lightly charred at the edges, about 15 mins.",
-    "Assemble by layering the white rice with the filling, a spoonful of Mexican crema, and a scattering of epazote.",
-    "Add a final touch of toasted pumpkin seeds for extra flavor and texture.",
-    "Serve immediately while hot, with extra Mexican crema on the side for dipping or drizzling."
+    "Put the chicken, onion, garlic, salt, and cumin in a saucepan. Add enough water to cover the chicken and bring to a gentle simmer.",
+    "Cook for 20–25 minutes, until the chicken is cooked through and tender. Transfer it to a plate and shred it with two forks.",
+    "Warm the tortillas in a dry skillet until pliable, stacking them under a clean towel as you go.",
+    "Spoon shredded chicken along one edge of each tortilla. Roll each tortilla tightly around the filling and place it seam-side down.",
+    "Heat the oil in a deep skillet to about 175°C (350°F). Fry the flautas in batches, turning as needed, until crisp and golden, about 2–3 minutes per batch.",
+    "Drain on a rack or paper towels and season lightly with salt.",
+    "Serve hot topped with shredded lettuce, queso fresco, crema, and salsa."
   ],
   "tips": [
-    "Double the Mexican crema so you have plenty for dipping — it tends to disappear fast.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Keep the olive oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "Keep warmed tortillas covered so they stay flexible and are less likely to crack while rolling.",
+    "Secure each flauta with a toothpick if it starts to unroll; remove the toothpick before serving.",
+    "Fry in small batches to help keep the oil temperature steady and the tortillas crisp."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

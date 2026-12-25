@@ -1,36 +1,44 @@
 {
   "slug": "couscous-royale",
   "name": "Couscous Royale",
-  "description": "The iconic Friday dish of fluffy couscous piled with seven seasonal vegetables and slow-cooked lamb.",
-  "prepTime": "30 mins",
+  "description": "Fluffy steamed couscous is served with halal lamb, chicken, spiced sausage, chickpeas, and tender vegetables in a fragrant broth.",
+  "prepTime": "25 mins",
   "cookTime": "1 hr 30 mins",
-  "difficulty": "Hard",
-  "servings": 8,
+  "difficulty": "Medium",
+  "servings": 6,
   "ingredients": [
-    "500g lamb shanks",
-    "1 cup vermicelli noodles",
-    "a handful of minced garlic",
-    "1/2 tsp harissa paste",
+    "500 g couscous (about 2¾ cups)",
+    "700 g halal lamb shoulder, cut into chunks (1½ lb)",
+    "4 halal chicken thighs",
+    "4 halal merguez sausages",
     "2 tbsp olive oil",
-    "a generous handful of carrots",
-    "a handful of fresh parsley, chopped",
-    "pitted dates, for serving",
-    "500ml vegetable stock"
+    "1 large onion, chopped",
+    "2 tsp ras el hanout",
+    "1 tsp ground ginger",
+    "1.5 L water or halal chicken broth (6¼ cups)",
+    "3 carrots, peeled and cut into large pieces",
+    "2 turnips, peeled and quartered",
+    "2 zucchini, cut into large pieces",
+    "400 g cooked chickpeas, drained (about 2 cups)",
+    "1 tsp salt, plus more to taste"
   ],
   "instructions": [
-    "Pat the lamb shoulder dry, season generously with salt, pepper, and sweet paprika, and let it sit for a few minutes to absorb the flavors.",
-    "Heat butter in a wide pan or heavy pot over medium-high heat and sear the lamb shoulder until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the sliced shallots and grated fresh ginger over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the ground cinnamon and red onions, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the lamb shoulder to the pan, pour in the chicken stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the lamb shoulder is tender and cooked through, roughly 1 hr 30 mins.",
-    "Stir in the honey, taste, and adjust the seasoning with salt and pepper as needed."
+    "Heat the olive oil in a large heavy pot over medium heat. Add the onion and cook until softened, about 5 minutes.",
+    "Stir in the ras el hanout and ginger. Add the lamb and turn it to coat in the spices.",
+    "Pour in the water or broth and add the salt. Bring to a boil, then cover and simmer gently for 35 minutes.",
+    "Add the chicken thighs and carrots. Simmer for 20 minutes, then add the turnips and cook for 10 minutes.",
+    "Stir in the chickpeas and zucchini. Simmer until the vegetables are tender and the lamb and chicken are fully cooked, about 15 minutes.",
+    "Meanwhile, prepare the couscous according to its package directions, fluffing it with a fork when tender.",
+    "Cook the halal merguez sausages in a skillet over medium heat, turning until browned and cooked through.",
+    "Pile the couscous onto a large serving platter. Arrange the meats and vegetables on top, then ladle some broth over the couscous and serve the remaining broth alongside."
   ],
   "tips": [
-    "For deeper flavor, marinate the lamb shoulder for at least an hour — or overnight — before cooking.",
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat."
+    "Cut the vegetables into similarly sized large pieces so they cook evenly and hold their shape.",
+    "Add a little broth to the couscous at a time; it should be moist and fluffy, not soggy.",
+    "Taste the broth before serving and adjust the salt to suit your broth and sausage."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

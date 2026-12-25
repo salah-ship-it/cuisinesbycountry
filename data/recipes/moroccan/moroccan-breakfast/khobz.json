@@ -1,35 +1,37 @@
 {
   "slug": "khobz",
   "name": "Khobz",
-  "description": "Round Moroccan hearth bread with a golden crust and chewy crumb, the cornerstone of every Moroccan breakfast.",
-  "prepTime": "20 mins",
+  "description": "Khobz is a round Moroccan bread with a tender, chewy crumb and a lightly crisp crust.",
+  "prepTime": "1 hr 30 mins",
   "cookTime": "25 mins",
   "difficulty": "Easy",
-  "servings": 6,
+  "servings": 8,
   "ingredients": [
-    "600g chicken thighs",
-    "400g flatbread",
-    "1 tbsp minced garlic",
-    "a pinch of ras el hanout",
-    "3 tbsp olive oil",
-    "2 ripe tomatoes, chopped",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of toasted almonds"
+    "500 g all-purpose flour (about 4 cups)",
+    "100 g fine semolina (about ⅔ cup), plus extra for dusting",
+    "7 g instant yeast (2¼ tsp)",
+    "10 g salt (1¾ tsp)",
+    "5 g sugar (1 tsp)",
+    "30 ml olive oil (2 tbsp)",
+    "380 ml warm water (about 1½ cups plus 2 tbsp), as needed"
   ],
   "instructions": [
-    "Gather and prep the flatbread and ground beef, measuring everything out so it is ready to go.",
-    "Heat smen (preserved butter) in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the grated fresh ginger and red bell peppers, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the ground beef, season with ground turmeric, and cook until just done, about 25 mins.",
-    "Warm the flatbread alongside, turning once, until heated through and lightly toasted.",
-    "Plate the flatbread and spoon the cooked mixture over the top.",
-    "Drizzle with preserved lemon and finish with a sprinkle of cilantro."
+    "Combine the flour, semolina, yeast, salt, and sugar in a large bowl.",
+    "Add the olive oil and most of the warm water. Mix, adding the remaining water gradually until a soft dough forms.",
+    "Knead by hand for 10–12 minutes, or in a mixer for 7–8 minutes, until smooth and elastic.",
+    "Cover the dough and let it rise in a warm place until doubled in size, about 60–90 minutes.",
+    "Divide the dough in half. Shape each piece into a round loaf, then flatten to about 2 cm thick on a surface lightly dusted with semolina.",
+    "Cover the loaves and let them rest for 25–30 minutes. Meanwhile, heat the oven to 220°C (425°F).",
+    "Transfer the loaves to a baking sheet, prick the tops several times with a fork, and bake for 20–25 minutes until golden and cooked through.",
+    "Cool on a rack before slicing."
   ],
   "tips": [
-    "Prep the flatbread and ground beef the night before to make busy mornings much easier.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast."
+    "Add the water gradually; flour can absorb different amounts depending on the brand and conditions.",
+    "For an even crust, rotate the baking sheet halfway through baking.",
+    "Store cooled bread in a covered container and warm briefly before serving."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

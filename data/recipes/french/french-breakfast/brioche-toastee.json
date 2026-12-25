@@ -1,34 +1,40 @@
 {
   "slug": "brioche-toastee",
   "name": "Brioche Toastée",
-  "description": "Thick slices of enriched brioche toasted and served with cultured butter and a selection of fruit jams.",
-  "prepTime": "5 mins",
-  "cookTime": "5 mins",
-  "difficulty": "Easy",
-  "servings": 2,
+  "description": "Brioche toastée is soft, buttery French brioche sliced and toasted until golden, then served warm with butter and jam.",
+  "prepTime": "30 mins",
+  "cookTime": "30 mins",
+  "difficulty": "Medium",
+  "servings": 8,
   "ingredients": [
-    "600g sea bass fillets",
-    "2 cups brioche",
-    "2 tbsp sliced shallots",
-    "1 tsp grated nutmeg",
-    "1/4 cup extra-virgin olive oil",
-    "a generous handful of button mushrooms",
-    "a handful of fresh chervil, chopped",
-    "a drizzle of Dijon mustard"
+    "500 g bread flour (about 4 cups)",
+    "7 g instant yeast (2¼ tsp)",
+    "60 g granulated sugar (¼ cup)",
+    "8 g fine salt (1¼ tsp)",
+    "3 large eggs, at room temperature",
+    "120 ml whole milk, lukewarm (½ cup)",
+    "180 g unsalted butter, softened and cubed (¾ cup)",
+    "1 egg, beaten, for brushing",
+    "30 g butter, for serving (2 tbsp)",
+    "80 g fruit jam, for serving (about ⅓ cup)"
   ],
   "instructions": [
-    "Gather and prep the egg noodles and beef chuck, measuring everything out so it is ready to go.",
-    "Heat extra-virgin olive oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced shallots and shallots, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the beef chuck, season with fresh thyme, and cook until just done, about 5 mins.",
-    "Warm the egg noodles alongside, turning once, until heated through and lightly toasted.",
-    "Plate the egg noodles and spoon the cooked mixture over the top."
+    "Mix the flour, yeast, sugar, and salt in a large bowl. Add the eggs and lukewarm milk, then knead until a dough forms.",
+    "Knead in the softened butter a few cubes at a time until fully incorporated and the dough is smooth and elastic, about 10 minutes.",
+    "Cover the bowl and let the dough rise in a warm place until doubled in size, about 1½ to 2 hours.",
+    "Gently deflate the dough, shape it into a loaf, and place it in a greased loaf pan. Cover and let rise until puffy, about 45 to 60 minutes.",
+    "Heat the oven to 180°C (350°F). Brush the top of the loaf with beaten egg and bake for 25 to 30 minutes, until deep golden and cooked through.",
+    "Cool the brioche in the pan for 10 minutes, then transfer to a rack and cool completely before slicing.",
+    "Slice the brioche about 2 cm (¾ inch) thick. Toast in a toaster or in a lightly buttered pan until golden on both sides.",
+    "Serve warm with butter and fruit jam."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Prep the egg noodles and beef chuck the night before to make busy mornings much easier."
+    "Add the butter gradually; the dough will become smooth and supple as it is kneaded.",
+    "Let the loaf cool fully before slicing so the slices hold their shape when toasted.",
+    "For evenly golden toast, use medium heat and turn the slices as they brown."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

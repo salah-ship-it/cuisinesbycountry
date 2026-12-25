@@ -1,37 +1,37 @@
 {
   "slug": "borek",
   "name": "Börek",
-  "description": "Layers of thin yufka pastry filled with feta cheese and parsley or spiced minced meat and baked until golden.",
-  "prepTime": "30 mins",
+  "description": "Crisp, golden börek filled with tangy cheese and fresh parsley, served warm as a savory Turkish street-food snack.",
+  "prepTime": "25 mins",
   "cookTime": "35 mins",
   "difficulty": "Medium",
-  "servings": 8,
+  "servings": 6,
   "ingredients": [
-    "1 kg red lentils",
-    "1 cup bulgur wheat",
-    "2 tbsp sliced scallions",
-    "a pinch of cracked black pepper",
-    "1/4 cup olive oil",
-    "2 eggplant, chopped",
-    "a handful of fresh mint, chopped",
-    "a drizzle of toasted pine nuts",
-    "1 cup water"
+    "500 g yufka or filo pastry (about 1 lb)",
+    "300 g feta cheese, crumbled (about 10½ oz)",
+    "100 g finely chopped parsley (about 3½ oz)",
+    "1 large egg",
+    "150 g plain yogurt (⅔ cup)",
+    "80 ml milk (⅓ cup)",
+    "80 ml olive oil (⅓ cup)",
+    "1 tbsp sesame seeds"
   ],
   "instructions": [
-    "Prepare the rice pilaf base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the fresh mussels, red onions, sliced scallions, and cracked black pepper, mixing well so everything is evenly seasoned.",
-    "Heat unsalted butter in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the rice pilaf until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the fresh mussels mixture until cooked through and lightly charred at the edges, about 35 mins.",
-    "Assemble by layering the rice pilaf with the filling, a spoonful of toasted pine nuts, and a scattering of dill.",
-    "Add a final touch of crumbled feta for extra flavor and texture."
+    "Heat the oven to 200°C (400°F). Line a baking tray with parchment paper.",
+    "Mix the crumbled feta and parsley in a bowl.",
+    "Whisk the egg, yogurt, milk, and olive oil together in a separate bowl.",
+    "Lay one sheet of pastry on a clean surface and brush it lightly with the yogurt mixture. Add another sheet on top if the pastry is very thin.",
+    "Spoon a line of cheese filling along one edge, fold in the sides, and roll into a neat log. Repeat with the remaining pastry and filling.",
+    "Arrange the rolls seam-side down on the tray, brush the tops with the remaining yogurt mixture, and sprinkle with sesame seeds.",
+    "Bake for 30–35 minutes, until crisp and golden. Let rest for 5 minutes before serving."
   ],
   "tips": [
-    "Keep the unsalted butter hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Double the toasted pine nuts so you have plenty for dipping — it tends to disappear fast.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Keep unused pastry covered with a damp cloth so it does not dry out.",
+    "Drain very moist feta before mixing to help keep the pastry crisp.",
+    "For easier handling, cut large pastry sheets into manageable pieces before filling."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

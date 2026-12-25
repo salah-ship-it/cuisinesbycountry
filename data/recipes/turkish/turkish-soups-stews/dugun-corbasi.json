@@ -1,38 +1,41 @@
 {
   "slug": "dugun-corbasi",
   "name": "Düğün Çorbası",
-  "description": "A rich lamb and yogurt wedding soup finished with a paprika-butter tarka, served at Turkish celebrations.",
-  "prepTime": "15 mins",
-  "cookTime": "1 hr",
+  "description": "Düğün Çorbası is a comforting Turkish soup of tender shredded lamb in a rich broth thickened with flour and finished with a lemon-and-egg yolk mixture.",
+  "prepTime": "20 mins",
+  "cookTime": "1 hr 45 mins",
   "difficulty": "Medium",
   "servings": 6,
   "ingredients": [
-    "500g beef sirloin",
-    "1 cup simit rings",
-    "a handful of sliced scallions",
-    "a pinch of ground cumin",
-    "3 tbsp unsalted butter",
-    "2 cucumber, chopped",
-    "a handful of fresh mint, chopped",
-    "a drizzle of lemon wedges",
-    "400ml chicken stock",
-    "1 1/2 tsp Aleppo pepper",
-    "2 red onions, chopped"
+    "700 g halal lamb shoulder, bone-in (about 1½ lb)",
+    "2 litres water (8½ cups)",
+    "1 medium onion, peeled and halved",
+    "30 g butter (2 tbsp)",
+    "30 g plain flour (¼ cup)",
+    "1 egg yolk",
+    "30 ml lemon juice (2 tbsp)",
+    "5 g salt (1 tsp), or to taste",
+    "1 g black pepper (½ tsp)",
+    "15 g butter (1 tbsp), for finishing",
+    "5 g sweet paprika (1 tsp), for finishing"
   ],
   "instructions": [
-    "Heat unsalted butter in a large pot over medium heat and cook the finely chopped red onion and minced garlic gently until soft and fragrant.",
-    "Stir in the dried mint and Aleppo pepper, toasting briefly until the kitchen fills with their aroma.",
-    "Add the ground lamb and baby potatoes, stirring well to coat everything in the spiced base.",
-    "Pour in the chicken stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the ground lamb is tender, about 1 hr.",
-    "Stir in the bulgur wheat and continue simmering for a few minutes more, until heated through.",
-    "Finish with the lemon wedges and adjust the seasoning to taste."
+    "Put the lamb, water, and onion in a large pot. Bring to a gentle boil, skimming any foam from the surface.",
+    "Lower the heat, cover, and simmer until the lamb is very tender, about 1½ hours.",
+    "Lift out the lamb and strain the broth. When cool enough to handle, remove the meat from the bones and shred it finely.",
+    "Melt 30 g butter in a clean pot over medium-low heat. Stir in the flour and cook for 2 minutes, stirring constantly without letting it brown.",
+    "Gradually whisk in about 250 ml (1 cup) of the warm broth until smooth, then whisk in the remaining broth. Bring to a gentle simmer and cook for 10 minutes, stirring often.",
+    "Whisk the egg yolk and lemon juice in a bowl. Slowly whisk in a ladleful of hot soup, then gradually stir the warmed mixture back into the pot.",
+    "Add the shredded lamb, salt, and black pepper. Heat gently for 3 to 4 minutes; do not let the soup boil.",
+    "Melt the remaining butter in a small pan, stir in the paprika, and drizzle over the soup just before serving."
   ],
   "tips": [
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving."
+    "Keep the broth at a gentle simmer so the lamb stays tender and the soup remains clear.",
+    "Temper the egg mixture gradually with hot broth to help it blend smoothly into the soup.",
+    "For a thicker soup, simmer it a little longer before adding the egg mixture."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

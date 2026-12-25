@@ -1,35 +1,36 @@
 {
   "slug": "ras-malai",
   "name": "Ras Malai",
-  "description": "Soft chenna cheese discs soaked in chilled saffron and cardamom-scented reduced milk for a luxurious dessert.",
+  "description": "Soft, spongy fresh-cheese dumplings soak up creamy cardamom- and saffron-scented milk, finished with chopped pistachios.",
   "prepTime": "30 mins",
-  "cookTime": "40 mins",
-  "difficulty": "Hard",
-  "servings": 8,
+  "cookTime": "1 hr 10 mins",
+  "difficulty": "Medium",
+  "servings": 6,
   "ingredients": [
-    "400g chicken thighs",
-    "400g naan bread",
-    "1 tbsp grated fresh ginger",
-    "1/2 tsp garam masala",
-    "2 tbsp ghee",
-    "a generous handful of fresh spinach",
-    "a handful of fresh curry leaves, chopped",
-    "heavy cream, to taste",
-    "2 cups coconut milk"
+    "2.5 L whole milk (10½ cups), divided",
+    "30 ml lemon juice (2 tbsp), strained",
+    "1 L water (4¼ cups)",
+    "275 g granulated sugar (1⅜ cups), divided",
+    "¼ tsp ground cardamom",
+    "A pinch of saffron threads",
+    "2 tbsp chopped pistachios"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with ghee.",
-    "In a large bowl, whisk together the roti and ground coriander until evenly combined.",
-    "In a separate bowl, blend the lemon wedges with the whole milk until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 40 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Bring 1.5 L of the milk to a boil in a heavy saucepan, stirring to prevent scorching. Remove from the heat and let it cool for 2 minutes.",
+    "Stir in the lemon juice a little at a time until the milk separates into curds and pale whey. Strain through a clean muslin-lined sieve, rinse the curds briefly with cool water, then gather the cloth and squeeze out excess liquid.",
+    "Hang the curds in the cloth for 20–30 minutes, until moist but no longer dripping. Knead on a clean surface for 8–10 minutes until smooth, then divide into 12 portions and shape into smooth, flattened discs.",
+    "In a wide pot, bring the water and 200 g sugar to a boil, stirring until dissolved. Add the discs, cover, and simmer gently for 12–15 minutes, turning them once. They will puff up as they cook.",
+    "Meanwhile, simmer the remaining 1 L milk in a separate wide saucepan, stirring often, until reduced by about one-third. Stir in the remaining 75 g sugar, cardamom, and saffron.",
+    "Lift the cooked discs from the syrup with a slotted spoon. Let them cool slightly, then gently press each one to remove excess syrup without breaking it.",
+    "Add the discs to the fragrant milk and chill for at least 3 hours. Sprinkle with chopped pistachios before serving."
   ],
   "tips": [
-    "Bring your lemon wedges to room temperature before mixing for a smoother, more even texture.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Use fresh, full-fat milk and strain the lemon juice so the cheese curds stay smooth.",
+    "Knead the curds until silky; any graininess can make the dumplings dense.",
+    "Keep the syrup at a gentle simmer and use a wide pot so the dumplings have room to expand."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

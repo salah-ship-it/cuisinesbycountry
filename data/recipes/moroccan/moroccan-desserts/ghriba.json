@@ -1,39 +1,38 @@
 {
   "slug": "ghriba",
   "name": "Ghriba",
-  "description": "Crumbly almond or sesame shortbread cookies with a cracked sugar crust that melt in the mouth.",
-  "prepTime": "15 mins",
+  "description": "Moroccan ghriba are tender, crackled almond cookies with a lightly crisp exterior and a soft center.",
+  "prepTime": "20 mins",
   "cookTime": "15 mins",
   "difficulty": "Easy",
   "servings": 20,
   "ingredients": [
-    "600g ground beef",
-    "300g couscous",
-    "2 tsp finely chopped red onion",
-    "1 tsp harissa paste",
-    "2 tbsp olive oil",
-    "2 potatoes, chopped",
-    "a handful of fresh parsley, chopped",
-    "a generous spoonful of orange blossom water",
-    "400ml water",
-    "2 tsp ras el hanout"
+    "300 g (3 cups) finely ground blanched almonds",
+    "150 g (¾ cup) granulated sugar",
+    "2 large eggs",
+    "1 tsp finely grated lemon zest",
+    "1 tsp baking powder",
+    "1 tsp vanilla powder",
+    "30 g (¼ cup) all-purpose flour",
+    "60 g (½ cup) powdered sugar, for coating"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with butter.",
-    "In a large bowl, whisk together the crusty bread and saffron threads until evenly combined.",
-    "In a separate bowl, blend the honey with the chicken stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 15 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with cilantro or a dusting of dried apricots.",
-    "Slice or portion into servings and serve."
+    "Heat the oven to 170°C (340°F) and line a baking sheet with parchment paper.",
+    "In a bowl, mix the ground almonds, granulated sugar, baking powder, flour, lemon zest, and vanilla powder.",
+    "Beat the eggs in a separate bowl, then stir them into the almond mixture until a soft, slightly sticky dough forms.",
+    "Let the dough rest for 10 minutes so the almonds absorb some moisture.",
+    "Shape the dough into 20 small balls, then roll each ball generously in powdered sugar.",
+    "Arrange the balls on the baking sheet, leaving space between them, and gently press each one to flatten slightly.",
+    "Bake for 12–15 minutes, until the tops are crackled and the edges are set while the centers remain soft.",
+    "Cool on the baking sheet for 10 minutes, then transfer carefully to a rack to cool completely."
   ],
   "tips": [
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "Bring your honey to room temperature before mixing for a smoother, more even texture.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack."
+    "Keep the dough soft and slightly sticky; adding too much flour can make the cookies dry.",
+    "For pronounced cracks, coat each dough ball generously in powdered sugar just before baking.",
+    "Store cooled cookies in an airtight container to maintain their tender texture."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

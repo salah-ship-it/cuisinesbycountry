@@ -1,39 +1,34 @@
 {
   "slug": "tahini-pekmez",
   "name": "Tahini Pekmez",
-  "description": "Swirled sesame paste and grape molasses on a plate, dipped into with torn bread for a classic Anatolian breakfast.",
+  "description": "A simple Turkish breakfast dip of creamy tahini and sweet grape pekmez, served with bread and a sprinkle of nuts and sesame.",
   "prepTime": "5 mins",
   "cookTime": "0 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "1 kg lamb shoulder",
-    "400g yufka pastry",
-    "a handful of finely chopped red onion",
-    "a pinch of cracked black pepper",
-    "3 tbsp olive oil",
-    "2 ripe tomatoes, chopped",
-    "a handful of fresh dill, chopped",
-    "plain yogurt, to taste",
-    "400ml chicken stock",
-    "1 tsp ground sumac",
-    "200g red onions",
-    "crumbled feta, for serving"
+    "200 g (¾ cup) tahini",
+    "180 g (½ cup) grape pekmez",
+    "30 g (¼ cup) walnuts, finely chopped",
+    "1 tbsp sesame seeds",
+    "1 small pinch fine salt",
+    "4 slices crusty bread, for serving"
   ],
   "instructions": [
-    "Gather and prep the rice pilaf and lamb shoulder, measuring everything out so it is ready to go.",
-    "Heat unsalted butter in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and red onions, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the lamb shoulder, season with cracked black pepper, and cook until just done, about 0 mins.",
-    "Warm the rice pilaf alongside, turning once, until heated through and lightly toasted.",
-    "Plate the rice pilaf and spoon the cooked mixture over the top.",
-    "Drizzle with pomegranate molasses and finish with a sprinkle of mint."
+    "Stir the tahini well until smooth and evenly combined.",
+    "Spoon the tahini into a shallow serving bowl.",
+    "Pour the grape pekmez over the tahini.",
+    "Use a spoon to gently swirl them together, leaving visible ribbons of each.",
+    "Sprinkle with chopped walnuts, sesame seeds, and a small pinch of salt.",
+    "Serve with bread for dipping."
   ],
   "tips": [
-    "A squeeze of citrus or a sprinkle of mint just before serving brightens up the whole plate.",
-    "Keep the heat moderate so the lamb shoulder cooks through gently without drying out or turning rubbery."
+    "If the tahini has thickened, stir it thoroughly before measuring.",
+    "For a sweeter dip, add a little more pekmez; for a nuttier taste, add more tahini.",
+    "Keep any leftovers covered and refrigerated, then stir before serving."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

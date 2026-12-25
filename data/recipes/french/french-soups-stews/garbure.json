@@ -1,37 +1,44 @@
 {
   "slug": "garbure",
   "name": "Garbure",
-  "description": "A Gascon peasant soup so thick with cabbage, beans, and duck confit it can stand a spoon upright.",
-  "prepTime": "20 mins",
-  "cookTime": "1 hr 30 mins",
+  "description": "Garbure is a hearty southwestern French soup of cabbage, white beans, root vegetables, and tender halal duck.",
+  "prepTime": "25 mins",
+  "cookTime": "2 hrs 15 mins",
   "difficulty": "Medium",
   "servings": 6,
   "ingredients": [
-    "700g chicken thighs",
-    "300g puff pastry",
-    "a handful of minced garlic",
-    "2 tsp grated nutmeg",
-    "3 tbsp unsalted butter",
-    "2 shallots, chopped",
-    "a handful of fresh tarragon, chopped",
-    "a drizzle of Dijon mustard",
-    "400ml chicken stock",
-    "1 tsp fresh thyme"
+    "300 g dried white beans, soaked overnight",
+    "2 halal duck legs, about 700 g total",
+    "1 tbsp olive oil",
+    "1 large onion, about 180 g, chopped",
+    "2 leeks, about 300 g, washed and sliced",
+    "3 carrots, about 250 g, peeled and sliced",
+    "2 turnips, about 250 g, peeled and diced",
+    "600 g green cabbage, cored and roughly chopped",
+    "500 g potatoes, peeled and cut into chunks",
+    "3 garlic cloves, crushed",
+    "2.2 litres halal chicken stock",
+    "2 bay leaves",
+    "1 tsp dried thyme",
+    "1 tsp salt, plus more to taste, and ½ tsp black pepper"
   ],
   "instructions": [
-    "Heat extra-virgin olive oil in a large pot over medium heat and cook the minced garlic and sliced leeks gently until soft and fragrant.",
-    "Stir in the bay leaves and grated nutmeg, toasting briefly until the kitchen fills with their aroma.",
-    "Add the beef chuck and carrots, stirring well to coat everything in the spiced base.",
-    "Pour in the chicken stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the beef chuck is tender, about 1 hr 30 mins.",
-    "Stir in the brioche and continue simmering for a few minutes more, until heated through."
+    "Drain and rinse the soaked beans. Pat the duck legs dry and season them with salt and pepper.",
+    "Heat the olive oil in a large heavy pot over medium heat. Brown the duck legs on both sides, then transfer them to a plate.",
+    "Add the onion and leeks to the pot and cook for 5 minutes, stirring until softened. Add the carrots, turnips, and garlic; cook for 2 minutes.",
+    "Stir in the beans, stock, bay leaves, and thyme. Return the duck legs to the pot and bring to a gentle boil.",
+    "Cover partially and simmer gently for 1 hour 15 minutes, skimming the surface if needed.",
+    "Add the cabbage and potatoes. Simmer uncovered for 35–45 minutes, until the beans and vegetables are tender and the duck is cooked through.",
+    "Lift out the duck legs, remove the bones, and tear the meat into bite-size pieces. Return the meat to the pot and adjust the seasoning.",
+    "Rest the soup for 10 minutes before serving so the flavors settle."
   ],
   "tips": [
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving."
+    "Soak the beans overnight for more even cooking; if short on time, use 750 g drained canned white beans and add them with the cabbage.",
+    "Keep the soup at a gentle simmer so the beans soften without breaking apart.",
+    "For a thicker, more rustic texture, mash a few beans and potato pieces against the side of the pot before serving."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

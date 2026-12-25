@@ -1,37 +1,34 @@
 {
   "slug": "moroccan-almond-milk",
   "name": "Moroccan Almond Milk",
-  "description": "Smooth chilled almond milk sweetened with sugar and perfumed with orange blossom water and rose water.",
-  "prepTime": "10 mins",
+  "description": "A chilled Moroccan almond drink blended with water, lightly sweetened, and scented with orange blossom water.",
+  "prepTime": "8 hrs 20 mins",
   "cookTime": "0 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "1 kg ground beef",
-    "2 cups couscous",
-    "a handful of finely chopped red onion",
-    "2 tsp ground turmeric",
-    "3 tbsp butter",
-    "1 cup ripe tomatoes, sliced",
-    "a handful of fresh parsley, chopped",
-    "toasted almonds, for serving",
-    "500ml vegetable stock"
+    "200 g raw whole almonds (about 1½ cups)",
+    "1 litre cold water (4¼ cups), plus extra for soaking",
+    "50 g granulated sugar (¼ cup), or to taste",
+    "1 tsp orange blossom water",
+    "⅛ tsp fine salt",
+    "¼ tsp ground cinnamon, for serving"
   ],
   "instructions": [
-    "Combine the crusty bread and vegetable stock in a saucepan, blender, or pitcher, stirring well.",
-    "Add the ras el hanout and green olives, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 0 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with dried apricots, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with parsley just before serving."
+    "Cover the almonds with plenty of water and soak for 8 hours or overnight.",
+    "Drain and rinse the almonds. For a smoother drink, slip off and discard their skins.",
+    "Put the almonds and 500 ml (2 cups) fresh cold water in a blender. Blend until the almonds are very finely ground.",
+    "Add the remaining water, sugar, orange blossom water, and salt. Blend briefly to combine.",
+    "Strain through a fine-mesh sieve or clean nut-milk bag into a jug, pressing or squeezing to extract the liquid.",
+    "Chill until cold, then stir well and pour into glasses. Finish with a light sprinkle of cinnamon."
   ],
   "tips": [
-    "Serve in a chilled glass for the most refreshing result on a hot day.",
-    "Adjust the sweetness gradually, tasting as you go — you can always add more dried apricots, but you cannot take it away.",
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil."
+    "Adjust the sugar and orange blossom water gradually, tasting as you go.",
+    "For a richer drink, use less water; for a lighter drink, add more just before serving.",
+    "Keep chilled in a covered container and stir before pouring, as the almond solids may settle."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

@@ -1,35 +1,38 @@
 {
   "slug": "pa-thong-ko",
   "name": "Pa Thong Ko",
-  "description": "Deep-fried Chinese-style dough fritters that puff into twin sticks, dipped in condensed milk or pandan custard.",
-  "prepTime": "20 mins",
-  "cookTime": "15 mins",
+  "description": "Pa Thong Ko are light, crisp Thai fried dough sticks with a soft, airy center, often served for breakfast with sweetened condensed milk or pandan custard.",
+  "prepTime": "2 hrs 20 mins",
+  "cookTime": "20 mins",
   "difficulty": "Medium",
-  "servings": 6,
+  "servings": 4,
   "ingredients": [
-    "400g white fish fillets",
-    "300g rice vermicelli",
-    "1 tbsp sliced galangal",
-    "a pinch of red curry paste",
-    "3 tbsp neutral vegetable oil",
-    "a generous handful of snake beans",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of crispy fried shallots",
-    "500ml chicken stock"
+    "300 g all-purpose flour (2½ cups)",
+    "1 tsp instant yeast",
+    "½ tsp baking powder",
+    "¼ tsp ammonium bicarbonate",
+    "1 tbsp sugar",
+    "½ tsp fine salt",
+    "200 ml lukewarm water (¾ cup plus 1 tbsp)",
+    "1 tbsp neutral oil, plus extra for greasing",
+    "750 ml neutral oil, for frying (3 cups)"
   ],
   "instructions": [
-    "Gather and prep the rice noodles and white fish fillets, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the torn kaffir lime leaves and cherry tomatoes, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the white fish fillets, season with ground turmeric, and cook until just done, about 15 mins.",
-    "Warm the rice noodles alongside, turning once, until heated through and lightly toasted.",
-    "Plate the rice noodles and spoon the cooked mixture over the top."
+    "Whisk the flour, yeast, baking powder, ammonium bicarbonate, sugar, and salt together in a large bowl.",
+    "Add the lukewarm water and 1 tablespoon oil. Mix until a shaggy dough forms, then knead for about 5 minutes until smooth and elastic.",
+    "Lightly oil the dough and bowl, cover, and let the dough rise in a warm place until puffy, about 1½ to 2 hours.",
+    "Turn the dough onto a lightly oiled surface and gently pat it into a rectangle about 1 cm thick. Cut into strips about 2 cm wide and 8 cm long.",
+    "Pair the strips and press each pair together down the center with a chopstick, leaving the ends joined.",
+    "Heat the frying oil in a deep, heavy pot to 175°C (350°F). Carefully stretch each piece slightly and fry in batches, turning, until puffed and golden, about 2 to 3 minutes per batch.",
+    "Drain on a wire rack or paper towels and serve warm."
   ],
   "tips": [
-    "Prep the rice noodles and white fish fillets the night before to make busy mornings much easier.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast."
+    "Keep the dough and work surface lightly oiled rather than adding extra flour, which can make the dough sticks dense.",
+    "Fry a small test piece first; if it browns too quickly, lower the oil temperature slightly.",
+    "Serve fresh for the crispest outside and softest center."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

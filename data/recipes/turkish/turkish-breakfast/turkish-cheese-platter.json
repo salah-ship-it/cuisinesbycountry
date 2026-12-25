@@ -1,38 +1,38 @@
 {
   "slug": "turkish-cheese-platter",
   "name": "Turkish Cheese Platter",
-  "description": "A spread of white beyaz peynir, aged kaşar, and tulum cheeses served with olives, tomatoes, and fresh bread.",
-  "prepTime": "10 mins",
+  "description": "A Turkish breakfast platter of assorted cheeses served with olives, fresh vegetables, honey, jam, walnuts, and bread.",
+  "prepTime": "20 mins",
   "cookTime": "0 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "1 kg lamb shoulder",
-    "2 cups pide bread",
-    "2 tsp finely chopped red onion",
-    "1 1/2 tsp dried mint",
-    "3 tbsp unsalted butter",
-    "200g ripe tomatoes",
-    "a handful of fresh dill, chopped",
-    "butter-fried pita, for serving",
-    "500ml water",
-    "1/2 tsp Aleppo pepper",
-    "2 red onions, chopped"
+    "200 g beyaz peynir (Turkish white cheese)",
+    "150 g kaşar cheese, sliced",
+    "100 g tulum cheese",
+    "100 g Turkish black olives",
+    "100 g Turkish green olives",
+    "2 medium tomatoes, sliced",
+    "1 cucumber, sliced",
+    "60 g honey (about 3 tbsp)",
+    "80 g fruit jam (about ⅓ cup)",
+    "50 g walnuts (about ½ cup)",
+    "1 small loaf of fresh bread, sliced"
   ],
   "instructions": [
-    "Gather and prep the pide bread and fresh mussels, measuring everything out so it is ready to go.",
-    "Heat olive oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and cucumber, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the fresh mussels, season with ground sumac, and cook until just done, about 0 mins.",
-    "Warm the pide bread alongside, turning once, until heated through and lightly toasted.",
-    "Plate the pide bread and spoon the cooked mixture over the top."
+    "Cut the beyaz peynir and tulum cheese into bite-size pieces.",
+    "Arrange the beyaz peynir, kaşar, and tulum on a large serving platter.",
+    "Place the black and green olives, tomato slices, and cucumber slices around the cheeses.",
+    "Spoon the honey and jam into small serving bowls and set them on the platter.",
+    "Add the walnuts and serve with sliced fresh bread."
   ],
   "tips": [
-    "Prep the pide bread and fresh mussels the night before to make busy mornings much easier.",
-    "A squeeze of citrus or a sprinkle of dill just before serving brightens up the whole plate.",
-    "Keep the heat moderate so the fresh mussels cooks through gently without drying out or turning rubbery."
+    "Bring the cheeses to room temperature for about 15 minutes before serving.",
+    "Choose ripe, firm tomatoes and a crisp cucumber for the freshest texture.",
+    "Serve the platter soon after arranging so the bread and vegetables stay fresh."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

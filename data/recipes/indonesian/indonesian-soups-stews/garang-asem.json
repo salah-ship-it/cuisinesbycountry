@@ -1,36 +1,40 @@
 {
   "slug": "garang-asem",
   "name": "Garang Asem",
-  "description": "A Central Javanese sour chicken stew cooked in banana leaf with bilimbi fruit, chili, and galangal.",
-  "prepTime": "20 mins",
-  "cookTime": "45 mins",
+  "description": "Garang Asem is a tangy Indonesian chicken dish gently steamed with coconut milk, chilies, and aromatic leaves in banana-leaf parcels.",
+  "prepTime": "25 mins",
+  "cookTime": "1 hr",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "500g chicken thighs",
-    "400g rice noodles",
-    "2 tbsp sliced shallots",
-    "1/2 tsp ground turmeric",
-    "1/4 cup coconut oil",
-    "2 long beans, chopped",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of roasted peanuts",
-    "500ml coconut milk",
-    "1 tsp coriander seeds"
+    "800 g halal bone-in chicken thighs, cut into pieces (about 1¾ lb)",
+    "250 ml coconut milk (1 cup)",
+    "100 ml water (scant ½ cup)",
+    "8 belimbing wuluh (bilimbi), sliced, or 2 medium green tomatoes, cut into wedges",
+    "6 shallots, thinly sliced",
+    "3 garlic cloves, thinly sliced",
+    "4 red bird’s-eye chilies, slit lengthwise",
+    "2 stalks lemongrass, bruised",
+    "3 Indonesian bay leaves (daun salam), or 2 ordinary bay leaves",
+    "3 cm galangal, thinly sliced (about 1¼ inches)",
+    "1 tsp salt",
+    "1 tsp sugar",
+    "4 large banana leaves, softened over a flame or in hot water"
   ],
   "instructions": [
-    "Heat neutral vegetable oil in a large pot over medium heat and cook the grated fresh ginger and minced garlic gently until soft and fragrant.",
-    "Stir in the coriander seeds and palm sugar, toasting briefly until the kitchen fills with their aroma.",
-    "Add the tempeh and chayote, stirring well to coat everything in the spiced base.",
-    "Pour in the water, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the tempeh is tender, about 45 mins.",
-    "Stir in the jasmine rice and continue simmering for a few minutes more, until heated through."
+    "Combine the chicken, coconut milk, water, belimbing wuluh or green tomatoes, shallots, garlic, chilies, lemongrass, leaves, galangal, salt, and sugar in a bowl.",
+    "Let the mixture stand for 15 minutes while you prepare the banana leaves. If the leaves are stiff, warm them briefly until pliable.",
+    "Divide the chicken and liquid among the banana leaves. Fold each into a snug parcel and secure with toothpicks or kitchen-safe ties.",
+    "Arrange the parcels seam-side up in a steamer basket. Steam over simmering water for 50–60 minutes, until the chicken is tender and cooked through.",
+    "Rest the parcels for 5 minutes, then carefully open and serve with the fragrant cooking broth."
   ],
   "tips": [
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving.",
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later."
+    "Belimbing wuluh gives the dish its characteristic sharp, fresh tang; green tomatoes make a milder alternative.",
+    "Keep the parcels tightly folded so the coconut broth stays inside during steaming.",
+    "Check the steamer water occasionally and top it up with hot water if needed."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

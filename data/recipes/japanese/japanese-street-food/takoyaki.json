@@ -1,40 +1,42 @@
 {
   "slug": "takoyaki",
   "name": "Takoyaki",
-  "description": "Round Osaka-style balls of savory batter filled with diced octopus, drizzled with mayo and bonito flakes.",
-  "prepTime": "15 mins",
+  "description": "Takoyaki are crisp, golden Japanese batter balls filled with tender octopus and finished with savory sauce, mayonnaise, and seaweed.",
+  "prepTime": "20 mins",
   "cookTime": "15 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "600g thinly sliced beef",
-    "300g nori sheets",
-    "2 tsp minced garlic",
-    "1 1/2 tsp white sesame seeds",
-    "3 tbsp toasted sesame oil",
-    "a generous handful of daikon radish",
-    "a handful of fresh shiso leaves, chopped",
-    "a drizzle of bonito flakes",
-    "500ml water",
-    "1 1/2 tsp wasabi paste",
-    "200g carrots",
-    "a drizzle of pickled ginger"
+    "200 g all-purpose flour (1⅔ cups)",
+    "2 large eggs",
+    "600 ml kombu and bonito dashi (2½ cups), cooled",
+    "15 ml soy sauce (1 tbsp)",
+    "2 g salt (⅓ tsp)",
+    "200 g cooked octopus, cut into small pieces (7 oz)",
+    "3 scallions, finely sliced",
+    "30 g pickled red ginger, finely chopped (about ¼ cup)",
+    "30 g tenkasu (crispy tempura bits, about ½ cup)",
+    "30 ml neutral oil (2 tbsp), for cooking",
+    "60 ml halal-certified takoyaki sauce (¼ cup)",
+    "60 ml halal-certified mayonnaise (¼ cup)",
+    "2 g aonori seaweed flakes (1 tbsp)",
+    "2 g bonito flakes (about 1 cup, loosely packed)"
   ],
   "instructions": [
-    "Prepare the ramen noodles base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the sushi-grade tuna, napa cabbage, sliced scallion whites, and cracked black pepper, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the ramen noodles until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the sushi-grade tuna mixture until cooked through and lightly charred at the edges, about 15 mins.",
-    "Assemble by layering the ramen noodles with the filling, a spoonful of soy sauce, and a scattering of chives.",
-    "Add a final touch of toasted sesame oil for extra flavor and texture.",
-    "Serve immediately while hot, with extra soy sauce on the side for dipping or drizzling."
+    "Whisk the flour, eggs, dashi, soy sauce, and salt until smooth. The batter should be thin; set it aside while preparing the fillings.",
+    "Heat a takoyaki pan over medium heat and brush each cup generously with oil.",
+    "Pour batter into the cups until they are nearly full. Add a piece of octopus, scallion, pickled ginger, and tenkasu to each cup.",
+    "Cook until the edges begin to set. Use a skewer to turn each ball about a quarter turn, letting uncooked batter flow into the cups.",
+    "Continue turning the balls as they cook, until round and golden on all sides and cooked through, about 4–6 minutes per batch.",
+    "Transfer to plates and drizzle with takoyaki sauce and mayonnaise. Finish with aonori and bonito flakes, then serve hot."
   ],
   "tips": [
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Keep the batter well stirred between batches so the flour does not settle.",
+    "Oil the pan cups generously to help the takoyaki release and brown evenly.",
+    "Turn the balls gradually with skewers; the centers will finish cooking as the outside browns."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

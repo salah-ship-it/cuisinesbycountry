@@ -1,40 +1,45 @@
 {
   "slug": "dal-makhani",
   "name": "Dal Makhani",
-  "description": "Whole black lentils and kidney beans slow-cooked overnight with butter, cream, and tomatoes in a smoky tandoor.",
-  "prepTime": "15 mins",
-  "cookTime": "8 hrs",
+  "description": "Slow-cooked whole black lentils and kidney beans simmered with tomatoes, warming spices, butter, and cream.",
+  "prepTime": "8 hrs 20 mins",
+  "cookTime": "2 hrs",
   "difficulty": "Medium",
   "servings": 6,
   "ingredients": [
-    "400g large prawns",
-    "1 cup flattened rice (poha)",
-    "1 tbsp curry leaves",
-    "2 tsp garam masala",
-    "2 tbsp neutral vegetable oil",
-    "a generous handful of cauliflower florets",
-    "a handful of fresh mint, chopped",
-    "lemon wedges, for serving",
-    "500ml chicken stock",
-    "1 tsp ground coriander",
-    "200g potatoes",
-    "a generous spoonful of ghee"
+    "250 g whole black urad dal (about 1¼ cups)",
+    "50 g dried kidney beans (about ¼ cup)",
+    "1.5 litres water for cooking, plus plenty for soaking",
+    "30 g unsalted butter (2 tbsp)",
+    "15 ml neutral oil (1 tbsp)",
+    "1 medium onion, finely chopped (about 150 g)",
+    "20 g fresh ginger, finely grated",
+    "4 garlic cloves, finely minced",
+    "400 g crushed tomatoes (about 1¾ cups)",
+    "1 tsp ground cumin",
+    "1 tsp Kashmiri chili powder or mild paprika",
+    "½ tsp ground turmeric",
+    "1 tsp garam masala",
+    "100 ml heavy cream (about ⅓ cup plus 1 tbsp), divided",
+    "Salt, to taste"
   ],
   "instructions": [
-    "Pat the basmati rice dry, season generously with salt, pepper, and ground cumin, and let it sit for a few minutes to absorb the flavors.",
-    "Heat neutral vegetable oil in a wide pan or heavy pot over medium-high heat and sear the basmati rice until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the minced garlic and crushed green cardamom pods over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the red chili powder and green chilies, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the basmati rice to the pan, pour in the whole milk, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the basmati rice is tender and cooked through, roughly 8 hrs.",
-    "Stir in the plain yogurt, taste, and adjust the seasoning with salt and pepper as needed."
+    "Rinse the urad dal and kidney beans, then soak together in plenty of water for at least 8 hours. Drain and rinse.",
+    "Add the beans and 1.5 litres fresh water to a large pot. Bring to a boil, skim the surface, then cover and simmer until very tender, about 1½ to 2 hours. Add hot water as needed to keep them submerged.",
+    "Warm the oil and butter in a separate heavy pot over medium heat. Add the onion and cook until soft and lightly golden, about 8 minutes.",
+    "Stir in the ginger and garlic and cook for 1 minute. Add the cumin, chili powder, and turmeric; stir briefly until fragrant.",
+    "Add the crushed tomatoes and salt. Simmer, stirring occasionally, until thickened, about 10 to 12 minutes.",
+    "Stir the cooked beans and their cooking liquid into the tomato mixture. Lightly mash some of the beans against the side of the pot to thicken the dal.",
+    "Cover partially and simmer gently for 30 to 40 minutes, stirring often and adding a splash of hot water if it becomes too thick.",
+    "Stir in the garam masala and most of the cream. Simmer for 5 minutes, taste and adjust the salt, then serve with the remaining cream swirled over the top."
   ],
   "tips": [
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "Avoid crowding the pan when searing the basmati rice; work in batches so it browns instead of steaming.",
-    "For deeper flavor, marinate the basmati rice for at least an hour — or overnight — before cooking."
+    "Soak the beans overnight for more even cooking, and check that both kinds are completely tender before adding them to the tomato base.",
+    "Keep the final simmer gentle and stir regularly to prevent the lentils from sticking to the pot.",
+    "For a richer, silkier texture, mash a little more of the dal and let it cook gently for an extra 15 minutes."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

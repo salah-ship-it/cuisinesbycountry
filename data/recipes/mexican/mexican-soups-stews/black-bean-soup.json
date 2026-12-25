@@ -1,37 +1,40 @@
 {
   "slug": "black-bean-soup",
   "name": "Black Bean Soup",
-  "description": "Silky blended black beans seasoned with epazote and chipotle, topped with queso fresco and crispy tortilla.",
-  "prepTime": "10 mins",
-  "cookTime": "40 mins",
+  "description": "A hearty Mexican-style black bean soup seasoned with cumin and chile, finished with fresh lime and cilantro.",
+  "prepTime": "15 mins",
+  "cookTime": "1 hr 30 mins",
   "difficulty": "Easy",
-  "servings": 4,
+  "servings": 6,
   "ingredients": [
-    "600g white fish fillets",
-    "2 cups corn tortillas",
-    "a handful of minced garlic",
-    "2 tsp smoked paprika",
-    "1/4 cup neutral vegetable oil",
-    "1 cup white onions, sliced",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of lime wedges"
+    "300 g (1½ cups) dried black beans, rinsed and picked over",
+    "1.5 litres (6 cups) water, plus more for soaking",
+    "1 medium onion, finely chopped",
+    "3 garlic cloves, minced",
+    "1 tablespoon olive oil",
+    "1 teaspoon ground cumin",
+    "½ teaspoon dried oregano",
+    "1 dried guajillo chile, stemmed and seeded",
+    "750 ml (3 cups) vegetable stock",
+    "1 teaspoon salt, or to taste",
+    "2 tablespoons fresh lime juice",
+    "15 g (½ cup) chopped fresh cilantro"
   ],
   "instructions": [
-    "Heat olive oil in a large pot over medium heat and cook the rehydrated dried chilies and finely chopped white onion gently until soft and fragrant.",
-    "Stir in the ground cinnamon and ground cumin, toasting briefly until the kitchen fills with their aroma.",
-    "Add the ground beef and white onions, stirring well to coat everything in the spiced base.",
-    "Pour in the beef stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the ground beef is tender, about 40 mins.",
-    "Stir in the masa dough and continue simmering for a few minutes more, until heated through.",
-    "Finish with the pickled red onions and adjust the seasoning to taste.",
-    "Ladle into bowls, scatter over the epazote, and serve piping hot."
+    "Soak the beans in plenty of water for at least 8 hours or overnight, then drain and rinse.",
+    "Heat the olive oil in a large pot over medium heat. Add the onion and cook for 5–7 minutes, until softened.",
+    "Stir in the garlic, cumin, oregano, and guajillo chile; cook for 1 minute.",
+    "Add the drained beans, water, and vegetable stock. Bring to a boil, then lower the heat, cover, and simmer until the beans are tender, about 1–1½ hours.",
+    "Remove the chile. Season the soup with salt, then blend about half of it until smooth and stir it back into the pot.",
+    "Stir in the lime juice and cilantro. Taste and adjust the seasoning before serving."
   ],
   "tips": [
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving.",
-    "Taste and adjust the seasoning right at the end — the beef stock reduces as it simmers, concentrating the flavor.",
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later."
+    "Keep the soup at a gentle simmer and add hot water if it becomes thicker than you like.",
+    "For a smoother texture, blend more of the soup; for a chunkier bowl, blend less.",
+    "Serve with extra lime wedges and chopped cilantro."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

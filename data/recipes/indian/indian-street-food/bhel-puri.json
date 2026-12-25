@@ -1,38 +1,42 @@
 {
   "slug": "bhel-puri",
   "name": "Bhel Puri",
-  "description": "A crunchy Mumbai chaat of puffed rice, sev, onion, tomato, and chutneys tossed together moments before serving.",
-  "prepTime": "15 mins",
-  "cookTime": "0 mins",
-  "difficulty": "Easy",
+  "description": "Bhel puri is a crisp, tangy Indian street-food snack of puffed rice, potatoes, vegetables, chutneys, and sev.",
+  "prepTime": "20 mins",
+  "cookTime": "15 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "1 kg basmati rice",
-    "400g flattened rice (poha)",
-    "2 tsp minced garlic",
-    "2 tsp dried fenugreek leaves",
-    "1/4 cup ghee",
-    "1 cup yellow onions, sliced",
-    "a handful of fresh mint, chopped",
-    "a drizzle of heavy cream",
-    "1 cup water",
-    "1 1/2 tsp garam masala"
+    "120 g puffed rice (about 4 cups)",
+    "60 g fine sev (about 1 cup)",
+    "8 small papdi, broken into pieces",
+    "250 g potatoes (about 2 medium), peeled and diced",
+    "80 g red onion (about 1 small), finely chopped",
+    "150 g tomato (about 1 medium), finely chopped and seeded",
+    "20 g fresh cilantro leaves and tender stems",
+    "10 g fresh mint leaves",
+    "1 small green chili, seeded if desired",
+    "1 lime, juiced",
+    "50 g pitted dates, chopped",
+    "1 tbsp tamarind paste",
+    "1 tsp chaat masala",
+    "½ tsp fine salt, or to taste"
   ],
   "instructions": [
-    "Prepare the roti base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the large prawns, green chilies, curry leaves, and dried fenugreek leaves, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the roti until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the large prawns mixture until cooked through and lightly charred at the edges, about 0 mins.",
-    "Assemble by layering the roti with the filling, a spoonful of ghee, and a scattering of cilantro.",
-    "Add a final touch of plain yogurt for extra flavor and texture.",
-    "Serve immediately while hot, with extra ghee on the side for dipping or drizzling."
+    "Boil the diced potatoes in water until just tender, about 10–12 minutes. Drain and let them cool.",
+    "For the green chutney, blend the cilantro, mint, green chili, half the lime juice, and 2 tablespoons water until smooth.",
+    "For the sweet chutney, simmer the dates, tamarind paste, and 120 ml water for 5–7 minutes, stirring until the dates soften. Blend until smooth, adding a little water if needed, then cool.",
+    "In a large bowl, combine the cooled potatoes, onion, tomato, chaat masala, salt, and remaining lime juice.",
+    "Add the puffed rice, broken papdi, green chutney, and sweet chutney. Toss quickly until evenly coated.",
+    "Divide among four bowls, top with sev, and serve immediately while crisp."
   ],
   "tips": [
-    "Double the ghee so you have plenty for dipping — it tends to disappear fast.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Have the vegetables and chutneys ready before mixing; the puffed rice softens quickly.",
+    "Adjust the green and sweet chutney to taste, adding them gradually so the mixture stays crisp.",
+    "Use plain sev and papdi with simple, suitable ingredients."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

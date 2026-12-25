@@ -1,37 +1,37 @@
 {
   "slug": "roti-breakfast",
   "name": "Roti with Egg",
-  "description": "A buttery fried roti cooked with egg on the griddle, rolled and served with curry sauce or sweetened condensed milk.",
-  "prepTime": "10 mins",
-  "cookTime": "10 mins",
-  "difficulty": "Easy",
-  "servings": 1,
+  "description": "Thai-style roti is a flaky, griddled flatbread folded around a softly cooked egg and finished with sweetened condensed milk.",
+  "prepTime": "1 hr 15 mins",
+  "cookTime": "15 mins",
+  "difficulty": "Medium",
+  "servings": 4,
   "ingredients": [
-    "400g firm tofu",
-    "1 cup glutinous rice",
-    "1 tbsp minced garlic",
-    "1 tsp red curry paste",
-    "1/4 cup neutral vegetable oil",
-    "200g cherry tomatoes",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of coconut cream",
-    "500ml water",
-    "a pinch of ground turmeric",
-    "200g baby corn"
+    "300 g (2½ cups) all-purpose flour",
+    "½ tsp fine salt",
+    "1 tbsp sugar",
+    "150 ml (⅔ cup) warm water",
+    "1 tbsp sweetened condensed milk",
+    "1 tbsp neutral oil, plus more for resting and cooking",
+    "2 tbsp melted halal butter or ghee",
+    "4 large eggs",
+    "4 tbsp sweetened condensed milk, for serving"
   ],
   "instructions": [
-    "Gather and prep the roti dough and chicken thighs, measuring everything out so it is ready to go.",
-    "Heat coconut oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the torn kaffir lime leaves and Thai bird's eye chilies, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the chicken thighs, season with dried shrimp, and cook until just done, about 10 mins.",
-    "Warm the roti dough alongside, turning once, until heated through and lightly toasted.",
-    "Plate the roti dough and spoon the cooked mixture over the top."
+    "Mix the flour, salt, and sugar in a bowl. Stir the warm water and 1 tablespoon condensed milk together, then gradually add to the flour.",
+    "Knead until smooth and elastic, about 8 minutes. Work in 1 tablespoon oil, divide the dough into 4 balls, and coat each lightly with oil.",
+    "Cover and rest the dough at room temperature for at least 1 hour.",
+    "On a lightly oiled surface, stretch one ball into a very thin square. Brush with melted butter or ghee, then fold the edges inward to make a smaller square.",
+    "Heat a lightly oiled skillet over medium heat. Cook the dough square for about 1 minute, turn it over, and crack an egg into the center. Fold the edges over the egg and cook, turning once, until golden and the egg is set.",
+    "Repeat with the remaining dough and eggs. Drizzle each roti with condensed milk and serve warm."
   ],
   "tips": [
-    "Keep the heat moderate so the chicken thighs cooks through gently without drying out or turning rubbery.",
-    "Prep the roti dough and chicken thighs the night before to make busy mornings much easier."
+    "Resting the oiled dough helps it stretch thinly without tearing.",
+    "Keep the skillet at medium heat so the roti turns crisp and golden while the egg cooks through.",
+    "For a less sweet finish, serve the condensed milk on the side."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

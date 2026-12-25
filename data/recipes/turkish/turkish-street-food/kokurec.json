@@ -1,37 +1,38 @@
 {
   "slug": "kokurec",
   "name": "Kokoreç",
-  "description": "Seasoned lamb intestines wound around a skewer and roasted over charcoal, chopped and served in crusty bread.",
+  "description": "Kokoreç is a Turkish street-food dish of seasoned halal lamb intestines slowly grilled, finely chopped, and served with peppers and tomato.",
   "prepTime": "30 mins",
-  "cookTime": "30 mins",
+  "cookTime": "1 hr 30 mins",
   "difficulty": "Hard",
   "servings": 4,
   "ingredients": [
-    "400g red lentils",
-    "1 cup yufka pastry",
-    "a handful of sliced scallions",
-    "a pinch of ground cumin",
-    "3 tbsp olive oil",
-    "1 cup cucumber, sliced",
-    "a handful of fresh parsley, chopped",
-    "plain yogurt, for serving",
-    "400ml water"
+    "1.5 kg cleaned halal lamb small intestines (3 lb 5 oz), ready to cook",
+    "1 tsp fine salt",
+    "1 tsp ground cumin",
+    "1 tsp dried oregano",
+    "1 tsp pul biber or Aleppo pepper",
+    "2 tbsp olive oil",
+    "2 green peppers, finely chopped",
+    "2 ripe tomatoes, finely chopped",
+    "4 pieces crusty bread, for serving"
   ],
   "instructions": [
-    "Prepare the rice pilaf base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the fresh mussels, ripe tomatoes, finely chopped red onion, and ground sumac, mixing well so everything is evenly seasoned.",
-    "Heat unsalted butter in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the rice pilaf until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the fresh mussels mixture until cooked through and lightly charred at the edges, about 30 mins.",
-    "Assemble by layering the rice pilaf with the filling, a spoonful of lemon wedges, and a scattering of parsley.",
-    "Add a final touch of plain yogurt for extra flavor and texture."
+    "Rinse the cleaned intestines under cold running water and drain very well. Pat dry with paper towels.",
+    "Thread the intestines tightly onto a long metal skewer, wrapping them into a compact roll as you go. Tuck the ends securely under the layers.",
+    "Rub the roll with olive oil and season with salt. Set up a grill for indirect medium heat.",
+    "Grill the roll, turning it regularly, until browned all over and thoroughly cooked through, about 75–90 minutes. Keep it away from direct flames to prevent scorching.",
+    "Transfer the roll to a board and rest for 5 minutes. Remove the skewer and finely chop the intestines with a large knife.",
+    "Toss the chopped kokoreç with cumin, oregano, and pul biber. Add the peppers and tomatoes, then briefly return the mixture to a hot pan or grill plate until the vegetables soften.",
+    "Pile into crusty bread and serve hot."
   ],
   "tips": [
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Keep the unsalted butter hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "Buy intestines already cleaned and prepared for cooking from a trusted halal butcher.",
+    "Wrap the intestines firmly around the skewer so the roll holds its shape while turning.",
+    "Use a thermometer to check the center reaches at least 71°C (160°F)."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

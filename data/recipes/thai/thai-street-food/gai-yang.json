@@ -1,39 +1,38 @@
 {
   "slug": "gai-yang",
   "name": "Gai Yang",
-  "description": "Lemongrass-marinated whole chicken charcoal-grilled until the skin crisps and blackens at the edges.",
+  "description": "Gai Yang is Thai-style grilled chicken marinated with garlic, coriander, pepper, fish sauce, and soy.",
   "prepTime": "20 mins",
-  "cookTime": "40 mins",
+  "cookTime": "50 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "400g beef sirloin",
-    "2 cups glutinous rice",
-    "a handful of sliced galangal",
-    "a pinch of ground turmeric",
-    "2 tbsp neutral vegetable oil",
-    "200g snake beans",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of tamarind paste",
-    "2 cups coconut milk",
-    "2 tsp red curry paste",
-    "1 cup Thai bird's eye chilies, sliced",
-    "a drizzle of roasted peanuts"
+    "1.2 kg halal chicken thighs, bone-in and skin-on (about 2.6 lb)",
+    "6 garlic cloves, peeled",
+    "4 coriander roots, rinsed, or 8 g coriander stems (about ¼ cup chopped)",
+    "1 tsp white peppercorns",
+    "2 tbsp halal-certified fish sauce (30 ml)",
+    "1 tbsp halal-certified soy sauce (15 ml)",
+    "1 tbsp halal-certified oyster sauce (15 ml)",
+    "1 tbsp finely grated palm sugar (12 g)"
   ],
   "instructions": [
-    "Prepare the roti dough base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the firm tofu, bean sprouts, sliced galangal, and red curry paste, mixing well so everything is evenly seasoned.",
-    "Heat coconut oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the roti dough until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the firm tofu mixture until cooked through and lightly charred at the edges, about 40 mins.",
-    "Assemble by layering the roti dough with the filling, a spoonful of crispy fried shallots, and a scattering of mint.",
-    "Add a final touch of coconut cream for extra flavor and texture."
+    "Pound the garlic, coriander roots, and white peppercorns into a coarse paste using a mortar and pestle.",
+    "Stir the paste together with the fish sauce, soy sauce, oyster sauce, and palm sugar.",
+    "Make a few shallow cuts in the thickest parts of the chicken so the marinade can penetrate.",
+    "Coat the chicken thoroughly with the marinade, cover, and refrigerate for at least 2 hours or overnight.",
+    "Heat a grill to medium heat and lightly oil the grates.",
+    "Grill the chicken skin-side down for 8–10 minutes, turning as needed to prevent scorching.",
+    "Continue grilling for 30–40 minutes, turning occasionally, until cooked through and the thickest part reaches 74°C (165°F).",
+    "Rest the chicken for 5 minutes before serving."
   ],
   "tips": [
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "If coriander roots are unavailable, use the lower stems from a fresh bunch.",
+    "Keep the heat moderate so the sugar in the marinade browns without burning.",
+    "Check that all packaged sauces are halal-certified."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

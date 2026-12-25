@@ -1,39 +1,36 @@
 {
   "slug": "sangkaya",
   "name": "Sangkaya",
-  "description": "Thai coconut custard steamed inside a small pumpkin until silky, infused with pandan leaves and palm sugar.",
-  "prepTime": "15 mins",
-  "cookTime": "30 mins",
+  "description": "Sangkaya is a gently steamed Thai coconut custard flavored with palm sugar and pandan, traditionally cooked inside a pumpkin.",
+  "prepTime": "20 mins",
+  "cookTime": "1 hr",
   "difficulty": "Medium",
-  "servings": 4,
+  "servings": 6,
   "ingredients": [
-    "700g firm tofu",
-    "1 cup jasmine rice",
-    "2 tsp torn kaffir lime leaves",
-    "1 tsp red curry paste",
-    "3 tbsp neutral vegetable oil",
-    "a generous handful of baby corn",
-    "a handful of fresh mint, chopped",
-    "crispy fried shallots, to taste",
-    "2 cups water",
-    "2 tsp white pepper",
-    "2 Thai eggplant, chopped",
-    "fish sauce, for serving"
+    "1 medium pumpkin, about 1.2 kg (2 lb 10 oz)",
+    "4 large eggs",
+    "250 ml (1 cup) coconut milk",
+    "120 g (about ½ cup packed) palm sugar, finely grated",
+    "2 pandan leaves, tied in a knot",
+    "¼ tsp fine salt",
+    "Water, as needed for steaming"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with neutral vegetable oil.",
-    "In a large bowl, whisk together the rice noodles and white pepper until evenly combined.",
-    "In a separate bowl, blend the roasted peanuts with the water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 30 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Wash the pumpkin. Cut a lid around the stem and set it aside, then scoop out the seeds and stringy fibers without piercing the flesh.",
+    "Whisk the eggs, coconut milk, palm sugar, and salt until the sugar dissolves and the mixture is smooth.",
+    "Place the pandan leaves in the custard mixture and let it stand for 5 minutes, then remove the leaves.",
+    "Strain the custard through a fine sieve into the hollow pumpkin, leaving a little space at the top. Set the pumpkin lid beside it rather than covering the custard.",
+    "Set the pumpkin in a steamer over gently boiling water. Cover and steam for 50–60 minutes, replenishing the water if needed.",
+    "Check the custard near the center with a skewer; it should come out mostly clean, and the pumpkin flesh should be tender. Steam a little longer if needed.",
+    "Cool until warm or room temperature, then cut the pumpkin and custard into wedges to serve."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Choose a pumpkin that fits upright in your steamer and has a sturdy base.",
+    "Keep the water at a gentle simmer to help the custard cook evenly without becoming porous.",
+    "For neater wedges, let the pumpkin cool fully before slicing."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

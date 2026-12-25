@@ -1,38 +1,38 @@
 {
   "slug": "nasi-kuning",
   "name": "Nasi Kuning",
-  "description": "Yellow turmeric and coconut rice molded into a cone and served with assorted side dishes for celebrations.",
+  "description": "Nasi kuning is fragrant Indonesian yellow rice cooked with turmeric, coconut milk, and aromatic leaves.",
   "prepTime": "15 mins",
-  "cookTime": "30 mins",
-  "difficulty": "Easy",
-  "servings": 6,
+  "cookTime": "45 mins",
+  "difficulty": "Medium",
+  "servings": 4,
   "ingredients": [
-    "1 kg beef shin",
-    "300g fried shallot crackers (krupuk)",
-    "a handful of minced garlic",
-    "a pinch of tamarind paste",
-    "2 tbsp coconut oil",
-    "200g bean sprouts",
-    "a handful of fresh cilantro, chopped",
-    "a drizzle of lime wedges",
-    "500ml coconut milk",
-    "a pinch of coriander seeds",
-    "200g long beans",
-    "roasted peanuts, to taste"
+    "400 g (2 cups) jasmine rice",
+    "300 ml (1¼ cups) coconut milk",
+    "250 ml (1 cup) water",
+    "1 tsp ground turmeric",
+    "2 stalks lemongrass, bruised and tied in knots",
+    "2 pandan leaves, knotted",
+    "2 Indonesian bay leaves (daun salam), or 1 regular bay leaf",
+    "2 kaffir lime leaves, torn",
+    "1 tsp fine salt"
   ],
   "instructions": [
-    "Gather and prep the jasmine rice and large prawns, measuring everything out so it is ready to go.",
-    "Heat coconut oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced galangal and cabbage, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the large prawns, season with palm sugar, and cook until just done, about 30 mins.",
-    "Warm the jasmine rice alongside, turning once, until heated through and lightly toasted.",
-    "Plate the jasmine rice and spoon the cooked mixture over the top."
+    "Rinse the rice in cool water until the water runs mostly clear, then drain well.",
+    "In a saucepan, whisk together the coconut milk, water, turmeric, and salt.",
+    "Add the lemongrass, pandan, bay leaves, and kaffir lime leaves. Bring the mixture to a gentle simmer over medium heat, stirring occasionally.",
+    "Stir in the drained rice and return to a gentle simmer.",
+    "Cover tightly, reduce the heat to low, and cook for 15 minutes, until the liquid is absorbed.",
+    "Turn off the heat and leave the pan covered for 10 minutes so the rice can steam.",
+    "Remove the aromatic leaves and lemongrass, then fluff the rice gently with a fork before serving."
   ],
   "tips": [
-    "Keep the heat moderate so the large prawns cooks through gently without drying out or turning rubbery.",
-    "Prep the jasmine rice and large prawns the night before to make busy mornings much easier."
+    "Use a heavy-based saucepan and keep the heat low to prevent the coconut milk from scorching.",
+    "For evenly colored rice, mix the turmeric thoroughly into the liquid before adding the rice.",
+    "If using regular bay leaf, use just one so its flavor does not overpower the rice."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

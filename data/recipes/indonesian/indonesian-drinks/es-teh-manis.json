@@ -1,35 +1,34 @@
 {
   "slug": "es-teh-manis",
   "name": "Es Teh Manis",
-  "description": "Ice-cold sweet black tea poured over a tall glass of ice—Indonesia's most ordered drink at any warung.",
+  "description": "Es Teh Manis is a refreshing Indonesian iced tea sweetened with sugar and served over ice.",
   "prepTime": "5 mins",
   "cookTime": "5 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "500g large prawns",
-    "300g rice noodles",
-    "2 tsp sliced lemongrass",
-    "1 tsp palm sugar",
-    "1/4 cup coconut oil",
-    "1 cup chayote, sliced",
-    "a handful of fresh cilantro, chopped",
-    "roasted peanuts, to taste",
-    "400ml chicken stock"
+    "1 litre water, divided",
+    "8 g loose black tea leaves (about 4 tsp) or 4 tea bags",
+    "80 g granulated sugar (about ⅓ cup)",
+    "400 g ice cubes (about 4 cups)",
+    "4 lime wedges, optional",
+    "4 thin lime slices, optional for garnish"
   ],
   "instructions": [
-    "Combine the fried shallot crackers (krupuk) and coconut milk in a saucepan, blender, or pitcher, stirring well.",
-    "Add the crushed candlenuts and lime wedges, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 5 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with coconut cream, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot."
+    "Bring 500 ml of the water to a boil.",
+    "Remove the water from the heat, add the tea leaves or tea bags, and steep for 4–5 minutes.",
+    "Strain the tea or remove the tea bags, then stir in the sugar until dissolved.",
+    "Stir in the remaining 500 ml of cool water and let the tea cool.",
+    "Divide the ice among 4 glasses and pour the tea over it.",
+    "Serve with a lime wedge or slice if desired."
   ],
   "tips": [
-    "Adjust the sweetness gradually, tasting as you go — you can always add more coconut cream, but you cannot take it away.",
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil."
+    "Steep the tea for less time for a milder flavor, or a little longer for stronger tea.",
+    "Dissolve the sugar while the tea is hot so it blends evenly.",
+    "Chill the tea before serving to keep the ice from melting too quickly."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

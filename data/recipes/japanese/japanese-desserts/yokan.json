@@ -1,37 +1,33 @@
 {
   "slug": "yokan",
   "name": "Yokan",
-  "description": "A firm, elegant jelly of sweet red bean paste and agar set into blocks and sliced into refined portions.",
-  "prepTime": "15 mins",
-  "cookTime": "20 mins",
+  "description": "A smooth, gently sweet Japanese red bean jelly made with adzuki bean paste and agar.",
+  "prepTime": "10 mins",
+  "cookTime": "15 mins",
   "difficulty": "Easy",
-  "servings": 10,
+  "servings": 8,
   "ingredients": [
-    "700g fresh salmon fillets",
-    "2 cups soba noodles",
-    "2 tbsp minced garlic",
-    "1/2 tsp wasabi paste",
-    "2 tbsp neutral vegetable oil",
-    "1 cup daikon radish, sliced",
-    "a handful of fresh shiso leaves, chopped",
-    "bonito flakes, for serving",
-    "400ml water",
-    "1 tsp white sesame seeds"
+    "500 g smooth sweetened adzuki bean paste",
+    "250 ml water (1 cup)",
+    "4 g agar-agar powder",
+    "50 g sugar",
+    "1 g fine salt"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with neutral vegetable oil.",
-    "In a large bowl, whisk together the ramen noodles and cracked black pepper until evenly combined.",
-    "In a separate bowl, blend the bonito flakes with the chicken stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 20 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with shiso leaves or a dusting of toasted sesame oil."
+    "Lightly rinse a small loaf pan and line it with plastic wrap, leaving extra wrap over the sides.",
+    "Whisk the water and agar-agar powder together in a saucepan, then let stand for 2 minutes.",
+    "Bring to a boil over medium heat, stirring, and simmer for 2 minutes so the agar dissolves fully.",
+    "Add the adzuki bean paste, sugar, and salt. Stir over low heat until smooth and gently bubbling, about 5 minutes.",
+    "Pour the mixture into the prepared pan and smooth the top. Cool to room temperature, then refrigerate until firm, about 2 hours.",
+    "Lift the yokan from the pan using the wrap and cut into slices with a warm, damp knife."
   ],
   "tips": [
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight."
+    "Stir continuously after adding the bean paste to keep the mixture smooth and prevent scorching.",
+    "If the bean paste is unsweetened, adjust the sugar to taste before pouring the mixture into the pan.",
+    "Keep the yokan covered and refrigerated, and serve it slightly chilled."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

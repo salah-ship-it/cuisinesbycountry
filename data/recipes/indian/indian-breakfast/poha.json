@@ -1,39 +1,40 @@
 {
   "slug": "poha",
   "name": "Poha",
-  "description": "Flattened rice flakes tempered with mustard seeds, curry leaves, onion, and turmeric for a light, quick breakfast.",
+  "description": "Poha is a light Indian breakfast of softened flattened rice tossed with onion, turmeric, peanuts, and fresh lemon.",
   "prepTime": "10 mins",
-  "cookTime": "10 mins",
+  "cookTime": "15 mins",
   "difficulty": "Easy",
   "servings": 2,
   "ingredients": [
-    "600g large prawns",
-    "300g roti",
-    "a handful of curry leaves",
-    "1 tsp red chili powder",
-    "2 tbsp ghee",
-    "a generous handful of potatoes",
-    "a handful of fresh cilantro, chopped",
-    "roasted cashews, for serving",
-    "2 cups whole milk",
-    "a pinch of ground cumin",
-    "2 yellow onions, chopped"
+    "200 g (about 2 cups) thick flattened rice",
+    "2 tbsp neutral cooking oil",
+    "1 tsp mustard seeds",
+    "10 fresh curry leaves",
+    "1 small green chili, finely chopped",
+    "1 medium onion, finely chopped",
+    "40 g (⅓ cup) roasted peanuts",
+    "¼ tsp ground turmeric",
+    "½ tsp sugar",
+    "½ tsp salt, or to taste",
+    "1 tbsp fresh lemon juice",
+    "2 tbsp chopped fresh cilantro"
   ],
   "instructions": [
-    "Gather and prep the semolina and lamb shoulder, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the curry leaves and ripe tomatoes, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the lamb shoulder, season with ground cumin, and cook until just done, about 10 mins.",
-    "Warm the semolina alongside, turning once, until heated through and lightly toasted.",
-    "Plate the semolina and spoon the cooked mixture over the top.",
-    "Drizzle with roasted cashews and finish with a sprinkle of cilantro.",
-    "Serve immediately while everything is warm."
+    "Rinse the flattened rice briefly in a sieve under cool water, then let it drain until softened but not mushy.",
+    "Heat the oil in a wide pan over medium heat. Add the mustard seeds and cook until they begin to pop.",
+    "Stir in the curry leaves and green chili, then add the onion and cook until softened.",
+    "Add the roasted peanuts and turmeric, and stir for about 30 seconds.",
+    "Fold in the drained flattened rice, sugar, and salt. Cook gently for 3–4 minutes, stirring carefully until heated through.",
+    "Turn off the heat. Add the lemon juice and cilantro, toss gently, and serve warm."
   ],
   "tips": [
-    "Keep the heat moderate so the lamb shoulder cooks through gently without drying out or turning rubbery.",
-    "Prep the semolina and lamb shoulder the night before to make busy mornings much easier."
+    "Use thick flattened rice so it holds its shape during cooking.",
+    "Rinse briefly and drain well; soaking too long can make the poha mushy.",
+    "Adjust the green chili and lemon to taste."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

@@ -23,29 +23,29 @@
             {
               "slug": "lamb-tagine-with-prunes",
               "name": "Lamb Tagine with Prunes",
-              "description": "A rich, sweet-savory tagine of slow-braised lamb with dried prunes, almonds, and warming spices.",
-              "prepTime": "25 mins",
+              "description": "Tender halal lamb is slowly braised with warm Moroccan spices and topped with sweet prunes, toasted almonds, and sesame seeds.",
+              "prepTime": "20 mins",
               "cookTime": "2 hrs",
               "difficulty": "Medium",
-              "servings": 6
+              "servings": 4
             },
             {
               "slug": "beef-kefta",
               "name": "Beef Kefta",
-              "description": "Spiced ground beef blended with onion, parsley, and cumin, shaped and grilled on skewers or cooked in a tagine.",
+              "description": "Moroccan beef kefta is seasoned ground beef shaped into savory skewers and cooked until browned and juicy.",
               "prepTime": "20 mins",
-              "cookTime": "20 mins",
+              "cookTime": "12 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "couscous-royale",
               "name": "Couscous Royale",
-              "description": "The iconic Friday dish of fluffy couscous piled with seven seasonal vegetables and slow-cooked lamb.",
-              "prepTime": "30 mins",
+              "description": "Fluffy steamed couscous is served with halal lamb, chicken, spiced sausage, chickpeas, and tender vegetables in a fragrant broth.",
+              "prepTime": "25 mins",
               "cookTime": "1 hr 30 mins",
-              "difficulty": "Hard",
-              "servings": 8
+              "difficulty": "Medium",
+              "servings": 6
             },
             {
               "slug": "bastilla",
@@ -68,18 +68,18 @@
             {
               "slug": "lamb-mechoui",
               "name": "Lamb Mechoui",
-              "description": "A whole slow-roasted lamb seasoned with cumin, paprika, and butter until the meat falls off the bone.",
-              "prepTime": "30 mins",
-              "cookTime": "5 hrs",
-              "difficulty": "Hard",
-              "servings": 12
+              "description": "Moroccan mechoui is tender, slow-roasted halal lamb seasoned with aromatic spices and served with cumin and salt.",
+              "prepTime": "20 mins",
+              "cookTime": "4 hrs",
+              "difficulty": "Medium",
+              "servings": 6
             },
             {
               "slug": "fish-chermoula",
               "name": "Fish Chermoula",
-              "description": "Whole fish marinated in chermoula—a vibrant herb and spice sauce—then baked or grilled until tender.",
+              "description": "Moroccan fish is coated in a fragrant chermoula of herbs, garlic, spices, lemon, and olive oil, then baked with vegetables until tender.",
               "prepTime": "20 mins",
-              "cookTime": "30 mins",
+              "cookTime": "40 mins",
               "difficulty": "Easy",
               "servings": 4
             },
@@ -95,9 +95,9 @@
             {
               "slug": "zaalouk",
               "name": "Zaalouk",
-              "description": "A smoky cooked salad of roasted eggplant and tomatoes seasoned with cumin, paprika, and olive oil.",
-              "prepTime": "10 mins",
-              "cookTime": "30 mins",
+              "description": "Zaalouk is a smoky Moroccan eggplant and tomato dish seasoned with garlic, cumin, paprika, and fresh herbs.",
+              "prepTime": "15 mins",
+              "cookTime": "45 mins",
               "difficulty": "Easy",
               "servings": 4
             }
@@ -119,7 +119,7 @@
             {
               "slug": "bissara",
               "name": "Bissara",
-              "description": "A thick, velvety soup of dried split fava beans blended with olive oil, cumin, and paprika.",
+              "description": "Moroccan bissara is a thick, comforting soup of split fava beans blended with garlic, cumin, and olive oil.",
               "prepTime": "10 mins",
               "cookTime": "1 hr 30 mins",
               "difficulty": "Easy",
@@ -128,11 +128,11 @@
             {
               "slug": "chorba-frik",
               "name": "Chorba Frik",
-              "description": "A warming broth of lamb or chicken with cracked freekeh wheat and a bouquet of fresh herbs.",
-              "prepTime": "15 mins",
-              "cookTime": "50 mins",
-              "difficulty": "Easy",
-              "servings": 4
+              "description": "Chorba frik is a hearty, tomato-based soup with halal lamb, cracked green wheat, chickpeas, and fresh herbs.",
+              "prepTime": "20 mins",
+              "cookTime": "1 hr 15 mins",
+              "difficulty": "Medium",
+              "servings": 6
             },
             {
               "slug": "moroccan-lentil-soup",
@@ -146,20 +146,20 @@
             {
               "slug": "white-bean-soup",
               "name": "White Bean Soup",
-              "description": "Creamy white beans slowly simmered with tomatoes, garlic, and preserved lemon for a comforting bowl.",
-              "prepTime": "10 mins",
-              "cookTime": "45 mins",
+              "description": "A hearty Moroccan-style white bean soup simmered with tomatoes, garlic, warm spices, and fresh cilantro.",
+              "prepTime": "15 mins",
+              "cookTime": "1 hr 30 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "chicken-vermicelli-soup",
               "name": "Chicken Vermicelli Soup",
-              "description": "A light golden chicken broth loaded with thin vermicelli noodles, saffron, and fragrant coriander.",
-              "prepTime": "15 mins",
-              "cookTime": "40 mins",
+              "description": "A comforting Moroccan-style soup of tender halal chicken, fine vermicelli, tomatoes, chickpeas, and fragrant herbs.",
+              "prepTime": "20 mins",
+              "cookTime": "55 mins",
               "difficulty": "Easy",
-              "servings": 4
+              "servings": 6
             },
             {
               "slug": "lamb-chickpea-stew",
@@ -173,25 +173,25 @@
             {
               "slug": "moroccan-tomato-soup",
               "name": "Moroccan Tomato Soup",
-              "description": "A velvety roasted tomato soup brightened with chermoula spices and topped with a drizzle of argan oil.",
+              "description": "A warmly spiced Moroccan-style tomato soup with lentils, celery, and fresh herbs.",
               "prepTime": "15 mins",
-              "cookTime": "30 mins",
+              "cookTime": "45 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "spiced-pumpkin-soup",
               "name": "Spiced Pumpkin Soup",
-              "description": "Silky pumpkin blended with ginger, cinnamon, and harissa for a warmly spiced Moroccan autumn soup.",
+              "description": "A smooth Moroccan-style pumpkin soup seasoned with cumin, ginger, cinnamon, and fresh coriander.",
               "prepTime": "15 mins",
-              "cookTime": "30 mins",
+              "cookTime": "35 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "seafood-chorba",
               "name": "Seafood Chorba",
-              "description": "A rustic Moroccan-style seafood soup with shrimp, fish, and squid in a saffron-spiced tomato broth.",
+              "description": "A fragrant Moroccan seafood soup with tomato, fresh herbs, warming spices, tender fish, shrimp, and vermicelli.",
               "prepTime": "20 mins",
               "cookTime": "35 mins",
               "difficulty": "Medium",
@@ -206,8 +206,8 @@
             {
               "slug": "msemen",
               "name": "Msemen",
-              "description": "Square-folded Moroccan flatbreads with a flaky, layered texture, best enjoyed warm with honey or argan oil.",
-              "prepTime": "20 mins",
+              "description": "Msemen is a flaky Moroccan square flatbread made by folding and griddling thin layers of dough brushed with oil and butter.",
+              "prepTime": "1 hr 15 mins",
               "cookTime": "20 mins",
               "difficulty": "Medium",
               "servings": 8
@@ -215,20 +215,20 @@
             {
               "slug": "batbout",
               "name": "Batbout",
-              "description": "Soft pita-like Moroccan rolls cooked on a griddle, perfect for stuffing with kefta or cheese.",
-              "prepTime": "20 mins",
-              "cookTime": "15 mins",
-              "difficulty": "Easy",
+              "description": "Batbout is a soft Moroccan stovetop bread that puffs into a pocket and is served warm or filled.",
+              "prepTime": "1 hr 15 mins",
+              "cookTime": "20 mins",
+              "difficulty": "Medium",
               "servings": 8
             },
             {
               "slug": "sfenj",
               "name": "Sfenj",
-              "description": "Airy Moroccan ring doughnuts fried until golden and dusted with sugar, sold fresh at every morning market.",
-              "prepTime": "15 mins",
+              "description": "Sfenj are light, chewy Moroccan doughnuts with a crisp golden exterior, traditionally served plain or dusted with sugar.",
+              "prepTime": "20 mins",
               "cookTime": "20 mins",
               "difficulty": "Medium",
-              "servings": 10
+              "servings": 8
             },
             {
               "slug": "merguez-sandwich",
@@ -242,18 +242,18 @@
             {
               "slug": "harcha",
               "name": "Harcha",
-              "description": "Rustic semolina griddle cakes with a crumbly, buttery texture, sold at Moroccan street stalls every morning.",
-              "prepTime": "10 mins",
-              "cookTime": "15 mins",
+              "description": "Harcha is a tender Moroccan semolina griddle bread with a lightly crisp, golden exterior.",
+              "prepTime": "20 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
               "servings": 6
             },
             {
               "slug": "maakouda",
               "name": "Maakouda",
-              "description": "Crispy fried potato fritters spiced with cumin and parsley, served in a sandwich or on their own.",
-              "prepTime": "20 mins",
-              "cookTime": "20 mins",
+              "description": "Maakouda are crisp Moroccan potato fritters seasoned with herbs, garlic, and warm spices.",
+              "prepTime": "25 mins",
+              "cookTime": "25 mins",
               "difficulty": "Easy",
               "servings": 4
             },
@@ -269,11 +269,11 @@
             {
               "slug": "bocadillo",
               "name": "Bocadillo",
-              "description": "A popular Moroccan street sandwich of canned sardines, harissa, and fresh vegetables in a crusty baguette.",
-              "prepTime": "5 mins",
-              "cookTime": "0 mins",
+              "description": "A crusty Moroccan-style baguette filled with tuna, potato, egg, olives, and a lightly spicy harissa-mayonnaise sauce.",
+              "prepTime": "20 mins",
+              "cookTime": "25 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "meloui",
@@ -302,11 +302,11 @@
             {
               "slug": "chebakia",
               "name": "Chebakia",
-              "description": "Flower-shaped sesame and honey cookies fried and coated in aromatic honey, a staple of Moroccan celebrations.",
-              "prepTime": "40 mins",
-              "cookTime": "20 mins",
+              "description": "Chebakia are crisp, flower-shaped Moroccan pastries fried until golden, coated in warm honey, and finished with toasted sesame seeds.",
+              "prepTime": "50 mins",
+              "cookTime": "40 mins",
               "difficulty": "Hard",
-              "servings": 30
+              "servings": 8
             },
             {
               "slug": "sellou",
@@ -320,10 +320,10 @@
             {
               "slug": "gazelle-horns",
               "name": "Gazelle Horns",
-              "description": "Elegant crescent pastries with a tender crust encasing fragrant orange blossom and almond filling.",
+              "description": "Gazelle Horns are delicate Moroccan crescent pastries filled with fragrant almond paste and baked until just set.",
               "prepTime": "45 mins",
-              "cookTime": "15 mins",
-              "difficulty": "Hard",
+              "cookTime": "18 mins",
+              "difficulty": "Medium",
               "servings": 20
             },
             {
@@ -338,8 +338,8 @@
             {
               "slug": "orange-cinnamon-salad",
               "name": "Orange and Cinnamon Salad",
-              "description": "Thinly sliced fresh oranges dressed with cinnamon, orange blossom water, and a scatter of dates.",
-              "prepTime": "10 mins",
+              "description": "Fresh orange slices are dressed with fragrant cinnamon and orange blossom water for a light Moroccan dessert.",
+              "prepTime": "15 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 4
@@ -347,17 +347,17 @@
             {
               "slug": "bastilla-au-lait",
               "name": "Bastilla au Lait",
-              "description": "A creamy dessert bastilla filled with almond cream and milk custard in flaky warqa pastry layers.",
-              "prepTime": "30 mins",
+              "description": "Crisp pastry layers are stacked with silky orange-blossom milk cream, toasted almonds, cinnamon, and powdered sugar.",
+              "prepTime": "25 mins",
               "cookTime": "30 mins",
-              "difficulty": "Hard",
-              "servings": 8
+              "difficulty": "Medium",
+              "servings": 6
             },
             {
               "slug": "baghrir",
               "name": "Baghrir",
-              "description": "Thousand-hole semolina crepes with a spongy texture, drizzled with warm honey and melted butter.",
-              "prepTime": "10 mins",
+              "description": "Baghrir are soft Moroccan semolina pancakes with a honeycomb surface, served warm with honey and butter.",
+              "prepTime": "40 mins",
               "cookTime": "20 mins",
               "difficulty": "Easy",
               "servings": 4
@@ -365,8 +365,8 @@
             {
               "slug": "ghriba",
               "name": "Ghriba",
-              "description": "Crumbly almond or sesame shortbread cookies with a cracked sugar crust that melt in the mouth.",
-              "prepTime": "15 mins",
+              "description": "Moroccan ghriba are tender, crackled almond cookies with a lightly crisp exterior and a soft center.",
+              "prepTime": "20 mins",
               "cookTime": "15 mins",
               "difficulty": "Easy",
               "servings": 20
@@ -374,20 +374,20 @@
             {
               "slug": "seffa",
               "name": "Seffa",
-              "description": "Steamed vermicelli or couscous dusted with powdered sugar, cinnamon, and fried almonds as a sweet course.",
-              "prepTime": "15 mins",
-              "cookTime": "30 mins",
+              "description": "Moroccan Seffa is delicately steamed vermicelli tossed with butter and raisins, then finished with powdered sugar, cinnamon, and toasted almonds.",
+              "prepTime": "20 mins",
+              "cookTime": "1 hr",
               "difficulty": "Medium",
               "servings": 6
             },
             {
               "slug": "shebakia-with-amlou",
               "name": "Shebakia with Amlou Dip",
-              "description": "Crispy fried sesame cookies served alongside amlou, a luscious dip of argan oil, almonds, and honey.",
-              "prepTime": "40 mins",
-              "cookTime": "20 mins",
-              "difficulty": "Medium",
-              "servings": 12
+              "description": "Crisp, sesame-spiced Moroccan pastries are coated in honey and served with a rich almond, argan oil, and honey amlou dip.",
+              "prepTime": "45 mins",
+              "cookTime": "1 hr",
+              "difficulty": "Hard",
+              "servings": 8
             }
           ]
         },
@@ -407,8 +407,8 @@
             {
               "slug": "msemen-with-honey",
               "name": "Msemen with Honey and Butter",
-              "description": "Warm, flaky square flatbreads drizzled with rich artisanal honey and fresh country butter.",
-              "prepTime": "20 mins",
+              "description": "Tender, layered Moroccan flatbreads are cooked until golden and served warm with honey and melted butter.",
+              "prepTime": "25 mins",
               "cookTime": "20 mins",
               "difficulty": "Medium",
               "servings": 4
@@ -425,11 +425,11 @@
             {
               "slug": "khobz",
               "name": "Khobz",
-              "description": "Round Moroccan hearth bread with a golden crust and chewy crumb, the cornerstone of every Moroccan breakfast.",
-              "prepTime": "20 mins",
+              "description": "Khobz is a round Moroccan bread with a tender, chewy crumb and a lightly crisp crust.",
+              "prepTime": "1 hr 30 mins",
               "cookTime": "25 mins",
               "difficulty": "Easy",
-              "servings": 6
+              "servings": 8
             },
             {
               "slug": "harcha-with-cheese",
@@ -443,38 +443,38 @@
             {
               "slug": "meloui-with-butter",
               "name": "Meloui with Butter and Jam",
-              "description": "Spiral Moroccan flatbreads served warm with salted butter and homemade fig or apricot jam.",
+              "description": "Soft, spiraled Moroccan flatbreads are griddled until golden and served warm with butter and jam.",
               "prepTime": "25 mins",
               "cookTime": "20 mins",
               "difficulty": "Medium",
-              "servings": 4
+              "servings": 6
             },
             {
               "slug": "ful-medames",
               "name": "Ful Medames",
-              "description": "Simmered fava beans seasoned with cumin, lemon, and olive oil, a protein-rich Moroccan morning staple.",
-              "prepTime": "10 mins",
-              "cookTime": "30 mins",
+              "description": "Slow-simmered fava beans are seasoned with garlic, cumin, lemon, and olive oil, then finished with fresh tomato, onion, and parsley.",
+              "prepTime": "8 hrs",
+              "cookTime": "2 hrs",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "eggs-with-tomato-and-peppers",
               "name": "Eggs with Tomato and Peppers",
-              "description": "Eggs slow-cooked in a spiced tomato, onion, and sweet pepper sauce directly in a clay pan.",
-              "prepTime": "10 mins",
-              "cookTime": "20 mins",
+              "description": "Eggs simmer gently in a warmly spiced tomato and pepper sauce finished with fresh herbs.",
+              "prepTime": "15 mins",
+              "cookTime": "25 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "lben-with-bread",
               "name": "Lben with Bread",
-              "description": "Tangy Moroccan buttermilk served chilled alongside warm khobz for a simple and refreshing breakfast.",
-              "prepTime": "5 mins",
+              "description": "A simple Moroccan breakfast of tangy lben served with fresh bread and traditional sweet and savory accompaniments.",
+              "prepTime": "10 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "bissara-breakfast-bowl",
@@ -503,8 +503,8 @@
             {
               "slug": "avocado-smoothie",
               "name": "Avocado Smoothie",
-              "description": "Thick, creamy blended avocado with milk and honey, a beloved Moroccan café staple especially in Marrakech.",
-              "prepTime": "5 mins",
+              "description": "A creamy Moroccan-style avocado smoothie blended with milk, dates, almonds, and a touch of orange blossom water.",
+              "prepTime": "10 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 2
@@ -512,8 +512,8 @@
             {
               "slug": "moroccan-almond-milk",
               "name": "Moroccan Almond Milk",
-              "description": "Smooth chilled almond milk sweetened with sugar and perfumed with orange blossom water and rose water.",
-              "prepTime": "10 mins",
+              "description": "A chilled Moroccan almond drink blended with water, lightly sweetened, and scented with orange blossom water.",
+              "prepTime": "8 hrs 20 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 4
@@ -530,56 +530,56 @@
             {
               "slug": "bissap",
               "name": "Bissap",
-              "description": "A deep crimson herbal drink brewed from dried hibiscus flowers, sweetened and chilled over ice.",
-              "prepTime": "5 mins",
-              "cookTime": "15 mins",
+              "description": "Bissap is a tart, ruby-red hibiscus drink sweetened with sugar and brightened with mint and citrus.",
+              "prepTime": "10 mins",
+              "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 6
             },
             {
               "slug": "tamarind-drink",
               "name": "Tamarind Drink",
-              "description": "A tangy-sweet cold beverage made from tamarind pulp dissolved in water and sweetened to balance its tartness.",
-              "prepTime": "10 mins",
-              "cookTime": "5 mins",
+              "description": "A tangy, sweet Moroccan-style tamarind drink scented with orange blossom water and served chilled.",
+              "prepTime": "1 hr 15 mins",
+              "cookTime": "0 mins",
               "difficulty": "Easy",
-              "servings": 4
+              "servings": 6
             },
             {
               "slug": "moroccan-ginger-tea",
               "name": "Moroccan Ginger Tea",
-              "description": "An invigorating hot brew of fresh ginger root, lemon, and honey with cinnamon and black pepper.",
+              "description": "A warming Moroccan-style tea infused with fresh ginger, green tea, mint, and a little sweetness.",
               "prepTime": "5 mins",
               "cookTime": "10 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "fresh-orange-juice",
               "name": "Fresh Orange Juice",
-              "description": "Freshly squeezed Moroccan navel oranges, famously sweet and pressed to order at every Jemaa el-Fna stall.",
-              "prepTime": "5 mins",
+              "description": "Fresh Moroccan orange juice is bright and citrusy, lightly sweetened and scented with orange blossom water.",
+              "prepTime": "10 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "carob-drink",
               "name": "Carob Drink",
-              "description": "A warming, mildly sweet drink brewed from dried carob pods, traditionally consumed for its nutritional properties.",
-              "prepTime": "5 mins",
-              "cookTime": "15 mins",
+              "description": "A gently spiced Moroccan carob drink, simmered from dried carob pods, strained, and served chilled.",
+              "prepTime": "10 mins",
+              "cookTime": "35 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "leben",
               "name": "Leben",
-              "description": "A refreshing fermented milk drink similar to thin yogurt, enjoyed alongside savory Moroccan dishes or on its own.",
-              "prepTime": "5 mins",
+              "description": "Leben is a cool, tangy Moroccan cultured-milk drink with a smooth, pourable consistency.",
+              "prepTime": "10 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             }
           ]
         }
@@ -905,9 +905,9 @@
             {
               "slug": "panna-cotta",
               "name": "Panna Cotta",
-              "description": "A silky set cream dessert from Piedmont, typically served with a fresh berry coulis or caramel sauce.",
-              "prepTime": "10 mins",
-              "cookTime": "10 mins",
+              "description": "Silky vanilla panna cotta made with cream and milk, set with agar and served with a simple berry sauce.",
+              "prepTime": "15 mins",
+              "cookTime": "5 mins",
               "difficulty": "Easy",
               "servings": 6
             },
@@ -983,9 +983,9 @@
             {
               "slug": "cornetto",
               "name": "Cornetto",
-              "description": "Italy's beloved crescent pastry, lighter and sweeter than a croissant, enjoyed plain or filled with jam or custard.",
-              "prepTime": "30 mins",
-              "cookTime": "20 mins",
+              "description": "A lightly sweet, buttery Italian breakfast pastry with a soft, tender crumb and golden crescent shape.",
+              "prepTime": "4 hrs 30 mins",
+              "cookTime": "18 mins",
               "difficulty": "Hard",
               "servings": 8
             },
@@ -1001,11 +1001,11 @@
             {
               "slug": "fette-biscottate",
               "name": "Fette Biscottate with Jam",
-              "description": "Thin, crispy twice-baked bread slices spread with artisanal jam or honey, an everyday Italian breakfast staple.",
-              "prepTime": "5 mins",
-              "cookTime": "0 mins",
-              "difficulty": "Easy",
-              "servings": 2
+              "description": "Crisp Italian twice-baked breakfast rusks served with sweet fruit jam.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr",
+              "difficulty": "Medium",
+              "servings": 8
             },
             {
               "slug": "brioche-col-tuppo",
@@ -1079,10 +1079,10 @@
             {
               "slug": "espresso",
               "name": "Espresso",
-              "description": "A concentrated shot of coffee brewed under pressure, the cornerstone of Italian coffee culture and daily life.",
-              "prepTime": "2 mins",
-              "cookTime": "0 mins",
-              "difficulty": "Easy",
+              "description": "A single shot of rich, concentrated coffee brewed by forcing hot water through finely ground coffee.",
+              "prepTime": "5 mins",
+              "cookTime": "1 min",
+              "difficulty": "Medium",
               "servings": 1
             },
             {
@@ -1184,10 +1184,10 @@
             {
               "slug": "sushi-platter",
               "name": "Sushi Platter",
-              "description": "An assortment of nigiri and maki rolls crafted from vinegared rice, ultra-fresh fish, and seasonal toppings.",
-              "prepTime": "30 mins",
+              "description": "A colorful Japanese platter of seasoned sushi rice, fresh fish, crisp vegetables, nori, and classic accompaniments.",
+              "prepTime": "40 mins",
               "cookTime": "20 mins",
-              "difficulty": "Hard",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
@@ -1280,9 +1280,9 @@
             {
               "slug": "miso-soup",
               "name": "Miso Soup",
-              "description": "A daily Japanese staple of dashi broth enriched with miso paste, silken tofu, wakame, and sliced spring onion.",
-              "prepTime": "5 mins",
-              "cookTime": "10 mins",
+              "description": "A savory Japanese soup with kombu-shiitake broth, miso, tofu, wakame, and scallions.",
+              "prepTime": "10 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
               "servings": 4
             },
@@ -1334,11 +1334,11 @@
             {
               "slug": "oden",
               "name": "Oden",
-              "description": "A winter one-pot of daikon, fish cakes, boiled eggs, and konnyaku slowly simmered in a delicate dashi broth.",
-              "prepTime": "20 mins",
+              "description": "Oden is a gently simmered Japanese stew of daikon, eggs, konnyaku, potatoes, and fish cakes in a savory kombu and bonito broth.",
+              "prepTime": "25 mins",
               "cookTime": "1 hr 30 mins",
-              "difficulty": "Easy",
-              "servings": 6
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "torijiru",
@@ -1376,8 +1376,8 @@
             {
               "slug": "takoyaki",
               "name": "Takoyaki",
-              "description": "Round Osaka-style balls of savory batter filled with diced octopus, drizzled with mayo and bonito flakes.",
-              "prepTime": "15 mins",
+              "description": "Takoyaki are crisp, golden Japanese batter balls filled with tender octopus and finished with savory sauce, mayonnaise, and seaweed.",
+              "prepTime": "20 mins",
               "cookTime": "15 mins",
               "difficulty": "Medium",
               "servings": 4
@@ -1385,11 +1385,11 @@
             {
               "slug": "taiyaki",
               "name": "Taiyaki",
-              "description": "Fish-shaped waffle cakes with a crisp outer shell filled with sweet red bean paste or custard cream.",
-              "prepTime": "15 mins",
+              "description": "Taiyaki are crisp, fish-shaped Japanese cakes with a soft center of sweet red bean paste.",
+              "prepTime": "20 mins",
               "cookTime": "20 mins",
               "difficulty": "Medium",
-              "servings": 8
+              "servings": 6
             },
             {
               "slug": "yakisoba",
@@ -1421,11 +1421,11 @@
             {
               "slug": "ikayaki",
               "name": "Ikayaki",
-              "description": "Whole grilled squid basted with soy sauce on a skewer, a quintessential Japanese festival street snack.",
-              "prepTime": "5 mins",
+              "description": "Ikayaki is tender whole squid grilled and brushed with a savory-sweet soy glaze.",
+              "prepTime": "15 mins",
               "cookTime": "10 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 2
             },
             {
               "slug": "dango",
@@ -1490,20 +1490,20 @@
             {
               "slug": "matcha-ice-cream",
               "name": "Matcha Ice Cream",
-              "description": "Intensely flavored green tea ice cream made with ceremonial-grade matcha for a bittersweet, creamy finish.",
-              "prepTime": "15 mins",
-              "cookTime": "0 mins",
-              "difficulty": "Easy",
-              "servings": 4
+              "description": "Creamy Japanese-style ice cream infused with vibrant matcha and balanced sweetness.",
+              "prepTime": "20 mins",
+              "cookTime": "10 mins",
+              "difficulty": "Medium",
+              "servings": 6
             },
             {
               "slug": "wagashi",
               "name": "Wagashi",
-              "description": "Artisan Japanese confections of bean paste and mochi shaped into seasonal motifs, served alongside matcha.",
+              "description": "Nerikiri is a delicate Japanese wagashi made from smooth white bean paste and soft, sweet rice dough, shaped into small decorative sweets.",
               "prepTime": "30 mins",
-              "cookTime": "20 mins",
-              "difficulty": "Hard",
-              "servings": 12
+              "cookTime": "10 mins",
+              "difficulty": "Medium",
+              "servings": 8
             },
             {
               "slug": "anmitsu",
@@ -1544,19 +1544,19 @@
             {
               "slug": "yokan",
               "name": "Yokan",
-              "description": "A firm, elegant jelly of sweet red bean paste and agar set into blocks and sliced into refined portions.",
-              "prepTime": "15 mins",
-              "cookTime": "20 mins",
+              "description": "A smooth, gently sweet Japanese red bean jelly made with adzuki bean paste and agar.",
+              "prepTime": "10 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
-              "servings": 10
+              "servings": 8
             },
             {
               "slug": "crepe-cake",
               "name": "Mille Crêpe Cake",
-              "description": "Hundreds of paper-thin crepes layered with lightly sweetened whipped cream into a spectacular tower of texture.",
-              "prepTime": "60 mins",
-              "cookTime": "30 mins",
-              "difficulty": "Hard",
+              "description": "A Japanese-style mille crêpe cake made with thin, tender crêpes layered with vanilla pastry cream and whipped cream.",
+              "prepTime": "30 mins",
+              "cookTime": "45 mins",
+              "difficulty": "Medium",
               "servings": 8
             }
           ]
@@ -1595,11 +1595,11 @@
             {
               "slug": "ochazuke",
               "name": "Ochazuke",
-              "description": "Leftover rice revived by pouring hot green tea or dashi over it, topped with pickles, nori, and sesame.",
-              "prepTime": "5 mins",
-              "cookTime": "5 mins",
+              "description": "Ochazuke is a comforting bowl of rice topped with savory garnishes and hot green tea.",
+              "prepTime": "10 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 2
             },
             {
               "slug": "okayu",
@@ -1622,11 +1622,11 @@
             {
               "slug": "onsen-tamago",
               "name": "Onsen Tamago",
-              "description": "Eggs slow-cooked in hot spring-temperature water until the white is barely set and the yolk remains silken.",
-              "prepTime": "5 mins",
-              "cookTime": "15 mins",
-              "difficulty": "Easy",
-              "servings": 2
+              "description": "Onsen tamago is a gently cooked Japanese egg with a silky, softly set white and a creamy yolk, served with a light kombu and bonito broth.",
+              "prepTime": "10 mins",
+              "cookTime": "30 mins",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "tsukemono",
@@ -1664,7 +1664,7 @@
             {
               "slug": "matcha",
               "name": "Matcha",
-              "description": "Ceremonial-grade powdered green tea whisked with hot water into a frothy, vibrant, bittersweet bowl.",
+              "description": "A traditional Japanese matcha is a finely whisked, vibrant green tea made with matcha powder and hot water.",
               "prepTime": "5 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
@@ -1769,26 +1769,26 @@
             {
               "slug": "butter-chicken",
               "name": "Butter Chicken",
-              "description": "Tandoor-roasted chicken simmered in a velvety tomato, cream, and butter sauce scented with fenugreek leaves.",
-              "prepTime": "20 mins",
-              "cookTime": "45 mins",
+              "description": "Tender marinated halal chicken is simmered in a creamy tomato, butter, and spice sauce.",
+              "prepTime": "25 mins",
+              "cookTime": "40 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "chicken-biryani",
               "name": "Chicken Biryani",
-              "description": "Fragrant basmati rice layered with spiced chicken, saffron, caramelized onions, and sealed for the dum steam.",
+              "description": "Fragrant basmati rice is layered with spiced halal chicken, herbs, and saffron milk for a satisfying Indian main dish.",
               "prepTime": "30 mins",
               "cookTime": "1 hr",
-              "difficulty": "Hard",
+              "difficulty": "Medium",
               "servings": 6
             },
             {
               "slug": "palak-paneer",
               "name": "Palak Paneer",
-              "description": "Fresh Indian cottage cheese cubes nestled in a vibrant, silky sauce of pureed spinach and aromatic spices.",
-              "prepTime": "15 mins",
+              "description": "Palak paneer is a comforting Indian main dish of soft paneer simmered in a spiced, creamy spinach sauce.",
+              "prepTime": "20 mins",
               "cookTime": "30 mins",
               "difficulty": "Medium",
               "servings": 4
@@ -1796,7 +1796,7 @@
             {
               "slug": "lamb-rogan-josh",
               "name": "Lamb Rogan Josh",
-              "description": "A Kashmiri slow-braised lamb curry with vivid red color from Kashmiri chilies, fennel, and dried ginger.",
+              "description": "Tender halal lamb simmers in a rich, warmly spiced yogurt sauce with Kashmiri chili, ginger, and aromatic whole spices.",
               "prepTime": "20 mins",
               "cookTime": "1 hr 30 mins",
               "difficulty": "Medium",
@@ -1805,54 +1805,54 @@
             {
               "slug": "dal-makhani",
               "name": "Dal Makhani",
-              "description": "Whole black lentils and kidney beans slow-cooked overnight with butter, cream, and tomatoes in a smoky tandoor.",
-              "prepTime": "15 mins",
-              "cookTime": "8 hrs",
+              "description": "Slow-cooked whole black lentils and kidney beans simmered with tomatoes, warming spices, butter, and cream.",
+              "prepTime": "8 hrs 20 mins",
+              "cookTime": "2 hrs",
               "difficulty": "Medium",
               "servings": 6
             },
             {
               "slug": "chole-bhature",
               "name": "Chole Bhature",
-              "description": "Spiced chickpea curry served with pillowy deep-fried leavened bread, a beloved Punjabi street meal.",
-              "prepTime": "20 mins",
-              "cookTime": "45 mins",
+              "description": "Spiced chickpeas simmered in a rich onion-tomato gravy, served with fluffy, deep-fried bhature.",
+              "prepTime": "2 hrs 30 mins",
+              "cookTime": "1 hr",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "fish-curry",
               "name": "Kerala Fish Curry",
-              "description": "Fresh fish fillets simmered in a tangy coconut milk gravy with kokum, green chilies, and curry leaves.",
-              "prepTime": "15 mins",
-              "cookTime": "25 mins",
-              "difficulty": "Easy",
-              "servings": 4
-            },
-            {
-              "slug": "tandoori-chicken",
-              "name": "Tandoori Chicken",
-              "description": "Chicken marinated in yogurt and a bold spice blend, charred in a ripping-hot tandoor oven until smoky and tender.",
+              "description": "Kerala fish curry features tender fish simmered in a tangy, spicy gravy with curry leaves and kudampuli.",
               "prepTime": "20 mins",
               "cookTime": "25 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
+              "slug": "tandoori-chicken",
+              "name": "Tandoori Chicken",
+              "description": "Halal chicken thighs are marinated in spiced yogurt, then roasted until tender with a charred, flavorful exterior.",
+              "prepTime": "4 hrs 20 mins",
+              "cookTime": "35 mins",
+              "difficulty": "Medium",
+              "servings": 4
+            },
+            {
               "slug": "aloo-gobi",
               "name": "Aloo Gobi",
-              "description": "A dry-style vegetarian dish of potatoes and cauliflower pan-tossed with turmeric, cumin, and garam masala.",
-              "prepTime": "10 mins",
-              "cookTime": "30 mins",
+              "description": "Aloo gobi is a warmly spiced Indian dish of tender potatoes and cauliflower cooked with aromatics and finished with fresh cilantro.",
+              "prepTime": "20 mins",
+              "cookTime": "35 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "chicken-tikka-masala",
               "name": "Chicken Tikka Masala",
-              "description": "Charred chicken tikka pieces folded into a rich, spiced tomato and cream masala sauce.",
-              "prepTime": "20 mins",
-              "cookTime": "40 mins",
+              "description": "Tender yogurt-marinated chicken is charred and simmered in a spiced tomato and cream sauce.",
+              "prepTime": "30 mins",
+              "cookTime": "45 mins",
               "difficulty": "Medium",
               "servings": 4
             }
@@ -1865,91 +1865,91 @@
             {
               "slug": "dal-tadka",
               "name": "Dal Tadka",
-              "description": "Yellow toor lentils cooked until creamy, finished with a sizzling tarka of ghee, cumin, garlic, and dried chilies.",
-              "prepTime": "10 mins",
-              "cookTime": "35 mins",
+              "description": "Toor dal simmered until creamy and finished with a fragrant tempering of cumin, garlic, tomato, and spices.",
+              "prepTime": "15 mins",
+              "cookTime": "50 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "rasam",
               "name": "Rasam",
-              "description": "A thin, intensely peppery and tamarind-soured South Indian broth drunk as a digestive or served over rice.",
-              "prepTime": "10 mins",
-              "cookTime": "20 mins",
+              "description": "A tangy, peppery South Indian soup with tomato, tamarind, lentils, and fragrant spices.",
+              "prepTime": "15 mins",
+              "cookTime": "25 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "mulligatawny",
               "name": "Mulligatawny Soup",
-              "description": "An Anglo-Indian lentil and chicken soup spiced with curry powder, enriched with coconut milk and apple.",
-              "prepTime": "15 mins",
-              "cookTime": "40 mins",
-              "difficulty": "Easy",
+              "description": "A warming spiced soup of halal chicken, red lentils, rice, and apple, finished with lemon.",
+              "prepTime": "20 mins",
+              "cookTime": "45 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "sambar",
               "name": "Sambar",
-              "description": "A South Indian toor lentil stew with seasonal vegetables and tamarind, tempered with mustard seeds and curry leaves.",
-              "prepTime": "15 mins",
-              "cookTime": "35 mins",
-              "difficulty": "Easy",
-              "servings": 6
+              "description": "A hearty South Indian lentil stew simmered with vegetables, tamarind, and aromatic spices.",
+              "prepTime": "20 mins",
+              "cookTime": "45 mins",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "shorba",
               "name": "Shorba",
-              "description": "An aromatic spiced broth of chicken or lamb simmered with ginger, coriander, and warming whole spices.",
-              "prepTime": "10 mins",
-              "cookTime": "30 mins",
+              "description": "Indian chicken shorba is a light, warmly spiced soup simmered with chicken, aromatics and fresh herbs.",
+              "prepTime": "15 mins",
+              "cookTime": "50 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "kerala-fish-stew",
               "name": "Kerala Fish Stew",
-              "description": "A gently spiced coconut milk stew with fish, potato, and green chilies from the backwaters of Kerala.",
-              "prepTime": "15 mins",
+              "description": "Kerala fish stew features tender fish simmered gently with coconut milk, curry leaves, ginger, and green chilies.",
+              "prepTime": "20 mins",
               "cookTime": "25 mins",
-              "difficulty": "Easy",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "yellow-dal-soup",
               "name": "Yellow Dal Soup",
-              "description": "A light, nourishing soup of yellow moong lentils seasoned with turmeric, lemon, and a tempering of ghee.",
+              "description": "A comforting Indian soup of tender yellow mung dal simmered with turmeric and finished with a fragrant cumin tempering.",
               "prepTime": "10 mins",
-              "cookTime": "25 mins",
+              "cookTime": "35 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "tomato-shorba",
               "name": "Tomato Shorba",
-              "description": "A velvety roasted tomato soup scented with cardamom and black pepper, garnished with cream and coriander.",
-              "prepTime": "10 mins",
-              "cookTime": "30 mins",
+              "description": "Tomato shorba is a light, warmly spiced Indian tomato soup finished with fresh coriander.",
+              "prepTime": "15 mins",
+              "cookTime": "35 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "paya-soup",
               "name": "Paya Soup",
-              "description": "Slow-cooked lamb trotters in a deeply gelatinous broth spiced with ginger, garlic, and warming whole spices.",
-              "prepTime": "20 mins",
-              "cookTime": "4 hrs",
+              "description": "Paya soup is a slow-simmered Indian broth of lamb trotters, warming spices, ginger, and garlic, finished with fresh coriander and lemon.",
+              "prepTime": "30 mins",
+              "cookTime": "3 hrs 30 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "rajma",
               "name": "Rajma",
-              "description": "Tender red kidney beans cooked in a thick onion-tomato masala, a North Indian staple served over rice.",
-              "prepTime": "10 mins",
-              "cookTime": "1 hr",
-              "difficulty": "Easy",
+              "description": "Rajma is a hearty Indian kidney bean curry simmered with tomatoes, onions, ginger, garlic, and warming spices.",
+              "prepTime": "15 mins",
+              "cookTime": "1 hr 30 mins",
+              "difficulty": "Medium",
               "servings": 4
             }
           ]
@@ -1961,91 +1961,91 @@
             {
               "slug": "pani-puri",
               "name": "Pani Puri",
-              "description": "Hollow, crispy semolina spheres filled with spiced potato and dunked in tangy tamarind and mint water.",
+              "description": "Crisp semolina puris are filled with spiced potato and chickpeas, then served with cool, tangy mint-tamarind water.",
               "prepTime": "30 mins",
-              "cookTime": "20 mins",
-              "difficulty": "Hard",
-              "servings": 6
+              "cookTime": "25 mins",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "vada-pav",
               "name": "Vada Pav",
-              "description": "Mumbai's beloved street burger of spiced mashed potato fritter tucked into a soft pav bun with chutneys.",
-              "prepTime": "20 mins",
-              "cookTime": "20 mins",
+              "description": "Spiced mashed-potato fritters are dipped in chickpea batter, fried until crisp, and served in soft pav with chutneys.",
+              "prepTime": "25 mins",
+              "cookTime": "30 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "pav-bhaji",
               "name": "Pav Bhaji",
-              "description": "A buttery spiced vegetable mash served with soft bread rolls griddled in a generous slick of butter.",
-              "prepTime": "15 mins",
-              "cookTime": "30 mins",
+              "description": "Pav bhaji is a buttery, spiced mash of vegetables served with toasted pav rolls, lemon, and fresh cilantro.",
+              "prepTime": "20 mins",
+              "cookTime": "35 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "samosa",
               "name": "Samosa",
-              "description": "Crispy fried pastry triangles stuffed with spiced potatoes and peas, served hot with tamarind and mint chutney.",
-              "prepTime": "30 mins",
-              "cookTime": "25 mins",
+              "description": "Crisp, golden pastry parcels filled with spiced potatoes and peas, served as a savory Indian street food.",
+              "prepTime": "35 mins",
+              "cookTime": "35 mins",
               "difficulty": "Medium",
-              "servings": 8
+              "servings": 4
             },
             {
               "slug": "aloo-tikki",
               "name": "Aloo Tikki",
-              "description": "Pan-fried potato and pea patties seasoned with chaat masala, served with yogurt and sweet-sour chutney.",
-              "prepTime": "20 mins",
-              "cookTime": "15 mins",
+              "description": "Crisp, golden potato patties seasoned with warming spices and fresh herbs, with a tender potato-and-pea center.",
+              "prepTime": "25 mins",
+              "cookTime": "25 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "bhel-puri",
               "name": "Bhel Puri",
-              "description": "A crunchy Mumbai chaat of puffed rice, sev, onion, tomato, and chutneys tossed together moments before serving.",
-              "prepTime": "15 mins",
-              "cookTime": "0 mins",
-              "difficulty": "Easy",
+              "description": "Bhel puri is a crisp, tangy Indian street-food snack of puffed rice, potatoes, vegetables, chutneys, and sev.",
+              "prepTime": "20 mins",
+              "cookTime": "15 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "kathi-roll",
               "name": "Kathi Roll",
-              "description": "A Kolkata street classic of flaky paratha wrapped around marinated chicken or paneer with onion and chutney.",
-              "prepTime": "20 mins",
-              "cookTime": "20 mins",
+              "description": "A flaky paratha wraps spiced halal chicken, sliced onion, green chili, and fresh coriander for a savory Indian street-food roll.",
+              "prepTime": "30 mins",
+              "cookTime": "25 mins",
               "difficulty": "Medium",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "dahi-puri",
               "name": "Dahi Puri",
-              "description": "Crispy puri shells filled with potato, topped with cool yogurt, tamarind chutney, and a dusting of chaat masala.",
-              "prepTime": "15 mins",
-              "cookTime": "0 mins",
-              "difficulty": "Easy",
+              "description": "Crisp hollow puris filled with spiced potato and chickpeas, then topped with cool yogurt, tangy chutneys, and crunchy sev.",
+              "prepTime": "25 mins",
+              "cookTime": "20 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "sev-puri",
               "name": "Sev Puri",
-              "description": "Flat puris topped with potato, chutneys, and a blizzard of crispy chickpea-flour sev for a bold chaat bite.",
-              "prepTime": "15 mins",
-              "cookTime": "0 mins",
+              "description": "Crisp papdi topped with spiced potatoes, fresh vegetables, tangy chutneys, and crunchy sev makes a bright, savory Indian street-food snack.",
+              "prepTime": "20 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "chaat",
               "name": "Papdi Chaat",
-              "description": "Crunchy fried papdi wafers piled with chickpeas, potato, yogurt, tamarind, and green chutney in every bite.",
-              "prepTime": "20 mins",
-              "cookTime": "10 mins",
-              "difficulty": "Easy",
+              "description": "Crisp papdi are topped with potatoes, chickpeas, creamy yogurt, tangy chutneys, and crunchy sev for a lively Indian street-food snack.",
+              "prepTime": "25 mins",
+              "cookTime": "20 mins",
+              "difficulty": "Medium",
               "servings": 4
             }
           ]
@@ -2057,71 +2057,71 @@
             {
               "slug": "gulab-jamun",
               "name": "Gulab Jamun",
-              "description": "Soft milk-solid dumplings deep-fried until dark golden and soaked in rose and cardamom-scented sugar syrup.",
-              "prepTime": "20 mins",
-              "cookTime": "30 mins",
+              "description": "Soft, golden milk-solid dumplings are fried gently and soaked in fragrant cardamom and rose syrup.",
+              "prepTime": "25 mins",
+              "cookTime": "35 mins",
               "difficulty": "Medium",
-              "servings": 12
+              "servings": 6
             },
             {
               "slug": "rasgulla",
               "name": "Rasgulla",
-              "description": "Delicate spongy chenna cheese balls simmered in light sugar syrup, a Bengali classic light as a cloud.",
+              "description": "Soft, spongy chenna dumplings simmered in a light sugar syrup make this classic Indian dessert.",
               "prepTime": "30 mins",
-              "cookTime": "20 mins",
-              "difficulty": "Hard",
-              "servings": 12
+              "cookTime": "45 mins",
+              "difficulty": "Medium",
+              "servings": 6
             },
             {
               "slug": "kheer",
               "name": "Kheer",
-              "description": "Creamy slow-cooked rice pudding simmered in whole milk with sugar, cardamom, saffron, and scattered rose petals.",
+              "description": "Kheer is a creamy Indian rice pudding gently simmered with milk, sugar, cardamom, and nuts.",
               "prepTime": "10 mins",
-              "cookTime": "45 mins",
+              "cookTime": "1 hr",
               "difficulty": "Easy",
               "servings": 6
             },
             {
               "slug": "jalebi",
               "name": "Jalebi",
-              "description": "Pretzel-shaped batter spirals deep-fried to a crisp, then dunked in saffron syrup for a sticky, sugary sweet.",
-              "prepTime": "15 mins",
-              "cookTime": "20 mins",
+              "description": "Crisp, golden spirals of fermented batter are fried and soaked in fragrant cardamom-saffron syrup.",
+              "prepTime": "8 hrs 20 mins",
+              "cookTime": "30 mins",
               "difficulty": "Medium",
-              "servings": 8
+              "servings": 6
             },
             {
               "slug": "ladoo",
               "name": "Besan Ladoo",
-              "description": "Round gram flour sweets roasted in ghee with sugar and cardamom, rolled into golden balls for festive occasions.",
-              "prepTime": "10 mins",
-              "cookTime": "25 mins",
+              "description": "Besan ladoo are rich, fragrant Indian sweets made from roasted chickpea flour, ghee, sugar, cardamom, and nuts.",
+              "prepTime": "15 mins",
+              "cookTime": "30 mins",
               "difficulty": "Easy",
-              "servings": 20
+              "servings": 12
             },
             {
               "slug": "halwa",
               "name": "Gajar Halwa",
-              "description": "Slow-cooked carrot halwa stirred in ghee and milk until thick, sweetened with sugar and topped with cashews.",
-              "prepTime": "15 mins",
-              "cookTime": "45 mins",
-              "difficulty": "Easy",
+              "description": "Gajar halwa is a rich Indian dessert of grated carrots slowly cooked with milk, sugar, ghee, cardamom, and nuts.",
+              "prepTime": "20 mins",
+              "cookTime": "1 hr 15 mins",
+              "difficulty": "Medium",
               "servings": 6
             },
             {
               "slug": "kulfi",
               "name": "Kulfi",
-              "description": "Dense Indian ice cream made from reduced milk and cream, set in a mold with pistachios and rose water.",
+              "description": "Kulfi is a dense, creamy Indian frozen dessert flavored with cardamom, saffron, and chopped nuts.",
               "prepTime": "15 mins",
-              "cookTime": "30 mins",
-              "difficulty": "Easy",
+              "cookTime": "1 hr 30 mins",
+              "difficulty": "Medium",
               "servings": 6
             },
             {
               "slug": "barfi",
               "name": "Barfi",
-              "description": "A fudge-like milk-solid sweet flavored with pistachio, coconut, or chocolate and cut into neat diamond shapes.",
-              "prepTime": "10 mins",
+              "description": "Soft, rich milk barfi flavored with cardamom and topped with chopped nuts.",
+              "prepTime": "15 mins",
               "cookTime": "25 mins",
               "difficulty": "Medium",
               "servings": 16
@@ -2129,20 +2129,20 @@
             {
               "slug": "malpua",
               "name": "Malpua",
-              "description": "Fluffy semolina pancakes fried in ghee and soaked in sugar syrup, garnished with chopped nuts and cream.",
-              "prepTime": "15 mins",
-              "cookTime": "20 mins",
-              "difficulty": "Easy",
-              "servings": 8
+              "description": "Malpua are soft-centered, golden Indian pancakes flavored with fennel and cardamom, then dipped in fragrant sugar syrup.",
+              "prepTime": "35 mins",
+              "cookTime": "30 mins",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "ras-malai",
               "name": "Ras Malai",
-              "description": "Soft chenna cheese discs soaked in chilled saffron and cardamom-scented reduced milk for a luxurious dessert.",
+              "description": "Soft, spongy fresh-cheese dumplings soak up creamy cardamom- and saffron-scented milk, finished with chopped pistachios.",
               "prepTime": "30 mins",
-              "cookTime": "40 mins",
-              "difficulty": "Hard",
-              "servings": 8
+              "cookTime": "1 hr 10 mins",
+              "difficulty": "Medium",
+              "servings": 6
             }
           ]
         },
@@ -2153,44 +2153,44 @@
             {
               "slug": "masala-dosa",
               "name": "Masala Dosa",
-              "description": "A crispy, wafer-thin fermented crepe from South India filled with spiced potato masala and served with chutneys.",
-              "prepTime": "20 mins",
-              "cookTime": "10 mins",
+              "description": "Crisp, fermented rice-and-lentil crepes filled with warmly spiced potato masala make a satisfying Indian breakfast.",
+              "prepTime": "10 hrs",
+              "cookTime": "30 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "idli-sambar",
               "name": "Idli with Sambar",
-              "description": "Steamed fermented rice and lentil cakes served alongside a rich lentil and vegetable sambar and coconut chutney.",
-              "prepTime": "20 mins",
-              "cookTime": "15 mins",
+              "description": "Soft, steamed rice-and-lentil idlis served with a tangy, spiced vegetable and lentil sambar.",
+              "prepTime": "10 hrs",
+              "cookTime": "45 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "poha",
               "name": "Poha",
-              "description": "Flattened rice flakes tempered with mustard seeds, curry leaves, onion, and turmeric for a light, quick breakfast.",
-              "prepTime": "10 mins",
-              "cookTime": "10 mins",
-              "difficulty": "Easy",
-              "servings": 2
-            },
-            {
-              "slug": "upma",
-              "name": "Upma",
-              "description": "Roasted semolina porridge cooked with ghee, mustard seeds, vegetables, and curry leaves until fluffy and dry.",
+              "description": "Poha is a light Indian breakfast of softened flattened rice tossed with onion, turmeric, peanuts, and fresh lemon.",
               "prepTime": "10 mins",
               "cookTime": "15 mins",
               "difficulty": "Easy",
               "servings": 2
             },
             {
+              "slug": "upma",
+              "name": "Upma",
+              "description": "Upma is a savory South Indian breakfast of toasted semolina cooked with spices, curry leaves, and aromatics until soft and fluffy.",
+              "prepTime": "10 mins",
+              "cookTime": "20 mins",
+              "difficulty": "Easy",
+              "servings": 4
+            },
+            {
               "slug": "aloo-paratha",
               "name": "Aloo Paratha",
-              "description": "Whole wheat flatbreads stuffed with spiced mashed potato, pan-fried in butter and served with yogurt and pickle.",
-              "prepTime": "20 mins",
+              "description": "Aloo paratha is a golden, pan-cooked flatbread filled with spiced mashed potatoes and served warm.",
+              "prepTime": "25 mins",
               "cookTime": "20 mins",
               "difficulty": "Medium",
               "servings": 4
@@ -2198,46 +2198,46 @@
             {
               "slug": "puri-bhaji",
               "name": "Puri Bhaji",
-              "description": "Deep-fried puffed wheat puris served alongside a dry potato subzi seasoned with mustard seeds and turmeric.",
-              "prepTime": "20 mins",
-              "cookTime": "25 mins",
+              "description": "Puri Bhaji pairs crisp, golden whole-wheat puris with a warmly spiced potato and onion bhaji.",
+              "prepTime": "25 mins",
+              "cookTime": "35 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "medu-vada",
               "name": "Medu Vada",
-              "description": "Crispy ring-shaped urad lentil fritters served with coconut chutney and sambar, a South Indian breakfast staple.",
-              "prepTime": "20 mins",
-              "cookTime": "20 mins",
+              "description": "Crisp, golden doughnut-shaped fritters made from seasoned urad dal with a soft, savory center.",
+              "prepTime": "4 hrs 20 mins",
+              "cookTime": "25 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "uttapam",
               "name": "Uttapam",
-              "description": "Thick, fluffy rice and lentil pancakes topped with onions, tomatoes, and green chilies cooked on a griddle.",
-              "prepTime": "10 mins",
-              "cookTime": "15 mins",
-              "difficulty": "Easy",
+              "description": "Uttapam is a soft, savory South Indian pancake made from fermented rice and lentil batter, topped with onion, tomato, green chili, and coriander.",
+              "prepTime": "12 hrs 30 mins",
+              "cookTime": "25 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "halwa-puri",
               "name": "Halwa Puri",
-              "description": "A festive Pakistani-influenced breakfast of semolina halwa, fluffy puris, spiced chickpeas, and pickled mango.",
+              "description": "Halwa puri pairs crisp, golden wheat puris with warm, sweet semolina halwa flavored with cardamom.",
               "prepTime": "25 mins",
-              "cookTime": "30 mins",
+              "cookTime": "35 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "paratha",
               "name": "Paratha with Pickle",
-              "description": "Flaky layered whole wheat flatbreads cooked with ghee until golden, served with tangy mango pickle and lassi.",
-              "prepTime": "15 mins",
-              "cookTime": "15 mins",
-              "difficulty": "Easy",
+              "description": "Golden, flaky whole-wheat parathas are served warm with a tangy, spiced mango pickle.",
+              "prepTime": "20 mins",
+              "cookTime": "20 mins",
+              "difficulty": "Medium",
               "servings": 4
             }
           ]
@@ -2249,17 +2249,17 @@
             {
               "slug": "masala-chai",
               "name": "Masala Chai",
-              "description": "Robust black tea simmered with ginger, cardamom, cinnamon, and cloves, sweetened and finished with whole milk.",
+              "description": "Masala chai is a warming Indian tea brewed with milk, black tea, ginger, and aromatic spices.",
               "prepTime": "5 mins",
               "cookTime": "10 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "mango-lassi",
               "name": "Mango Lassi",
-              "description": "A thick, refreshing blend of ripe Alphonso mango pulp and cool yogurt, lightly sweetened and scented with cardamom.",
-              "prepTime": "5 mins",
+              "description": "A cool, creamy Indian drink blending ripe mango with yogurt, milk, sugar, and cardamom.",
+              "prepTime": "10 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 2
@@ -2267,8 +2267,8 @@
             {
               "slug": "lassi",
               "name": "Salted Lassi",
-              "description": "Chilled yogurt blended with water, a pinch of salt, roasted cumin, and fresh mint for a savory cooling drink.",
-              "prepTime": "5 mins",
+              "description": "Salted lassi is a cool, savory Indian drink made by blending yogurt with water, salt, and toasted cumin.",
+              "prepTime": "10 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 2
@@ -2276,17 +2276,17 @@
             {
               "slug": "nimbu-pani",
               "name": "Nimbu Pani",
-              "description": "Indian fresh lemonade of squeezed lime, sugar or salt, cumin, and cold water—essential on a hot day.",
-              "prepTime": "5 mins",
+              "description": "Nimbu Pani is a refreshing Indian drink made with fresh lemon juice, water, sugar, salt, and a hint of roasted cumin.",
+              "prepTime": "10 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "thandai",
               "name": "Thandai",
-              "description": "A festive chilled milk drink blended with almonds, poppy seeds, rose petals, and saffron for Holi celebrations.",
-              "prepTime": "15 mins",
+              "description": "Thandai is a chilled, creamy milk drink flavored with nuts, seeds, cardamom, saffron, and rose petals.",
+              "prepTime": "25 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 4
@@ -2294,35 +2294,35 @@
             {
               "slug": "aam-panna",
               "name": "Aam Panna",
-              "description": "A cooling summer drink of raw green mango boiled and blended with cumin, mint, and sugar to beat the heat.",
-              "prepTime": "15 mins",
-              "cookTime": "15 mins",
+              "description": "Aam panna is a tangy, sweet Indian drink made with green mango, mint, and roasted cumin.",
+              "prepTime": "10 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "rose-sharbat",
               "name": "Rose Sharbat",
-              "description": "A fragrant chilled drink of rose syrup, milk or water, and basil seeds, poured over ice for a floral refresher.",
-              "prepTime": "5 mins",
-              "cookTime": "0 mins",
+              "description": "A fragrant Indian rose drink made by steeping rose petals in a lightly spiced sugar syrup and diluting it with chilled water.",
+              "prepTime": "10 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 6
             },
             {
               "slug": "filter-coffee",
               "name": "Filter Coffee",
-              "description": "South Indian decoction coffee brewed in a traditional filter, blended with hot milk and frothed between tumblers.",
-              "prepTime": "10 mins",
-              "cookTime": "5 mins",
-              "difficulty": "Medium",
+              "description": "South Indian filter coffee is a strong, aromatic coffee decoction mixed with hot milk and sugar.",
+              "prepTime": "5 mins",
+              "cookTime": "15 mins",
+              "difficulty": "Easy",
               "servings": 2
             },
             {
               "slug": "jal-jeera",
               "name": "Jal Jeera",
-              "description": "A zesty spiced water of roasted cumin, tamarind, black salt, and mint, served iced as a digestive aperitif.",
-              "prepTime": "10 mins",
+              "description": "Jal jeera is a tangy, refreshing Indian drink flavored with mint, coriander, roasted cumin, and tamarind.",
+              "prepTime": "15 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 4
@@ -2330,11 +2330,11 @@
             {
               "slug": "coconut-water",
               "name": "Fresh Coconut Water",
-              "description": "Naturally sweet electrolyte-rich water drunk straight from a green tender coconut, cut open at street stalls.",
-              "prepTime": "2 mins",
+              "description": "Fresh coconut water is a light, naturally sweet drink served chilled with a little lime and mint.",
+              "prepTime": "10 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 2
             }
           ]
         }
@@ -2399,10 +2399,10 @@
             {
               "slug": "tamales",
               "name": "Tamales de Rajas con Queso",
-              "description": "Masa dough parcels stuffed with roasted poblano strips and melted cheese, steamed in corn husks.",
-              "prepTime": "60 mins",
-              "cookTime": "1 hr",
-              "difficulty": "Hard",
+              "description": "Soft corn masa tamales are filled with roasted poblano strips, sautéed onion, and melty cheese.",
+              "prepTime": "45 mins",
+              "cookTime": "1 hr 15 mins",
+              "difficulty": "Medium",
               "servings": 12
             },
             {
@@ -2486,11 +2486,11 @@
             {
               "slug": "black-bean-soup",
               "name": "Black Bean Soup",
-              "description": "Silky blended black beans seasoned with epazote and chipotle, topped with queso fresco and crispy tortilla.",
-              "prepTime": "10 mins",
-              "cookTime": "40 mins",
+              "description": "A hearty Mexican-style black bean soup seasoned with cumin and chile, finished with fresh lime and cilantro.",
+              "prepTime": "15 mins",
+              "cookTime": "1 hr 30 mins",
               "difficulty": "Easy",
-              "servings": 4
+              "servings": 6
             },
             {
               "slug": "sopa-azteca",
@@ -2573,20 +2573,20 @@
             {
               "slug": "flautas",
               "name": "Flautas",
-              "description": "Tightly rolled corn tortillas filled with chicken or potato, deep-fried until crispy and served with guacamole.",
+              "description": "Crisp rolled corn tortillas filled with seasoned shredded chicken and served with fresh toppings.",
               "prepTime": "20 mins",
-              "cookTime": "15 mins",
+              "cookTime": "40 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "churros",
               "name": "Churros con Chocolate",
-              "description": "Ridged fried choux pastry dusted in cinnamon sugar, served with a thick dark Mexican chocolate dipping sauce.",
-              "prepTime": "15 mins",
-              "cookTime": "20 mins",
+              "description": "Crisp, ridged churros are fried until golden, coated in cinnamon sugar, and served with warm, thick chocolate for dipping.",
+              "prepTime": "20 mins",
+              "cookTime": "25 mins",
               "difficulty": "Medium",
-              "servings": 6
+              "servings": 4
             },
             {
               "slug": "gorditas",
@@ -2600,10 +2600,10 @@
             {
               "slug": "tlayudas",
               "name": "Tlayuda",
-              "description": "A large, crispy Oaxacan tortilla smeared with black bean paste, Oaxacan cheese, and a choice of toppings.",
-              "prepTime": "15 mins",
-              "cookTime": "10 mins",
-              "difficulty": "Easy",
+              "description": "A large, crisp Oaxacan tortilla topped with black beans, halal beef, melty cheese, cabbage, avocado, and salsa.",
+              "prepTime": "20 mins",
+              "cookTime": "15 mins",
+              "difficulty": "Medium",
               "servings": 2
             },
             {
@@ -2660,28 +2660,28 @@
             {
               "slug": "arroz-con-leche",
               "name": "Arroz con Leche",
-              "description": "Creamy Mexican rice pudding cooked with cinnamon stick and lemon peel in whole milk until thick and fragrant.",
-              "prepTime": "5 mins",
-              "cookTime": "35 mins",
+              "description": "Creamy Mexican rice pudding gently simmered with milk, cinnamon, sugar, and a hint of vanilla.",
+              "prepTime": "10 mins",
+              "cookTime": "50 mins",
               "difficulty": "Easy",
               "servings": 6
             },
             {
               "slug": "bunuelos",
               "name": "Buñuelos",
-              "description": "Thin, crispy fried dough discs dusted with sugar and cinnamon, a traditional Christmas and Day of the Dead sweet.",
-              "prepTime": "20 mins",
-              "cookTime": "15 mins",
+              "description": "Buñuelos are crisp, thin Mexican fried pastries coated in fragrant cinnamon sugar.",
+              "prepTime": "45 mins",
+              "cookTime": "25 mins",
               "difficulty": "Medium",
-              "servings": 10
+              "servings": 8
             },
             {
               "slug": "cajeta-crepes",
               "name": "Cajeta Crepes",
-              "description": "Delicate crepes folded around a generous pour of cajeta—a rich Mexican goat-milk caramel—and topped with pecans.",
-              "prepTime": "15 mins",
-              "cookTime": "15 mins",
-              "difficulty": "Easy",
+              "description": "Tender Mexican-style crepes are filled with rich goat-milk cajeta and served warm.",
+              "prepTime": "20 mins",
+              "cookTime": "1 hr",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
@@ -2819,9 +2819,9 @@
             {
               "slug": "cafe-de-olla",
               "name": "Café de Olla",
-              "description": "Rustic Mexican coffee brewed in an earthenware pot with piloncillo, cinnamon, and a touch of clove.",
+              "description": "Café de olla is a warmly spiced Mexican coffee sweetened with piloncillo and infused with cinnamon.",
               "prepTime": "5 mins",
-              "cookTime": "10 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
               "servings": 4
             }
@@ -2843,8 +2843,8 @@
             {
               "slug": "agua-de-jamaica",
               "name": "Agua de Jamaica",
-              "description": "Tart, jewel-red hibiscus flower tea sweetened with sugar and served over ice, a staple at every Mexican market.",
-              "prepTime": "5 mins",
+              "description": "Agua de Jamaica is a bright, tart Mexican drink made by steeping dried hibiscus flowers and sweetening the ruby-red infusion.",
+              "prepTime": "10 mins",
               "cookTime": "10 mins",
               "difficulty": "Easy",
               "servings": 6
@@ -2897,9 +2897,9 @@
             {
               "slug": "champurrado",
               "name": "Champurrado",
-              "description": "A thick, warming Mexican hot chocolate thickened with masa harina and spiced with cinnamon and piloncillo.",
+              "description": "Champurrado is a thick, warming Mexican drink made with masa harina, chocolate, cinnamon, and milk.",
               "prepTime": "5 mins",
-              "cookTime": "15 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
               "servings": 4
             },
@@ -2939,91 +2939,91 @@
             {
               "slug": "iskender-kebab",
               "name": "İskender Kebab",
-              "description": "Thinly sliced döner lamb over torn pide bread, drenched in hot tomato sauce and poured-over browned butter.",
-              "prepTime": "20 mins",
-              "cookTime": "20 mins",
+              "description": "Thinly sliced halal lamb or beef is served over warm pide with tomato sauce, cool yogurt, and sizzling butter.",
+              "prepTime": "30 mins",
+              "cookTime": "35 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "adana-kebab",
               "name": "Adana Kebab",
-              "description": "Hand-minced spicy lamb kofta pressed onto wide flat skewers and grilled over charcoal, served with bulgur pilav.",
-              "prepTime": "20 mins",
-              "cookTime": "15 mins",
+              "description": "Adana kebab is a boldly seasoned skewer of halal lamb and lamb tail fat, grilled until charred outside and juicy within.",
+              "prepTime": "30 mins",
+              "cookTime": "12 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "doner-kebab",
               "name": "Döner Kebab",
-              "description": "Seasoned lamb and veal stacked on a vertical spit, slowly roasted and shaved to order into flatbread with salad.",
-              "prepTime": "30 mins",
-              "cookTime": "2 hrs",
-              "difficulty": "Hard",
-              "servings": 8
+              "description": "Thinly sliced halal lamb and beef are seasoned with yogurt and warm spices, roasted until tender, then browned for a savory Turkish-style döner kebab.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr 15 mins",
+              "difficulty": "Medium",
+              "servings": 6
             },
             {
               "slug": "lahmacun",
               "name": "Lahmacun",
-              "description": "Paper-thin flatbread topped with a spiced minced meat paste, baked crisp and rolled with parsley and lemon.",
-              "prepTime": "25 mins",
-              "cookTime": "10 mins",
+              "description": "Lahmacun is a crisp, thin Turkish flatbread topped with a savory mixture of halal minced lamb, vegetables, herbs, and warm spices.",
+              "prepTime": "30 mins",
+              "cookTime": "20 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "imam-bayildi",
               "name": "İmam Bayıldı",
-              "description": "Whole aubergine slow-braised in olive oil and stuffed with a fragrant mixture of onion, tomato, and garlic.",
-              "prepTime": "20 mins",
-              "cookTime": "45 mins",
+              "description": "İmam Bayıldı is tender eggplant filled with onions, garlic, tomatoes, and parsley, gently cooked in olive oil.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr 15 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "manti",
               "name": "Mantı",
-              "description": "Tiny hand-pinched lamb dumplings boiled and served with garlicky yogurt, browned butter, and dried mint.",
-              "prepTime": "60 mins",
-              "cookTime": "15 mins",
+              "description": "Turkish mantı are small dough dumplings filled with seasoned halal lamb and served with garlic yogurt and a warm paprika-butter sauce.",
+              "prepTime": "50 mins",
+              "cookTime": "20 mins",
               "difficulty": "Hard",
               "servings": 4
             },
             {
               "slug": "hunkar-begendi",
               "name": "Hünkâr Beğendi",
-              "description": "Ottoman braised lamb served over a velvety smoked aubergine and béchamel purée—Sultan's Delight.",
-              "prepTime": "20 mins",
-              "cookTime": "1 hr",
-              "difficulty": "Hard",
+              "description": "Tender halal lamb in a tomato-rich sauce is served over creamy, smoky eggplant purée.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr 20 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "pide",
               "name": "Pide",
-              "description": "Boat-shaped Turkish flatbread baked with toppings of minced meat, egg, or kaşar cheese and fresh herbs.",
+              "description": "Turkish pide is a soft, boat-shaped bread filled with savory halal lamb, onion, tomato, and herbs.",
               "prepTime": "30 mins",
-              "cookTime": "15 mins",
+              "cookTime": "18 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "kofte",
               "name": "Köfte",
-              "description": "Seasoned ground lamb and beef patties mixed with onion and spices, grilled and served with flatbread and salad.",
-              "prepTime": "15 mins",
-              "cookTime": "15 mins",
+              "description": "Turkish köfte are savory, seasoned beef patties with onion and parsley, browned until crisp outside and juicy inside.",
+              "prepTime": "20 mins",
+              "cookTime": "12 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "shish-kebab",
               "name": "Şiş Kebab",
-              "description": "Cubes of marinated lamb or chicken threaded onto skewers with peppers and onions, grilled over charcoal.",
-              "prepTime": "20 mins",
-              "cookTime": "15 mins",
-              "difficulty": "Easy",
+              "description": "Tender cubes of halal lamb are seasoned, threaded onto skewers, and grilled with vegetables for a savory Turkish main dish.",
+              "prepTime": "25 mins",
+              "cookTime": "12 mins",
+              "difficulty": "Medium",
               "servings": 4
             }
           ]
@@ -3035,90 +3035,90 @@
             {
               "slug": "mercimek-corbasi",
               "name": "Mercimek Çorbası",
-              "description": "Velvety red lentil soup seasoned with cumin and paprika, finished with a drizzle of butter and dried mint.",
-              "prepTime": "10 mins",
-              "cookTime": "30 mins",
+              "description": "Mercimek Çorbası is a smooth Turkish red lentil soup seasoned with cumin and served with lemon.",
+              "prepTime": "15 mins",
+              "cookTime": "35 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "yayla-corbasi",
               "name": "Yayla Çorbası",
-              "description": "A comforting highland yogurt and rice soup tempered with eggs and finished with a mint-butter drizzle.",
-              "prepTime": "10 mins",
-              "cookTime": "25 mins",
-              "difficulty": "Easy",
+              "description": "Yayla Çorbası is a creamy Turkish yogurt soup with tender rice and a fragrant butter-and-mint topping.",
+              "prepTime": "15 mins",
+              "cookTime": "30 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "ezogelin-corbasi",
               "name": "Ezogelin Çorbası",
-              "description": "A warming red lentil and bulgur soup with tomato paste, dried mint, and paprika, named after a bride of legend.",
-              "prepTime": "10 mins",
-              "cookTime": "30 mins",
+              "description": "Ezogelin Çorbası is a hearty Turkish soup of red lentils, rice, and bulgur seasoned with tomato paste, dried mint, and red pepper.",
+              "prepTime": "15 mins",
+              "cookTime": "45 mins",
               "difficulty": "Easy",
-              "servings": 4
+              "servings": 6
             },
             {
               "slug": "tarhana-corbasi",
               "name": "Tarhana Çorbası",
-              "description": "A thick, tangy soup made from fermented dried tarhana powder dissolved in broth—Turkey's oldest instant soup.",
-              "prepTime": "5 mins",
-              "cookTime": "20 mins",
+              "description": "Tarhana Çorbası is a comforting Turkish soup made with tangy dried tarhana, tomato, onion, and dried mint.",
+              "prepTime": "10 mins",
+              "cookTime": "25 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "domates-corbasi",
               "name": "Domates Çorbası",
-              "description": "A smooth Turkish tomato soup enriched with butter and finished with cream, simple and deeply satisfying.",
-              "prepTime": "10 mins",
-              "cookTime": "25 mins",
+              "description": "Domates Çorbası is a smooth Turkish tomato soup made with ripe tomatoes, a lightly toasted flour-and-butter base, and a touch of milk.",
+              "prepTime": "15 mins",
+              "cookTime": "35 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "dugun-corbasi",
               "name": "Düğün Çorbası",
-              "description": "A rich lamb and yogurt wedding soup finished with a paprika-butter tarka, served at Turkish celebrations.",
-              "prepTime": "15 mins",
-              "cookTime": "1 hr",
+              "description": "Düğün Çorbası is a comforting Turkish soup of tender shredded lamb in a rich broth thickened with flour and finished with a lemon-and-egg yolk mixture.",
+              "prepTime": "20 mins",
+              "cookTime": "1 hr 45 mins",
               "difficulty": "Medium",
               "servings": 6
             },
             {
               "slug": "tavuk-corbasi",
               "name": "Tavuk Çorbası",
-              "description": "A nourishing chicken and vermicelli soup made from a golden homemade broth with vegetables and lemon.",
+              "description": "Tavuk Çorbası is a comforting Turkish chicken soup with tender shredded chicken, orzo, and a bright hint of lemon.",
               "prepTime": "15 mins",
-              "cookTime": "45 mins",
+              "cookTime": "1 hr",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "iskembe-corbasi",
               "name": "İşkembe Çorbası",
-              "description": "A restorative tripe soup thickened with egg yolk and vinegar, traditionally eaten late at night in Istanbul.",
-              "prepTime": "20 mins",
+              "description": "İşkembe Çorbası is a comforting Turkish soup of tender halal beef tripe in a gently thickened, lemony broth, served with garlic and paprika butter.",
+              "prepTime": "25 mins",
               "cookTime": "2 hrs",
-              "difficulty": "Hard",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "patlican-corbasi",
               "name": "Patlıcan Çorbası",
-              "description": "Smoky roasted aubergine blended into a velvety soup with yogurt, garlic, and a drizzle of olive oil.",
-              "prepTime": "15 mins",
-              "cookTime": "40 mins",
-              "difficulty": "Easy",
+              "description": "Patlıcan Çorbası is a comforting Turkish soup of tender eggplant, onion, tomato, and broth, finished with yogurt and dried mint.",
+              "prepTime": "20 mins",
+              "cookTime": "45 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "sebze-corbasi",
               "name": "Sebze Çorbası",
-              "description": "A rustic medley of seasonal vegetables simmered in broth with a butter and tomato paste base.",
-              "prepTime": "15 mins",
-              "cookTime": "30 mins",
+              "description": "Sebze Çorbası is a comforting Turkish vegetable soup with potatoes, carrots, zucchini, and a lightly thickened tomato broth.",
+              "prepTime": "20 mins",
+              "cookTime": "35 mins",
               "difficulty": "Easy",
               "servings": 4
             }
@@ -3131,89 +3131,89 @@
             {
               "slug": "simit",
               "name": "Simit",
-              "description": "A circular sesame-coated bread ring with a crispy crust and chewy interior, sold from carts across every Turkish city.",
-              "prepTime": "20 mins",
+              "description": "Simit are chewy Turkish sesame rings with a crisp, deeply toasted coating.",
+              "prepTime": "30 mins",
               "cookTime": "20 mins",
               "difficulty": "Medium",
-              "servings": 8
+              "servings": 6
             },
             {
               "slug": "borek",
               "name": "Börek",
-              "description": "Layers of thin yufka pastry filled with feta cheese and parsley or spiced minced meat and baked until golden.",
-              "prepTime": "30 mins",
+              "description": "Crisp, golden börek filled with tangy cheese and fresh parsley, served warm as a savory Turkish street-food snack.",
+              "prepTime": "25 mins",
               "cookTime": "35 mins",
               "difficulty": "Medium",
-              "servings": 8
+              "servings": 6
             },
             {
               "slug": "midye-dolma",
               "name": "Midye Dolma",
-              "description": "Mussels stuffed with spiced herbed rice and lemon-brightened, sold by the tray along Istanbul's waterfront.",
+              "description": "Midye dolma are mussels stuffed with fragrant rice, onions, pine nuts, currants, and warm spices, then steamed and served with lemon.",
               "prepTime": "30 mins",
-              "cookTime": "20 mins",
-              "difficulty": "Medium",
+              "cookTime": "35 mins",
+              "difficulty": "Hard",
               "servings": 4
             },
             {
               "slug": "balik-ekmek",
               "name": "Balık Ekmek",
-              "description": "Grilled mackerel fillets tucked into a crusty white roll with onion, lettuce, and a squeeze of lemon.",
-              "prepTime": "5 mins",
-              "cookTime": "10 mins",
-              "difficulty": "Easy",
-              "servings": 2
-            },
-            {
-              "slug": "gozleme",
-              "name": "Gözleme",
-              "description": "Hand-rolled yufka flatbreads filled with cheese and spinach or minced meat, folded and cooked on a griddle.",
-              "prepTime": "15 mins",
+              "description": "Balık Ekmek is a Turkish street-food sandwich filled with grilled mackerel, crisp vegetables, and a squeeze of lemon.",
+              "prepTime": "20 mins",
               "cookTime": "10 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
+              "slug": "gozleme",
+              "name": "Gözleme",
+              "description": "Gözleme is a thin, pan-cooked Turkish flatbread filled with spinach, onion, and feta.",
+              "prepTime": "30 mins",
+              "cookTime": "20 mins",
+              "difficulty": "Medium",
+              "servings": 4
+            },
+            {
               "slug": "kumpir",
               "name": "Kumpir",
-              "description": "A giant baked potato split and mashed with butter and cheese, then piled with endless toppings of your choice.",
-              "prepTime": "10 mins",
-              "cookTime": "1 hr",
+              "description": "Kumpir is a crisp-skinned baked potato with a fluffy interior mixed with butter and kaşar cheese, finished with colorful savory toppings.",
+              "prepTime": "20 mins",
+              "cookTime": "1 hr 15 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "durum",
               "name": "Dürüm",
-              "description": "Thin lavash bread tightly rolled around grilled meat, salad, and spicy ezme sauce for a portable Turkish wrap.",
-              "prepTime": "10 mins",
-              "cookTime": "10 mins",
+              "description": "Tender spiced halal beef, crisp vegetables, and garlicky yogurt are wrapped in warm lavash for a satisfying Turkish street-food dürüm.",
+              "prepTime": "20 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "tantuni",
               "name": "Tantuni",
-              "description": "Mersin-style sautéed beef with tomato, peppers, and cumin rolled into a thin tortilla-like bread.",
-              "prepTime": "15 mins",
-              "cookTime": "15 mins",
-              "difficulty": "Easy",
-              "servings": 2
+              "description": "Tantuni is a Turkish street-food wrap filled with finely chopped halal beef, seasoned with red pepper and served with onion, parsley, and tomato.",
+              "prepTime": "20 mins",
+              "cookTime": "35 mins",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "kokurec",
               "name": "Kokoreç",
-              "description": "Seasoned lamb intestines wound around a skewer and roasted over charcoal, chopped and served in crusty bread.",
+              "description": "Kokoreç is a Turkish street-food dish of seasoned halal lamb intestines slowly grilled, finely chopped, and served with peppers and tomato.",
               "prepTime": "30 mins",
-              "cookTime": "30 mins",
+              "cookTime": "1 hr 30 mins",
               "difficulty": "Hard",
               "servings": 4
             },
             {
               "slug": "karadeniz-pide",
               "name": "Karadeniz Pidesi",
-              "description": "Black Sea pide filled with minced beef, butter, and a cracked egg baked until the dough puffs and blisters.",
-              "prepTime": "25 mins",
+              "description": "Karadeniz pidesi is a boat-shaped Turkish flatbread filled with melting kaşar cheese and finished with egg and butter.",
+              "prepTime": "1 hr 20 mins",
               "cookTime": "15 mins",
               "difficulty": "Medium",
               "servings": 4
@@ -3227,91 +3227,91 @@
             {
               "slug": "baklava",
               "name": "Baklava",
-              "description": "Dozens of butter-brushed filo layers packed with pistachios or walnuts and soaked in a fragrant sugar syrup.",
-              "prepTime": "45 mins",
-              "cookTime": "45 mins",
-              "difficulty": "Hard",
-              "servings": 24
+              "description": "Crisp layers of buttery filo pastry filled with chopped nuts and finished with a fragrant lemon syrup.",
+              "prepTime": "30 mins",
+              "cookTime": "1 hr",
+              "difficulty": "Medium",
+              "servings": 16
             },
             {
               "slug": "kunefe",
               "name": "Künefe",
-              "description": "Shredded kadayif pastry sandwiching molten unsalted cheese, baked in a copper pan and drenched in syrup.",
+              "description": "Künefe is a crisp, buttery dessert of shredded kadayıf layered with stretchy cheese, soaked in lemon-scented syrup and topped with pistachios.",
               "prepTime": "20 mins",
-              "cookTime": "20 mins",
-              "difficulty": "Hard",
-              "servings": 4
+              "cookTime": "25 mins",
+              "difficulty": "Medium",
+              "servings": 6
             },
             {
               "slug": "turkish-delight",
               "name": "Turkish Delight",
-              "description": "Soft, jewel-like squares of gel-set confection flavored with rose water or mastic, dusted in powdered sugar.",
-              "prepTime": "15 mins",
-              "cookTime": "45 mins",
+              "description": "Soft, chewy rose-scented Turkish delight is coated in a light dusting of sugar and starch.",
+              "prepTime": "20 mins",
+              "cookTime": "1 hr 15 mins",
               "difficulty": "Medium",
-              "servings": 30
+              "servings": 12
             },
             {
               "slug": "sutlac",
               "name": "Sütlaç",
-              "description": "A baked rice pudding caramelized under the grill until the surface is burnished golden, served chilled.",
+              "description": "Sütlaç is a creamy Turkish rice pudding gently flavored with milk and topped with cinnamon.",
               "prepTime": "10 mins",
-              "cookTime": "40 mins",
+              "cookTime": "1 hr",
               "difficulty": "Easy",
               "servings": 6
             },
             {
               "slug": "kazandibi",
               "name": "Kazandibi",
-              "description": "A deliberately scorched milk pudding with a caramelized underside, rolled and dusted with cinnamon.",
-              "prepTime": "10 mins",
-              "cookTime": "20 mins",
+              "description": "Kazandibi is a silky Turkish milk pudding with a gently caramelized, toasted underside.",
+              "prepTime": "25 mins",
+              "cookTime": "35 mins",
               "difficulty": "Medium",
               "servings": 6
             },
             {
               "slug": "asure",
               "name": "Aşure",
-              "description": "A thick biblical pudding of boiled grains, legumes, dried fruits, and nuts shared generously on Muharram.",
+              "description": "Aşure is a thick, gently sweet Turkish pudding of wheat, beans, chickpeas, dried fruit, and nuts.",
               "prepTime": "20 mins",
-              "cookTime": "1 hr",
+              "cookTime": "1 hr 30 mins",
               "difficulty": "Medium",
-              "servings": 12
+              "servings": 8
             },
             {
               "slug": "helva",
               "name": "Helva",
-              "description": "A dense, crumbly semolina or tahini sweet cooked in butter with pine nuts and raisins, served warm.",
-              "prepTime": "5 mins",
-              "cookTime": "15 mins",
-              "difficulty": "Easy",
-              "servings": 8
+              "description": "A Turkish semolina dessert made by toasting semolina in butter with pine nuts and stirring in a warm sugar syrup.",
+              "prepTime": "10 mins",
+              "cookTime": "25 mins",
+              "difficulty": "Medium",
+              "servings": 6
             },
             {
               "slug": "muhallebi",
               "name": "Muhallebi",
-              "description": "A silky chilled milk pudding set with rice flour and perfumed with rose water, garnished with crushed pistachios.",
+              "description": "Muhallebi is a smooth Turkish milk pudding lightly scented with rose water and topped with pistachios.",
               "prepTime": "10 mins",
-              "cookTime": "15 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
               "servings": 6
             },
             {
               "slug": "revani",
               "name": "Revani",
-              "description": "A semolina and flour sponge soaked in lemon sugar syrup until glistening, topped with desiccated coconut.",
-              "prepTime": "15 mins",
-              "cookTime": "30 mins",
+              "description": "Revani is a tender semolina cake soaked in lemon-scented syrup and cut into diamond-shaped portions.",
+              "prepTime": "20 mins",
+              "cookTime": "35 mins",
               "difficulty": "Easy",
-              "servings": 12
+              "servings": 8
             },
             {
               "slug": "sekerpare",
               "name": "Şekerpare",
-              "description": "Soft semolina and almond cookies baked then bathed in lemon sugar syrup with a whole almond on each.",
-              "prepTime": "20 mins",
-              "cookTime": "25 mins",
-              "difficulty": "Easy",
+              "description": "Şekerpare are tender Turkish semolina cookies soaked in lemon-scented sugar syrup.",
+              "prepTime": "25 mins",
+              "cookTime": "35 mins",
+              "difficulty": "Medium",
               "servings": 20
             }
           ]
@@ -3323,9 +3323,9 @@
             {
               "slug": "menemen",
               "name": "Menemen",
-              "description": "Eggs scrambled into a sizzling pan of tomatoes, green peppers, and olive oil for Turkey's ultimate brunch.",
-              "prepTime": "5 mins",
-              "cookTime": "10 mins",
+              "description": "Menemen is a comforting Turkish breakfast of eggs gently cooked with tomatoes, green peppers, and olive oil.",
+              "prepTime": "10 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
               "servings": 2
             },
@@ -3341,26 +3341,26 @@
             {
               "slug": "kaymak-with-honey",
               "name": "Kaymak with Honey",
-              "description": "Thick clotted cream from water buffalo milk drizzled with amber raw honey and eaten with warm simit.",
-              "prepTime": "5 mins",
-              "cookTime": "0 mins",
-              "difficulty": "Easy",
-              "servings": 2
+              "description": "Thick, gently cooked cream is chilled until spoonable, then served with honey, walnuts, and fresh bread.",
+              "prepTime": "10 mins",
+              "cookTime": "2 hrs",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "tahini-pekmez",
               "name": "Tahini Pekmez",
-              "description": "Swirled sesame paste and grape molasses on a plate, dipped into with torn bread for a classic Anatolian breakfast.",
+              "description": "A simple Turkish breakfast dip of creamy tahini and sweet grape pekmez, served with bread and a sprinkle of nuts and sesame.",
               "prepTime": "5 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "turkish-cheese-platter",
               "name": "Turkish Cheese Platter",
-              "description": "A spread of white beyaz peynir, aged kaşar, and tulum cheeses served with olives, tomatoes, and fresh bread.",
-              "prepTime": "10 mins",
+              "description": "A Turkish breakfast platter of assorted cheeses served with olives, fresh vegetables, honey, jam, walnuts, and bread.",
+              "prepTime": "20 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 4
@@ -3368,7 +3368,7 @@
             {
               "slug": "pastirma-eggs",
               "name": "Pastırmalı Yumurta",
-              "description": "Spiced air-dried beef pastırma slices fried and served with runny eggs, a rich and aromatic Turkish breakfast.",
+              "description": "Pastırmalı Yumurta is a Turkish breakfast of eggs gently cooked with spiced halal beef pastırma in butter.",
               "prepTime": "5 mins",
               "cookTime": "10 mins",
               "difficulty": "Easy",
@@ -3377,26 +3377,26 @@
             {
               "slug": "cheese-borek-breakfast",
               "name": "Peynirli Börek",
-              "description": "Flaky yufka pastry stuffed with feta and parsley, pan-fried in butter until golden and eaten warm at the morning table.",
+              "description": "Peynirli börek is a crisp, golden Turkish pastry filled with tangy white cheese and fresh parsley.",
               "prepTime": "20 mins",
-              "cookTime": "15 mins",
-              "difficulty": "Medium",
-              "servings": 4
+              "cookTime": "35 mins",
+              "difficulty": "Easy",
+              "servings": 6
             },
             {
               "slug": "simit-with-cheese",
               "name": "Simit with White Cheese",
-              "description": "A sesame-encrusted bread ring broken and eaten alongside slices of creamy beyaz peynir and sliced tomatoes.",
-              "prepTime": "5 mins",
-              "cookTime": "0 mins",
-              "difficulty": "Easy",
-              "servings": 2
+              "description": "Turkish sesame-crusted simit rings are served with briny white cheese for a satisfying breakfast.",
+              "prepTime": "30 mins",
+              "cookTime": "20 mins",
+              "difficulty": "Medium",
+              "servings": 6
             },
             {
               "slug": "beyaz-peynir-olives",
               "name": "Beyaz Peynir with Olives",
-              "description": "Brined white cheese paired with cured black and green olives—the bedrock of any Turkish kahvaltı spread.",
-              "prepTime": "5 mins",
+              "description": "A simple Turkish breakfast plate of briny beyaz peynir and olives served with fresh vegetables, herbs, and bread.",
+              "prepTime": "15 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 4
@@ -3404,8 +3404,8 @@
             {
               "slug": "tomato-cucumber-breakfast",
               "name": "Tomato and Cucumber Salad",
-              "description": "Ripe vine tomatoes and cool cucumber sliced and drizzled with olive oil and fresh dill for a classic side.",
-              "prepTime": "5 mins",
+              "description": "A fresh Turkish breakfast salad of ripe tomatoes, crisp cucumber, green pepper, parsley, and a bright lemon-olive oil dressing.",
+              "prepTime": "15 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 4
@@ -3419,7 +3419,7 @@
             {
               "slug": "turkish-tea",
               "name": "Çay",
-              "description": "Strong black tea brewed in a two-tiered çaydanlık and poured into tulip glasses, the heartbeat of Turkish hospitality.",
+              "description": "Turkish çay is a strong, aromatic black tea brewed in a double teapot and served diluted to taste.",
               "prepTime": "5 mins",
               "cookTime": "20 mins",
               "difficulty": "Easy",
@@ -3428,34 +3428,34 @@
             {
               "slug": "turkish-coffee",
               "name": "Turkish Coffee",
-              "description": "Finely ground coffee simmered with water and sugar in a cezve until frothy, served with the grounds in the cup.",
-              "prepTime": "5 mins",
+              "description": "Turkish coffee is a rich, unfiltered coffee brewed slowly with finely ground beans and served with its grounds.",
+              "prepTime": "2 mins",
               "cookTime": "5 mins",
-              "difficulty": "Medium",
-              "servings": 1
+              "difficulty": "Easy",
+              "servings": 2
             },
             {
               "slug": "ayran",
               "name": "Ayran",
-              "description": "A savory chilled drink of yogurt whisked with water and a pinch of salt until frothy, the perfect kebab companion.",
+              "description": "Ayran is a cool, savory Turkish drink made by blending yogurt with cold water and a little salt.",
               "prepTime": "5 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "salgam",
               "name": "Şalgam",
-              "description": "A tart, earthy fermented turnip and purple carrot juice from Adana, drunk alongside Adana kebab.",
-              "prepTime": "5 mins",
+              "description": "A sharp, savory Turkish-style drink made with black carrots, turnip, salt, and chili.",
+              "prepTime": "20 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "sahlep",
               "name": "Sahlep",
-              "description": "A warming winter drink of orchid-root powder thickened into a creamy hot beverage dusted with cinnamon.",
+              "description": "Sahlep is a warm, creamy Turkish milk drink thickened with salep powder and finished with cinnamon.",
               "prepTime": "5 mins",
               "cookTime": "10 mins",
               "difficulty": "Easy",
@@ -3482,8 +3482,8 @@
             {
               "slug": "limonata",
               "name": "Limonata",
-              "description": "Fresh Turkish lemonade blended from whole lemons for a cloud-white, intensely citrusy fizzy drink.",
-              "prepTime": "10 mins",
+              "description": "Turkish limonata is a bright, refreshing drink made with fresh lemons, sugar, and chilled water.",
+              "prepTime": "20 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 4
@@ -3491,7 +3491,7 @@
             {
               "slug": "menenggic-coffee",
               "name": "Menengiç Coffee",
-              "description": "A caffeine-free coffee substitute brewed from wild terebinth berries, nutty and aromatic from southeast Turkey.",
+              "description": "Menengiç coffee is a creamy Turkish drink made by gently simmering ground terebinth berries with milk and water.",
               "prepTime": "5 mins",
               "cookTime": "10 mins",
               "difficulty": "Easy",
@@ -3500,11 +3500,11 @@
             {
               "slug": "visne-suyu",
               "name": "Vişne Suyu",
-              "description": "Chilled sour cherry juice pressed from morello cherries, sweet-tart and brilliantly red, a beloved Turkish classic.",
-              "prepTime": "5 mins",
-              "cookTime": "0 mins",
+              "description": "Vişne Suyu is a bright, tart-sweet Turkish drink made by simmering sour cherries with sugar and water, then serving it chilled.",
+              "prepTime": "15 mins",
+              "cookTime": "25 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 6
             }
           ]
         }
@@ -3551,11 +3551,11 @@
             {
               "slug": "sole-meuniere",
               "name": "Sole Meunière",
-              "description": "Dover sole dusted in flour and pan-fried in clarified butter, finished with lemon juice and fresh parsley.",
-              "prepTime": "10 mins",
+              "description": "Tender sole fillets are lightly floured, pan-fried in butter, and finished with lemon and parsley.",
+              "prepTime": "15 mins",
               "cookTime": "10 mins",
-              "difficulty": "Easy",
-              "servings": 2
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "cassoulet",
@@ -3569,11 +3569,11 @@
             {
               "slug": "blanquette-de-veau",
               "name": "Blanquette de Veau",
-              "description": "Veal and vegetables poached in a pale broth enriched with cream and egg yolks for a delicate white stew.",
+              "description": "Tender halal veal simmers with vegetables and mushrooms in a delicate, creamy white sauce brightened with lemon.",
               "prepTime": "25 mins",
-              "cookTime": "1 hr 30 mins",
+              "cookTime": "1 hr 45 mins",
               "difficulty": "Medium",
-              "servings": 6
+              "servings": 4
             },
             {
               "slug": "steak-frites",
@@ -3605,10 +3605,10 @@
             {
               "slug": "bouillabaisse",
               "name": "Bouillabaisse",
-              "description": "A Marseillaise seafood stew of multiple fish and shellfish in saffron-scented broth, served with rouille and toasted bread.",
+              "description": "A fragrant Provençal seafood stew with saffron, fennel, tomatoes, and a garlicky rouille.",
               "prepTime": "30 mins",
-              "cookTime": "45 mins",
-              "difficulty": "Hard",
+              "cookTime": "1 hr",
+              "difficulty": "Medium",
               "servings": 6
             }
           ]
@@ -3620,9 +3620,9 @@
             {
               "slug": "french-onion-soup",
               "name": "French Onion Soup",
-              "description": "Caramelized onions slow-cooked in beef broth, ladled into crocks and blanketed under gratinéed Gruyère.",
+              "description": "A rich, savory soup of slowly caramelized onions in halal beef stock, served with toasted bread and melted Gruyère.",
               "prepTime": "15 mins",
-              "cookTime": "1 hr 15 mins",
+              "cookTime": "1 hr 20 mins",
               "difficulty": "Medium",
               "servings": 4
             },
@@ -3665,9 +3665,9 @@
             {
               "slug": "garbure",
               "name": "Garbure",
-              "description": "A Gascon peasant soup so thick with cabbage, beans, and duck confit it can stand a spoon upright.",
-              "prepTime": "20 mins",
-              "cookTime": "1 hr 30 mins",
+              "description": "Garbure is a hearty southwestern French soup of cabbage, white beans, root vegetables, and tender halal duck.",
+              "prepTime": "25 mins",
+              "cookTime": "2 hrs 15 mins",
               "difficulty": "Medium",
               "servings": 6
             },
@@ -3701,8 +3701,8 @@
             {
               "slug": "soupe-a-la-tomate",
               "name": "Soupe à la Tomate",
-              "description": "Slow-roasted French tomatoes blended with shallots, tarragon, and a touch of cream into a velvety red soup.",
-              "prepTime": "10 mins",
+              "description": "A smooth French tomato soup made with ripe tomatoes, aromatic vegetables, herbs, and a touch of cream.",
+              "prepTime": "15 mins",
               "cookTime": "40 mins",
               "difficulty": "Easy",
               "servings": 4
@@ -3716,11 +3716,11 @@
             {
               "slug": "crepe",
               "name": "Crêpe",
-              "description": "A paper-thin Breton buckwheat or sweet flour crêpe cooked on a billig griddle and filled to order on the street.",
-              "prepTime": "10 mins",
-              "cookTime": "5 mins",
+              "description": "Thin, tender French crêpes made from a simple batter of flour, eggs, milk, and butter, ready for sweet or savory fillings.",
+              "prepTime": "40 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
-              "servings": 4
+              "servings": 8
             },
             {
               "slug": "baguette-poulet-beurre",
@@ -3812,27 +3812,27 @@
             {
               "slug": "creme-brulee",
               "name": "Crème Brûlée",
-              "description": "A silky vanilla baked custard chilled until set, then torched with sugar into a crackling caramel crust.",
-              "prepTime": "15 mins",
-              "cookTime": "45 mins",
+              "description": "Silky baked vanilla custard topped with a thin, crisp layer of caramelized sugar.",
+              "prepTime": "20 mins",
+              "cookTime": "40 mins",
               "difficulty": "Medium",
-              "servings": 6
+              "servings": 4
             },
             {
               "slug": "tarte-tatin",
               "name": "Tarte Tatin",
-              "description": "An upside-down caramelized apple tart baked under puff pastry and dramatically flipped onto the serving plate.",
-              "prepTime": "20 mins",
-              "cookTime": "40 mins",
+              "description": "A classic French upside-down tart with tender caramelized apples beneath crisp, buttery pastry.",
+              "prepTime": "25 mins",
+              "cookTime": "50 mins",
               "difficulty": "Medium",
-              "servings": 8
+              "servings": 6
             },
             {
               "slug": "mousse-au-chocolat",
               "name": "Mousse au Chocolat",
-              "description": "Airy dark chocolate mousse made from melted Valrhona chocolate folded with whipped egg whites and cream.",
-              "prepTime": "20 mins",
-              "cookTime": "5 mins",
+              "description": "A light, rich French chocolate mousse made with dark chocolate and whipped egg whites.",
+              "prepTime": "25 mins",
+              "cookTime": "0 mins",
               "difficulty": "Medium",
               "servings": 6
             },
@@ -3857,9 +3857,9 @@
             {
               "slug": "ile-flottante",
               "name": "Île Flottante",
-              "description": "Pillowy poached meringue islands floating on crème anglaise, scattered with toasted almonds and caramel threads.",
+              "description": "Île flottante features soft meringue islands served on silky vanilla custard with a light caramel drizzle.",
               "prepTime": "20 mins",
-              "cookTime": "15 mins",
+              "cookTime": "25 mins",
               "difficulty": "Medium",
               "servings": 4
             },
@@ -3917,11 +3917,11 @@
             {
               "slug": "pain-perdu",
               "name": "Pain Perdu",
-              "description": "Thick slices of brioche soaked in sweetened vanilla egg custard and pan-fried in butter until deeply golden.",
+              "description": "Pain perdu is thick slices of day-old bread soaked in a lightly sweetened egg-and-milk mixture and pan-fried until golden.",
               "prepTime": "10 mins",
-              "cookTime": "10 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "omelette-fines-herbes",
@@ -3944,11 +3944,11 @@
             {
               "slug": "brioche-toastee",
               "name": "Brioche Toastée",
-              "description": "Thick slices of enriched brioche toasted and served with cultured butter and a selection of fruit jams.",
-              "prepTime": "5 mins",
-              "cookTime": "5 mins",
-              "difficulty": "Easy",
-              "servings": 2
+              "description": "Brioche toastée is soft, buttery French brioche sliced and toasted until golden, then served warm with butter and jam.",
+              "prepTime": "30 mins",
+              "cookTime": "30 mins",
+              "difficulty": "Medium",
+              "servings": 8
             },
             {
               "slug": "crepes-petit-dejeuner",
@@ -4067,11 +4067,11 @@
             {
               "slug": "orangina",
               "name": "Orangina",
-              "description": "The iconic French sparkling orange drink with real pulp, traditionally shaken before serving to wake the citrus sediment.",
-              "prepTime": "2 mins",
-              "cookTime": "0 mins",
+              "description": "A bright, gently sweet orange drink with fresh citrus juice, fine zest, and sparkling water.",
+              "prepTime": "15 mins",
+              "cookTime": "5 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 4
             },
             {
               "slug": "orange-pressee",
@@ -4109,27 +4109,27 @@
             {
               "slug": "pad-thai",
               "name": "Pad Thai",
-              "description": "Stir-fried rice noodles with shrimp or tofu, egg, bean sprouts, and peanuts in a tangy tamarind and fish sauce glaze.",
-              "prepTime": "15 mins",
-              "cookTime": "10 mins",
+              "description": "Pad Thai is a sweet-sour Thai stir-fry of rice noodles, shrimp, tofu, egg, bean sprouts, and peanuts.",
+              "prepTime": "25 mins",
+              "cookTime": "15 mins",
               "difficulty": "Medium",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "green-curry",
               "name": "Green Curry",
-              "description": "Chicken or vegetables simmered in fresh green chili coconut curry paste with Thai basil, kaffir lime, and eggplant.",
-              "prepTime": "15 mins",
-              "cookTime": "20 mins",
+              "description": "A fragrant Thai green curry with halal chicken, coconut milk, eggplant, and fresh Thai basil.",
+              "prepTime": "25 mins",
+              "cookTime": "30 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "massaman-curry",
               "name": "Massaman Curry",
-              "description": "A mild, Persian-influenced coconut curry of slow-braised beef, potato, and peanuts with a warm spice profile.",
+              "description": "Tender halal beef simmers with coconut milk, potatoes, peanuts, and fragrant spices in a rich, gently sweet Massaman curry.",
               "prepTime": "20 mins",
-              "cookTime": "1 hr 30 mins",
+              "cookTime": "2 hrs",
               "difficulty": "Medium",
               "servings": 4
             },
@@ -4145,11 +4145,11 @@
             {
               "slug": "pad-see-ew",
               "name": "Pad See Ew",
-              "description": "Wide rice noodles wok-charred with egg, Chinese broccoli, and tender beef in a sweet dark soy caramel.",
-              "prepTime": "10 mins",
-              "cookTime": "10 mins",
-              "difficulty": "Easy",
-              "servings": 2
+              "description": "Pad See Ew is a savory Thai stir-fry of wide rice noodles, halal chicken, egg, and Chinese broccoli in a rich soy-based sauce.",
+              "prepTime": "20 mins",
+              "cookTime": "15 mins",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "panang-curry",
@@ -4172,10 +4172,10 @@
             {
               "slug": "som-tum",
               "name": "Som Tum",
-              "description": "A fiery green papaya salad pounded in a mortar with dried shrimp, tomatoes, long beans, and a lime-fish sauce dressing.",
-              "prepTime": "15 mins",
+              "description": "Som Tum is a crisp, spicy Thai green papaya salad tossed with lime, fish sauce, palm sugar, peanuts, and dried shrimp.",
+              "prepTime": "25 mins",
               "cookTime": "0 mins",
-              "difficulty": "Easy",
+              "difficulty": "Medium",
               "servings": 2
             },
             {
@@ -4214,10 +4214,10 @@
             {
               "slug": "tom-kha-gai",
               "name": "Tom Kha Gai",
-              "description": "Chicken simmered in a coconut milk broth perfumed with galangal, lemongrass, and lime for a mellow, creamy soup.",
-              "prepTime": "10 mins",
-              "cookTime": "20 mins",
-              "difficulty": "Easy",
+              "description": "Tom Kha Gai is a fragrant Thai coconut soup with tender halal chicken, mushrooms, galangal, lemongrass, lime leaves, and fresh lime.",
+              "prepTime": "20 mins",
+              "cookTime": "25 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
@@ -4268,9 +4268,9 @@
             {
               "slug": "kaeng-lueang",
               "name": "Kaeng Lueang",
-              "description": "A sour southern Thai yellow curry soup with fish, bamboo shoots, and turmeric-heavy paste and no coconut milk.",
-              "prepTime": "15 mins",
-              "cookTime": "25 mins",
+              "description": "Kaeng Lueang is a bright, turmeric-rich Thai sour curry with tender fish and vegetables simmered in a fragrant broth.",
+              "prepTime": "25 mins",
+              "cookTime": "30 mins",
               "difficulty": "Medium",
               "servings": 4
             },
@@ -4286,9 +4286,9 @@
             {
               "slug": "khao-tom",
               "name": "Khao Tom",
-              "description": "Thai rice congee simmered until silky in a light chicken broth, topped with ginger, spring onion, and fried garlic.",
-              "prepTime": "5 mins",
-              "cookTime": "30 mins",
+              "description": "Khao Tom is a comforting Thai rice soup with tender chicken, fragrant ginger, garlic, scallions, and cilantro in a light savory broth.",
+              "prepTime": "15 mins",
+              "cookTime": "35 mins",
               "difficulty": "Easy",
               "servings": 4
             }
@@ -4310,9 +4310,9 @@
             {
               "slug": "gai-yang",
               "name": "Gai Yang",
-              "description": "Lemongrass-marinated whole chicken charcoal-grilled until the skin crisps and blackens at the edges.",
+              "description": "Gai Yang is Thai-style grilled chicken marinated with garlic, coriander, pepper, fish sauce, and soy.",
               "prepTime": "20 mins",
-              "cookTime": "40 mins",
+              "cookTime": "50 mins",
               "difficulty": "Medium",
               "servings": 4
             },
@@ -4337,18 +4337,18 @@
             {
               "slug": "thai-roti",
               "name": "Roti",
-              "description": "A flaky fried roti stretched paper-thin on a hot griddle, folded with egg and banana and drizzled with condensed milk.",
-              "prepTime": "20 mins",
-              "cookTime": "10 mins",
+              "description": "Thai street-style roti is a thin, flaky pan-fried flatbread filled with banana and egg and finished with sweetened condensed milk.",
+              "prepTime": "1 hr 20 mins",
+              "cookTime": "20 mins",
               "difficulty": "Medium",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "fish-cakes-thai",
               "name": "Tod Mun Pla",
-              "description": "Bouncy Thai fish cakes kneaded with red curry paste and kaffir lime, fried until golden and served with cucumber relish.",
-              "prepTime": "15 mins",
-              "cookTime": "10 mins",
+              "description": "Tod Mun Pla are Thai fish cakes seasoned with red curry paste, lime leaves, and crisp long beans, fried until golden.",
+              "prepTime": "25 mins",
+              "cookTime": "15 mins",
               "difficulty": "Medium",
               "servings": 4
             },
@@ -4364,11 +4364,11 @@
             {
               "slug": "khanom-krok",
               "name": "Khanom Krok",
-              "description": "Coconut milk rice pudding baked in a cast-iron pan with a crispy outer shell and a molten sweet coconut center.",
-              "prepTime": "15 mins",
-              "cookTime": "10 mins",
+              "description": "Khanom krok are crisp-edged Thai coconut rice pancakes with a soft, creamy center and a lightly savory spring onion topping.",
+              "prepTime": "20 mins",
+              "cookTime": "25 mins",
               "difficulty": "Medium",
-              "servings": 6
+              "servings": 4
             },
             {
               "slug": "thai-crepe",
@@ -4397,92 +4397,92 @@
             {
               "slug": "tub-tim-krob",
               "name": "Tub Tim Krob",
-              "description": "Red-dyed water chestnut rubies in a bowl of iced coconut cream—a jewel-like Thai dessert of textures.",
+              "description": "Tub Tim Krob is a Thai dessert of crisp, ruby-colored water chestnuts served with sweet coconut milk and crushed ice.",
               "prepTime": "20 mins",
               "cookTime": "10 mins",
-              "difficulty": "Medium",
+              "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "kluay-buat-chi",
               "name": "Kluay Buat Chi",
-              "description": "Plump banana pieces gently poached in sweet, lightly salted coconut milk—simple, creamy, and comforting.",
-              "prepTime": "5 mins",
-              "cookTime": "10 mins",
+              "description": "Kluay Buat Chi is a Thai dessert of tender banana pieces simmered in creamy coconut milk with a touch of sweetness and salt.",
+              "prepTime": "10 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "sangkaya",
               "name": "Sangkaya",
-              "description": "Thai coconut custard steamed inside a small pumpkin until silky, infused with pandan leaves and palm sugar.",
-              "prepTime": "15 mins",
-              "cookTime": "30 mins",
+              "description": "Sangkaya is a gently steamed Thai coconut custard flavored with palm sugar and pandan, traditionally cooked inside a pumpkin.",
+              "prepTime": "20 mins",
+              "cookTime": "1 hr",
               "difficulty": "Medium",
-              "servings": 4
+              "servings": 6
             },
             {
               "slug": "foi-thong",
               "name": "Foi Thong",
-              "description": "Golden egg yolk threads drawn through sugar syrup into thin strands, a delicate Thai-Portuguese confection.",
-              "prepTime": "20 mins",
-              "cookTime": "20 mins",
-              "difficulty": "Hard",
-              "servings": 8
+              "description": "Foi Thong is a Thai dessert of fine golden egg-yolk threads cooked in pandan-scented sugar syrup.",
+              "prepTime": "15 mins",
+              "cookTime": "25 mins",
+              "difficulty": "Medium",
+              "servings": 6
             },
             {
               "slug": "bua-loi",
               "name": "Bua Loi",
-              "description": "Tiny glutinous rice flour balls in warm taro, pandan, or pumpkin colors, floating in sweet coconut milk.",
-              "prepTime": "20 mins",
-              "cookTime": "10 mins",
+              "description": "Soft, chewy glutinous rice balls colored with pumpkin and pandan are served in gently simmered, sweet coconut milk.",
+              "prepTime": "30 mins",
+              "cookTime": "20 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "khanom-chan",
               "name": "Khanom Chan",
-              "description": "A layered steamed dessert of pandan and coconut milk alternating in green and white ribbons, set firm and sliced.",
-              "prepTime": "20 mins",
-              "cookTime": "30 mins",
+              "description": "Khanom Chan is a soft, chewy Thai dessert made of delicate coconut-scented layers, with pandan lending a fresh green color and aroma.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr 15 mins",
               "difficulty": "Medium",
-              "servings": 12
+              "servings": 8
             },
             {
               "slug": "khao-niao-dam",
               "name": "Khao Niao Dam",
-              "description": "Black glutinous rice cooked with coconut milk and palm sugar into a rich purple pudding served warm.",
-              "prepTime": "10 mins",
-              "cookTime": "40 mins",
+              "description": "Khao Niao Dam is a sweet, softly chewy Thai black sticky rice pudding served with rich coconut cream.",
+              "prepTime": "8 hrs 15 mins",
+              "cookTime": "1 hr 15 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "luk-chup",
               "name": "Luk Chup",
-              "description": "Miniature mung bean paste sweets hand-painted to resemble perfect tiny fruits and vegetables.",
-              "prepTime": "60 mins",
-              "cookTime": "20 mins",
-              "difficulty": "Hard",
-              "servings": 20
+              "description": "Luk Chup are bite-size Thai sweets shaped like tiny fruits, made from sweet coconut mung bean paste and finished with a clear agar glaze.",
+              "prepTime": "35 mins",
+              "cookTime": "1 hr",
+              "difficulty": "Medium",
+              "servings": 6
             },
             {
               "slug": "coconut-ice-cream-thai",
               "name": "Coconut Ice Cream",
-              "description": "Creamy coconut milk ice cream scooped into a half coconut shell and served with roasted peanuts and corn.",
-              "prepTime": "15 mins",
-              "cookTime": "0 mins",
-              "difficulty": "Easy",
-              "servings": 4
+              "description": "Creamy Thai-style coconut ice cream is lightly sweetened and served with crunchy roasted peanuts.",
+              "prepTime": "20 mins",
+              "cookTime": "5 mins",
+              "difficulty": "Medium",
+              "servings": 6
             },
             {
               "slug": "thong-yip",
               "name": "Thong Yip",
-              "description": "Pinched golden cups of sweetened egg yolk simmered in fragrant syrup—a royal Thai confection of Portuguese origin.",
-              "prepTime": "30 mins",
-              "cookTime": "20 mins",
-              "difficulty": "Hard",
-              "servings": 16
+              "description": "Thong Yip is a Thai dessert of tender egg-yolk petals folded into golden flowers and lightly coated in fragrant syrup.",
+              "prepTime": "20 mins",
+              "cookTime": "25 mins",
+              "difficulty": "Medium",
+              "servings": 10
             }
           ]
         },
@@ -4502,11 +4502,11 @@
             {
               "slug": "pa-thong-ko",
               "name": "Pa Thong Ko",
-              "description": "Deep-fried Chinese-style dough fritters that puff into twin sticks, dipped in condensed milk or pandan custard.",
-              "prepTime": "20 mins",
-              "cookTime": "15 mins",
+              "description": "Pa Thong Ko are light, crisp Thai fried dough sticks with a soft, airy center, often served for breakfast with sweetened condensed milk or pandan custard.",
+              "prepTime": "2 hrs 20 mins",
+              "cookTime": "20 mins",
               "difficulty": "Medium",
-              "servings": 6
+              "servings": 4
             },
             {
               "slug": "kai-jeow",
@@ -4520,10 +4520,10 @@
             {
               "slug": "khao-man-gai",
               "name": "Khao Man Gai",
-              "description": "Poached chicken over rice cooked in the same broth with garlic, served with a fermented soybean dipping sauce.",
-              "prepTime": "15 mins",
-              "cookTime": "40 mins",
-              "difficulty": "Easy",
+              "description": "Tender chicken is served over fragrant ginger-garlic jasmine rice with a savory, tangy soybean dipping sauce.",
+              "prepTime": "20 mins",
+              "cookTime": "1 hr",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
@@ -4538,9 +4538,9 @@
             {
               "slug": "thai-toast",
               "name": "Khanom Pang Khai",
-              "description": "Thick-cut toast spread with kaya coconut jam and salted butter, a Bangkok café breakfast staple.",
-              "prepTime": "5 mins",
-              "cookTime": "5 mins",
+              "description": "Khanom Pang Khai is Thai-style egg bread, with slices of bread dipped in a lightly sweetened egg mixture and pan-fried until golden.",
+              "prepTime": "10 mins",
+              "cookTime": "10 mins",
               "difficulty": "Easy",
               "servings": 2
             },
@@ -4565,20 +4565,20 @@
             {
               "slug": "sangkaya-toast",
               "name": "Sangkaya Toast",
-              "description": "Thick white bread toasted and spread with homemade pandan coconut egg jam, a Thai café morning favourite.",
-              "prepTime": "5 mins",
-              "cookTime": "5 mins",
-              "difficulty": "Easy",
-              "servings": 2
+              "description": "Crisp butter-toasted bread is served with a smooth pandan and coconut custard for dipping.",
+              "prepTime": "15 mins",
+              "cookTime": "20 mins",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "roti-breakfast",
               "name": "Roti with Egg",
-              "description": "A buttery fried roti cooked with egg on the griddle, rolled and served with curry sauce or sweetened condensed milk.",
-              "prepTime": "10 mins",
-              "cookTime": "10 mins",
-              "difficulty": "Easy",
-              "servings": 1
+              "description": "Thai-style roti is a flaky, griddled flatbread folded around a softly cooked egg and finished with sweetened condensed milk.",
+              "prepTime": "1 hr 15 mins",
+              "cookTime": "15 mins",
+              "difficulty": "Medium",
+              "servings": 4
             }
           ]
         },
@@ -4589,8 +4589,8 @@
             {
               "slug": "cha-yen",
               "name": "Cha Yen",
-              "description": "Thai iced tea brewed strong from Ceylon tea with condensed and evaporated milk poured over a glass of crushed ice.",
-              "prepTime": "5 mins",
+              "description": "Cha Yen is a sweet, creamy Thai iced tea made with strong brewed tea, condensed milk, and evaporated milk.",
+              "prepTime": "10 mins",
               "cookTime": "5 mins",
               "difficulty": "Easy",
               "servings": 2
@@ -4598,54 +4598,54 @@
             {
               "slug": "oliang",
               "name": "Oliang",
-              "description": "Thai iced black coffee brewed from a robusta and grain blend, sweetened with condensed milk and poured over ice.",
+              "description": "Oliang is a strong Thai iced coffee served sweetened with condensed milk and topped with evaporated milk.",
               "prepTime": "5 mins",
-              "cookTime": "5 mins",
+              "cookTime": "10 mins",
               "difficulty": "Easy",
               "servings": 2
             },
             {
               "slug": "nam-manao",
               "name": "Nam Manao",
-              "description": "Fresh Thai lime juice soda with salt and sugar syrup, a sharp and intensely refreshing roadside drink.",
-              "prepTime": "5 mins",
-              "cookTime": "0 mins",
+              "description": "Nam manao is a refreshing Thai lime drink made with fresh lime juice, lightly sweetened water, and a touch of salt.",
+              "prepTime": "10 mins",
+              "cookTime": "5 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "nam-taeng-mo",
               "name": "Nam Taeng Mo",
-              "description": "Fresh watermelon juice blended smooth and poured over ice, vibrantly pink and naturally sweet.",
-              "prepTime": "5 mins",
-              "cookTime": "0 mins",
+              "description": "Nam Taeng Mo is a refreshing Thai watermelon drink blended with lime, a little sugar syrup, and ice.",
+              "prepTime": "10 mins",
+              "cookTime": "5 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "nam-dok-anchan",
               "name": "Nam Dok Anchan",
-              "description": "Butterfly pea flower tea that turns from deep blue to violet with a squeeze of lime, naturally caffeine-free.",
+              "description": "Nam Dok Anchan is a refreshing Thai drink made with butterfly pea flower tea, sweetened with sugar and brightened with lime juice.",
               "prepTime": "5 mins",
-              "cookTime": "5 mins",
+              "cookTime": "10 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "coconut-water-thai",
               "name": "Nam Maprao On",
-              "description": "Ice-cold coconut water drunk straight from a young green coconut hacked open at the street market.",
-              "prepTime": "2 mins",
-              "cookTime": "0 mins",
+              "description": "Nam Maprao On is a refreshing Thai drink of chilled young coconut water served with tender coconut flesh.",
+              "prepTime": "15 mins",
+              "cookTime": "5 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 4
             },
             {
               "slug": "lemongrass-drink",
               "name": "Nam Takrai",
-              "description": "A chilled lemongrass and pandan infusion sweetened with palm sugar, clean and refreshingly aromatic.",
+              "description": "Nam Takrai is a refreshing Thai drink made by simmering lemongrass and pandan, then serving the fragrant infusion chilled with lime.",
               "prepTime": "10 mins",
-              "cookTime": "10 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
               "servings": 4
             },
@@ -4670,11 +4670,11 @@
             {
               "slug": "sala-drink",
               "name": "Nam Sala",
-              "description": "A lurid pink sala fruit syrup diluted with ice water or soda, sweet and tropical with a distinctive candy aroma.",
-              "prepTime": "2 mins",
-              "cookTime": "0 mins",
+              "description": "Nam Sala is a chilled Thai drink made by simmering sala fruit with sugar and pandan, then serving the lightly tart, fragrant drink over ice.",
+              "prepTime": "15 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             }
           ]
         }
@@ -4757,10 +4757,10 @@
             {
               "slug": "beef-and-broccoli",
               "name": "Beef and Broccoli",
-              "description": "Velvet-textured beef and broccoli stir-fried with garlic and ginger in a rich oyster and soy sauce glaze.",
-              "prepTime": "15 mins",
-              "cookTime": "10 mins",
-              "difficulty": "Easy",
+              "description": "Tender slices of halal beef and crisp broccoli are stir-fried in a savory ginger, garlic, and oyster sauce.",
+              "prepTime": "20 mins",
+              "cookTime": "15 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
@@ -4844,11 +4844,11 @@
             {
               "slug": "mongolian-hot-pot",
               "name": "Mongolian Hot Pot",
-              "description": "A divided simmering broth of clear chicken and spicy Sichuan at the table for dipping paper-thin lamb and vegetables.",
-              "prepTime": "30 mins",
-              "cookTime": "20 mins",
+              "description": "Mongolian hot pot features thin slices of halal lamb and vegetables cooked at the table in a fragrant broth, served with a savory sesame dipping sauce.",
+              "prepTime": "25 mins",
+              "cookTime": "30 mins",
               "difficulty": "Medium",
-              "servings": 6
+              "servings": 4
             },
             {
               "slug": "fish-head-tofu-soup",
@@ -4922,11 +4922,11 @@
             {
               "slug": "tang-hulu",
               "name": "Tang Hulu",
-              "description": "Skewers of hawthorn berries or strawberries dipped in shimmering clear toffee until encased in a brittle sugar shell.",
-              "prepTime": "10 mins",
+              "description": "Tanghulu is fresh Chinese hawthorn berries on skewers coated in a thin, crisp shell of hardened sugar.",
+              "prepTime": "15 mins",
               "cookTime": "10 mins",
               "difficulty": "Medium",
-              "servings": 6
+              "servings": 4
             },
             {
               "slug": "baozi",
@@ -4958,11 +4958,11 @@
             {
               "slug": "stinky-tofu",
               "name": "Stinky Tofu",
-              "description": "Fermented tofu deep-fried until the outside crisps while the pungent interior turns custard-soft, served with chili sauce.",
-              "prepTime": "5 mins",
-              "cookTime": "10 mins",
+              "description": "Crisp-fried fermented tofu is served hot with a punchy garlic, chili, and pickled-cabbage sauce.",
+              "prepTime": "15 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "dan-bing",
@@ -5141,11 +5141,11 @@
             {
               "slug": "noodle-soup-breakfast",
               "name": "Wonton Noodle Soup",
-              "description": "Springy egg noodles in a clear shrimp-roe broth topped with plump shrimp wontons—a Hong Kong breakfast institution.",
-              "prepTime": "20 mins",
-              "cookTime": "20 mins",
+              "description": "Tender chicken-and-shrimp wontons, springy egg noodles, and greens are served in a clear, savory chicken broth.",
+              "prepTime": "30 mins",
+              "cookTime": "35 mins",
               "difficulty": "Medium",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "xifan",
@@ -5279,90 +5279,90 @@
             {
               "slug": "nasi-goreng",
               "name": "Nasi Goreng",
-              "description": "Indonesian fried rice stir-fried with kecap manis, shrimp paste, and chilies, crowned with a fried egg and prawn crackers.",
-              "prepTime": "10 mins",
-              "cookTime": "10 mins",
-              "difficulty": "Easy",
-              "servings": 2
+              "description": "Indonesian fried rice tossed with sweet soy sauce, fragrant aromatics, halal chicken, shrimp, and egg.",
+              "prepTime": "20 mins",
+              "cookTime": "15 mins",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "rendang",
               "name": "Rendang",
-              "description": "Beef slow-cooked for hours in coconut milk and a rich rempah spice paste until the sauce caramelizes dry onto the meat.",
+              "description": "Tender halal beef is slowly simmered with coconut milk, fragrant spices, and toasted coconut until rich and deeply savory.",
               "prepTime": "25 mins",
-              "cookTime": "4 hrs",
-              "difficulty": "Hard",
+              "cookTime": "3 hrs",
+              "difficulty": "Medium",
               "servings": 6
             },
             {
               "slug": "sate-ayam",
               "name": "Sate Ayam",
-              "description": "Chicken skewers marinated in sweet soy and turmeric, grilled over charcoal and served with a peanut sauce and lontong.",
-              "prepTime": "20 mins",
-              "cookTime": "15 mins",
-              "difficulty": "Easy",
+              "description": "Tender, spice-marinated chicken is grilled on skewers and served with a rich, savory-sweet peanut sauce.",
+              "prepTime": "25 mins",
+              "cookTime": "20 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "gado-gado",
               "name": "Gado-Gado",
-              "description": "Blanched vegetables, tofu, and hard-boiled egg dressed in a rich peanut and kecap manis sauce with prawn crackers.",
-              "prepTime": "20 mins",
-              "cookTime": "20 mins",
-              "difficulty": "Easy",
+              "description": "Gado-gado is an Indonesian main dish of tender vegetables, tofu, tempeh, and egg served with a rich, sweet-savory peanut sauce.",
+              "prepTime": "25 mins",
+              "cookTime": "25 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "opor-ayam",
               "name": "Opor Ayam",
-              "description": "Chicken gently simmered in a lemongrass and galangal-spiced coconut milk broth until tender and aromatic.",
-              "prepTime": "20 mins",
-              "cookTime": "40 mins",
+              "description": "Opor Ayam is tender chicken simmered in a fragrant, gently spiced coconut milk sauce.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "mie-goreng",
               "name": "Mie Goreng",
-              "description": "Indonesian fried egg noodles tossed with chicken, prawns, kecap manis, and sambal in a smoky wok.",
-              "prepTime": "10 mins",
-              "cookTime": "10 mins",
-              "difficulty": "Easy",
-              "servings": 2
+              "description": "Mie Goreng is an Indonesian stir-fried noodle dish with chicken, shrimp, egg, vegetables, and sweet soy seasoning.",
+              "prepTime": "20 mins",
+              "cookTime": "15 mins",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "ayam-betutu",
               "name": "Ayam Betutu",
-              "description": "A Balinese whole chicken rubbed in a complex spice paste of galangal, candlenuts, and chilies and slow-roasted in banana leaf.",
+              "description": "Ayam Betutu is a tender Balinese-style chicken slowly cooked with aromatic spices and wrapped in banana leaves.",
               "prepTime": "30 mins",
               "cookTime": "3 hrs",
-              "difficulty": "Hard",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "bebek-goreng",
               "name": "Bebek Goreng",
-              "description": "Spice-marinated whole duck slow-cooked until tender then deep-fried until the skin shatters, a Javanese delicacy.",
-              "prepTime": "20 mins",
-              "cookTime": "2 hrs",
-              "difficulty": "Hard",
+              "description": "Bebek goreng is Indonesian duck simmered with fragrant spices until tender, then fried until golden and crisp.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr 20 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "nasi-padang",
               "name": "Nasi Padang",
-              "description": "A Minangkabau feast of steamed rice surrounded by small plates of rendang, sambal, eggs, and curry-braised fish.",
-              "prepTime": "60 mins",
-              "cookTime": "2 hrs",
-              "difficulty": "Hard",
-              "servings": 6
+              "description": "A Nasi Padang plate of steamed rice, slow-cooked beef rendang, and tender greens simmered in coconut milk and fragrant spices.",
+              "prepTime": "25 mins",
+              "cookTime": "2 hrs 30 mins",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "soto-ayam",
               "name": "Soto Ayam",
-              "description": "A golden turmeric chicken soup with rice vermicelli, boiled egg, and crispy shallots—Indonesia's beloved comfort food.",
-              "prepTime": "20 mins",
-              "cookTime": "40 mins",
+              "description": "Soto Ayam is Indonesian chicken soup with a fragrant turmeric-spiced broth, shredded chicken, rice vermicelli, and fresh garnishes.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr",
               "difficulty": "Medium",
               "servings": 4
             }
@@ -5375,92 +5375,92 @@
             {
               "slug": "rawon",
               "name": "Rawon",
-              "description": "A jet-black East Javanese beef soup colored by keluak nuts with a rich, earthy broth and bean sprout garnish.",
-              "prepTime": "20 mins",
-              "cookTime": "2 hrs",
-              "difficulty": "Hard",
-              "servings": 4
+              "description": "Rawon is a deeply savory Indonesian beef soup with a dark, earthy broth flavored by keluak and fragrant spices.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr 45 mins",
+              "difficulty": "Medium",
+              "servings": 6
             },
             {
               "slug": "soto-betawi",
               "name": "Soto Betawi",
-              "description": "A rich Jakarta-style beef and offal soup simmered in coconut milk broth with tomato and fried shallots.",
-              "prepTime": "20 mins",
+              "description": "Soto Betawi is a rich Indonesian beef soup with coconut milk, milk, warm spices, and fresh garnishes.",
+              "prepTime": "25 mins",
               "cookTime": "1 hr 30 mins",
               "difficulty": "Medium",
-              "servings": 4
+              "servings": 6
             },
             {
               "slug": "sop-buntut",
               "name": "Sop Buntut",
-              "description": "Indonesian oxtail soup slow-braised with cloves, nutmeg, and celery until the meat falls from the bone.",
-              "prepTime": "20 mins",
-              "cookTime": "3 hrs",
+              "description": "Sop buntut is a comforting Indonesian beef oxtail soup with tender meat, vegetables, and fragrant spices.",
+              "prepTime": "25 mins",
+              "cookTime": "2 hrs 45 mins",
               "difficulty": "Medium",
-              "servings": 4
+              "servings": 6
             },
             {
               "slug": "sayur-lodeh",
               "name": "Sayur Lodeh",
-              "description": "A Javanese mixed vegetable and tofu soup cooked in thin coconut milk with galangal and dried shrimp.",
-              "prepTime": "15 mins",
-              "cookTime": "25 mins",
-              "difficulty": "Easy",
+              "description": "Sayur lodeh is a gently spiced Indonesian coconut-milk stew with tender vegetables, tofu, and tempeh.",
+              "prepTime": "25 mins",
+              "cookTime": "35 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "gulai-kambing",
               "name": "Gulai Kambing",
-              "description": "Goat meat simmered in a turmeric-rich coconut curry with cinnamon, star anise, and lemongrass.",
-              "prepTime": "20 mins",
-              "cookTime": "1 hr 30 mins",
+              "description": "Gulai Kambing is a rich Indonesian goat curry simmered with coconut milk, aromatic herbs, and warm spices.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr 45 mins",
               "difficulty": "Medium",
               "servings": 6
             },
             {
               "slug": "laksa",
               "name": "Laksa",
-              "description": "A spicy coconut milk noodle soup of Peranakan origin with shrimp, tofu puffs, and laksa leaves.",
-              "prepTime": "20 mins",
-              "cookTime": "30 mins",
+              "description": "Laksa Betawi is a fragrant Indonesian coconut broth served with rice vermicelli, chicken, shrimp, bean sprouts, and fresh herbs.",
+              "prepTime": "25 mins",
+              "cookTime": "45 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "garang-asem",
               "name": "Garang Asem",
-              "description": "A Central Javanese sour chicken stew cooked in banana leaf with bilimbi fruit, chili, and galangal.",
-              "prepTime": "20 mins",
-              "cookTime": "45 mins",
+              "description": "Garang Asem is a tangy Indonesian chicken dish gently steamed with coconut milk, chilies, and aromatic leaves in banana-leaf parcels.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "sup-iga",
               "name": "Sup Iga",
-              "description": "Spare ribs simmered in a clear, aromatic broth spiced with nutmeg, cloves, and celery leaves.",
-              "prepTime": "15 mins",
+              "description": "Sup Iga is a comforting Indonesian soup of tender halal beef ribs simmered in a clear, warmly spiced broth with vegetables and fresh herbs.",
+              "prepTime": "20 mins",
               "cookTime": "2 hrs",
-              "difficulty": "Easy",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "capcay",
               "name": "Cap Cay",
-              "description": "A Chinese-Indonesian stir-fry of mixed vegetables, quail eggs, and chicken in a light oyster sauce thickened broth.",
-              "prepTime": "15 mins",
-              "cookTime": "15 mins",
-              "difficulty": "Easy",
+              "description": "Cap Cay is a colorful Indonesian vegetable soup with tender chicken and shrimp in a savory, lightly thickened broth.",
+              "prepTime": "20 mins",
+              "cookTime": "20 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "soto-madura",
               "name": "Soto Madura",
-              "description": "A bold Madurese beef soup with a golden broth of lemongrass, turmeric, and candlenut, served with compressed rice.",
-              "prepTime": "20 mins",
-              "cookTime": "1 hr",
+              "description": "Soto Madura is a fragrant yellow Indonesian beef soup served with rice vermicelli, fresh herbs, and lime.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr 45 mins",
               "difficulty": "Medium",
-              "servings": 4
+              "servings": 6
             }
           ]
         },
@@ -5471,17 +5471,17 @@
             {
               "slug": "bakso",
               "name": "Bakso",
-              "description": "Bouncy beef meatballs in a clear broth with noodles, tofu, and fried wontons, sold from push-cart vendors nationwide.",
-              "prepTime": "20 mins",
-              "cookTime": "30 mins",
+              "description": "Bakso is a comforting Indonesian street-food soup of springy beef meatballs served in a savory broth with noodles and greens.",
+              "prepTime": "30 mins",
+              "cookTime": "1 hr 15 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "martabak",
               "name": "Martabak",
-              "description": "A thick folded pancake sold in savory versions with spiced minced beef and egg, or sweet with chocolate and cheese.",
-              "prepTime": "20 mins",
+              "description": "Crisp, thin Indonesian street-food parcels filled with seasoned halal beef, eggs, and scallions.",
+              "prepTime": "45 mins",
               "cookTime": "20 mins",
               "difficulty": "Medium",
               "servings": 4
@@ -5489,72 +5489,72 @@
             {
               "slug": "siomay",
               "name": "Siomay",
-              "description": "Steamed fish and prawn dumplings served with potato, tofu, and boiled egg, all drenched in peanut sauce.",
-              "prepTime": "25 mins",
-              "cookTime": "20 mins",
+              "description": "Indonesian siomay are tender steamed fish dumplings served with vegetables, boiled egg, and a savory peanut sauce.",
+              "prepTime": "35 mins",
+              "cookTime": "35 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "pisang-goreng",
               "name": "Pisang Goreng",
-              "description": "Battered and deep-fried plantain bananas with a crispy golden crust and caramelized sweetness inside.",
-              "prepTime": "5 mins",
-              "cookTime": "10 mins",
+              "description": "Pisang Goreng is ripe banana coated in a light batter and fried until crisp and golden.",
+              "prepTime": "15 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "ketoprak",
               "name": "Ketoprak",
-              "description": "Rice vermicelli, tofu, and boiled egg served with cucumber and lontong, dressed in a sweet peanut and kecap sauce.",
-              "prepTime": "15 mins",
-              "cookTime": "10 mins",
+              "description": "Ketoprak is an Indonesian street-food dish of rice cakes, rice vermicelli, tofu, and bean sprouts dressed with a savory-sweet peanut sauce.",
+              "prepTime": "20 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "cireng",
               "name": "Cireng",
-              "description": "Crispy Sundanese tapioca fritters—crunchy outside and chewy within—dipped in a spicy sambal rujak sauce.",
-              "prepTime": "10 mins",
-              "cookTime": "10 mins",
-              "difficulty": "Easy",
+              "description": "Cireng are crisp-edged Indonesian tapioca fritters with a soft, chewy center, seasoned with garlic and scallions.",
+              "prepTime": "20 mins",
+              "cookTime": "20 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "tahu-tek",
               "name": "Tahu Tek",
-              "description": "A Surabayan dish of fried tofu, tempeh, and potato cut tableside and smothered in shrimp paste peanut sauce.",
-              "prepTime": "10 mins",
-              "cookTime": "15 mins",
-              "difficulty": "Easy",
-              "servings": 2
+              "description": "Tahu tek is a savory Indonesian street food of fried tofu, potato, rice cakes, and vegetables coated in a rich peanut and shrimp-paste sauce.",
+              "prepTime": "20 mins",
+              "cookTime": "20 mins",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "es-campur",
               "name": "Es Campur",
-              "description": "A mixed shaved ice dessert of coconut jelly, avocado, red bean, and jackfruit in rose syrup and condensed milk.",
-              "prepTime": "15 mins",
-              "cookTime": "0 mins",
+              "description": "Es Campur is a colorful Indonesian shaved-ice dessert layered with fruit, jelly, coconut, and sweet syrup.",
+              "prepTime": "20 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "kue-lumpur",
               "name": "Kue Lumpur",
-              "description": "Soft, steamed coconut milk and mashed potato cakes baked in rounded molds with a raisin pressed into each center.",
-              "prepTime": "15 mins",
-              "cookTime": "20 mins",
-              "difficulty": "Easy",
-              "servings": 10
+              "description": "Kue Lumpur is a soft Indonesian potato cake made with coconut milk, eggs, and a fragrant pandan aroma.",
+              "prepTime": "25 mins",
+              "cookTime": "35 mins",
+              "difficulty": "Medium",
+              "servings": 12
             },
             {
               "slug": "batagor",
               "name": "Batagor",
-              "description": "Fried fish and tapioca dumplings from Bandung served with a peanut sauce, sweet soy, and sambal.",
-              "prepTime": "20 mins",
-              "cookTime": "15 mins",
+              "description": "Batagor is crisp Indonesian fried fish-and-tofu dumplings served with a rich, tangy peanut sauce.",
+              "prepTime": "30 mins",
+              "cookTime": "30 mins",
               "difficulty": "Medium",
               "servings": 4
             }
@@ -5567,92 +5567,92 @@
             {
               "slug": "klepon",
               "name": "Klepon",
-              "description": "Pandan-green glutinous rice balls filled with palm sugar that bursts when bitten, rolled in freshly grated coconut.",
-              "prepTime": "20 mins",
-              "cookTime": "10 mins",
+              "description": "Klepon are chewy pandan-scented rice-flour balls filled with molten palm sugar and coated in lightly salted grated coconut.",
+              "prepTime": "25 mins",
+              "cookTime": "15 mins",
               "difficulty": "Medium",
-              "servings": 6
+              "servings": 4
             },
             {
               "slug": "kue-lapis",
               "name": "Kue Lapis",
-              "description": "A steamed layer cake of rice flour and coconut milk set in alternating pink and white stripes, slippery and sweet.",
-              "prepTime": "20 mins",
-              "cookTime": "40 mins",
+              "description": "Kue lapis is a soft, chewy Indonesian steamed cake made with alternating layers of coconut milk batter and fragrant pandan batter.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr 10 mins",
               "difficulty": "Medium",
-              "servings": 12
+              "servings": 8
             },
             {
               "slug": "dadar-gulung",
               "name": "Dadar Gulung",
-              "description": "Pandan green crepes rolled around a filling of sweetened coconut and palm sugar cooked until fragrant.",
-              "prepTime": "15 mins",
-              "cookTime": "20 mins",
+              "description": "Dadar gulung are soft pandan-green crepes rolled around a fragrant, sweet filling of grated coconut and palm sugar.",
+              "prepTime": "20 mins",
+              "cookTime": "25 mins",
               "difficulty": "Medium",
               "servings": 8
             },
             {
               "slug": "bika-ambon",
               "name": "Bika Ambon",
-              "description": "A porous, honeycomb-textured cake from Medan made with tapioca, coconut milk, and pandan, springy and aromatic.",
-              "prepTime": "20 mins",
-              "cookTime": "30 mins",
-              "difficulty": "Hard",
-              "servings": 10
+              "description": "Bika Ambon is a fragrant Indonesian cake with a tender, chewy crumb and distinctive honeycomb holes, flavored with coconut, lemongrass, and kaffir lime leaves.",
+              "prepTime": "25 mins",
+              "cookTime": "45 mins",
+              "difficulty": "Medium",
+              "servings": 8
             },
             {
               "slug": "es-teler",
               "name": "Es Teler",
-              "description": "A popular Indonesian dessert drink of avocado, coconut flesh, jackfruit, and sweetened condensed milk over shaved ice.",
-              "prepTime": "10 mins",
-              "cookTime": "0 mins",
+              "description": "Es Teler is a chilled Indonesian dessert of avocado, jackfruit, young coconut, and shaved ice topped with sweet coconut milk and condensed milk.",
+              "prepTime": "20 mins",
+              "cookTime": "5 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "bubur-sumsum",
               "name": "Bubur Sumsum",
-              "description": "White rice flour porridge cooked smooth in coconut milk and served with liquid palm sugar poured over the top.",
-              "prepTime": "5 mins",
-              "cookTime": "15 mins",
+              "description": "Bubur sumsum is a soft, silky rice-flour pudding served with fragrant palm sugar syrup.",
+              "prepTime": "10 mins",
+              "cookTime": "25 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "serabi",
               "name": "Serabi",
-              "description": "Traditional Javanese coconut milk pancakes with crispy edges cooked in a clay mold over charcoal, topped with palm sugar.",
-              "prepTime": "15 mins",
-              "cookTime": "15 mins",
+              "description": "Serabi are soft Indonesian rice-flour and coconut-milk pancakes served with a fragrant palm-sugar coconut sauce.",
+              "prepTime": "20 mins",
+              "cookTime": "30 mins",
               "difficulty": "Medium",
-              "servings": 6
+              "servings": 4
             },
             {
               "slug": "getuk",
               "name": "Getuk",
-              "description": "Mashed cassava sweetened with sugar and colored with pandan or pink food coloring, shaped and sprinkled with coconut.",
-              "prepTime": "15 mins",
-              "cookTime": "20 mins",
+              "description": "Getuk is a soft Indonesian cassava cake sweetened with palm sugar and served with lightly salted grated coconut.",
+              "prepTime": "20 mins",
+              "cookTime": "40 mins",
               "difficulty": "Easy",
-              "servings": 8
+              "servings": 6
             },
             {
               "slug": "putu",
               "name": "Putu",
-              "description": "Cylindrical steamed rice flour cakes with a palm sugar center, cooked in bamboo tubes with a whistle of steam.",
-              "prepTime": "15 mins",
-              "cookTime": "10 mins",
+              "description": "Putu is a steamed Indonesian rice-flour cake with a soft palm-sugar center, pandan fragrance, and freshly grated coconut.",
+              "prepTime": "25 mins",
+              "cookTime": "20 mins",
               "difficulty": "Medium",
               "servings": 6
             },
             {
               "slug": "wajik",
               "name": "Wajik",
-              "description": "Diamond-shaped glutinous rice cakes cooked with palm sugar, coconut milk, and pandan until sticky and shiny.",
-              "prepTime": "10 mins",
-              "cookTime": "30 mins",
-              "difficulty": "Easy",
-              "servings": 12
+              "description": "Wajik is a chewy Indonesian sweet made with glutinous rice cooked in a fragrant palm-sugar and coconut-milk mixture.",
+              "prepTime": "2 hrs 15 mins",
+              "cookTime": "1 hr",
+              "difficulty": "Medium",
+              "servings": 10
             }
           ]
         },
@@ -5663,89 +5663,89 @@
             {
               "slug": "bubur-ayam",
               "name": "Bubur Ayam",
-              "description": "Indonesian chicken congee topped with shredded chicken, fried shallots, celery, and ginger soy sauce.",
-              "prepTime": "10 mins",
-              "cookTime": "45 mins",
-              "difficulty": "Easy",
+              "description": "Bubur Ayam is a comforting Indonesian rice porridge topped with shredded chicken, fried shallots, scallions, and sweet soy sauce.",
+              "prepTime": "20 mins",
+              "cookTime": "1 hr 15 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "nasi-uduk",
               "name": "Nasi Uduk",
-              "description": "Fragrant coconut milk rice cooked with lemongrass and bay leaf, served with fried chicken, tempe, and sambal.",
+              "description": "Nasi uduk is fragrant Indonesian coconut rice cooked with pandan, lemongrass, and aromatic spices.",
               "prepTime": "15 mins",
-              "cookTime": "30 mins",
-              "difficulty": "Medium",
+              "cookTime": "35 mins",
+              "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "lontong-sayur",
               "name": "Lontong Sayur",
-              "description": "Compressed rice cakes in a rich coconut milk vegetable curry of chayote and boiled egg.",
-              "prepTime": "20 mins",
-              "cookTime": "30 mins",
+              "description": "Lontong Sayur pairs banana-leaf-wrapped rice cakes with chayote, long beans, tofu, and eggs simmered in a fragrant coconut curry.",
+              "prepTime": "35 mins",
+              "cookTime": "2 hrs 15 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "nasi-kuning",
               "name": "Nasi Kuning",
-              "description": "Yellow turmeric and coconut rice molded into a cone and served with assorted side dishes for celebrations.",
+              "description": "Nasi kuning is fragrant Indonesian yellow rice cooked with turmeric, coconut milk, and aromatic leaves.",
               "prepTime": "15 mins",
-              "cookTime": "30 mins",
-              "difficulty": "Easy",
-              "servings": 6
+              "cookTime": "45 mins",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "roti-bakar",
               "name": "Roti Bakar",
-              "description": "Indonesian toast griddled in butter and spread with kaya jam, chocolate sprinkles, or cheese and condensed milk.",
-              "prepTime": "5 mins",
-              "cookTime": "5 mins",
+              "description": "Roti bakar is crisp, griddled white bread filled with chocolate sprinkles, grated cheese, and sweetened condensed milk.",
+              "prepTime": "10 mins",
+              "cookTime": "8 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "tahu-tempe-bacem",
               "name": "Tahu Tempe Bacem",
-              "description": "Tofu and tempeh slow-braised in sweet soy sauce, palm sugar, and galangal until they absorb a caramel glaze.",
-              "prepTime": "10 mins",
-              "cookTime": "40 mins",
+              "description": "Tahu Tempe Bacem is tofu and tempeh gently simmered in a fragrant, sweet-savory spiced broth, then browned until richly glazed.",
+              "prepTime": "20 mins",
+              "cookTime": "45 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "ketan-hitam",
               "name": "Ketan Hitam",
-              "description": "Black glutinous rice porridge sweetened with palm sugar and finished with salted coconut cream.",
-              "prepTime": "5 mins",
-              "cookTime": "45 mins",
+              "description": "Ketan hitam is a comforting Indonesian black glutinous rice porridge served warm with sweet coconut milk.",
+              "prepTime": "4 hrs 10 mins",
+              "cookTime": "1 hr",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "nasi-lemak-indonesian",
               "name": "Nasi Lemak",
-              "description": "Coconut milk rice wrapped in banana leaf and served with sambal, fried anchovies, cucumber, and boiled egg.",
-              "prepTime": "15 mins",
-              "cookTime": "30 mins",
+              "description": "Fragrant coconut rice served with spicy anchovy sambal, crisp anchovies, peanuts, boiled eggs, and cucumber.",
+              "prepTime": "25 mins",
+              "cookTime": "40 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "ketupat-opor",
               "name": "Ketupat Opor",
-              "description": "Woven palm-leaf rice dumplings served with opor ayam coconut curry, a traditional Lebaran morning feast.",
+              "description": "Ketupat Opor pairs firm, compressed rice cakes with halal chicken simmered in a fragrant, mild coconut and spice sauce.",
               "prepTime": "30 mins",
-              "cookTime": "1 hr",
-              "difficulty": "Hard",
-              "servings": 6
+              "cookTime": "3 hrs 30 mins",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "seblak",
               "name": "Seblak",
-              "description": "Wet crackers cooked in a spicy kencur and chili broth with egg and vegetables, a bold Sundanese morning staple.",
-              "prepTime": "10 mins",
+              "description": "Seblak is a spicy, savory Indonesian dish of chewy tapioca crackers cooked with egg, vegetables, and fragrant kencur.",
+              "prepTime": "15 mins",
               "cookTime": "15 mins",
               "difficulty": "Easy",
               "servings": 2
@@ -5759,92 +5759,92 @@
             {
               "slug": "es-teh-manis",
               "name": "Es Teh Manis",
-              "description": "Ice-cold sweet black tea poured over a tall glass of ice—Indonesia's most ordered drink at any warung.",
+              "description": "Es Teh Manis is a refreshing Indonesian iced tea sweetened with sugar and served over ice.",
               "prepTime": "5 mins",
               "cookTime": "5 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "jamu",
               "name": "Jamu",
-              "description": "A traditional Javanese herbal tonic of turmeric, ginger, tamarind, and palm sugar drunk fresh each morning.",
-              "prepTime": "10 mins",
-              "cookTime": "10 mins",
+              "description": "A bright Indonesian herbal drink made with turmeric, tamarind, ginger, and palm sugar.",
+              "prepTime": "15 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "es-jeruk",
               "name": "Es Jeruk",
-              "description": "Freshly squeezed Indonesian citrus juice mixed with water, sugar, and ice for a bright and tangy refresher.",
-              "prepTime": "5 mins",
+              "description": "Es Jeruk is a refreshing Indonesian iced drink made with freshly squeezed oranges, chilled water, and a little sugar.",
+              "prepTime": "15 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "wedang-jahe",
               "name": "Wedang Jahe",
-              "description": "A warming Javanese ginger tea of bruised fresh ginger simmered with palm sugar and pandan leaves.",
-              "prepTime": "5 mins",
-              "cookTime": "15 mins",
+              "description": "Wedang jahe is a warming Indonesian ginger drink simmered with palm sugar and fragrant spices.",
+              "prepTime": "10 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "bajigur",
               "name": "Bajigur",
-              "description": "A Sundanese hot coconut milk and palm sugar drink spiced with ginger and pandan, served in clay cups.",
-              "prepTime": "5 mins",
-              "cookTime": "10 mins",
-              "difficulty": "Easy",
-              "servings": 4
-            },
-            {
-              "slug": "es-dawet",
-              "name": "Es Dawet",
-              "description": "Pandan jelly noodles in a sweet coconut milk and palm sugar broth poured over crushed ice.",
-              "prepTime": "20 mins",
-              "cookTime": "10 mins",
-              "difficulty": "Medium",
-              "servings": 4
-            },
-            {
-              "slug": "bandrek",
-              "name": "Bandrek",
-              "description": "A warming West Javanese spiced drink of coconut milk, ginger, lemongrass, and cloves against the highland chill.",
-              "prepTime": "5 mins",
-              "cookTime": "15 mins",
-              "difficulty": "Easy",
-              "servings": 4
-            },
-            {
-              "slug": "kopi-tubruk",
-              "name": "Kopi Tubruk",
-              "description": "Indonesian-style coffee brewed by pouring boiling water directly over coarsely ground beans in the cup.",
-              "prepTime": "5 mins",
-              "cookTime": "5 mins",
-              "difficulty": "Easy",
-              "servings": 1
-            },
-            {
-              "slug": "bir-pletok",
-              "name": "Bir Pletok",
-              "description": "A non-alcoholic Betawi heritage drink of ginger, rose syrup, and spices that turns ruby red when shaken.",
+              "description": "Bajigur is a warm Indonesian drink of coconut milk simmered with palm sugar, ginger, pandan, and a touch of coffee.",
               "prepTime": "10 mins",
               "cookTime": "15 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
+              "slug": "es-dawet",
+              "name": "Es Dawet",
+              "description": "Es dawet is a chilled Indonesian drink of pandan-scented rice-flour jelly strands served with coconut milk, palm-sugar syrup, and ice.",
+              "prepTime": "20 mins",
+              "cookTime": "20 mins",
+              "difficulty": "Medium",
+              "servings": 4
+            },
+            {
+              "slug": "bandrek",
+              "name": "Bandrek",
+              "description": "Bandrek is a warming Indonesian spiced drink made by simmering ginger with palm sugar, aromatic spices, and pandan.",
+              "prepTime": "10 mins",
+              "cookTime": "25 mins",
+              "difficulty": "Easy",
+              "servings": 4
+            },
+            {
+              "slug": "kopi-tubruk",
+              "name": "Kopi Tubruk",
+              "description": "Kopi tubruk is a strong Indonesian-style coffee made by steeping finely ground coffee directly in hot water, with sugar added to taste.",
+              "prepTime": "2 mins",
+              "cookTime": "5 mins",
+              "difficulty": "Easy",
+              "servings": 2
+            },
+            {
+              "slug": "bir-pletok",
+              "name": "Bir Pletok",
+              "description": "Bir Pletok is a fragrant Indonesian spiced ginger drink with a rosy hue from sappanwood.",
+              "prepTime": "15 mins",
+              "cookTime": "30 mins",
+              "difficulty": "Easy",
+              "servings": 4
+            },
+            {
               "slug": "es-kelapa-muda",
               "name": "Es Kelapa Muda",
-              "description": "Young green coconut water poured over ice with scoops of the tender jelly flesh, refreshing and replenishing.",
-              "prepTime": "5 mins",
-              "cookTime": "0 mins",
+              "description": "Es Kelapa Muda is a refreshing Indonesian drink of tender young coconut flesh and water served over ice with pandan sugar syrup.",
+              "prepTime": "15 mins",
+              "cookTime": "5 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 4
             }
           ]
         }

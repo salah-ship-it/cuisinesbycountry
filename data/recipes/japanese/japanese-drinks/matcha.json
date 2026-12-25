@@ -1,38 +1,34 @@
 {
   "slug": "matcha",
   "name": "Matcha",
-  "description": "Ceremonial-grade powdered green tea whisked with hot water into a frothy, vibrant, bittersweet bowl.",
+  "description": "A traditional Japanese matcha is a finely whisked, vibrant green tea made with matcha powder and hot water.",
   "prepTime": "5 mins",
   "cookTime": "0 mins",
   "difficulty": "Easy",
   "servings": 1,
   "ingredients": [
-    "600g chicken thighs",
-    "300g panko breadcrumbs",
-    "2 tbsp grated fresh ginger",
-    "1 tsp white sesame seeds",
-    "2 tbsp toasted sesame oil",
-    "2 napa cabbage, chopped",
-    "a handful of fresh chives, chopped",
-    "a drizzle of bonito flakes",
-    "400ml chicken stock",
-    "1 tsp shichimi togarashi"
+    "2 g matcha powder (about 1½ teaspoons)",
+    "70 ml hot water for the tea (about ⅓ cup), heated to 75–80°C (167–176°F)",
+    "100 ml hot water for warming the bowl (about ⅖ cup)",
+    "50 ml hot water for rinsing the whisk (about 3 tablespoons)",
+    "1 small bowl for whisking",
+    "1 bamboo matcha whisk"
   ],
   "instructions": [
-    "Combine the soba noodles and water in a saucepan, blender, or pitcher, stirring well.",
-    "Add the cracked black pepper and toasted sesame oil, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 0 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with bonito flakes, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with mitsuba just before serving."
+    "Warm the bowl with the hot water set aside for that purpose, then discard the water.",
+    "Rinse the bamboo whisk briefly with the water set aside for rinsing.",
+    "Sift the matcha powder into the warmed bowl to remove clumps.",
+    "Pour the tea water over the matcha.",
+    "Whisk briskly in a zigzag motion until the tea is smooth and lightly frothy.",
+    "Serve immediately."
   ],
   "tips": [
-    "Serve in a chilled glass for the most refreshing result on a hot day.",
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours.",
-    "Adjust the sweetness gradually, tasting as you go — you can always add more bonito flakes, but you cannot take it away."
+    "Avoid boiling water, which can make the tea taste harsh.",
+    "Sifting the powder helps it whisk smoothly.",
+    "Whisk with quick wrist movements rather than stirring in circles."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

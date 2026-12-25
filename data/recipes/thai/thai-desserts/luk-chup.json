@@ -1,34 +1,40 @@
 {
   "slug": "luk-chup",
   "name": "Luk Chup",
-  "description": "Miniature mung bean paste sweets hand-painted to resemble perfect tiny fruits and vegetables.",
-  "prepTime": "60 mins",
-  "cookTime": "20 mins",
-  "difficulty": "Hard",
-  "servings": 20,
+  "description": "Luk Chup are bite-size Thai sweets shaped like tiny fruits, made from sweet coconut mung bean paste and finished with a clear agar glaze.",
+  "prepTime": "35 mins",
+  "cookTime": "1 hr",
+  "difficulty": "Medium",
+  "servings": 6,
   "ingredients": [
-    "700g firm tofu",
-    "400g roti dough",
-    "a handful of sliced shallots",
-    "2 tsp palm sugar",
-    "2 tbsp neutral vegetable oil",
-    "1 cup baby corn, sliced",
-    "a handful of fresh mint, chopped",
-    "lime wedges, to taste"
+    "200 g peeled split mung beans (about 1 cup)",
+    "180 ml coconut milk (¾ cup)",
+    "150 g granulated sugar, divided (¾ cup)",
+    "¼ tsp fine salt",
+    "Gel food coloring in assorted fruit colors, as needed",
+    "1 tsp neutral oil, for the tray",
+    "6 g agar-agar powder (about 2 tsp)",
+    "500 ml water (2 cups)",
+    "Optional: small clean pandan leaves or food-safe edible leaves for decoration"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with coconut oil.",
-    "In a large bowl, whisk together the roti dough and ground turmeric until evenly combined.",
-    "In a separate bowl, blend the lime wedges with the coconut milk until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 20 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Rinse the mung beans until the water runs mostly clear. Soak in plenty of water for 3 hours, then drain.",
+    "Steam the beans until very soft, about 25–30 minutes. A bean should mash easily between your fingers.",
+    "Blend the warm beans with the coconut milk until completely smooth.",
+    "Transfer the mixture to a nonstick pan. Stir in 100 g sugar and the salt, then cook over low heat, stirring constantly, until thick and pliable, about 15–20 minutes.",
+    "Spread the paste on a lightly oiled tray and let it cool until comfortable to handle. Shape small pieces into fruit forms, then place them on a clean tray.",
+    "Tint small amounts of food coloring as needed and paint the shapes with a clean, food-safe brush. Let the color dry.",
+    "Combine the water, remaining 50 g sugar, and agar-agar powder in a saucepan. Bring to a boil, stirring until the agar and sugar dissolve; keep the mixture warm over low heat.",
+    "Insert a skewer into each shape and dip it into the warm agar mixture to coat. Let excess drip off, then stand the skewer upright in a glass or foam block to set. Repeat for a second coat if desired.",
+    "Remove the skewers once the glaze is set. Add small edible leaves, if using, and serve."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "Bring your lime wedges to room temperature before mixing for a smoother, more even texture."
+    "Cook the paste until it pulls away from the pan and can hold its shape; paste that is too soft is difficult to mold.",
+    "Keep the agar glaze warm while dipping, since it sets quickly as it cools.",
+    "Use a light touch when painting so the shapes stay smooth and their colors remain bright."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

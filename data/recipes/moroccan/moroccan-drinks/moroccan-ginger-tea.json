@@ -1,36 +1,34 @@
 {
   "slug": "moroccan-ginger-tea",
   "name": "Moroccan Ginger Tea",
-  "description": "An invigorating hot brew of fresh ginger root, lemon, and honey with cinnamon and black pepper.",
+  "description": "A warming Moroccan-style tea infused with fresh ginger, green tea, mint, and a little sweetness.",
   "prepTime": "5 mins",
   "cookTime": "10 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "500g lamb shanks",
-    "2 cups crusty bread",
-    "1 tbsp sliced shallots",
-    "a pinch of ground turmeric",
-    "1/4 cup butter",
-    "2 red onions, chopped",
-    "a handful of fresh parsley, chopped",
-    "pitted dates, to taste"
+    "1 L water (4¼ cups)",
+    "30 g fresh ginger, peeled and thinly sliced (about 1 oz)",
+    "2 tsp loose Chinese gunpowder green tea (or 2 green tea bags)",
+    "15 g fresh mint leaves, plus extra to serve (about ½ oz)",
+    "2 tbsp sugar, or to taste",
+    "1 tbsp fresh lemon juice, or to taste"
   ],
   "instructions": [
-    "Combine the vermicelli noodles and water in a saucepan, blender, or pitcher, stirring well.",
-    "Add the saffron threads and honey, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 10 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with pitted dates, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with parsley just before serving."
+    "Bring the water and sliced ginger to a gentle boil in a saucepan.",
+    "Reduce the heat and simmer for 8 minutes.",
+    "Remove the pan from the heat, add the green tea, and steep for 2 minutes.",
+    "Stir in the mint and sugar, then steep for 1 minute more.",
+    "Strain into a teapot or heatproof jug and stir in the lemon juice.",
+    "Taste and adjust the sweetness or lemon, then pour into cups and serve hot."
   ],
   "tips": [
-    "Adjust the sweetness gradually, tasting as you go — you can always add more pitted dates, but you cannot take it away.",
-    "Serve in a chilled glass for the most refreshing result on a hot day.",
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours."
+    "For a stronger ginger flavor, simmer the ginger for a few extra minutes before adding the tea.",
+    "Keep the green tea steep brief to help prevent a bitter taste.",
+    "Add fresh mint to each cup for a brighter aroma."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

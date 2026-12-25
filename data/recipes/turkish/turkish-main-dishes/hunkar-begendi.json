@@ -1,36 +1,43 @@
 {
   "slug": "hunkar-begendi",
   "name": "Hünkâr Beğendi",
-  "description": "Ottoman braised lamb served over a velvety smoked aubergine and béchamel purée—Sultan's Delight.",
-  "prepTime": "20 mins",
-  "cookTime": "1 hr",
-  "difficulty": "Hard",
+  "description": "Tender halal lamb in a tomato-rich sauce is served over creamy, smoky eggplant purée.",
+  "prepTime": "25 mins",
+  "cookTime": "1 hr 20 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "700g red lentils",
-    "1 cup simit rings",
-    "1 tbsp minced garlic",
-    "a pinch of Aleppo pepper",
-    "1/4 cup olive oil",
-    "a generous handful of red onions",
-    "a handful of fresh parsley, chopped",
-    "toasted pine nuts, for serving",
-    "1 cup water",
-    "1 1/2 tsp ground cumin"
+    "600 g halal lamb shoulder, cut into bite-size pieces (1⅓ lb)",
+    "1 medium onion, finely chopped",
+    "2 tbsp olive oil",
+    "1 tbsp tomato paste",
+    "2 ripe tomatoes, peeled and diced",
+    "1 green pepper, chopped",
+    "300 ml halal beef broth (1¼ cups)",
+    "Salt and black pepper, to taste",
+    "3 large eggplants",
+    "2 tbsp butter",
+    "2 tbsp all-purpose flour",
+    "400 ml milk (1⅔ cups)",
+    "100 g grated kaşar cheese (3½ oz)"
   ],
   "instructions": [
-    "Pat the ground lamb dry, season generously with salt, pepper, and ground sumac, and let it sit for a few minutes to absorb the flavors.",
-    "Heat unsalted butter in a wide pan or heavy pot over medium-high heat and sear the ground lamb until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the finely chopped red onion and sliced scallions over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the dried mint and eggplant, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the ground lamb to the pan, pour in the beef stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the ground lamb is tender and cooked through, roughly 1 hr."
+    "Prick the eggplants and roast over a gas flame or under a hot grill, turning often, until the skins are charred and the flesh is very soft. Set aside to cool.",
+    "Heat the olive oil in a heavy pot. Add the lamb and brown on all sides.",
+    "Add the onion and green pepper; cook until softened. Stir in the tomato paste, then add the tomatoes, broth, salt, and pepper.",
+    "Cover and simmer gently for about 60 minutes, stirring occasionally, until the lamb is tender and the sauce has thickened.",
+    "Peel the cooled eggplants and finely chop or mash the flesh. Drain away any excess liquid.",
+    "Melt the butter in a saucepan. Stir in the flour and cook for about a minute, then gradually whisk in the milk until smooth and thickened.",
+    "Stir the eggplant into the sauce, then mix in the grated kaşar until melted. Season to taste.",
+    "Spoon the eggplant purée onto plates and serve the lamb and sauce over it."
   ],
   "tips": [
-    "Avoid crowding the pan when searing the ground lamb; work in batches so it browns instead of steaming.",
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat."
+    "For a deeper smoky flavor, char the eggplants directly over a gas flame, turning them carefully with tongs.",
+    "If the eggplant flesh is watery, drain it well before adding it to the sauce.",
+    "Keep the lamb at a gentle simmer so it becomes tender without drying out."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

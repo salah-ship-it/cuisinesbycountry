@@ -1,38 +1,42 @@
 {
   "slug": "soto-betawi",
   "name": "Soto Betawi",
-  "description": "A rich Jakarta-style beef and offal soup simmered in coconut milk broth with tomato and fried shallots.",
-  "prepTime": "20 mins",
+  "description": "Soto Betawi is a rich Indonesian beef soup with coconut milk, milk, warm spices, and fresh garnishes.",
+  "prepTime": "25 mins",
   "cookTime": "1 hr 30 mins",
   "difficulty": "Medium",
-  "servings": 4,
+  "servings": 6,
   "ingredients": [
-    "400g beef shin",
-    "400g rice noodles",
-    "a handful of sliced galangal",
-    "1 tsp tamarind paste",
-    "3 tbsp coconut oil",
-    "a generous handful of cabbage",
-    "a handful of fresh kaffir lime leaves, chopped",
-    "a generous spoonful of lime wedges",
-    "2 cups tamarind water",
-    "1/2 tsp ground cumin",
-    "a generous handful of bean sprouts"
+    "750 g halal beef chuck, cut into bite-size pieces",
+    "1.5 litres water",
+    "400 ml coconut milk",
+    "250 ml whole milk",
+    "2 tbsp neutral cooking oil",
+    "6 shallots, peeled",
+    "4 garlic cloves, peeled",
+    "3 candlenuts",
+    "2 tsp ground coriander, 1 tsp ground cumin, and ½ tsp ground white pepper",
+    "3 cm fresh ginger and 3 cm galangal, peeled and roughly chopped",
+    "2 lemongrass stalks, bruised; 3 Indonesian bay leaves; 4 kaffir lime leaves; 1 cinnamon stick; and 3 cloves",
+    "2 tsp salt, or to taste",
+    "2 tomatoes, cut into wedges; 3 scallions, sliced; 2 tbsp fried shallots; and 2 limes, cut into wedges"
   ],
   "instructions": [
-    "Heat neutral vegetable oil in a large pot over medium heat and cook the minced garlic and sliced lemongrass gently until soft and fragrant.",
-    "Stir in the palm sugar and coriander seeds, toasting briefly until the kitchen fills with their aroma.",
-    "Add the chicken thighs and cabbage, stirring well to coat everything in the spiced base.",
-    "Pour in the coconut milk, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the chicken thighs is tender, about 1 hr 30 mins.",
-    "Stir in the compressed rice cakes (lontong) and continue simmering for a few minutes more, until heated through.",
-    "Finish with the sambal and adjust the seasoning to taste."
+    "Put the beef and water in a large pot. Bring to a boil, skim the surface, then lower the heat and simmer until the beef is tender, about 60–75 minutes. Lift out the beef and reserve the broth.",
+    "Blend the shallots, garlic, candlenuts, coriander, cumin, and white pepper with a little water until smooth.",
+    "Heat the oil in a clean pot over medium heat. Cook the blended mixture, stirring, until fragrant and the raw aroma has cooked off, about 5 minutes.",
+    "Add the ginger, galangal, lemongrass, bay leaves, kaffir lime leaves, cinnamon, and cloves. Stir for 1 minute.",
+    "Add the cooked beef and reserved broth. Simmer gently for 15 minutes so the flavors come together.",
+    "Stir in the coconut milk and whole milk. Heat gently without letting the soup boil, then season with salt to taste.",
+    "Serve hot with tomato wedges, scallions, fried shallots, and lime wedges."
   ],
   "tips": [
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later.",
-    "Taste and adjust the seasoning right at the end — the coconut milk reduces as it simmers, concentrating the flavor."
+    "Keep the soup at a gentle simmer after adding the milk and coconut milk to help prevent it from separating.",
+    "For a smoother spice paste, soak the candlenuts in hot water for 10 minutes before blending.",
+    "Prepare the soup a day ahead and reheat it gently; add the fresh garnishes just before serving."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

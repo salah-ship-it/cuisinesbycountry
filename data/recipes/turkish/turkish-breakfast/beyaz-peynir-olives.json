@@ -1,39 +1,35 @@
 {
   "slug": "beyaz-peynir-olives",
   "name": "Beyaz Peynir with Olives",
-  "description": "Brined white cheese paired with cured black and green olives—the bedrock of any Turkish kahvaltı spread.",
-  "prepTime": "5 mins",
+  "description": "A simple Turkish breakfast plate of briny beyaz peynir and olives served with fresh vegetables, herbs, and bread.",
+  "prepTime": "15 mins",
   "cookTime": "0 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "400g fresh mussels",
-    "300g rice pilaf",
-    "a handful of finely chopped red onion",
-    "1/2 tsp dried mint",
-    "3 tbsp unsalted butter",
-    "200g ripe tomatoes",
-    "a handful of fresh dill, chopped",
-    "a generous spoonful of pomegranate molasses",
-    "1 cup beef stock",
-    "1 tsp Aleppo pepper"
+    "250 g (9 oz) beyaz peynir, cut into slices",
+    "200 g (7 oz) mixed green and black olives, pitted or whole",
+    "2 medium tomatoes, cut into wedges",
+    "1 medium cucumber, sliced",
+    "2 tbsp extra-virgin olive oil",
+    "1 tsp dried oregano",
+    "2 tbsp fresh parsley leaves",
+    "4 pieces Turkish bread or pide, to serve"
   ],
   "instructions": [
-    "Gather and prep the pide bread and beef sirloin, measuring everything out so it is ready to go.",
-    "Heat unsalted butter in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced scallions and eggplant, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the beef sirloin, season with ground cumin, and cook until just done, about 0 mins.",
-    "Warm the pide bread alongside, turning once, until heated through and lightly toasted.",
-    "Plate the pide bread and spoon the cooked mixture over the top.",
-    "Drizzle with crumbled feta and finish with a sprinkle of dill.",
-    "Serve immediately while everything is warm."
+    "Arrange the beyaz peynir slices on a serving plate.",
+    "Add the olives, tomato wedges, and cucumber slices around the cheese.",
+    "Drizzle the cheese and vegetables with olive oil.",
+    "Sprinkle the oregano over the cheese and scatter the parsley over the plate.",
+    "Serve at room temperature with Turkish bread or pide."
   ],
   "tips": [
-    "A squeeze of citrus or a sprinkle of dill just before serving brightens up the whole plate.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Keep the heat moderate so the beef sirloin cooks through gently without drying out or turning rubbery."
+    "If the cheese is very salty, briefly rinse it and pat it dry before serving.",
+    "Use a mix of green and black olives for varied flavor and texture.",
+    "For the best flavor, take the cheese and olives out of the refrigerator about 15 minutes before serving."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

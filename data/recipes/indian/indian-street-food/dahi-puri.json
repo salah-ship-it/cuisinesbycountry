@@ -1,39 +1,43 @@
 {
   "slug": "dahi-puri",
   "name": "Dahi Puri",
-  "description": "Crispy puri shells filled with potato, topped with cool yogurt, tamarind chutney, and a dusting of chaat masala.",
-  "prepTime": "15 mins",
-  "cookTime": "0 mins",
-  "difficulty": "Easy",
+  "description": "Crisp hollow puris filled with spiced potato and chickpeas, then topped with cool yogurt, tangy chutneys, and crunchy sev.",
+  "prepTime": "25 mins",
+  "cookTime": "20 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "400g basmati rice",
-    "400g flattened rice (poha)",
-    "2 tsp crushed green cardamom pods",
-    "a pinch of ground coriander",
-    "3 tbsp neutral vegetable oil",
-    "a generous handful of green chilies",
-    "a handful of fresh curry leaves, chopped",
-    "roasted cashews, for serving",
-    "400ml coconut milk",
-    "2 tsp mustard seeds"
+    "100 g fine semolina (about ⅔ cup)",
+    "25 g all-purpose flour (about 3 tbsp)",
+    "80 ml water (⅓ cup), plus more as needed",
+    "500 ml neutral oil (2 cups), for frying",
+    "250 g cooked potatoes (about 2 medium), peeled and diced",
+    "120 g cooked chickpeas (¾ cup), drained",
+    "150 g plain yogurt (⅔ cup), whisked smooth",
+    "60 g tamarind chutney (¼ cup)",
+    "60 g green chutney (¼ cup)",
+    "1 tsp chaat masala",
+    "¼ tsp ground cumin",
+    "40 g fine sev (about ½ cup)",
+    "10 g fresh cilantro (¼ cup), chopped",
+    "½ tsp salt"
   ],
   "instructions": [
-    "Prepare the naan bread base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the lamb shoulder, green chilies, crushed green cardamom pods, and mustard seeds, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the naan bread until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the lamb shoulder mixture until cooked through and lightly charred at the edges, about 0 mins.",
-    "Assemble by layering the naan bread with the filling, a spoonful of roasted cashews, and a scattering of curry leaves.",
-    "Add a final touch of ghee for extra flavor and texture.",
-    "Serve immediately while hot, with extra roasted cashews on the side for dipping or drizzling."
+    "Mix semolina, flour, and salt. Add the water gradually and knead for 5 minutes into a firm, smooth dough. Cover and rest for 15 minutes.",
+    "Roll the dough very thin on a lightly oiled surface. Cut into rounds about 4 cm (1½ inches) wide.",
+    "Heat the oil in a deep pan to 180°C (350°F). Fry the rounds in batches, pressing gently with a slotted spoon so they puff. Turn once and fry until crisp and golden, about 1 minute per batch. Drain and cool.",
+    "Mix the diced potatoes and chickpeas with chaat masala and ground cumin.",
+    "Gently tap a small opening in the top of each cooled puri. Fill each with the potato and chickpea mixture.",
+    "Spoon yogurt over the fillings, then drizzle with tamarind chutney and green chutney.",
+    "Top with sev and chopped cilantro. Serve immediately while the puris are crisp."
   ],
   "tips": [
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Double the roasted cashews so you have plenty for dipping — it tends to disappear fast."
+    "Roll the dough evenly and very thin so the puris puff and become crisp.",
+    "Keep the oil at a steady temperature; oil that is too cool can make the puris greasy.",
+    "Assemble just before serving to keep the puris from softening."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

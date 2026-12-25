@@ -1,38 +1,38 @@
 {
   "slug": "bastilla-au-lait",
   "name": "Bastilla au Lait",
-  "description": "A creamy dessert bastilla filled with almond cream and milk custard in flaky warqa pastry layers.",
-  "prepTime": "30 mins",
+  "description": "Crisp pastry layers are stacked with silky orange-blossom milk cream, toasted almonds, cinnamon, and powdered sugar.",
+  "prepTime": "25 mins",
   "cookTime": "30 mins",
-  "difficulty": "Hard",
-  "servings": 8,
+  "difficulty": "Medium",
+  "servings": 6,
   "ingredients": [
-    "400g lamb shanks",
-    "300g crusty bread",
-    "a handful of finely chopped red onion",
-    "a pinch of ground cumin",
-    "2 tbsp olive oil",
-    "1 cup potatoes, sliced",
-    "a handful of fresh parsley, chopped",
-    "a generous spoonful of orange blossom water",
-    "2 cups vegetable stock",
-    "a pinch of ras el hanout",
-    "a generous handful of red onions"
+    "8 sheets phyllo pastry, about 250 g",
+    "80 g unsalted butter, melted (⅓ cup)",
+    "100 g blanched almonds (¾ cup)",
+    "750 ml whole milk (3 cups)",
+    "60 g granulated sugar (¼ cup)",
+    "45 g cornstarch (⅓ cup)",
+    "2 tbsp orange blossom water",
+    "30 g powdered sugar (¼ cup)",
+    "1 tsp ground cinnamon"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with olive oil.",
-    "In a large bowl, whisk together the couscous and ground ginger until evenly combined.",
-    "In a separate bowl, blend the preserved lemon with the water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 30 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with parsley or a dusting of dried apricots."
+    "Heat the oven to 180°C (350°F). Arrange the almonds on a baking tray and toast for 8–10 minutes until golden; cool, then roughly chop.",
+    "Lay the phyllo sheets on a tray, brushing each lightly with melted butter. Bake for 8–10 minutes, turning once, until crisp and golden.",
+    "Whisk the cornstarch with about 150 ml (⅔ cup) of the cold milk until smooth.",
+    "Warm the remaining milk with the granulated sugar in a saucepan. Whisk in the cornstarch mixture and cook over medium heat, stirring constantly, until thick and smooth.",
+    "Remove the cream from the heat and stir in the orange blossom water. Let it cool until warm, stirring occasionally to prevent a skin forming.",
+    "Layer the crisp pastry sheets with the milk cream and some chopped almonds, saving a little cream and almonds for the top.",
+    "Finish with the remaining cream, almonds, powdered sugar, and cinnamon. Serve soon after assembling so the pastry stays crisp."
   ],
   "tips": [
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "Bring your preserved lemon to room temperature before mixing for a smoother, more even texture."
+    "Keep unused phyllo covered with a clean, slightly damp towel so it does not dry out.",
+    "For the crispest layers, assemble shortly before serving.",
+    "Adjust the orange blossom water to taste; its flavor can become strong quickly."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

@@ -1,39 +1,35 @@
 {
   "slug": "lassi",
   "name": "Salted Lassi",
-  "description": "Chilled yogurt blended with water, a pinch of salt, roasted cumin, and fresh mint for a savory cooling drink.",
-  "prepTime": "5 mins",
+  "description": "Salted lassi is a cool, savory Indian drink made by blending yogurt with water, salt, and toasted cumin.",
+  "prepTime": "10 mins",
   "cookTime": "0 mins",
   "difficulty": "Easy",
   "servings": 2,
   "ingredients": [
-    "700g basmati rice",
-    "1 cup semolina",
-    "2 tsp minced garlic",
-    "2 tsp garam masala",
-    "1/4 cup ghee",
-    "1 cup potatoes, sliced",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of roasted cashews",
-    "500ml water",
-    "1 1/2 tsp red chili powder",
-    "200g cauliflower florets",
-    "plain yogurt, to taste"
+    "240 g plain unsweetened yogurt (1 cup)",
+    "240 ml cold water (1 cup)",
+    "2 g fine salt (about ⅓ tsp), or to taste",
+    "1 g cumin seeds (½ tsp)",
+    "0.5 g ground black pepper (⅛ tsp), optional",
+    "6 fresh mint leaves, plus extra to garnish, optional",
+    "120 g ice cubes (about 1 cup), optional"
   ],
   "instructions": [
-    "Combine the basmati rice and water in a saucepan, blender, or pitcher, stirring well.",
-    "Add the ground coriander and heavy cream, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 0 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with lemon wedges, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with mint just before serving."
+    "Toast the cumin seeds in a dry pan over low heat for 1–2 minutes, stirring until fragrant. Let cool, then grind.",
+    "Add the yogurt, cold water, salt, ground cumin, and black pepper to a blender.",
+    "Blend until smooth and lightly frothy.",
+    "Add the mint leaves and ice, if using, and blend briefly.",
+    "Taste and adjust the salt or water to your liking.",
+    "Pour into glasses and serve cold, garnished with mint if desired."
   ],
   "tips": [
-    "Serve in a chilled glass for the most refreshing result on a hot day.",
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours."
+    "For a thinner drink, blend in a little extra cold water.",
+    "For a smoother texture, whisk the yogurt before blending.",
+    "Toast and grind the cumin just before serving for a fresher aroma."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

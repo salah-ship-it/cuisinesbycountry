@@ -1,37 +1,41 @@
 {
   "slug": "es-campur",
   "name": "Es Campur",
-  "description": "A mixed shaved ice dessert of coconut jelly, avocado, red bean, and jackfruit in rose syrup and condensed milk.",
-  "prepTime": "15 mins",
-  "cookTime": "0 mins",
+  "description": "Es Campur is a colorful Indonesian shaved-ice dessert layered with fruit, jelly, coconut, and sweet syrup.",
+  "prepTime": "20 mins",
+  "cookTime": "15 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "1 kg chicken thighs",
-    "300g rice noodles",
-    "a handful of sliced lemongrass",
-    "1 tsp crushed candlenuts",
-    "1/4 cup coconut oil",
-    "200g long beans",
-    "a handful of fresh cilantro, chopped",
-    "crispy fried shallots, for serving",
-    "400ml tamarind water",
-    "1 tsp ground turmeric"
+    "100 g granulated sugar (½ cup)",
+    "240 ml water (1 cup)",
+    "1 pandan leaf, tied in a knot",
+    "4 g agar-agar powder (about 1½ tsp)",
+    "400 ml water (1⅔ cups), for the agar jelly",
+    "1 ripe avocado, diced",
+    "150 g jackfruit, thinly sliced",
+    "150 g kolang-kaling (palm fruit), drained and sliced",
+    "150 g nata de coco, drained",
+    "200 g grass jelly, diced",
+    "600 g shaved ice",
+    "120 ml sweetened condensed milk (½ cup)",
+    "4 tbsp halal-certified cocopandan syrup"
   ],
   "instructions": [
-    "Prepare the compressed rice cakes (lontong) base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the firm tofu, shallots, sliced shallots, and tamarind paste, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the compressed rice cakes (lontong) until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the firm tofu mixture until cooked through and lightly charred at the edges, about 0 mins.",
-    "Assemble by layering the compressed rice cakes (lontong) with the filling, a spoonful of roasted peanuts, and a scattering of Thai basil."
+    "Combine the sugar, 240 ml water, and pandan leaf in a small saucepan. Bring to a simmer, stirring until the sugar dissolves, then simmer for 3 minutes. Remove the pandan leaf and let the syrup cool.",
+    "Whisk the agar-agar powder into 400 ml water in a saucepan. Bring to a boil, stirring, and cook for 2 minutes.",
+    "Pour the agar mixture into a shallow dish and cool until set. Cut the jelly into small cubes.",
+    "Divide the avocado, jackfruit, kolang-kaling, nata de coco, and grass jelly among four serving bowls.",
+    "Top each bowl with shaved ice.",
+    "Drizzle with the cooled pandan syrup, cocopandan syrup, and sweetened condensed milk. Serve immediately."
   ],
   "tips": [
-    "Keep the neutral vegetable oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling."
+    "Chill the fruit, jelly, and serving bowls beforehand to help the ice stay firm.",
+    "Adjust the syrup and condensed milk to taste, since fruit and toppings vary in sweetness.",
+    "For the best texture, shave the ice finely and assemble just before serving."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

@@ -1,37 +1,44 @@
 {
   "slug": "palak-paneer",
   "name": "Palak Paneer",
-  "description": "Fresh Indian cottage cheese cubes nestled in a vibrant, silky sauce of pureed spinach and aromatic spices.",
-  "prepTime": "15 mins",
+  "description": "Palak paneer is a comforting Indian main dish of soft paneer simmered in a spiced, creamy spinach sauce.",
+  "prepTime": "20 mins",
   "cookTime": "30 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "600g chickpeas",
-    "300g semolina",
-    "a handful of minced garlic",
-    "2 tsp ground turmeric",
-    "2 tbsp ghee",
-    "2 potatoes, chopped",
-    "a handful of fresh cilantro, chopped",
-    "a drizzle of heavy cream",
-    "2 cups coconut milk",
-    "2 tsp dried fenugreek leaves",
-    "200g fresh spinach"
+    "500 g fresh spinach (about 1 lb), washed",
+    "250 g paneer (about 9 oz), cut into 2 cm cubes",
+    "2 tbsp ghee or neutral oil",
+    "1 medium onion (about 150 g), finely chopped",
+    "2 medium tomatoes (about 250 g), chopped",
+    "1 tbsp grated fresh ginger",
+    "3 garlic cloves, finely chopped",
+    "1 green chili, finely chopped",
+    "1 tsp cumin seeds",
+    "½ tsp ground turmeric",
+    "1 tsp ground coriander",
+    "½ tsp garam masala",
+    "60 ml heavy cream (¼ cup), plus extra to serve",
+    "¾ tsp salt, or to taste"
   ],
   "instructions": [
-    "Pat the basmati rice dry, season generously with salt, pepper, and mustard seeds, and let it sit for a few minutes to absorb the flavors.",
-    "Heat neutral vegetable oil in a wide pan or heavy pot over medium-high heat and sear the basmati rice until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the minced garlic and grated fresh ginger over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the garam masala and green chilies, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the basmati rice to the pan, pour in the whole milk, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the basmati rice is tender and cooked through, roughly 30 mins."
+    "Bring a large pot of water to a boil. Add the spinach and cook for 2 minutes, until wilted. Transfer it to a bowl of cold water, then drain well.",
+    "Blend the spinach with a splash of water until smooth. Set aside.",
+    "Heat the ghee or oil in a large pan over medium heat. Add the cumin seeds and cook until fragrant, about 30 seconds.",
+    "Add the onion and cook for 6–8 minutes, stirring occasionally, until soft and lightly golden. Stir in the ginger, garlic, and green chili; cook for 1 minute.",
+    "Add the tomatoes, turmeric, ground coriander, and salt. Cook for 6–8 minutes, stirring, until the tomatoes soften and the mixture thickens.",
+    "Stir in the spinach puree and simmer gently for 5 minutes. Add a little water if the sauce is too thick.",
+    "Add the paneer and garam masala. Simmer gently for 3–4 minutes, then stir in the cream and heat through without boiling.",
+    "Taste and adjust the salt. Serve hot with a little extra cream if desired."
   ],
   "tips": [
-    "A squeeze of lemon or a final scattering of mint just before serving brightens up all the deep, slow-cooked flavors.",
-    "Avoid crowding the pan when searing the basmati rice; work in batches so it browns instead of steaming."
+    "For tender paneer, avoid boiling the sauce after adding the cubes.",
+    "If using frozen spinach, thaw and squeeze out excess water before blending.",
+    "Adjust the green chili to suit your preferred level of heat."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

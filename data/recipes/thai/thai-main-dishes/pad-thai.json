@@ -1,38 +1,42 @@
 {
   "slug": "pad-thai",
   "name": "Pad Thai",
-  "description": "Stir-fried rice noodles with shrimp or tofu, egg, bean sprouts, and peanuts in a tangy tamarind and fish sauce glaze.",
-  "prepTime": "15 mins",
-  "cookTime": "10 mins",
+  "description": "Pad Thai is a sweet-sour Thai stir-fry of rice noodles, shrimp, tofu, egg, bean sprouts, and peanuts.",
+  "prepTime": "25 mins",
+  "cookTime": "15 mins",
   "difficulty": "Medium",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "400g large prawns",
-    "2 cups rice noodles",
-    "2 tbsp torn kaffir lime leaves",
-    "a pinch of ground turmeric",
-    "1/4 cup coconut oil",
-    "200g Thai bird's eye chilies",
-    "a handful of fresh mint, chopped",
-    "a generous spoonful of fish sauce",
-    "500ml water",
-    "1/2 tsp palm sugar",
-    "200g Thai eggplant",
-    "a drizzle of crispy fried shallots"
+    "225 g (8 oz) dried flat rice noodles",
+    "180 g (6 oz) peeled shrimp",
+    "150 g (5 oz) firm tofu, cut into small cubes",
+    "3 tbsp tamarind paste",
+    "3 tbsp halal-certified fish sauce",
+    "2 tbsp palm sugar, grated",
+    "2 tbsp neutral cooking oil",
+    "2 large eggs, lightly beaten",
+    "2 cloves garlic, finely chopped",
+    "100 g (3½ oz) bean sprouts",
+    "3 garlic chives, cut into 4 cm (1½ in) lengths",
+    "40 g (⅓ cup) roasted peanuts, roughly chopped",
+    "1 lime, cut into wedges"
   ],
   "instructions": [
-    "Pat the beef sirloin dry, season generously with salt, pepper, and white pepper, and let it sit for a few minutes to absorb the flavors.",
-    "Heat neutral vegetable oil in a wide pan or heavy pot over medium-high heat and sear the beef sirloin until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the sliced lemongrass and sliced shallots over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the palm sugar and bean sprouts, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the beef sirloin to the pan, pour in the chicken stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the beef sirloin is tender and cooked through, roughly 10 mins."
+    "Soak the rice noodles in warm water until pliable but still slightly firm, about 20–30 minutes, then drain.",
+    "Stir together the tamarind paste, fish sauce, and palm sugar until the sugar dissolves.",
+    "Heat 1 tablespoon of oil in a wok or large skillet over high heat. Add the tofu and shrimp; stir-fry until the shrimp are just cooked through. Transfer to a plate.",
+    "Add the remaining oil and garlic to the wok. Stir-fry briefly, then add the drained noodles and sauce. Toss until the noodles are tender and coated.",
+    "Push the noodles to one side. Pour the eggs into the cleared space and scramble until just set, then mix them through the noodles.",
+    "Return the tofu and shrimp to the wok. Add the bean sprouts and garlic chives, tossing briefly until warmed but still crisp.",
+    "Divide among plates and top with chopped peanuts. Serve with lime wedges."
   ],
   "tips": [
-    "For deeper flavor, marinate the beef sirloin for at least an hour — or overnight — before cooking.",
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat."
+    "Soak the noodles until flexible rather than fully soft; they finish cooking in the wok.",
+    "Cook in batches if your wok is small so the noodles stir-fry instead of steam.",
+    "Taste the sauce before adding it and adjust the balance with a little more tamarind or palm sugar to suit your preference."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

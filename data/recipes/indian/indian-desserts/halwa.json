@@ -1,41 +1,36 @@
 {
   "slug": "halwa",
   "name": "Gajar Halwa",
-  "description": "Slow-cooked carrot halwa stirred in ghee and milk until thick, sweetened with sugar and topped with cashews.",
-  "prepTime": "15 mins",
-  "cookTime": "45 mins",
-  "difficulty": "Easy",
+  "description": "Gajar halwa is a rich Indian dessert of grated carrots slowly cooked with milk, sugar, ghee, cardamom, and nuts.",
+  "prepTime": "20 mins",
+  "cookTime": "1 hr 15 mins",
+  "difficulty": "Medium",
   "servings": 6,
   "ingredients": [
-    "1 kg chicken thighs",
-    "400g idli batter",
-    "1 tbsp grated fresh ginger",
-    "1/2 tsp mustard seeds",
-    "3 tbsp ghee",
-    "2 fresh spinach, chopped",
-    "a handful of fresh cilantro, chopped",
-    "a drizzle of lemon wedges",
-    "2 cups coconut milk",
-    "a pinch of red chili powder",
-    "200g ripe tomatoes",
-    "heavy cream, to taste"
+    "1 kg carrots, peeled and finely grated (about 2 lb 3 oz)",
+    "1 L whole milk (4 cups plus 3 tbsp)",
+    "150 g granulated sugar (¾ cup)",
+    "45 g ghee (3 tbsp)",
+    "½ tsp ground cardamom",
+    "30 g chopped cashews (¼ cup)",
+    "30 g slivered almonds (¼ cup)",
+    "A pinch of saffron threads, optional"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with neutral vegetable oil.",
-    "In a large bowl, whisk together the naan bread and dried fenugreek leaves until evenly combined.",
-    "In a separate bowl, blend the tamarind paste with the coconut milk until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 45 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with mint or a dusting of plain yogurt.",
-    "Slice or portion into servings and serve."
+    "Rinse, peel, and finely grate the carrots.",
+    "Put the grated carrots and milk in a large, heavy-bottomed pot. Bring to a gentle boil over medium heat, stirring often.",
+    "Lower the heat and cook uncovered, stirring frequently, until the milk has mostly evaporated and the carrots are tender, about 45–60 minutes.",
+    "Stir in the sugar and cook until it dissolves and the mixture thickens again, about 10 minutes.",
+    "In a small pan, warm the ghee and lightly toast the cashews and almonds until golden.",
+    "Stir the ghee, nuts, cardamom, and optional saffron into the carrot mixture. Cook for 2–3 minutes, then serve warm."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight."
+    "Use a wide, heavy-bottomed pot to help the milk reduce evenly and prevent scorching.",
+    "Stir more often as the mixture thickens, scraping the bottom and sides of the pot.",
+    "For a less sweet halwa, reduce the sugar to 100 g and adjust to taste."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

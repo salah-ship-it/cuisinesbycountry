@@ -1,40 +1,42 @@
 {
   "slug": "sate-ayam",
   "name": "Sate Ayam",
-  "description": "Chicken skewers marinated in sweet soy and turmeric, grilled over charcoal and served with a peanut sauce and lontong.",
-  "prepTime": "20 mins",
-  "cookTime": "15 mins",
-  "difficulty": "Easy",
+  "description": "Tender, spice-marinated chicken is grilled on skewers and served with a rich, savory-sweet peanut sauce.",
+  "prepTime": "25 mins",
+  "cookTime": "20 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "600g whole mackerel",
-    "1 cup compressed rice cakes (lontong)",
-    "2 tbsp sliced galangal",
-    "1/2 tsp ground cumin",
-    "1/4 cup coconut oil",
-    "1 cup cabbage, sliced",
-    "a handful of fresh kaffir lime leaves, chopped",
-    "a generous spoonful of roasted peanuts",
-    "2 cups tamarind water",
-    "1 1/2 tsp ground turmeric",
-    "1 cup bean sprouts, sliced",
-    "a generous spoonful of kecap manis (sweet soy sauce)"
+    "700 g halal chicken thighs, cut into bite-size pieces (1.5 lb)",
+    "3 tbsp halal-certified kecap manis (45 ml)",
+    "2 shallots, finely chopped",
+    "2 garlic cloves, finely chopped",
+    "1 tsp ground coriander",
+    "1/2 tsp ground turmeric",
+    "1 tbsp neutral oil and 1/2 tsp salt",
+    "150 g roasted unsalted peanuts (about 1 cup)",
+    "1 shallot, finely chopped",
+    "1 garlic clove, finely chopped",
+    "1 red chili, finely chopped (optional)",
+    "1 tbsp tamarind paste",
+    "2 tbsp halal-certified kecap manis (30 ml)",
+    "180 ml water (3/4 cup)"
   ],
   "instructions": [
-    "Pat the firm tofu dry, season generously with salt, pepper, and ground turmeric, and let it sit for a few minutes to absorb the flavors.",
-    "Heat neutral vegetable oil in a wide pan or heavy pot over medium-high heat and sear the firm tofu until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the sliced galangal and sliced shallots over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the crushed candlenuts and cherry tomatoes, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the firm tofu to the pan, pour in the coconut milk, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the firm tofu is tender and cooked through, roughly 15 mins.",
-    "Stir in the lime wedges, taste, and adjust the seasoning with salt and pepper as needed."
+    "Mix 3 tbsp kecap manis, 2 chopped shallots, 2 garlic cloves, coriander, turmeric, oil, and salt. Add the chicken and toss to coat. Cover and refrigerate for at least 20 minutes.",
+    "Grind the peanuts into a coarse paste using a food processor or mortar and pestle.",
+    "Heat a little oil in a saucepan over medium heat. Cook the remaining shallot, garlic, and chili for 2 minutes.",
+    "Stir in the ground peanuts, tamarind paste, 2 tbsp kecap manis, and water. Simmer gently for 5–7 minutes, stirring, until thickened. Add a splash of water if needed.",
+    "Thread the chicken onto skewers. Grill over medium-high heat, turning occasionally, for 10–12 minutes or until cooked through and lightly charred.",
+    "Serve the chicken skewers hot with the peanut sauce."
   ],
   "tips": [
-    "Avoid crowding the pan when searing the firm tofu; work in batches so it browns instead of steaming.",
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "A squeeze of lemon or a final scattering of Thai basil just before serving brightens up all the deep, slow-cooked flavors."
+    "If using wooden skewers, soak them in water for 30 minutes before grilling.",
+    "Cut the chicken into evenly sized pieces so it cooks at the same rate.",
+    "Keep some peanut sauce aside for serving before using any sauce to coat the chicken."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

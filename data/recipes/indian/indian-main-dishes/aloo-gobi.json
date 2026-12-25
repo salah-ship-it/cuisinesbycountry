@@ -1,36 +1,41 @@
 {
   "slug": "aloo-gobi",
   "name": "Aloo Gobi",
-  "description": "A dry-style vegetarian dish of potatoes and cauliflower pan-tossed with turmeric, cumin, and garam masala.",
-  "prepTime": "10 mins",
-  "cookTime": "30 mins",
+  "description": "Aloo gobi is a warmly spiced Indian dish of tender potatoes and cauliflower cooked with aromatics and finished with fresh cilantro.",
+  "prepTime": "20 mins",
+  "cookTime": "35 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "700g basmati rice",
-    "1 cup roti",
-    "2 tsp curry leaves",
-    "1 tsp mustard seeds",
-    "3 tbsp ghee",
-    "200g ripe tomatoes",
-    "a handful of fresh mint, chopped",
-    "lemon wedges, for serving",
-    "1 cup water",
-    "1 tsp red chili powder"
+    "400 g (14 oz) potatoes, peeled and cut into 2 cm (¾-inch) pieces",
+    "500 g (1 lb 2 oz) cauliflower, cut into florets",
+    "2 tbsp (30 ml) neutral cooking oil",
+    "1 tsp cumin seeds",
+    "1 medium onion, finely chopped",
+    "1 tbsp finely grated fresh ginger",
+    "2 medium tomatoes, chopped",
+    "1 tsp ground turmeric",
+    "2 tsp ground coriander",
+    "¼ tsp cayenne pepper, or to taste",
+    "½ tsp garam masala",
+    "½ tsp salt, or to taste",
+    "2 tbsp chopped fresh cilantro"
   ],
   "instructions": [
-    "Pat the large prawns dry, season generously with salt, pepper, and garam masala, and let it sit for a few minutes to absorb the flavors.",
-    "Heat ghee in a wide pan or heavy pot over medium-high heat and sear the large prawns until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the crushed green cardamom pods and grated fresh ginger over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the red chili powder and cauliflower florets, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the large prawns to the pan, pour in the chicken stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the large prawns is tender and cooked through, roughly 30 mins."
+    "Heat the oil in a large, heavy-bottomed pan over medium heat. Add the cumin seeds and cook until fragrant, about 30 seconds.",
+    "Add the onion and cook, stirring occasionally, until softened and lightly golden, 5–7 minutes.",
+    "Stir in the ginger and cook for 30 seconds, then add the tomatoes, turmeric, ground coriander, cayenne, and salt. Cook until the tomatoes soften, about 5 minutes.",
+    "Add the potatoes and cauliflower and stir to coat them in the spiced mixture.",
+    "Cover the pan and cook over low heat for 20–25 minutes, stirring gently every few minutes, until the vegetables are tender. Add a small splash of water if the pan gets too dry.",
+    "Stir in the garam masala and cilantro. Taste and adjust the salt, then serve hot."
   ],
   "tips": [
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "A squeeze of lemon or a final scattering of mint just before serving brightens up all the deep, slow-cooked flavors."
+    "Cut the potatoes and cauliflower into similarly sized pieces so they cook evenly.",
+    "Keep the heat low and stir gently to help the vegetables become tender without breaking apart.",
+    "For a drier finish, uncover the pan for the last few minutes of cooking."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

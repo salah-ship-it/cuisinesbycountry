@@ -1,38 +1,40 @@
 {
   "slug": "tamales",
   "name": "Tamales de Rajas con Queso",
-  "description": "Masa dough parcels stuffed with roasted poblano strips and melted cheese, steamed in corn husks.",
-  "prepTime": "60 mins",
-  "cookTime": "1 hr",
-  "difficulty": "Hard",
+  "description": "Soft corn masa tamales are filled with roasted poblano strips, sautéed onion, and melty cheese.",
+  "prepTime": "45 mins",
+  "cookTime": "1 hr 15 mins",
+  "difficulty": "Medium",
   "servings": 12,
   "ingredients": [
-    "500g black beans",
-    "1 cup corn tortillas",
-    "2 tsp rehydrated dried chilies",
-    "a pinch of ground cinnamon",
-    "3 tbsp olive oil",
-    "a generous handful of tomatillos",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of crumbled cotija cheese",
-    "500ml chicken stock",
-    "1 1/2 tsp chili powder",
-    "2 red bell peppers, chopped"
+    "12 large dried corn husks, plus a few extra",
+    "3 poblano peppers (about 350 g)",
+    "1 small white onion (about 120 g), thinly sliced",
+    "1 tbsp (15 ml) vegetable oil",
+    "250 g Oaxaca cheese or mozzarella made with microbial rennet, cut into strips",
+    "500 g masa harina for tamales",
+    "150 g (⅔ cup) vegetable shortening",
+    "1 tsp baking powder",
+    "1½ tsp salt",
+    "700 ml (3 cups) warm vegetable broth, approximately"
   ],
   "instructions": [
-    "Pat the white fish fillets dry, season generously with salt, pepper, and ground cinnamon, and let it sit for a few minutes to absorb the flavors.",
-    "Heat olive oil in a wide pan or heavy pot over medium-high heat and sear the white fish fillets until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the rehydrated dried chilies and minced garlic over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the ground cumin and ripe tomatoes, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the white fish fillets to the pan, pour in the chicken stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the white fish fillets is tender and cooked through, roughly 1 hr.",
-    "Stir in the pickled red onions, taste, and adjust the seasoning with salt and pepper as needed."
+    "Cover the corn husks with warm water and soak for 30 minutes, weighing them down so they stay submerged. Drain and pat dry.",
+    "Roast the poblanos under a hot grill or over a gas flame, turning until blistered all over. Place in a covered bowl for 10 minutes, then rub off the skins, remove the seeds, and slice the peppers into strips.",
+    "Warm the oil in a skillet over medium heat. Cook the onion until softened, about 5 minutes. Add the poblano strips and cook for 2 minutes, then set aside to cool.",
+    "Beat the vegetable shortening until fluffy. In a separate bowl, mix the masa harina, baking powder, and salt. Beat the dry mixture into the shortening in batches, adding warm broth gradually until the dough is soft and spreadable.",
+    "Spread about 3 tbsp of dough in a thin layer over the broad end of each husk, leaving the narrow end and edges uncovered.",
+    "Add a small portion of the poblano and onion mixture and a strip of cheese down the center of each masa layer. Fold the sides of each husk inward, then fold the narrow end up.",
+    "Arrange the tamales upright in a steamer with the open ends facing up. Cover with extra husks, put the lid on, and steam over gently simmering water for 60–75 minutes, checking occasionally that the pot has enough water.",
+    "Rest the tamales for 10 minutes before serving. They are ready when the masa pulls away cleanly from the husk."
   ],
   "tips": [
-    "For deeper flavor, marinate the white fish fillets for at least an hour — or overnight — before cooking.",
-    "Avoid crowding the pan when searing the white fish fillets; work in batches so it browns instead of steaming."
+    "Keep the soaked husks covered with a damp towel while assembling so they remain flexible.",
+    "Add broth a little at a time; the dough should spread easily but hold its shape on the husk.",
+    "If the masa still sticks to the husk after steaming, cook the tamales for another 10 minutes and check again."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

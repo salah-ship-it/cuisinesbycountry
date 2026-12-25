@@ -1,37 +1,34 @@
 {
   "slug": "limonata",
   "name": "Limonata",
-  "description": "Fresh Turkish lemonade blended from whole lemons for a cloud-white, intensely citrusy fizzy drink.",
-  "prepTime": "10 mins",
+  "description": "Turkish limonata is a bright, refreshing drink made with fresh lemons, sugar, and chilled water.",
+  "prepTime": "20 mins",
   "cookTime": "0 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "700g chicken thighs",
-    "400g simit rings",
-    "1 tbsp minced garlic",
-    "1 tsp dried mint",
-    "2 tbsp unsalted butter",
-    "1 cup ripe tomatoes, sliced",
-    "a handful of fresh mint, chopped",
-    "pomegranate molasses, for serving",
-    "1 cup water",
-    "1/2 tsp cracked black pepper",
-    "1 cup cucumber, sliced"
+    "5 lemons",
+    "150 g granulated sugar (¾ cup)",
+    "1 L cold water (4¼ cups)",
+    "10 fresh mint leaves",
+    "400 g ice cubes (about 3 cups)",
+    "4 thin lemon slices, for garnish"
   ],
   "instructions": [
-    "Combine the yufka pastry and water in a saucepan, blender, or pitcher, stirring well.",
-    "Add the cracked black pepper and plain yogurt, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 0 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with crumbled feta, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot."
+    "Wash the lemons well and finely zest 2 of them, avoiding the bitter white pith.",
+    "Put the zest and sugar in a bowl and rub them together with your fingers until fragrant.",
+    "Juice all 5 lemons and strain out the seeds.",
+    "Stir the lemon juice and cold water into the sugar mixture until the sugar dissolves.",
+    "Cover and chill for at least 1 hour so the flavors can meld.",
+    "Strain the limonata into a pitcher, pressing gently on the zest, then serve over ice with mint leaves and lemon slices."
   ],
   "tips": [
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil.",
-    "Adjust the sweetness gradually, tasting as you go — you can always add more crumbled feta, but you cannot take it away."
+    "Taste before serving and add a little more cold water if you prefer a milder drink.",
+    "For a stronger citrus aroma, zest the lemons just before mixing and avoid including any white pith.",
+    "Keep leftovers covered in the refrigerator and stir before pouring."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

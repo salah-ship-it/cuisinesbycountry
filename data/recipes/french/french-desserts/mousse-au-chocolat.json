@@ -1,35 +1,32 @@
 {
   "slug": "mousse-au-chocolat",
   "name": "Mousse au Chocolat",
-  "description": "Airy dark chocolate mousse made from melted Valrhona chocolate folded with whipped egg whites and cream.",
-  "prepTime": "20 mins",
-  "cookTime": "5 mins",
+  "description": "A light, rich French chocolate mousse made with dark chocolate and whipped egg whites.",
+  "prepTime": "25 mins",
+  "cookTime": "0 mins",
   "difficulty": "Medium",
   "servings": 6,
   "ingredients": [
-    "500g duck legs",
-    "1 cup baguette",
-    "2 tsp sliced leeks",
-    "1/2 tsp fresh thyme",
-    "1/4 cup unsalted butter",
-    "a generous handful of celery stalks",
-    "a handful of fresh chives, chopped",
-    "lemon zest, for serving",
-    "2 cups beef stock"
+    "200 g halal-certified dark chocolate, finely chopped",
+    "4 large eggs, separated",
+    "40 g granulated sugar",
+    "30 g unsalted butter",
+    "1 pinch fine salt"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with unsalted butter.",
-    "In a large bowl, whisk together the egg noodles and bay leaves until evenly combined.",
-    "In a separate bowl, blend the Dijon mustard with the beef stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 5 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Melt the chocolate and butter together gently in a heatproof bowl set over a pan of barely simmering water. Stir until smooth, then remove from the heat and let cool until just warm.",
+    "Whisk the egg yolks into the melted chocolate one at a time until fully combined.",
+    "In a clean bowl, whisk the egg whites with the salt until foamy. Gradually add the sugar and continue whisking until glossy, soft peaks form.",
+    "Fold one-third of the egg whites into the chocolate mixture to loosen it, then gently fold in the rest until no white streaks remain.",
+    "Divide the mousse among serving glasses, cover, and chill for at least 3 hours until set."
   ],
   "tips": [
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight."
+    "Use fresh, pasteurized eggs and keep the mousse chilled until serving.",
+    "Fold gently to keep the mousse airy, and stop as soon as the mixture is evenly combined.",
+    "For neat servings, chill the mousse overnight and garnish with chocolate shavings just before serving."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

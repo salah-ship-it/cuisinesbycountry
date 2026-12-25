@@ -1,35 +1,37 @@
 {
   "slug": "fette-biscottate",
   "name": "Fette Biscottate with Jam",
-  "description": "Thin, crispy twice-baked bread slices spread with artisanal jam or honey, an everyday Italian breakfast staple.",
-  "prepTime": "5 mins",
-  "cookTime": "0 mins",
-  "difficulty": "Easy",
-  "servings": 2,
+  "description": "Crisp Italian twice-baked breakfast rusks served with sweet fruit jam.",
+  "prepTime": "25 mins",
+  "cookTime": "1 hr",
+  "difficulty": "Medium",
+  "servings": 8,
   "ingredients": [
-    "600g chicken thighs",
-    "2 cups spaghetti",
-    "1 tbsp minced garlic",
-    "a pinch of red pepper flakes",
-    "2 tbsp unsalted butter",
-    "2 baby spinach, chopped",
-    "a handful of fresh basil, chopped",
-    "a generous spoonful of Parmesan cheese"
+    "500 g bread flour (about 4 cups)",
+    "250 ml warm milk (1 cup)",
+    "60 g sugar (¼ cup)",
+    "7 g instant dry yeast (2¼ tsp)",
+    "1 large egg",
+    "50 g unsalted butter, softened (3½ tbsp)",
+    "8 g fine salt (1¼ tsp)",
+    "150 g fruit jam (about ½ cup)"
   ],
   "instructions": [
-    "Gather and prep the spaghetti and ground beef, measuring everything out so it is ready to go.",
-    "Heat extra-virgin olive oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced leeks and baby spinach, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the ground beef, season with dried oregano, and cook until just done, about 0 mins.",
-    "Warm the spaghetti alongside, turning once, until heated through and lightly toasted.",
-    "Plate the spaghetti and spoon the cooked mixture over the top.",
-    "Drizzle with Parmesan cheese and finish with a sprinkle of rosemary."
+    "Combine the warm milk, sugar, and yeast in a large bowl. Add the flour, egg, softened butter, and salt.",
+    "Knead for 8–10 minutes, until the dough is smooth and elastic. Cover and let rise in a warm place until doubled, about 1–1½ hours.",
+    "Shape the dough into a loaf and place it in a greased 23 x 13 cm loaf pan (9 x 5 inches). Cover and let rise until puffy, about 45 minutes.",
+    "Heat the oven to 180°C (350°F). Bake the loaf for 30–35 minutes, until golden and cooked through. Cool completely.",
+    "Use a serrated knife to cut the loaf into slices about 1 cm (⅜ inch) thick. Arrange the slices in a single layer on baking trays.",
+    "Lower the oven to 150°C (300°F) and bake the slices for 15 minutes. Turn them over and bake for another 10–15 minutes, until dry and crisp.",
+    "Cool completely, then serve with fruit jam."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Keep the heat moderate so the ground beef cooks through gently without drying out or turning rubbery."
+    "Let the loaf cool fully before slicing to help the slices hold their shape.",
+    "For even crisping, arrange the slices in a single layer and turn them halfway through the second bake.",
+    "Store cooled rusks in an airtight container to keep them crisp."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

@@ -1,36 +1,44 @@
 {
   "slug": "ketupat-opor",
   "name": "Ketupat Opor",
-  "description": "Woven palm-leaf rice dumplings served with opor ayam coconut curry, a traditional Lebaran morning feast.",
+  "description": "Ketupat Opor pairs firm, compressed rice cakes with halal chicken simmered in a fragrant, mild coconut and spice sauce.",
   "prepTime": "30 mins",
-  "cookTime": "1 hr",
-  "difficulty": "Hard",
-  "servings": 6,
+  "cookTime": "3 hrs 30 mins",
+  "difficulty": "Medium",
+  "servings": 4,
   "ingredients": [
-    "600g tempeh",
-    "2 cups rice noodles",
-    "1 tbsp grated fresh ginger",
-    "a pinch of ground cumin",
-    "1/4 cup coconut oil",
-    "2 bean sprouts, chopped",
-    "a handful of fresh Thai basil, chopped",
-    "roasted peanuts, for serving"
+    "300 g uncooked white rice, rinsed",
+    "4 woven palm-leaf ketupat casings",
+    "800 g halal chicken thighs, bone-in",
+    "400 ml coconut milk",
+    "6 shallots, peeled",
+    "4 garlic cloves, peeled",
+    "4 candlenuts",
+    "1 tsp ground coriander",
+    "2 cm fresh turmeric, peeled",
+    "3 cm galangal, peeled and lightly crushed",
+    "1 lemongrass stalk, bruised",
+    "3 kaffir lime leaves",
+    "2 tbsp neutral cooking oil",
+    "1 tsp salt"
   ],
   "instructions": [
-    "Gather and prep the rice noodles and chicken thighs, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the grated fresh ginger and long beans, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the chicken thighs, season with tamarind paste, and cook until just done, about 1 hr.",
-    "Warm the rice noodles alongside, turning once, until heated through and lightly toasted.",
-    "Plate the rice noodles and spoon the cooked mixture over the top.",
-    "Drizzle with roasted peanuts and finish with a sprinkle of cilantro."
+    "Fill each ketupat casing no more than halfway with rinsed rice, leaving room for it to expand. Secure the casings according to their weave.",
+    "Place the casings in a large pot and cover with plenty of water. Bring to a boil, then simmer for about 3 hours, topping up with boiling water as needed to keep them submerged.",
+    "Meanwhile, grind or blend the shallots, garlic, candlenuts, coriander, and turmeric into a smooth spice paste, adding a little water if needed.",
+    "Heat the oil in a pot over medium heat. Cook the spice paste, stirring often, until fragrant, about 5 minutes.",
+    "Add the chicken, galangal, lemongrass, and kaffir lime leaves. Turn the chicken to coat it in the paste.",
+    "Pour in the coconut milk and 250 ml water. Add the salt and simmer gently, uncovered, for 35–45 minutes, stirring occasionally, until the chicken is cooked through and tender.",
+    "Lift out the ketupat and let it cool until easy to handle. Remove the casings and cut the rice cakes into thick slices.",
+    "Serve the ketupat with the chicken and plenty of coconut sauce."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Prep the rice noodles and chicken thighs the night before to make busy mornings much easier.",
-    "Keep the heat moderate so the chicken thighs cooks through gently without drying out or turning rubbery."
+    "Keep the ketupat casings fully submerged during cooking so the rice cooks evenly.",
+    "Stir the opor gently and keep it at a low simmer to help prevent the coconut milk from separating.",
+    "For a smoother sauce, remove the chicken once tender and simmer the sauce briefly to thicken before serving."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

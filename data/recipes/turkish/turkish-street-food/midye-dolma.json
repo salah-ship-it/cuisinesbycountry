@@ -1,39 +1,41 @@
 {
   "slug": "midye-dolma",
   "name": "Midye Dolma",
-  "description": "Mussels stuffed with spiced herbed rice and lemon-brightened, sold by the tray along Istanbul's waterfront.",
+  "description": "Midye dolma are mussels stuffed with fragrant rice, onions, pine nuts, currants, and warm spices, then steamed and served with lemon.",
   "prepTime": "30 mins",
-  "cookTime": "20 mins",
-  "difficulty": "Medium",
+  "cookTime": "35 mins",
+  "difficulty": "Hard",
   "servings": 4,
   "ingredients": [
-    "700g lamb shoulder",
-    "400g rice pilaf",
-    "a handful of finely chopped red onion",
-    "2 tsp cracked black pepper",
-    "2 tbsp unsalted butter",
-    "2 cucumber, chopped",
-    "a handful of fresh mint, chopped",
-    "a generous spoonful of plain yogurt",
-    "400ml chicken stock",
-    "a pinch of sweet paprika",
-    "2 ripe tomatoes, chopped",
-    "lemon wedges, to taste"
+    "1 kg live mussels in their shells",
+    "200 g short-grain rice (1 cup)",
+    "2 medium onions, finely chopped",
+    "60 ml olive oil (¼ cup)",
+    "30 g pine nuts (¼ cup)",
+    "30 g dried currants (3 tbsp)",
+    "½ tsp ground allspice",
+    "¼ tsp ground cinnamon",
+    "½ tsp black pepper",
+    "1 tsp salt, divided",
+    "300 ml water (1¼ cups), divided",
+    "2 lemons, cut into wedges"
   ],
   "instructions": [
-    "Prepare the rice pilaf base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the fresh mussels, eggplant, sliced scallions, and Aleppo pepper, mixing well so everything is evenly seasoned.",
-    "Heat olive oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the rice pilaf until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the fresh mussels mixture until cooked through and lightly charred at the edges, about 20 mins.",
-    "Assemble by layering the rice pilaf with the filling, a spoonful of plain yogurt, and a scattering of mint.",
-    "Add a final touch of butter-fried pita for extra flavor and texture."
+    "Rinse and scrub the mussels well, removing any beards. Discard any with cracked shells or those that remain open when tapped.",
+    "Warm the olive oil in a saucepan over medium heat. Add the onions and pine nuts and cook for 5–7 minutes, stirring, until the onions soften and the nuts begin to turn golden.",
+    "Stir in the rice, currants, allspice, cinnamon, black pepper, and half the salt. Add 150 ml water, cover, and cook over low heat for 8 minutes, until the rice has absorbed most of the liquid but is still firm. Let the filling cool slightly.",
+    "Carefully pry each mussel shell open just enough to loosen the mussel from one side, keeping the shell attached at its hinge. Spoon a little rice filling inside each mussel and close the shell gently.",
+    "Arrange the stuffed mussels snugly in a wide, heavy pot, hinged sides facing outward. Pour in the remaining 150 ml water and sprinkle with the remaining salt.",
+    "Cover the pot with a heatproof plate set directly on the mussels to keep them in place, then cover the pot. Bring the water to a simmer and cook over low heat for 20–25 minutes, until the mussels are cooked and the rice is tender.",
+    "Let the mussels cool in the pot. Serve at room temperature or chilled with lemon wedges."
   ],
   "tips": [
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Double the plain yogurt so you have plenty for dipping — it tends to disappear fast."
+    "Keep the mussels cold while preparing the filling, and discard any that smell unpleasant.",
+    "Use only a small spoonful of filling per mussel so the shells close without forcing them.",
+    "The stuffed mussels can be made a few hours ahead and refrigerated once cooled."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

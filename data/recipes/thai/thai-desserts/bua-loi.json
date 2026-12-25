@@ -1,36 +1,37 @@
 {
   "slug": "bua-loi",
   "name": "Bua Loi",
-  "description": "Tiny glutinous rice flour balls in warm taro, pandan, or pumpkin colors, floating in sweet coconut milk.",
-  "prepTime": "20 mins",
-  "cookTime": "10 mins",
+  "description": "Soft, chewy glutinous rice balls colored with pumpkin and pandan are served in gently simmered, sweet coconut milk.",
+  "prepTime": "30 mins",
+  "cookTime": "20 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "500g firm tofu",
-    "400g roti dough",
-    "2 tsp sliced lemongrass",
-    "1/2 tsp red curry paste",
-    "3 tbsp neutral vegetable oil",
-    "2 cherry tomatoes, chopped",
-    "a handful of fresh mint, chopped",
-    "a drizzle of tamarind paste",
-    "1 cup tamarind water"
+    "300 g glutinous rice flour (about 2½ cups)",
+    "70 g cooked pumpkin, mashed smooth (about ½ cup)",
+    "70 ml pandan juice (about ¼ cup plus 2 teaspoons)",
+    "60 ml water (¼ cup), plus a little more as needed",
+    "800 ml coconut milk (about 3⅓ cups)",
+    "100 g sugar (½ cup)",
+    "2 pandan leaves, knotted",
+    "¼ teaspoon fine salt"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with coconut oil.",
-    "In a large bowl, whisk together the rice noodles and red curry paste until evenly combined.",
-    "In a separate bowl, blend the crispy fried shallots with the water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 10 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Divide the rice flour evenly among three bowls.",
+    "Mix the pumpkin into the first portion of flour, the pandan juice into the second, and the water into the third. Knead each into a soft, smooth dough, adding a little water or flour as needed.",
+    "Pinch off small pieces of each dough and roll them into balls about 1 cm wide. Place them on a lightly floured tray.",
+    "Bring a large pot of water to a boil. Cook the balls in batches; when they float, let them cook for about 30 seconds longer, then lift them out with a slotted spoon.",
+    "In a separate pot, gently heat the coconut milk with the sugar, pandan leaves, and salt, stirring until the sugar dissolves. Do not let it boil vigorously.",
+    "Add the cooked rice balls to the coconut milk and warm gently for 2–3 minutes.",
+    "Remove the pandan leaves and serve warm."
   ],
   "tips": [
-    "Bring your crispy fried shallots to room temperature before mixing for a smoother, more even texture.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Keep the dough covered while shaping so it does not dry out.",
+    "If the dough cracks, knead in water a teaspoon at a time; if it feels sticky, dust in a little more rice flour.",
+    "For a thicker coconut sauce, simmer it gently for a few extra minutes before adding the rice balls."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

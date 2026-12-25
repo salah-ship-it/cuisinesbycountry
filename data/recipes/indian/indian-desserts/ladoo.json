@@ -1,36 +1,36 @@
 {
   "slug": "ladoo",
   "name": "Besan Ladoo",
-  "description": "Round gram flour sweets roasted in ghee with sugar and cardamom, rolled into golden balls for festive occasions.",
-  "prepTime": "10 mins",
-  "cookTime": "25 mins",
+  "description": "Besan ladoo are rich, fragrant Indian sweets made from roasted chickpea flour, ghee, sugar, cardamom, and nuts.",
+  "prepTime": "15 mins",
+  "cookTime": "30 mins",
   "difficulty": "Easy",
-  "servings": 20,
+  "servings": 12,
   "ingredients": [
-    "1 kg lamb shoulder",
-    "2 cups roti",
-    "2 tsp curry leaves",
-    "a pinch of ground turmeric",
-    "2 tbsp ghee",
-    "1 cup fresh spinach, sliced",
-    "a handful of fresh mint, chopped",
-    "lemon wedges, for serving"
+    "250 g (2 cups) chickpea flour (besan)",
+    "120 g (½ cup) ghee",
+    "150 g (¾ cup) powdered sugar",
+    "½ tsp ground cardamom",
+    "25 g (3 tbsp) chopped almonds",
+    "25 g (3 tbsp) chopped cashews",
+    "¼ tsp fine salt"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with ghee.",
-    "In a large bowl, whisk together the naan bread and garam masala until evenly combined.",
-    "In a separate bowl, blend the plain yogurt with the water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 25 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with mint or a dusting of lemon wedges.",
-    "Slice or portion into servings and serve."
+    "Melt the ghee in a heavy-bottomed pan over low heat.",
+    "Add the chickpea flour and salt. Roast, stirring constantly, for 20–25 minutes, until fragrant and golden; keep the heat low so the flour browns evenly.",
+    "Stir in the chopped almonds and cashews, and cook for 1 minute.",
+    "Remove the pan from the heat and let the mixture cool until warm but not hot.",
+    "Stir in the powdered sugar and cardamom until evenly combined.",
+    "When the mixture is cool enough to handle but still slightly warm, scoop and press it firmly into 12 round ladoos.",
+    "Let the ladoos cool completely before serving or storing."
   ],
   "tips": [
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "Bring your plain yogurt to room temperature before mixing for a smoother, more even texture."
+    "Stir continuously while roasting to prevent the chickpea flour from scorching.",
+    "If the mixture feels too dry to shape, mix in a little melted ghee; if it feels too soft, let it cool longer.",
+    "Store in an airtight container at room temperature for up to a week."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

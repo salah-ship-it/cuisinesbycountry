@@ -1,34 +1,39 @@
 {
   "slug": "tlayudas",
   "name": "Tlayuda",
-  "description": "A large, crispy Oaxacan tortilla smeared with black bean paste, Oaxacan cheese, and a choice of toppings.",
-  "prepTime": "15 mins",
-  "cookTime": "10 mins",
-  "difficulty": "Easy",
+  "description": "A large, crisp Oaxacan tortilla topped with black beans, halal beef, melty cheese, cabbage, avocado, and salsa.",
+  "prepTime": "20 mins",
+  "cookTime": "15 mins",
+  "difficulty": "Medium",
   "servings": 2,
   "ingredients": [
-    "500g black beans",
-    "1 cup white rice",
-    "2 tbsp minced garlic",
-    "1 tsp smoked paprika",
-    "3 tbsp olive oil",
-    "1 cup tomatillos, sliced",
-    "a handful of fresh oregano, chopped",
-    "salsa verde, for serving"
+    "2 large tlayuda tortillas (about 30 cm / 12 in)",
+    "200 g (7 oz) halal beef steak, thinly sliced",
+    "1 tbsp olive oil, divided",
+    "1 cup (240 g) cooked black beans",
+    "1 small garlic clove, minced",
+    "150 g (5 oz) Oaxaca cheese made with microbial rennet, shredded",
+    "1 cup (70 g) finely shredded cabbage",
+    "1 medium tomato, diced",
+    "1 small avocado, sliced",
+    "¼ cup (60 ml) salsa roja",
+    "½ tsp fine salt"
   ],
   "instructions": [
-    "Prepare the corn tortillas base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the black beans, avocado, minced garlic, and dried oregano, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the corn tortillas until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the black beans mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the corn tortillas with the filling, a spoonful of pickled red onions, and a scattering of cilantro."
+    "Mash the black beans with the garlic and a pinch of salt until spreadable.",
+    "Season the beef with the remaining salt. Heat half the olive oil in a skillet over medium-high heat and cook the beef for 2–3 minutes per side, until browned and cooked through. Set aside.",
+    "Warm a large dry skillet or griddle over medium heat. Toast each tortilla for about 1 minute per side, until warmed and lightly crisp.",
+    "Spread half the beans over each tortilla, leaving a small border. Scatter the cheese over the beans.",
+    "Return each topped tortilla to the skillet over medium-low heat. Cover and cook for 2–3 minutes, until the cheese melts and the tortilla crisps.",
+    "Top with the beef, cabbage, tomato, avocado, and salsa. Fold in half or serve open-faced."
   ],
   "tips": [
-    "Double the pickled red onions so you have plenty for dipping — it tends to disappear fast.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Use a wide, heavy skillet or griddle so the large tortillas heat evenly.",
+    "If the tortillas are too large for your pan, warm them in a low oven on a baking sheet.",
+    "Add the cabbage and avocado just before serving to keep them fresh and crisp."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

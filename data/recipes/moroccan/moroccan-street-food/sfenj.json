@@ -1,37 +1,36 @@
 {
   "slug": "sfenj",
   "name": "Sfenj",
-  "description": "Airy Moroccan ring doughnuts fried until golden and dusted with sugar, sold fresh at every morning market.",
-  "prepTime": "15 mins",
+  "description": "Sfenj are light, chewy Moroccan doughnuts with a crisp golden exterior, traditionally served plain or dusted with sugar.",
+  "prepTime": "20 mins",
   "cookTime": "20 mins",
   "difficulty": "Medium",
-  "servings": 10,
+  "servings": 8,
   "ingredients": [
-    "1 kg chickpeas",
-    "300g vermicelli noodles",
-    "2 tsp finely chopped red onion",
-    "1 tsp ground cinnamon",
-    "1/4 cup olive oil",
-    "200g red onions",
-    "a handful of fresh parsley, chopped",
-    "pitted dates, to taste",
-    "1 cup water",
-    "1 1/2 tsp sweet paprika"
+    "500 g (4 cups) all-purpose flour",
+    "350 ml (1½ cups) lukewarm water, plus a little more if needed",
+    "7 g (2¼ tsp) instant yeast",
+    "8 g (1¼ tsp) fine salt",
+    "5 g (1 tsp) granulated sugar",
+    "1.5 litres (6 cups) neutral frying oil, or enough for a deep pan",
+    "30 g (¼ cup) granulated sugar, for serving (optional)"
   ],
   "instructions": [
-    "Prepare the couscous base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the chicken thighs, carrots, sliced shallots, and sweet paprika, mixing well so everything is evenly seasoned.",
-    "Heat olive oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the couscous until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the chicken thighs mixture until cooked through and lightly charred at the edges, about 20 mins.",
-    "Assemble by layering the couscous with the filling, a spoonful of honey, and a scattering of parsley."
+    "Mix the flour, yeast, salt, and sugar in a large bowl. Add the lukewarm water gradually and stir until a very soft, sticky dough forms.",
+    "Knead the dough in the bowl or on a lightly oiled surface for 8–10 minutes, until elastic and smooth. It will remain sticky.",
+    "Cover the bowl and leave the dough in a warm place for about 1½ hours, until doubled in size.",
+    "Heat the frying oil in a deep, heavy pan to 175°C (350°F). Set a wire rack or paper-lined tray nearby.",
+    "Wet your hands with water, take a small handful of dough, and gently stretch it into a ring by making a hole in the middle.",
+    "Carefully lower the ring into the hot oil. Fry a few at a time for about 2 minutes per side, turning once, until puffed and deep golden.",
+    "Lift the sfenj out with a slotted spoon and drain. Serve warm, plain or dusted with sugar."
   ],
   "tips": [
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Double the honey so you have plenty for dipping — it tends to disappear fast."
+    "Keep your hands damp when shaping so the sticky dough is easier to handle.",
+    "Fry in small batches to keep the oil temperature steady and help the sfenj cook evenly.",
+    "If the dough feels too firm to stretch, work in a little extra water with wet hands."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

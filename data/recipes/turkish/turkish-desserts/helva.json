@@ -1,39 +1,37 @@
 {
   "slug": "helva",
   "name": "Helva",
-  "description": "A dense, crumbly semolina or tahini sweet cooked in butter with pine nuts and raisins, served warm.",
-  "prepTime": "5 mins",
-  "cookTime": "15 mins",
-  "difficulty": "Easy",
-  "servings": 8,
+  "description": "A Turkish semolina dessert made by toasting semolina in butter with pine nuts and stirring in a warm sugar syrup.",
+  "prepTime": "10 mins",
+  "cookTime": "25 mins",
+  "difficulty": "Medium",
+  "servings": 6,
   "ingredients": [
-    "700g fresh mussels",
-    "400g rice pilaf",
-    "2 tsp sliced scallions",
-    "1 tsp cracked black pepper",
-    "3 tbsp unsalted butter",
-    "200g eggplant",
-    "a handful of fresh parsley, chopped",
-    "a drizzle of toasted pine nuts",
-    "500ml water",
-    "1/2 tsp Aleppo pepper",
-    "2 green peppers, chopped",
-    "a drizzle of lemon wedges"
+    "200 g fine semolina (about 1 cup)",
+    "100 g unsalted butter (7 tbsp)",
+    "30 ml neutral vegetable oil (2 tbsp)",
+    "40 g pine nuts (about ⅓ cup)",
+    "200 g granulated sugar (1 cup)",
+    "400 ml water (1⅔ cups)",
+    "1 pinch ground cinnamon, for serving"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with olive oil.",
-    "In a large bowl, whisk together the yufka pastry and Aleppo pepper until evenly combined.",
-    "In a separate bowl, blend the lemon wedges with the beef stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 15 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Combine the sugar and water in a small saucepan and warm over medium heat, stirring until the sugar dissolves. Keep the syrup warm.",
+    "Melt the butter with the oil in a heavy saucepan over low heat.",
+    "Add the pine nuts and cook, stirring, until lightly golden.",
+    "Stir in the semolina and cook over low heat, stirring constantly, until golden and fragrant, about 15 minutes.",
+    "Carefully pour in the warm syrup while stirring; it will bubble.",
+    "Cover the pan, reduce the heat to low, and cook for 3 minutes.",
+    "Remove from the heat and let the helva rest, covered, for 10 minutes.",
+    "Fluff gently with a fork, spoon into bowls, and serve warm with a little cinnamon."
   ],
   "tips": [
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "Bring your lemon wedges to room temperature before mixing for a smoother, more even texture.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Stir continuously while toasting the semolina so it browns evenly without scorching.",
+    "For a richer texture, replace up to half the water with milk.",
+    "Let the helva rest before serving so it absorbs the syrup and sets softly."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

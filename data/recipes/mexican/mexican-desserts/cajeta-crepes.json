@@ -1,38 +1,38 @@
 {
   "slug": "cajeta-crepes",
   "name": "Cajeta Crepes",
-  "description": "Delicate crepes folded around a generous pour of cajeta—a rich Mexican goat-milk caramel—and topped with pecans.",
-  "prepTime": "15 mins",
-  "cookTime": "15 mins",
-  "difficulty": "Easy",
+  "description": "Tender Mexican-style crepes are filled with rich goat-milk cajeta and served warm.",
+  "prepTime": "20 mins",
+  "cookTime": "1 hr",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "500g white fish fillets",
-    "300g corn tortillas",
-    "1 tbsp minced garlic",
-    "2 tsp smoked paprika",
-    "3 tbsp neutral vegetable oil",
-    "1 cup tomatillos, sliced",
-    "a handful of fresh epazote, chopped",
-    "salsa verde, to taste",
-    "2 cups orange juice",
-    "1 1/2 tsp chili powder",
-    "a generous handful of avocado",
-    "pickled red onions, for serving"
+    "1 litre (4 cups) whole goat milk",
+    "200 g (1 cup) granulated sugar",
+    "1 small cinnamon stick",
+    "1/4 tsp baking soda",
+    "1/2 vanilla bean, split and seeds scraped",
+    "125 g (1 cup) all-purpose flour",
+    "2 large eggs",
+    "240 ml (1 cup) whole milk",
+    "30 g (2 tbsp) unsalted butter, melted, plus extra for the pan",
+    "1/4 tsp fine salt"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with olive oil.",
-    "In a large bowl, whisk together the bolillo rolls and dried oregano until evenly combined.",
-    "In a separate bowl, blend the toasted pumpkin seeds with the water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 15 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Combine the goat milk, sugar, cinnamon stick, baking soda, and vanilla bean and seeds in a wide, heavy saucepan.",
+    "Bring the mixture to a gentle simmer over medium heat, stirring until the sugar dissolves. Reduce the heat to low and cook uncovered, stirring often, until thick and caramel-colored, about 45–55 minutes. Remove the cinnamon stick and vanilla bean, then let the cajeta cool slightly.",
+    "Whisk the flour, eggs, whole milk, melted butter, and salt until smooth. Rest the batter for 10 minutes.",
+    "Warm a lightly buttered nonstick pan over medium heat. Pour in a small ladle of batter and swirl to make a thin crepe.",
+    "Cook until the edges lift and the underside is lightly golden, about 1 minute. Flip and cook the other side for 20–30 seconds. Repeat with the remaining batter.",
+    "Spread cajeta over each crepe, fold into quarters, and serve warm with extra cajeta if desired."
   ],
   "tips": [
-    "Bring your toasted pumpkin seeds to room temperature before mixing for a smoother, more even texture.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Stir the cajeta frequently as it thickens, scraping the bottom and corners of the pan to prevent scorching.",
+    "If the cajeta becomes too thick to spread, warm it gently with a spoonful of milk.",
+    "Stack cooked crepes under a clean towel to keep them soft while you finish the batch."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

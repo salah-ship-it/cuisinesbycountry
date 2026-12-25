@@ -1,38 +1,42 @@
 {
   "slug": "chole-bhature",
   "name": "Chole Bhature",
-  "description": "Spiced chickpea curry served with pillowy deep-fried leavened bread, a beloved Punjabi street meal.",
-  "prepTime": "20 mins",
-  "cookTime": "45 mins",
+  "description": "Spiced chickpeas simmered in a rich onion-tomato gravy, served with fluffy, deep-fried bhature.",
+  "prepTime": "2 hrs 30 mins",
+  "cookTime": "1 hr",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "600g chickpeas",
-    "1 cup semolina",
-    "1 tbsp curry leaves",
-    "a pinch of red chili powder",
-    "3 tbsp ghee",
-    "200g yellow onions",
-    "a handful of fresh mint, chopped",
-    "plain yogurt, to taste",
-    "1 cup chicken stock",
-    "2 tsp ground turmeric"
+    "250 g (1¼ cups) dried chickpeas, soaked overnight",
+    "1.2 L (5 cups) water, plus more for soaking",
+    "1 medium onion, finely chopped",
+    "2 medium tomatoes, finely chopped",
+    "2 tbsp grated ginger and minced garlic",
+    "3 tbsp neutral cooking oil, divided",
+    "2 tsp ground coriander, 1 tsp ground cumin, 1 tsp garam masala, ½ tsp turmeric, ½ tsp chili powder, and 1 tsp amchur (dried mango powder)",
+    "1½ tsp salt, or to taste",
+    "300 g (2½ cups) all-purpose flour",
+    "30 g (¼ cup) semolina",
+    "120 g (½ cup) plain yogurt",
+    "1 tsp sugar and 1 tsp baking powder",
+    "Water as needed for the bhature dough",
+    "Neutral cooking oil for deep-frying"
   ],
   "instructions": [
-    "Pat the chickpeas dry, season generously with salt, pepper, and ground coriander, and let it sit for a few minutes to absorb the flavors.",
-    "Heat ghee in a wide pan or heavy pot over medium-high heat and sear the chickpeas until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the crushed green cardamom pods and grated fresh ginger over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the ground turmeric and yellow onions, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the chickpeas to the pan, pour in the chicken stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the chickpeas is tender and cooked through, roughly 45 mins.",
-    "Stir in the tamarind paste, taste, and adjust the seasoning with salt and pepper as needed.",
-    "Scatter over the mint and serve hot alongside naan bread."
+    "Drain the soaked chickpeas and add them to a large pot with 1.2 L water and half the salt. Bring to a boil, then cover and simmer until tender, about 45–60 minutes. Add water if needed.",
+    "Meanwhile, combine the flour, semolina, yogurt, sugar, baking powder, remaining salt, and enough water to make a soft, smooth dough. Knead for 5 minutes, cover, and rest for 2 hours.",
+    "Heat 2 tablespoons of the cooking oil in a pan. Add the onion and cook until golden. Stir in the ginger and garlic and cook for 1 minute.",
+    "Add the tomatoes and all the ground spices. Cook, stirring, until the tomatoes soften and the mixture thickens, about 8–10 minutes.",
+    "Stir the cooked chickpeas and some of their cooking liquid into the pan. Simmer for 15–20 minutes, mashing a few chickpeas to thicken the gravy. Taste and adjust the salt.",
+    "Divide the dough into 8 balls. Roll each into an oval about 15 cm (6 inches) wide. Heat deep-frying oil in a pot; fry each bhatura until puffed and golden, turning once. Drain and serve hot with the chole."
   ],
   "tips": [
-    "Avoid crowding the pan when searing the chickpeas; work in batches so it browns instead of steaming.",
-    "For deeper flavor, marinate the chickpeas for at least an hour — or overnight — before cooking."
+    "Soak the chickpeas overnight so they cook evenly and become tender.",
+    "Keep the bhatura dough soft and well-rested; add water a little at a time if it feels dry.",
+    "Fry one bhatura at a time in hot oil, pressing gently with a slotted spoon to help it puff."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

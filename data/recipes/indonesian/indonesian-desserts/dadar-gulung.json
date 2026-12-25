@@ -1,38 +1,39 @@
 {
   "slug": "dadar-gulung",
   "name": "Dadar Gulung",
-  "description": "Pandan green crepes rolled around a filling of sweetened coconut and palm sugar cooked until fragrant.",
-  "prepTime": "15 mins",
-  "cookTime": "20 mins",
+  "description": "Dadar gulung are soft pandan-green crepes rolled around a fragrant, sweet filling of grated coconut and palm sugar.",
+  "prepTime": "20 mins",
+  "cookTime": "25 mins",
   "difficulty": "Medium",
   "servings": 8,
   "ingredients": [
-    "400g whole mackerel",
-    "300g jasmine rice",
-    "2 tbsp sliced shallots",
-    "1 1/2 tsp ground turmeric",
-    "2 tbsp neutral vegetable oil",
-    "200g bean sprouts",
-    "a handful of fresh cilantro, chopped",
-    "crispy fried shallots, for serving",
-    "500ml chicken stock",
-    "1 1/2 tsp crushed candlenuts"
+    "150 g all-purpose flour (1¼ cups)",
+    "2 large eggs",
+    "250 ml coconut milk (1 cup)",
+    "100 ml water (scant ½ cup)",
+    "5 pandan leaves, cut into pieces",
+    "¼ tsp salt, divided",
+    "1 tsp neutral oil, plus more for the pan",
+    "150 g finely grated fresh coconut (about 1½ cups)",
+    "100 g grated palm sugar (about ½ cup packed)",
+    "60 ml water (¼ cup)",
+    "1 pandan leaf, tied in a knot"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with neutral vegetable oil.",
-    "In a large bowl, whisk together the fried shallot crackers (krupuk) and ground turmeric until evenly combined.",
-    "In a separate bowl, blend the sambal with the tamarind water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 20 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with cilantro or a dusting of crispy fried shallots."
+    "Blend the cut pandan leaves with 100 ml water, then strain through a fine sieve and keep the green liquid.",
+    "Whisk the flour and half the salt in a bowl. In another bowl, whisk the eggs, coconut milk, pandan liquid, and oil. Gradually whisk the wet mixture into the flour until smooth; rest for 15 minutes.",
+    "For the filling, heat the palm sugar with 60 ml water and the knotted pandan leaf in a small saucepan, stirring until dissolved.",
+    "Add the grated coconut and remaining salt. Cook over medium-low heat, stirring, until the coconut is evenly coated and the mixture is moist but not runny. Remove the pandan leaf and let the filling cool.",
+    "Lightly oil a nonstick skillet and warm it over medium heat. Pour in a thin layer of batter, swirling to cover the pan. Cook until set and the edges lift, then transfer to a plate. Repeat with the remaining batter.",
+    "Place a spoonful of coconut filling near the lower edge of each crepe. Fold in the sides, roll it up snugly, and serve."
   ],
   "tips": [
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "Bring your sambal to room temperature before mixing for a smoother, more even texture.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack."
+    "Strain the pandan liquid well for a smooth batter and an even color.",
+    "If the batter thickens while resting, whisk in a little water until it pours easily.",
+    "Keep cooked crepes covered with a clean towel so they stay soft and easy to roll."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

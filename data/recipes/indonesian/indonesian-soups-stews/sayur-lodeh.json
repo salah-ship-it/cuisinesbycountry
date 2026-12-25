@@ -1,38 +1,43 @@
 {
   "slug": "sayur-lodeh",
   "name": "Sayur Lodeh",
-  "description": "A Javanese mixed vegetable and tofu soup cooked in thin coconut milk with galangal and dried shrimp.",
-  "prepTime": "15 mins",
-  "cookTime": "25 mins",
-  "difficulty": "Easy",
+  "description": "Sayur lodeh is a gently spiced Indonesian coconut-milk stew with tender vegetables, tofu, and tempeh.",
+  "prepTime": "25 mins",
+  "cookTime": "35 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "700g large prawns",
-    "400g compressed rice cakes (lontong)",
-    "a handful of grated fresh ginger",
-    "1 1/2 tsp tamarind paste",
-    "1/4 cup coconut oil",
-    "a generous handful of long beans",
-    "a handful of fresh cilantro, chopped",
-    "a drizzle of crispy fried shallots",
-    "2 cups chicken stock",
-    "1/2 tsp crushed candlenuts"
+    "2 tbsp (30 ml) neutral cooking oil",
+    "6 shallots, peeled",
+    "4 garlic cloves, peeled",
+    "3 candlenuts",
+    "1 tsp ground coriander",
+    "1 stalk lemongrass, bruised",
+    "2.5 cm (1 in) galangal, lightly bruised",
+    "2 Indonesian bay leaves",
+    "400 ml (1⅔ cups) coconut milk",
+    "500 ml (2 cups) water",
+    "1 chayote, peeled and cut into bite-size pieces",
+    "150 g (5 oz) long beans, cut into 5 cm (2 in) pieces",
+    "150 g (5 oz) firm tofu and 150 g (5 oz) tempeh, cubed",
+    "150 g (5 oz) cabbage, chopped, plus 1 tsp salt and ½ tsp sugar"
   ],
   "instructions": [
-    "Heat coconut oil in a large pot over medium heat and cook the sliced shallots and sliced lemongrass gently until soft and fragrant.",
-    "Stir in the coriander seeds and ground cumin, toasting briefly until the kitchen fills with their aroma.",
-    "Add the beef shin and cabbage, stirring well to coat everything in the spiced base.",
-    "Pour in the coconut milk, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the beef shin is tender, about 25 mins.",
-    "Stir in the jasmine rice and continue simmering for a few minutes more, until heated through.",
-    "Finish with the coconut cream and adjust the seasoning to taste."
+    "Finely grind the shallots, garlic, candlenuts, and coriander into a paste, using a mortar and pestle or food processor.",
+    "Heat the oil in a pot over medium heat. Add the spice paste and cook for 4–5 minutes, stirring, until fragrant.",
+    "Add the lemongrass, galangal, and bay leaves; stir for 1 minute.",
+    "Pour in the water and add the chayote. Bring to a gentle simmer and cook for 8 minutes.",
+    "Add the long beans, tofu, and tempeh. Simmer for 8–10 minutes, until the vegetables are nearly tender.",
+    "Stir in the coconut milk, cabbage, salt, and sugar. Cook gently for 5–7 minutes, stirring occasionally, until the cabbage is tender and the stew is hot. Do not let it boil vigorously.",
+    "Taste and adjust the salt, then remove the lemongrass, galangal, and bay leaves before serving."
   ],
   "tips": [
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving.",
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later.",
-    "Taste and adjust the seasoning right at the end — the coconut milk reduces as it simmers, concentrating the flavor."
+    "Keep the stew at a gentle simmer after adding coconut milk so it stays smooth.",
+    "Cut the vegetables into similar-sized pieces so they cook evenly.",
+    "For a richer flavor, lightly pan-fry the tofu and tempeh before adding them to the stew."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

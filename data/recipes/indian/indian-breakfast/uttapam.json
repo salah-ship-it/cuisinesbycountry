@@ -1,39 +1,39 @@
 {
   "slug": "uttapam",
   "name": "Uttapam",
-  "description": "Thick, fluffy rice and lentil pancakes topped with onions, tomatoes, and green chilies cooked on a griddle.",
-  "prepTime": "10 mins",
-  "cookTime": "15 mins",
-  "difficulty": "Easy",
+  "description": "Uttapam is a soft, savory South Indian pancake made from fermented rice and lentil batter, topped with onion, tomato, green chili, and coriander.",
+  "prepTime": "12 hrs 30 mins",
+  "cookTime": "25 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "500g chicken thighs",
-    "300g roti",
-    "2 tsp crushed green cardamom pods",
-    "2 tsp ground turmeric",
-    "1/4 cup neutral vegetable oil",
-    "a generous handful of potatoes",
-    "a handful of fresh curry leaves, chopped",
-    "plain yogurt, for serving",
-    "2 cups whole milk",
-    "1 1/2 tsp mustard seeds"
+    "300 g (1½ cups) idli rice",
+    "100 g (½ cup) split skinned urad dal",
+    "¼ tsp fenugreek seeds",
+    "Water, as needed for soaking and grinding",
+    "1 tsp salt, or to taste",
+    "1 medium onion (about 150 g), finely chopped",
+    "1 medium tomato (about 120 g), finely chopped",
+    "1 green chili, finely chopped",
+    "2 tbsp chopped fresh coriander",
+    "2–3 tbsp neutral cooking oil, for the pan"
   ],
   "instructions": [
-    "Gather and prep the semolina and red lentils, measuring everything out so it is ready to go.",
-    "Heat ghee in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the curry leaves and green chilies, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the red lentils, season with mustard seeds, and cook until just done, about 15 mins.",
-    "Warm the semolina alongside, turning once, until heated through and lightly toasted.",
-    "Plate the semolina and spoon the cooked mixture over the top.",
-    "Drizzle with ghee and finish with a sprinkle of mint.",
-    "Serve immediately while everything is warm."
+    "Rinse the rice and urad dal separately until the water runs mostly clear. Soak the rice in one bowl and the dal with fenugreek seeds in another for 4–6 hours.",
+    "Drain the dal and fenugreek, then grind with a little fresh water until smooth and fluffy. Grind the drained rice with water until mostly smooth, retaining a slight graininess.",
+    "Combine both batters in a large bowl and mix well. Cover loosely and leave in a warm place for 8–12 hours, until risen and lightly bubbly.",
+    "Stir in the salt. Mix the onion, tomato, green chili, and coriander in a separate bowl.",
+    "Heat a lightly oiled skillet or griddle over medium heat. Pour a ladleful of batter onto it and spread gently into a thick circle about 12–15 cm (5–6 inches) wide.",
+    "Scatter some topping over the surface and press it gently into the batter. Drizzle a little oil around the edge.",
+    "Cook until the underside is golden and the top is mostly set, about 2–3 minutes. Flip and cook for another 1–2 minutes. Repeat with the remaining batter and toppings."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Prep the semolina and red lentils the night before to make busy mornings much easier.",
-    "Keep the heat moderate so the red lentils cooks through gently without drying out or turning rubbery."
+    "Fermentation time depends on room temperature; a warm spot helps the batter rise.",
+    "Keep the uttapam thick rather than spreading it thin, so the inside stays soft.",
+    "If the batter seems too thick after fermentation, stir in water a tablespoon at a time until it pours easily."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

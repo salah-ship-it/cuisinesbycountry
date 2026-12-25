@@ -1,37 +1,36 @@
 {
   "slug": "wagashi",
   "name": "Wagashi",
-  "description": "Artisan Japanese confections of bean paste and mochi shaped into seasonal motifs, served alongside matcha.",
+  "description": "Nerikiri is a delicate Japanese wagashi made from smooth white bean paste and soft, sweet rice dough, shaped into small decorative sweets.",
   "prepTime": "30 mins",
-  "cookTime": "20 mins",
-  "difficulty": "Hard",
-  "servings": 12,
+  "cookTime": "10 mins",
+  "difficulty": "Medium",
+  "servings": 8,
   "ingredients": [
-    "500g fresh salmon fillets",
-    "300g short-grain rice",
-    "1 tbsp minced garlic",
-    "1 tsp wasabi paste",
-    "2 tbsp neutral vegetable oil",
-    "200g daikon radish",
-    "a handful of fresh shiso leaves, chopped",
-    "a generous spoonful of toasted sesame oil",
-    "2 cups dashi stock"
+    "300 g smooth white bean paste",
+    "20 g shiratamako (Japanese glutinous rice flour)",
+    "40 g granulated sugar",
+    "35 ml water",
+    "10 g potato starch, plus more for dusting",
+    "A few drops natural food coloring, as desired",
+    "Matcha powder, as desired for coloring"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with toasted sesame oil.",
-    "In a large bowl, whisk together the panko breadcrumbs and cracked black pepper until evenly combined.",
-    "In a separate bowl, blend the bonito flakes with the chicken stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 20 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with chives or a dusting of pickled ginger."
+    "Divide the white bean paste into 8 portions, cover, and set aside.",
+    "In a small nonstick pan, mix the shiratamako with the water until smooth, then stir in the sugar.",
+    "Cook over low heat, stirring constantly, until the mixture becomes glossy, thick, and stretchy, about 5 minutes.",
+    "Dust a work surface with potato starch. Transfer the hot rice dough onto it and knead in small amounts of starch until smooth and no longer sticky.",
+    "While the dough is still warm, knead it into the white bean paste a little at a time until evenly combined. Divide into 8 portions.",
+    "Tint portions with natural food coloring or matcha, if desired. Shape each into a ball, then gently form decorative patterns by hand or with a small mold.",
+    "Arrange the sweets in small paper cups and serve at room temperature."
   ],
   "tips": [
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "Bring your bonito flakes to room temperature before mixing for a smoother, more even texture.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Keep unused portions covered while shaping so the dough stays soft.",
+    "Use only a light dusting of potato starch; too much can make the sweets dry.",
+    "For neat shapes, chill the portions briefly before molding."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

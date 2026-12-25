@@ -1,39 +1,37 @@
 {
   "slug": "tub-tim-krob",
   "name": "Tub Tim Krob",
-  "description": "Red-dyed water chestnut rubies in a bowl of iced coconut cream—a jewel-like Thai dessert of textures.",
+  "description": "Tub Tim Krob is a Thai dessert of crisp, ruby-colored water chestnuts served with sweet coconut milk and crushed ice.",
   "prepTime": "20 mins",
   "cookTime": "10 mins",
-  "difficulty": "Medium",
+  "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "400g large prawns",
-    "300g jasmine rice",
-    "a handful of sliced shallots",
-    "2 tsp white pepper",
-    "1/4 cup neutral vegetable oil",
-    "1 cup cherry tomatoes, sliced",
-    "a handful of fresh mint, chopped",
-    "fish sauce, to taste",
-    "500ml tamarind water",
-    "1 tsp ground turmeric",
-    "a generous handful of Thai bird's eye chilies"
+    "225 g canned water chestnuts, drained (8 oz)",
+    "60 ml beet juice (¼ cup)",
+    "100 g tapioca starch (¾ cup)",
+    "400 ml coconut milk (1⅔ cups)",
+    "100 g granulated sugar (½ cup)",
+    "120 ml water (½ cup)",
+    "⅛ tsp fine salt",
+    "400 g crushed ice (about 4 cups)"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with coconut oil.",
-    "In a large bowl, whisk together the roti dough and white pepper until evenly combined.",
-    "In a separate bowl, blend the roasted peanuts with the chicken stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 10 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with mint or a dusting of crispy fried shallots."
+    "Dice the water chestnuts into small cubes, about ½ cm (¼ inch).",
+    "Toss the cubes with beet juice and let them stand for 10 minutes, stirring once so the color coats them evenly.",
+    "Drain off excess beet juice. Add the tapioca starch and toss until each cube is well coated; shake off the extra starch.",
+    "Bring a large pot of water to a boil. Add the coated cubes in batches and cook until they float, about 2–3 minutes.",
+    "Transfer the cooked cubes to a bowl of cold water, then drain well.",
+    "In a small saucepan, stir together the coconut milk, sugar, water, and salt. Warm gently, stirring until the sugar dissolves; do not boil. Let it cool.",
+    "Divide the crushed ice and water chestnuts among four serving bowls. Pour the coconut mixture over them and serve immediately."
   ],
   "tips": [
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Keep the starch-coated cubes separate before boiling so they do not clump together.",
+    "For a deeper ruby color, add beet juice a little at a time until the cubes reach the shade you like.",
+    "Chill the coconut mixture before serving for a colder, refreshing dessert."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

@@ -1,40 +1,40 @@
 {
   "slug": "patlican-corbasi",
   "name": "Patlıcan Çorbası",
-  "description": "Smoky roasted aubergine blended into a velvety soup with yogurt, garlic, and a drizzle of olive oil.",
-  "prepTime": "15 mins",
-  "cookTime": "40 mins",
-  "difficulty": "Easy",
+  "description": "Patlıcan Çorbası is a comforting Turkish soup of tender eggplant, onion, tomato, and broth, finished with yogurt and dried mint.",
+  "prepTime": "20 mins",
+  "cookTime": "45 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "1 kg ground lamb",
-    "1 cup yufka pastry",
-    "2 tsp sliced scallions",
-    "1 1/2 tsp cracked black pepper",
-    "2 tbsp olive oil",
-    "200g cucumber",
-    "a handful of fresh dill, chopped",
-    "butter-fried pita, for serving",
-    "2 cups beef stock",
-    "1 1/2 tsp dried mint",
-    "1 cup ripe tomatoes, sliced",
-    "a drizzle of pomegranate molasses"
+    "2 medium eggplants (about 600 g)",
+    "2 tbsp olive oil (30 ml)",
+    "1 medium onion, finely chopped (about 150 g)",
+    "2 garlic cloves, minced",
+    "1 tbsp tomato paste (15 g)",
+    "1 tbsp all-purpose flour (8 g)",
+    "1.2 L vegetable broth",
+    "1 tsp salt, or to taste",
+    "¼ tsp black pepper",
+    "120 g plain yogurt (½ cup), at room temperature",
+    "1 tbsp dried mint (about 2 g)"
   ],
   "instructions": [
-    "Heat olive oil in a large pot over medium heat and cook the minced garlic and finely chopped red onion gently until soft and fragrant.",
-    "Stir in the sweet paprika and dried mint, toasting briefly until the kitchen fills with their aroma.",
-    "Add the beef sirloin and green peppers, stirring well to coat everything in the spiced base.",
-    "Pour in the beef stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the beef sirloin is tender, about 40 mins.",
-    "Stir in the simit rings and continue simmering for a few minutes more, until heated through.",
-    "Finish with the pomegranate molasses and adjust the seasoning to taste.",
-    "Ladle into bowls, scatter over the dill, and serve piping hot."
+    "Prick the eggplants a few times with a fork and roast at 220°C (425°F) for 30–40 minutes, turning once, until very soft and collapsed.",
+    "Let the eggplants cool enough to handle, then peel them and roughly chop the flesh.",
+    "Heat the olive oil in a pot over medium heat. Add the onion and cook for 6–8 minutes until soft, then stir in the garlic and tomato paste and cook for 1 minute.",
+    "Stir in the flour and cook for 1 minute. Gradually whisk in the vegetable broth until smooth.",
+    "Add the eggplant, salt, and pepper. Bring to a gentle boil, then simmer for 15 minutes.",
+    "Blend the soup until smooth, then lower the heat. Stir a ladleful of hot soup into the yogurt, then gradually stir the yogurt mixture into the pot without letting the soup boil.",
+    "Warm the dried mint in a small pan for a few seconds, then sprinkle it over the soup and serve."
   ],
   "tips": [
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving.",
-    "Taste and adjust the seasoning right at the end — the beef stock reduces as it simmers, concentrating the flavor."
+    "Roast the eggplants until completely tender so their flesh blends smoothly into the soup.",
+    "Bring the yogurt closer to room temperature before adding it, and temper it with hot soup to help prevent curdling.",
+    "For a thinner soup, stir in a little extra hot broth before serving."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

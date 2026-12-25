@@ -1,39 +1,40 @@
 {
   "slug": "bika-ambon",
   "name": "Bika Ambon",
-  "description": "A porous, honeycomb-textured cake from Medan made with tapioca, coconut milk, and pandan, springy and aromatic.",
-  "prepTime": "20 mins",
-  "cookTime": "30 mins",
-  "difficulty": "Hard",
-  "servings": 10,
+  "description": "Bika Ambon is a fragrant Indonesian cake with a tender, chewy crumb and distinctive honeycomb holes, flavored with coconut, lemongrass, and kaffir lime leaves.",
+  "prepTime": "25 mins",
+  "cookTime": "45 mins",
+  "difficulty": "Medium",
+  "servings": 8,
   "ingredients": [
-    "400g beef shin",
-    "400g fried shallot crackers (krupuk)",
-    "2 tbsp grated fresh ginger",
-    "1 tsp ground cumin",
-    "1/4 cup neutral vegetable oil",
-    "2 chayote, chopped",
-    "a handful of fresh kaffir lime leaves, chopped",
-    "sambal, for serving",
-    "500ml water",
-    "a pinch of ground turmeric",
-    "1 cup long beans, sliced"
+    "300 ml (1¼ cups) full-fat coconut milk",
+    "2 stalks lemongrass, bruised",
+    "3 kaffir lime leaves",
+    "250 g (2 cups) tapioca flour",
+    "50 g (⅓ cup) all-purpose flour",
+    "180 g (¾ cup plus 2 tbsp) granulated sugar",
+    "7 g (2¼ tsp) instant yeast",
+    "4 large eggs, at room temperature",
+    "½ tsp ground turmeric",
+    "½ tsp fine salt",
+    "1 tbsp neutral oil, for greasing"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with coconut oil.",
-    "In a large bowl, whisk together the jasmine rice and ground cumin until evenly combined.",
-    "In a separate bowl, blend the lime wedges with the tamarind water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 30 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with cilantro or a dusting of crispy fried shallots."
+    "In a small saucepan, combine the coconut milk, bruised lemongrass, and kaffir lime leaves. Warm gently until steaming, then remove from the heat and let steep for 10 minutes.",
+    "Strain the coconut milk into a bowl and let it cool until warm, not hot. Discard the lemongrass and leaves.",
+    "In a large bowl, whisk together the tapioca flour, all-purpose flour, sugar, yeast, turmeric, and salt.",
+    "Whisk the eggs into the warm coconut milk, then gradually stir the liquid into the dry ingredients until smooth.",
+    "Cover the bowl and leave the batter in a warm place for 1½ to 2 hours, until bubbly and slightly risen. Stir gently once before baking.",
+    "Heat the oven to 180°C (350°F). Grease an 20 cm (8-inch) round cake pan with the oil and line the base with baking paper.",
+    "Pour in the batter and bake for 35 to 45 minutes, until the top is golden and a skewer inserted in the center comes out clean. Cool completely in the pan before slicing."
   ],
   "tips": [
-    "Bring your lime wedges to room temperature before mixing for a smoother, more even texture.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Keep the coconut milk warm rather than hot when mixing it with the yeast and eggs.",
+    "Let the batter ferment until bubbly; this helps create the cake’s characteristic holes.",
+    "Cool the cake fully before cutting so its chewy texture sets cleanly."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

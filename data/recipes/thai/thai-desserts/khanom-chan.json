@@ -1,36 +1,37 @@
 {
   "slug": "khanom-chan",
   "name": "Khanom Chan",
-  "description": "A layered steamed dessert of pandan and coconut milk alternating in green and white ribbons, set firm and sliced.",
-  "prepTime": "20 mins",
-  "cookTime": "30 mins",
+  "description": "Khanom Chan is a soft, chewy Thai dessert made of delicate coconut-scented layers, with pandan lending a fresh green color and aroma.",
+  "prepTime": "25 mins",
+  "cookTime": "1 hr 15 mins",
   "difficulty": "Medium",
-  "servings": 12,
+  "servings": 8,
   "ingredients": [
-    "1 kg chicken thighs",
-    "400g rice noodles",
-    "1 tbsp sliced lemongrass",
-    "2 tsp dried shrimp",
-    "3 tbsp neutral vegetable oil",
-    "2 cherry tomatoes, chopped",
-    "a handful of fresh mint, chopped",
-    "crispy fried shallots, to taste",
-    "1 cup water"
+    "160 g rice flour (about 1 1/3 cups)",
+    "120 g tapioca starch (about 1 cup)",
+    "40 g arrowroot starch (about 1/3 cup)",
+    "400 ml coconut milk (about 1 2/3 cups)",
+    "250 g granulated sugar (about 1 1/4 cups)",
+    "300 ml water (about 1 1/4 cups)",
+    "30 ml fresh pandan juice (2 tbsp), strained"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with coconut oil.",
-    "In a large bowl, whisk together the rice noodles and palm sugar until evenly combined.",
-    "In a separate bowl, blend the roasted peanuts with the tamarind water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 30 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Lightly grease a 18 cm (7-inch) round heatproof cake pan.",
+    "Combine the sugar and water in a saucepan. Warm over medium heat, stirring until the sugar dissolves, then remove from the heat and let cool.",
+    "Whisk the rice flour, tapioca starch, and arrowroot starch together in a large bowl. Gradually whisk in the coconut milk and cooled sugar syrup until smooth.",
+    "Strain the batter through a fine sieve, then divide it evenly between two bowls. Stir the pandan juice into one portion.",
+    "Bring water to a steady simmer in a steamer. Set the pan inside, cover, and steam it empty for 5 minutes.",
+    "Pour a thin layer of pandan batter into the hot pan and steam, covered, for 5 minutes or until just set. Add a thin layer of the plain batter and steam for another 5 minutes.",
+    "Continue alternating the batters, steaming each layer until set, until all the batter is used. Steam the final layer for 10 minutes.",
+    "Cool completely in the pan before gently loosening the edges and cutting into pieces."
   ],
   "tips": [
-    "Bring your roasted peanuts to room temperature before mixing for a smoother, more even texture.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight."
+    "Stir the batter before pouring each layer so the flour does not settle.",
+    "Keep the steamer at a gentle, steady simmer and wrap the lid with a clean cloth to prevent water droplets from falling onto the dessert.",
+    "Let the dessert cool fully before cutting for neat layers and a chewy texture."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

@@ -1,36 +1,42 @@
 {
   "slug": "martabak",
   "name": "Martabak",
-  "description": "A thick folded pancake sold in savory versions with spiced minced beef and egg, or sweet with chocolate and cheese.",
-  "prepTime": "20 mins",
+  "description": "Crisp, thin Indonesian street-food parcels filled with seasoned halal beef, eggs, and scallions.",
+  "prepTime": "45 mins",
   "cookTime": "20 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "700g large prawns",
-    "2 cups fried shallot crackers (krupuk)",
-    "2 tsp sliced galangal",
-    "a pinch of tamarind paste",
-    "3 tbsp coconut oil",
-    "200g chayote",
-    "a handful of fresh Thai basil, chopped",
-    "roasted peanuts, for serving",
-    "400ml tamarind water"
+    "250 g (2 cups) all-purpose flour",
+    "150 ml (⅔ cup) warm water",
+    "2 tbsp neutral cooking oil, plus extra for resting and frying",
+    "½ tsp salt",
+    "250 g (9 oz) halal ground beef",
+    "2 shallots, finely chopped",
+    "3 scallions, thinly sliced",
+    "4 large eggs",
+    "1 tsp curry powder",
+    "½ tsp ground coriander",
+    "¼ tsp ground cumin",
+    "½ tsp salt, plus more to taste"
   ],
   "instructions": [
-    "Prepare the jasmine rice base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the tempeh, shallots, sliced galangal, and coriander seeds, mixing well so everything is evenly seasoned.",
-    "Heat coconut oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the jasmine rice until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the tempeh mixture until cooked through and lightly charred at the edges, about 20 mins.",
-    "Assemble by layering the jasmine rice with the filling, a spoonful of crispy fried shallots, and a scattering of Thai basil.",
-    "Add a final touch of roasted peanuts for extra flavor and texture."
+    "Mix the flour and ½ teaspoon salt in a bowl. Add the warm water and 2 tablespoons oil, then knead until smooth and elastic, about 8 minutes.",
+    "Divide the dough into 4 balls. Coat each lightly with oil, cover, and rest for at least 30 minutes.",
+    "Cook the ground beef and shallots in a pan over medium heat, breaking up the meat, until browned and cooked through. Stir in the curry powder, coriander, cumin, and remaining salt. Let the filling cool.",
+    "Beat the eggs in a bowl and mix in the scallions and cooled beef mixture.",
+    "Lightly oil a clean work surface. Stretch one dough ball gently into a very thin square, taking care not to tear it.",
+    "Spoon one quarter of the filling into the center. Fold the sides over to make a neat square parcel, enclosing the filling.",
+    "Heat a thin layer of oil in a wide pan over medium heat. Place the parcel seam-side down and cook until golden and crisp, about 3–4 minutes per side; cook in batches.",
+    "Drain briefly on a rack or paper towel, then serve hot."
   ],
   "tips": [
-    "Keep the coconut oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling."
+    "Resting the dough makes it easier to stretch thinly without tearing.",
+    "Let the cooked beef cool before mixing it with the eggs so the filling stays cohesive.",
+    "Keep the oil at medium heat so the outside crisps while the egg filling cooks through."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

@@ -1,37 +1,41 @@
 {
   "slug": "noodle-soup-breakfast",
   "name": "Wonton Noodle Soup",
-  "description": "Springy egg noodles in a clear shrimp-roe broth topped with plump shrimp wontons—a Hong Kong breakfast institution.",
-  "prepTime": "20 mins",
-  "cookTime": "20 mins",
+  "description": "Tender chicken-and-shrimp wontons, springy egg noodles, and greens are served in a clear, savory chicken broth.",
+  "prepTime": "30 mins",
+  "cookTime": "35 mins",
   "difficulty": "Medium",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "500g chicken thighs",
-    "2 cups jasmine rice",
-    "2 tsp minced garlic",
-    "1 1/2 tsp white pepper",
-    "1/4 cup toasted sesame oil",
-    "1 cup bean sprouts, sliced",
-    "a handful of fresh cilantro, chopped",
-    "toasted sesame seeds, to taste"
+    "200 g halal chicken thigh mince (7 oz)",
+    "150 g peeled raw shrimp, finely chopped (5 oz)",
+    "2 tsp finely grated fresh ginger",
+    "2 scallions, finely sliced",
+    "1 tbsp halal-certified soy sauce",
+    "1 tsp sesame oil",
+    "24 wonton wrappers",
+    "1.5 L halal chicken stock (6 cups)",
+    "300 g fresh Chinese egg noodles (10.5 oz)",
+    "200 g bok choy, halved lengthwise (7 oz)",
+    "1 tsp salt, plus more to taste",
+    "¼ tsp ground white pepper"
   ],
   "instructions": [
-    "Gather and prep the steamed buns and firm tofu, measuring everything out so it is ready to go.",
-    "Heat toasted sesame oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and scallions, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the firm tofu, season with doubanjiang (chili bean paste), and cook until just done, about 20 mins.",
-    "Warm the steamed buns alongside, turning once, until heated through and lightly toasted.",
-    "Plate the steamed buns and spoon the cooked mixture over the top.",
-    "Drizzle with black vinegar and finish with a sprinkle of cilantro.",
-    "Serve immediately while everything is warm."
+    "Mix the chicken, shrimp, half the ginger, half the scallions, soy sauce, sesame oil, salt, and white pepper until evenly combined.",
+    "Place about 1 teaspoon of filling in the center of each wonton wrapper. Moisten the edges with water, fold over, and press firmly to seal.",
+    "Bring the chicken stock and remaining ginger to a gentle boil in a large pot.",
+    "Add the wontons in batches and simmer gently for 5–7 minutes, until cooked through and floating. Transfer them to a plate with a slotted spoon.",
+    "Cook the noodles according to their package directions, then drain and divide among four bowls.",
+    "Add the bok choy to the simmering stock and cook for 2–3 minutes, until just tender.",
+    "Ladle the hot stock and bok choy over the noodles, add the wontons, and finish with the remaining scallions."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "A squeeze of citrus or a sprinkle of cilantro just before serving brightens up the whole plate.",
-    "Prep the steamed buns and firm tofu the night before to make busy mornings much easier."
+    "Keep unused wonton wrappers covered with a damp towel so they do not dry out.",
+    "Simmer the wontons gently to help keep the wrappers intact.",
+    "Taste the stock before serving and adjust the salt to suit your stock."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

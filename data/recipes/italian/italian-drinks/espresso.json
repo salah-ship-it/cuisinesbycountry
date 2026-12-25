@@ -1,39 +1,31 @@
 {
   "slug": "espresso",
   "name": "Espresso",
-  "description": "A concentrated shot of coffee brewed under pressure, the cornerstone of Italian coffee culture and daily life.",
-  "prepTime": "2 mins",
-  "cookTime": "0 mins",
-  "difficulty": "Easy",
+  "description": "A single shot of rich, concentrated coffee brewed by forcing hot water through finely ground coffee.",
+  "prepTime": "5 mins",
+  "cookTime": "1 min",
+  "difficulty": "Medium",
   "servings": 1,
   "ingredients": [
-    "600g fresh mozzarella",
-    "1 cup ciabatta bread",
-    "1 tbsp sliced shallots",
-    "a pinch of cracked black pepper",
-    "1/4 cup extra-virgin olive oil",
-    "2 zucchini, chopped",
-    "a handful of fresh basil, chopped",
-    "a drizzle of pine nuts",
-    "2 cups whole milk",
-    "1/2 tsp fennel seeds",
-    "a generous handful of carrots",
-    "a drizzle of balsamic vinegar"
+    "18 g finely ground espresso coffee (about 2 tablespoons)",
+    "36 g filtered water (about 2 tablespoons plus 1 teaspoon)",
+    "4 g sugar (1 teaspoon, optional)"
   ],
   "instructions": [
-    "Combine the ciabatta bread and whole milk in a saucepan, blender, or pitcher, stirring well.",
-    "Add the dried oregano and balsamic vinegar, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 0 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with Parmesan cheese, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with parsley just before serving."
+    "Heat the espresso machine and portafilter according to the machine's instructions.",
+    "Grind the coffee finely, then place it in the portafilter.",
+    "Distribute the grounds evenly and tamp them firmly and level.",
+    "Lock the portafilter into the machine and place a small cup beneath the spout.",
+    "Extract about 36 g of espresso in 25–30 seconds.",
+    "Serve immediately, with sugar if desired."
   ],
   "tips": [
-    "Serve in a chilled glass for the most refreshing result on a hot day.",
-    "Adjust the sweetness gradually, tasting as you go — you can always add more Parmesan cheese, but you cannot take it away."
+    "Adjust the grind finer if the espresso runs too quickly, or coarser if it runs too slowly.",
+    "Use freshly ground coffee and filtered water for a balanced cup.",
+    "Warm the cup before extraction to help keep the espresso hot."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

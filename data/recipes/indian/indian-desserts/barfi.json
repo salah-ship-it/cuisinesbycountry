@@ -1,36 +1,37 @@
 {
   "slug": "barfi",
   "name": "Barfi",
-  "description": "A fudge-like milk-solid sweet flavored with pistachio, coconut, or chocolate and cut into neat diamond shapes.",
-  "prepTime": "10 mins",
+  "description": "Soft, rich milk barfi flavored with cardamom and topped with chopped nuts.",
+  "prepTime": "15 mins",
   "cookTime": "25 mins",
   "difficulty": "Medium",
   "servings": 16,
   "ingredients": [
-    "1 kg large prawns",
-    "2 cups flattened rice (poha)",
-    "2 tbsp minced garlic",
-    "2 tsp red chili powder",
-    "1/4 cup ghee",
-    "a generous handful of green chilies",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of heavy cream",
-    "400ml water",
-    "a pinch of garam masala"
+    "500 g khoya (milk solids), grated",
+    "150 g granulated sugar (¾ cup)",
+    "30 g ghee (2 tbsp)",
+    "½ tsp ground cardamom",
+    "20 g chopped pistachios (2 tbsp)",
+    "20 g chopped almonds (2 tbsp)",
+    "A pinch of saffron threads, optional",
+    "1 tsp warm milk, optional, for soaking the saffron"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with ghee.",
-    "In a large bowl, whisk together the roti and mustard seeds until evenly combined.",
-    "In a separate bowl, blend the plain yogurt with the water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 25 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Lightly grease a small square tray or dish with a little ghee.",
+    "If using saffron, soak the threads in the warm milk for 5 minutes.",
+    "Melt the ghee in a heavy-bottomed pan over low heat. Add the grated khoya and cook, stirring, until softened and smooth.",
+    "Stir in the sugar and keep cooking over low heat, stirring often, until the mixture thickens and begins to pull away from the sides of the pan, about 12–18 minutes.",
+    "Mix in the cardamom and saffron milk, if using.",
+    "Spoon the mixture into the prepared tray and press it into an even layer. Scatter the chopped nuts over the top and gently press them in.",
+    "Cool until firm, then cut into squares."
   ],
   "tips": [
-    "Bring your plain yogurt to room temperature before mixing for a smoother, more even texture.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Keep the heat low and stir frequently so the milk solids cook evenly without scorching.",
+    "For neat squares, let the barfi cool completely before cutting with a lightly greased knife.",
+    "If the mixture is too soft to hold its shape, cook it for a few more minutes, stirring continuously."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

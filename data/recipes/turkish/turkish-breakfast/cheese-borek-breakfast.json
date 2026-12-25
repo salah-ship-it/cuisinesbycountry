@@ -1,38 +1,38 @@
 {
   "slug": "cheese-borek-breakfast",
   "name": "Peynirli Börek",
-  "description": "Flaky yufka pastry stuffed with feta and parsley, pan-fried in butter until golden and eaten warm at the morning table.",
+  "description": "Peynirli börek is a crisp, golden Turkish pastry filled with tangy white cheese and fresh parsley.",
   "prepTime": "20 mins",
-  "cookTime": "15 mins",
-  "difficulty": "Medium",
-  "servings": 4,
+  "cookTime": "35 mins",
+  "difficulty": "Easy",
+  "servings": 6,
   "ingredients": [
-    "700g beef sirloin",
-    "1 cup pide bread",
-    "2 tbsp finely chopped red onion",
-    "a pinch of ground cumin",
-    "2 tbsp olive oil",
-    "a generous handful of eggplant",
-    "a handful of fresh mint, chopped",
-    "lemon wedges, for serving",
-    "1 cup beef stock",
-    "1 1/2 tsp cracked black pepper"
+    "400 g yufka or phyllo pastry sheets",
+    "300 g Turkish white cheese or feta, crumbled",
+    "20 g fresh parsley, finely chopped",
+    "2 large eggs",
+    "150 ml whole milk",
+    "100 ml olive oil",
+    "30 g unsalted butter, melted",
+    "1 tbsp sesame seeds"
   ],
   "instructions": [
-    "Gather and prep the simit rings and chicken thighs, measuring everything out so it is ready to go.",
-    "Heat olive oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the finely chopped red onion and eggplant, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the chicken thighs, season with sweet paprika, and cook until just done, about 15 mins.",
-    "Warm the simit rings alongside, turning once, until heated through and lightly toasted.",
-    "Plate the simit rings and spoon the cooked mixture over the top.",
-    "Drizzle with toasted pine nuts and finish with a sprinkle of mint."
+    "Heat the oven to 190°C (375°F) and lightly grease a 23 × 33 cm baking dish.",
+    "Mix the crumbled cheese with the chopped parsley in a bowl.",
+    "Whisk the eggs, milk, olive oil, and melted butter together.",
+    "Lay one sheet of yufka in the dish, letting the edges hang over the sides. Brush lightly with the egg mixture and repeat with half the sheets, loosely folding them to fit.",
+    "Spread the cheese filling evenly over the pastry.",
+    "Layer the remaining sheets on top, brushing each lightly with the egg mixture. Fold the overhanging edges over the top and brush with the remaining mixture.",
+    "Sprinkle with sesame seeds and bake for 30–35 minutes, until puffed and golden.",
+    "Rest for 10 minutes, then cut into squares and serve warm."
   ],
   "tips": [
-    "A squeeze of citrus or a sprinkle of mint just before serving brightens up the whole plate.",
-    "Prep the simit rings and chicken thighs the night before to make busy mornings much easier.",
-    "Keep the heat moderate so the chicken thighs cooks through gently without drying out or turning rubbery."
+    "Keep unused pastry covered with a clean, slightly damp towel so it does not dry out.",
+    "If the cheese is very salty, briefly rinse it and pat it dry before crumbling.",
+    "Let the börek rest before slicing for neater portions."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

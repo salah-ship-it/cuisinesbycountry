@@ -1,39 +1,35 @@
 {
   "slug": "ketan-hitam",
   "name": "Ketan Hitam",
-  "description": "Black glutinous rice porridge sweetened with palm sugar and finished with salted coconut cream.",
-  "prepTime": "5 mins",
-  "cookTime": "45 mins",
+  "description": "Ketan hitam is a comforting Indonesian black glutinous rice porridge served warm with sweet coconut milk.",
+  "prepTime": "4 hrs 10 mins",
+  "cookTime": "1 hr",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "600g tempeh",
-    "300g fried shallot crackers (krupuk)",
-    "a handful of sliced shallots",
-    "a pinch of tamarind paste",
-    "3 tbsp coconut oil",
-    "1 cup shallots, sliced",
-    "a handful of fresh kaffir lime leaves, chopped",
-    "a drizzle of coconut cream",
-    "2 cups water",
-    "1 1/2 tsp ground cumin",
-    "2 chayote, chopped"
+    "250 g black glutinous rice",
+    "1.2 L water, plus more for soaking",
+    "2 pandan leaves, knotted",
+    "150 g palm sugar, finely chopped",
+    "¼ tsp salt",
+    "400 ml coconut milk",
+    "60 ml water for the coconut topping"
   ],
   "instructions": [
-    "Gather and prep the jasmine rice and large prawns, measuring everything out so it is ready to go.",
-    "Heat coconut oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced galangal and chayote, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the large prawns, season with ground turmeric, and cook until just done, about 45 mins.",
-    "Warm the jasmine rice alongside, turning once, until heated through and lightly toasted.",
-    "Plate the jasmine rice and spoon the cooked mixture over the top.",
-    "Drizzle with lime wedges and finish with a sprinkle of kaffir lime leaves."
+    "Rinse the rice until the water runs mostly clear, then soak in plenty of water for 4 hours. Drain.",
+    "Put the rice, 1.2 L water, and pandan leaves in a large saucepan. Bring to a boil.",
+    "Lower the heat and simmer gently, stirring often, for 45–60 minutes, until the rice is soft and the mixture is thick. Add a little hot water if it becomes too thick before the rice is tender.",
+    "Stir in the palm sugar and half the salt. Cook for 5 minutes, stirring, until the sugar dissolves.",
+    "In a separate saucepan, gently warm the coconut milk with the remaining salt and 60 ml water. Stir frequently and do not let it boil.",
+    "Remove the pandan leaves from both pans. Spoon the rice porridge into bowls and top with the warm coconut milk."
   ],
   "tips": [
-    "A squeeze of citrus or a sprinkle of kaffir lime leaves just before serving brightens up the whole plate.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Keep the heat moderate so the large prawns cooks through gently without drying out or turning rubbery."
+    "Stir regularly near the end of cooking so the rice does not catch on the bottom of the pan.",
+    "Adjust the palm sugar to taste; different varieties vary in sweetness.",
+    "For a thinner porridge, stir in a little hot water just before serving."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

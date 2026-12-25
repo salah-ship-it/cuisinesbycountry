@@ -1,37 +1,35 @@
 {
   "slug": "aam-panna",
   "name": "Aam Panna",
-  "description": "A cooling summer drink of raw green mango boiled and blended with cumin, mint, and sugar to beat the heat.",
-  "prepTime": "15 mins",
-  "cookTime": "15 mins",
+  "description": "Aam panna is a tangy, sweet Indian drink made with green mango, mint, and roasted cumin.",
+  "prepTime": "10 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "700g red lentils",
-    "400g naan bread",
-    "1 tbsp crushed green cardamom pods",
-    "1 1/2 tsp ground cumin",
-    "1/4 cup ghee",
-    "2 potatoes, chopped",
-    "a handful of fresh cilantro, chopped",
-    "tamarind paste, to taste"
+    "500 g green mangoes (about 2 medium)",
+    "100 g sugar (½ cup)",
+    "1 litre cold water (4 cups)",
+    "1 tsp roasted cumin seeds, ground",
+    "1 tsp black salt",
+    "¼ tsp fine salt",
+    "15 g fresh mint leaves (about ½ cup, loosely packed)"
   ],
   "instructions": [
-    "Combine the naan bread and whole milk in a saucepan, blender, or pitcher, stirring well.",
-    "Add the ground coriander and lemon wedges, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 15 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with roasted cashews, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with mint just before serving.",
-    "Pour into your favorite glass or cup and enjoy."
+    "Rinse the mangoes and place them in a saucepan. Cover with water and bring to a boil.",
+    "Simmer for 15–20 minutes, until the mangoes are very soft.",
+    "Drain the mangoes and let them cool until easy to handle.",
+    "Peel the mangoes, scrape the pulp from the seeds, and discard the skins and seeds.",
+    "Blend the pulp with the sugar, cumin, black salt, fine salt, and mint until smooth.",
+    "Stir in the cold water, then chill before serving. Stir well and pour over ice if desired."
   ],
   "tips": [
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours.",
-    "Serve in a chilled glass for the most refreshing result on a hot day.",
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil."
+    "Adjust the sugar to suit the tartness of the mangoes.",
+    "For a stronger mint flavor, blend in a few extra leaves.",
+    "Keep the concentrate chilled and add cold water just before serving."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

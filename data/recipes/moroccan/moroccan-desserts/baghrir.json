@@ -1,40 +1,38 @@
 {
   "slug": "baghrir",
   "name": "Baghrir",
-  "description": "Thousand-hole semolina crepes with a spongy texture, drizzled with warm honey and melted butter.",
-  "prepTime": "10 mins",
+  "description": "Baghrir are soft Moroccan semolina pancakes with a honeycomb surface, served warm with honey and butter.",
+  "prepTime": "40 mins",
   "cookTime": "20 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "700g chickpeas",
-    "400g vermicelli noodles",
-    "2 tsp minced garlic",
-    "2 tsp ground ginger",
-    "3 tbsp butter",
-    "a generous handful of ripe tomatoes",
-    "a handful of fresh parsley, chopped",
-    "green olives, for serving",
-    "2 cups vegetable stock",
-    "a pinch of ground cinnamon",
-    "1 cup zucchini, sliced"
+    "250 g fine semolina (about 1½ cups)",
+    "60 g all-purpose flour (½ cup)",
+    "7 g instant yeast (2¼ tsp)",
+    "8 g baking powder (2 tsp)",
+    "25 g sugar (2 tbsp)",
+    "3 g salt (½ tsp)",
+    "500 ml warm water (2 cups)",
+    "60 g unsalted butter (4 tbsp), melted",
+    "80 g honey (¼ cup), for serving"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with butter.",
-    "In a large bowl, whisk together the flatbread and harissa paste until evenly combined.",
-    "In a separate bowl, blend the honey with the water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 20 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with mint or a dusting of dried apricots.",
-    "Slice or portion into servings and serve."
+    "Add the semolina, flour, yeast, baking powder, sugar, salt, and warm water to a blender.",
+    "Blend for about 2 minutes, until the batter is smooth and pourable.",
+    "Pour the batter into a bowl, cover, and leave in a warm place for 30 minutes, until lightly foamy.",
+    "Stir the batter gently. Heat a nonstick skillet over medium heat; do not grease it.",
+    "Pour a small ladleful of batter into the center of the skillet and let it spread into a round.",
+    "Cook without flipping until bubbles form across the surface and the top is dry, about 1–2 minutes. Transfer to a plate and repeat with the remaining batter.",
+    "Mix the melted butter with the honey and serve warm over the baghrir."
   ],
   "tips": [
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "Bring your honey to room temperature before mixing for a smoother, more even texture."
+    "Keep the skillet at medium heat so the pancakes develop bubbles without browning too quickly.",
+    "If the batter thickens while standing, stir in a tablespoon of warm water at a time until pourable.",
+    "Avoid stacking the pancakes while hot, as their tender surfaces can stick together."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

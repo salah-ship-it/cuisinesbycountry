@@ -1,36 +1,40 @@
 {
   "slug": "rendang",
   "name": "Rendang",
-  "description": "Beef slow-cooked for hours in coconut milk and a rich rempah spice paste until the sauce caramelizes dry onto the meat.",
+  "description": "Tender halal beef is slowly simmered with coconut milk, fragrant spices, and toasted coconut until rich and deeply savory.",
   "prepTime": "25 mins",
-  "cookTime": "4 hrs",
-  "difficulty": "Hard",
+  "cookTime": "3 hrs",
+  "difficulty": "Medium",
   "servings": 6,
   "ingredients": [
-    "500g chicken thighs",
-    "300g fried shallot crackers (krupuk)",
-    "2 tsp sliced lemongrass",
-    "a pinch of ground cumin",
-    "2 tbsp neutral vegetable oil",
-    "1 cup long beans, sliced",
-    "a handful of fresh Thai basil, chopped",
-    "a generous spoonful of crispy fried shallots",
-    "1 cup tamarind water"
+    "1 kg halal beef chuck, cut into 4 cm (1½-inch) pieces",
+    "800 ml (3⅓ cups) coconut milk",
+    "8 shallots, peeled",
+    "5 garlic cloves, peeled",
+    "30 g (1 oz) fresh ginger, peeled and chopped",
+    "40 g (1½ oz) fresh galangal, peeled and chopped",
+    "4–6 red chilies, adjusted to taste",
+    "2 stalks lemongrass, bruised",
+    "1 tsp ground turmeric",
+    "5 kaffir lime leaves, finely sliced",
+    "75 g (¾ cup) unsweetened grated coconut, toasted until golden",
+    "1½ tsp salt, or to taste"
   ],
   "instructions": [
-    "Pat the chicken thighs dry, season generously with salt, pepper, and coriander seeds, and let it sit for a few minutes to absorb the flavors.",
-    "Heat neutral vegetable oil in a wide pan or heavy pot over medium-high heat and sear the chicken thighs until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the minced garlic and sliced galangal over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the ground turmeric and long beans, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the chicken thighs to the pan, pour in the water, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the chicken thighs is tender and cooked through, roughly 4 hrs.",
-    "Stir in the lime wedges, taste, and adjust the seasoning with salt and pepper as needed."
+    "Blend the shallots, garlic, ginger, galangal, chilies, and turmeric into a smooth spice paste, adding a little water if needed.",
+    "Put the spice paste, beef, coconut milk, and bruised lemongrass in a heavy pot. Stir to coat the beef.",
+    "Bring to a gentle simmer over medium heat, stirring often so the coconut milk does not catch on the bottom.",
+    "Lower the heat and cook uncovered for about 2 hours, stirring regularly, until the beef is tender and the liquid has reduced considerably.",
+    "Stir in the toasted coconut, sliced lime leaves, and salt. Continue cooking gently for 45–60 minutes, stirring frequently as the sauce thickens.",
+    "Cook until the sauce is dark, thick, and clinging to the beef, with the oil separating slightly. Taste and adjust the salt before serving."
   ],
   "tips": [
-    "Avoid crowding the pan when searing the chicken thighs; work in batches so it browns instead of steaming.",
-    "A squeeze of lemon or a final scattering of cilantro just before serving brightens up all the deep, slow-cooked flavors."
+    "Keep the heat low once the mixture simmers, and stir more often as the sauce reduces.",
+    "For a smoother spice paste, soak the chilies briefly in hot water before blending.",
+    "Let the rendang rest for 15 minutes before serving so the sauce settles around the beef."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

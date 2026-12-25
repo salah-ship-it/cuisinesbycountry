@@ -1,40 +1,42 @@
 {
   "slug": "sup-iga",
   "name": "Sup Iga",
-  "description": "Spare ribs simmered in a clear, aromatic broth spiced with nutmeg, cloves, and celery leaves.",
-  "prepTime": "15 mins",
+  "description": "Sup Iga is a comforting Indonesian soup of tender halal beef ribs simmered in a clear, warmly spiced broth with vegetables and fresh herbs.",
+  "prepTime": "20 mins",
   "cookTime": "2 hrs",
-  "difficulty": "Easy",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "1 kg whole mackerel",
-    "300g compressed rice cakes (lontong)",
-    "2 tsp sliced lemongrass",
-    "1/2 tsp palm sugar",
-    "2 tbsp coconut oil",
-    "1 cup cherry tomatoes, sliced",
-    "a handful of fresh kaffir lime leaves, chopped",
-    "a drizzle of roasted peanuts",
-    "1 cup water",
-    "1 1/2 tsp coriander seeds",
-    "2 chayote, chopped",
-    "sambal, to taste"
+    "1 kg halal beef ribs, cut into pieces (2.2 lb)",
+    "2.5 litres water (10½ cups)",
+    "5 shallots, thinly sliced",
+    "4 garlic cloves, minced",
+    "3 cm fresh ginger, bruised (about 1¼ in)",
+    "1 cinnamon stick",
+    "3 whole cloves",
+    "¼ tsp ground nutmeg",
+    "½ tsp ground black pepper",
+    "2 medium carrots, cut into chunks",
+    "2 medium potatoes, peeled and cut into chunks",
+    "1½ tsp salt, or to taste",
+    "2 scallions, sliced, and 2 celery stalks, sliced",
+    "2 tbsp fried shallots, for serving"
   ],
   "instructions": [
-    "Heat coconut oil in a large pot over medium heat and cook the grated fresh ginger and sliced shallots gently until soft and fragrant.",
-    "Stir in the ground turmeric and coriander seeds, toasting briefly until the kitchen fills with their aroma.",
-    "Add the firm tofu and cabbage, stirring well to coat everything in the spiced base.",
-    "Pour in the water, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the firm tofu is tender, about 2 hrs.",
-    "Stir in the rice noodles and continue simmering for a few minutes more, until heated through.",
-    "Finish with the lime wedges and adjust the seasoning to taste."
+    "Put the beef ribs in a pot, cover with water, and bring to a boil. Boil for 5 minutes, then drain and rinse the ribs and pot to remove residue.",
+    "Return the ribs to the clean pot with 2.5 litres fresh water. Bring to a gentle boil, skimming any foam from the surface.",
+    "Add the shallots, garlic, ginger, cinnamon, cloves, nutmeg, pepper, and salt. Cover partially and simmer gently for about 1 hour 30 minutes, until the ribs are nearly tender.",
+    "Add the carrots and potatoes. Simmer for 20–30 minutes, until the vegetables are tender and the ribs are soft.",
+    "Taste the broth and adjust the salt if needed. Remove the ginger and whole spices.",
+    "Serve hot, topped with scallions, celery, and fried shallots."
   ],
   "tips": [
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth.",
-    "Taste and adjust the seasoning right at the end — the water reduces as it simmers, concentrating the flavor.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving."
+    "Keep the soup at a gentle simmer so the broth stays clear and the ribs become tender.",
+    "If the broth reduces too much during cooking, add a little hot water.",
+    "For easier skimming, prepare the soup a day ahead, chill it, and lift off any solidified fat before reheating."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

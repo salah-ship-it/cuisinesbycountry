@@ -1,38 +1,35 @@
 {
   "slug": "kulfi",
   "name": "Kulfi",
-  "description": "Dense Indian ice cream made from reduced milk and cream, set in a mold with pistachios and rose water.",
+  "description": "Kulfi is a dense, creamy Indian frozen dessert flavored with cardamom, saffron, and chopped nuts.",
   "prepTime": "15 mins",
-  "cookTime": "30 mins",
-  "difficulty": "Easy",
+  "cookTime": "1 hr 30 mins",
+  "difficulty": "Medium",
   "servings": 6,
   "ingredients": [
-    "1 kg chickpeas",
-    "300g semolina",
-    "2 tbsp crushed green cardamom pods",
-    "1 tsp dried fenugreek leaves",
-    "2 tbsp neutral vegetable oil",
-    "200g ripe tomatoes",
-    "a handful of fresh mint, chopped",
-    "heavy cream, for serving",
-    "2 cups coconut milk"
+    "1.5 L (6¼ cups) whole milk",
+    "80 g (⅓ cup) granulated sugar",
+    "¼ tsp ground cardamom",
+    "A generous pinch of saffron threads",
+    "30 g (¼ cup) shelled pistachios, finely chopped",
+    "20 g (3 tbsp) blanched almonds, finely chopped"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with neutral vegetable oil.",
-    "In a large bowl, whisk together the roti and garam masala until evenly combined.",
-    "In a separate bowl, blend the ghee with the water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 30 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with curry leaves or a dusting of roasted cashews.",
-    "Slice or portion into servings and serve."
+    "Pour the milk into a heavy-based saucepan and bring it to a gentle simmer over medium heat, stirring often.",
+    "Lower the heat and simmer uncovered, stirring and scraping the sides and bottom regularly, until the milk has reduced by about half and thickened, 60–75 minutes.",
+    "Stir in the sugar, cardamom, and saffron; cook gently for 5 minutes until the sugar dissolves.",
+    "Remove the pan from the heat and stir in most of the pistachios and almonds, reserving a little for garnish.",
+    "Cool the mixture, then pour it into kulfi molds or small freezer-safe cups.",
+    "Cover and freeze until completely firm, at least 6 hours.",
+    "Unmold by briefly dipping each mold in warm water, then garnish with the reserved nuts and serve."
   ],
   "tips": [
-    "Bring your ghee to room temperature before mixing for a smoother, more even texture.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight."
+    "Keep the milk at a gentle simmer and stir frequently to prevent scorching.",
+    "For an especially smooth texture, strain the cooled mixture before adding the nuts.",
+    "If using cups instead of molds, cover their tops before freezing to protect the kulfi from freezer odors."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

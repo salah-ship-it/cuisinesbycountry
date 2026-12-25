@@ -1,39 +1,42 @@
 {
   "slug": "chorba-frik",
   "name": "Chorba Frik",
-  "description": "A warming broth of lamb or chicken with cracked freekeh wheat and a bouquet of fresh herbs.",
-  "prepTime": "15 mins",
-  "cookTime": "50 mins",
-  "difficulty": "Easy",
-  "servings": 4,
+  "description": "Chorba frik is a hearty, tomato-based soup with halal lamb, cracked green wheat, chickpeas, and fresh herbs.",
+  "prepTime": "20 mins",
+  "cookTime": "1 hr 15 mins",
+  "difficulty": "Medium",
+  "servings": 6,
   "ingredients": [
-    "500g chickpeas",
-    "300g couscous",
-    "2 tbsp sliced shallots",
-    "a pinch of ground turmeric",
-    "1/4 cup butter",
-    "200g carrots",
-    "a handful of fresh parsley, chopped",
-    "green olives, to taste",
-    "400ml vegetable stock",
-    "1 tsp harissa paste",
-    "2 red bell peppers, chopped",
-    "a generous spoonful of preserved lemon"
+    "500 g halal lamb, cut into small cubes",
+    "150 g frik (cracked green wheat), rinsed",
+    "150 g cooked chickpeas, drained",
+    "1 large onion (about 200 g), finely chopped",
+    "2 celery stalks (about 100 g), finely chopped",
+    "400 g ripe tomatoes, grated or finely chopped",
+    "2 tbsp tomato paste",
+    "2 tbsp olive oil",
+    "1.5 L water or halal lamb stock",
+    "1 tsp ground cinnamon",
+    "1 tsp ground black pepper",
+    "1 tsp salt, or to taste",
+    "25 g fresh coriander, chopped",
+    "15 g fresh mint, chopped"
   ],
   "instructions": [
-    "Heat butter in a large pot over medium heat and cook the grated fresh ginger and sliced shallots gently until soft and fragrant.",
-    "Stir in the sweet paprika and ground ginger, toasting briefly until the kitchen fills with their aroma.",
-    "Add the lamb shanks and zucchini, stirring well to coat everything in the spiced base.",
-    "Pour in the vegetable stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the lamb shanks is tender, about 50 mins.",
-    "Stir in the crusty bread and continue simmering for a few minutes more, until heated through."
+    "Heat the olive oil in a large pot over medium heat. Add the lamb and onion and cook for 5 minutes, stirring occasionally.",
+    "Stir in the celery, tomatoes, tomato paste, cinnamon, black pepper, and salt. Cook for 5 minutes.",
+    "Pour in the water or stock and bring to a boil. Reduce the heat, cover, and simmer for 45 minutes, or until the lamb is nearly tender.",
+    "Add the chickpeas and rinsed frik. Simmer uncovered for 20–25 minutes, stirring often, until the wheat is tender and the soup has thickened.",
+    "Stir in the coriander and mint, then simmer for 2 minutes.",
+    "Taste and adjust the salt. Serve hot."
   ],
   "tips": [
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth.",
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving."
+    "Rinse the frik well before adding it to remove loose dust and chaff.",
+    "Stir frequently after adding the frik so it does not settle and stick to the pot.",
+    "Add a little hot water or stock if the soup thickens more than you prefer."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

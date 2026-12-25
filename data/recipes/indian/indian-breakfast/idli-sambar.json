@@ -1,40 +1,41 @@
 {
   "slug": "idli-sambar",
   "name": "Idli with Sambar",
-  "description": "Steamed fermented rice and lentil cakes served alongside a rich lentil and vegetable sambar and coconut chutney.",
-  "prepTime": "20 mins",
-  "cookTime": "15 mins",
+  "description": "Soft, steamed rice-and-lentil idlis served with a tangy, spiced vegetable and lentil sambar.",
+  "prepTime": "10 hrs",
+  "cookTime": "45 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "600g basmati rice",
-    "1 cup semolina",
-    "2 tsp minced garlic",
-    "1 tsp garam masala",
-    "3 tbsp ghee",
-    "2 green chilies, chopped",
-    "a handful of fresh cilantro, chopped",
-    "roasted cashews, to taste",
-    "400ml whole milk",
-    "1/2 tsp ground turmeric",
-    "2 yellow onions, chopped"
+    "300 g (1½ cups) idli rice",
+    "100 g (½ cup) urad dal (split, skinned black gram)",
+    "¼ tsp fenugreek seeds",
+    "200 g (1 cup) toor dal (split pigeon peas)",
+    "1 small lemon-sized piece tamarind, soaked in 120 ml (½ cup) warm water",
+    "300 g mixed vegetables, such as carrot, green beans, potato, and drumstick, chopped",
+    "1 medium onion, sliced, and 1 medium tomato, chopped",
+    "2 tbsp sambar powder and ¼ tsp ground turmeric",
+    "2 tbsp neutral oil, 1 tsp mustard seeds, 8 curry leaves, and 1 dried red chili",
+    "Salt, to taste",
+    "Water, as needed"
   ],
   "instructions": [
-    "Gather and prep the semolina and basmati rice, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and potatoes, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the basmati rice, season with ground coriander, and cook until just done, about 15 mins.",
-    "Warm the semolina alongside, turning once, until heated through and lightly toasted.",
-    "Plate the semolina and spoon the cooked mixture over the top.",
-    "Drizzle with tamarind paste and finish with a sprinkle of curry leaves.",
-    "Serve immediately while everything is warm."
+    "Rinse the idli rice and urad dal separately. Soak the rice in water and the urad dal with the fenugreek seeds for 4–6 hours.",
+    "Drain the urad dal and fenugreek, reserving some soaking water. Grind to a fluffy, smooth batter, adding water as needed. Grind the drained rice to a slightly grainy batter.",
+    "Combine both batters with salt. Cover and leave in a warm place to ferment until risen and airy, about 6–8 hours.",
+    "Rinse the toor dal and cook with the turmeric and 600 ml (2½ cups) water until very soft. Mash until smooth.",
+    "Add the chopped vegetables, onion, tomato, sambar powder, and enough water to the cooked dal for a pourable stew. Simmer until the vegetables are tender. Strain and add the tamarind water, then simmer for 5 minutes.",
+    "Heat the oil in a small pan. Add the mustard seeds; when they pop, add the curry leaves and dried red chili. Stir briefly and pour the tempering into the sambar. Season with salt.",
+    "Lightly oil idli molds. Fill each mold about three-quarters full with fermented batter and steam, covered, for 10–12 minutes, until a toothpick comes out clean.",
+    "Rest the idlis for 2 minutes, loosen them from the molds, and serve warm with the sambar."
   ],
   "tips": [
-    "A squeeze of citrus or a sprinkle of curry leaves just before serving brightens up the whole plate.",
-    "Prep the semolina and basmati rice the night before to make busy mornings much easier.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast."
+    "Keep the batter in a warm, draft-free spot while it ferments; it should visibly rise and look airy.",
+    "Avoid overfilling the idli molds, since the batter expands as it steams.",
+    "Adjust the sambar consistency with hot water, and add tamarind gradually to suit your taste."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

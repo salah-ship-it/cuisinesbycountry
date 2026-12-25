@@ -1,36 +1,35 @@
 {
   "slug": "ikayaki",
   "name": "Ikayaki",
-  "description": "Whole grilled squid basted with soy sauce on a skewer, a quintessential Japanese festival street snack.",
-  "prepTime": "5 mins",
+  "description": "Ikayaki is tender whole squid grilled and brushed with a savory-sweet soy glaze.",
+  "prepTime": "15 mins",
   "cookTime": "10 mins",
   "difficulty": "Easy",
-  "servings": 1,
+  "servings": 2,
   "ingredients": [
-    "400g firm tofu",
-    "300g ramen noodles",
-    "a handful of grated fresh ginger",
-    "1 1/2 tsp wasabi paste",
-    "2 tbsp toasted sesame oil",
-    "2 shiitake mushrooms, chopped",
-    "a handful of fresh chives, chopped",
-    "soy sauce, to taste",
-    "400ml chicken stock"
+    "500 g whole squid, cleaned (about 1 lb)",
+    "30 ml halal-certified soy sauce (2 tbsp)",
+    "15 g sugar (1 tbsp)",
+    "15 ml water (1 tbsp)",
+    "5 g fresh ginger, finely grated (1 tsp)",
+    "5 ml sesame oil (1 tsp)",
+    "1 g toasted sesame seeds (1 tsp)"
   ],
   "instructions": [
-    "Prepare the soba noodles base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the firm tofu, shiitake mushrooms, minced garlic, and shichimi togarashi, mixing well so everything is evenly seasoned.",
-    "Heat toasted sesame oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the soba noodles until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the firm tofu mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the soba noodles with the filling, a spoonful of pickled ginger, and a scattering of chives.",
-    "Add a final touch of bonito flakes for extra flavor and texture."
+    "Pat the cleaned squid dry. Lightly score the bodies in a crosshatch pattern without cutting all the way through.",
+    "Mix the soy sauce, sugar, water, and grated ginger in a small bowl until the sugar dissolves.",
+    "Preheat a grill or grill pan to medium-high and lightly brush it with sesame oil.",
+    "Grill the squid bodies and tentacles for 2 to 3 minutes per side, turning once, until just cooked and lightly charred.",
+    "Brush the squid with the soy glaze during the final minute of grilling, turning to coat both sides.",
+    "Transfer to a plate, sprinkle with sesame seeds, and serve hot."
   ],
   "tips": [
-    "Keep the toasted sesame oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Double the pickled ginger so you have plenty for dipping — it tends to disappear fast."
+    "Keep the squid over high heat and cook it briefly so it stays tender.",
+    "Score the bodies evenly to help them cook consistently and hold the glaze.",
+    "If using wooden skewers for the tentacles, soak them in water before grilling."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

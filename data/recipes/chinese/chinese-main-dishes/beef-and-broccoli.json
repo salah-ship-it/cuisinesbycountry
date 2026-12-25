@@ -1,36 +1,40 @@
 {
   "slug": "beef-and-broccoli",
   "name": "Beef and Broccoli",
-  "description": "Velvet-textured beef and broccoli stir-fried with garlic and ginger in a rich oyster and soy sauce glaze.",
-  "prepTime": "15 mins",
-  "cookTime": "10 mins",
-  "difficulty": "Easy",
+  "description": "Tender slices of halal beef and crisp broccoli are stir-fried in a savory ginger, garlic, and oyster sauce.",
+  "prepTime": "20 mins",
+  "cookTime": "15 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "600g chicken thighs",
-    "2 cups jasmine rice",
-    "2 tbsp grated fresh ginger",
-    "2 tsp five-spice powder",
-    "2 tbsp toasted sesame oil",
-    "2 bok choy, chopped",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of oyster sauce",
-    "1 cup chicken stock"
+    "450 g halal beef sirloin, thinly sliced (1 lb)",
+    "450 g broccoli florets (1 lb)",
+    "2 tbsp neutral oil (30 ml)",
+    "3 garlic cloves, finely chopped",
+    "1 tbsp fresh ginger, finely grated (15 g)",
+    "60 ml halal oyster sauce (¼ cup)",
+    "2 tbsp light soy sauce (30 ml)",
+    "120 ml water (½ cup)",
+    "1 tbsp cornstarch (8 g)",
+    "1 tsp sesame oil (5 ml)",
+    "2 spring onions, thinly sliced"
   ],
   "instructions": [
-    "Pat the chicken thighs dry, season generously with salt, pepper, and doubanjiang (chili bean paste), and let it sit for a few minutes to absorb the flavors.",
-    "Heat toasted sesame oil in a wide pan or heavy pot over medium-high heat and sear the chicken thighs until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the minced garlic and sliced scallion whites over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the star anise and carrots, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the chicken thighs to the pan, pour in the chicken stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the chicken thighs is tender and cooked through, roughly 10 mins."
+    "Whisk the oyster sauce, soy sauce, water, and cornstarch together in a small bowl until smooth.",
+    "Bring a pot of water to a boil. Add the broccoli and cook for 2 minutes, then drain well.",
+    "Heat 1 tablespoon of neutral oil in a wok or large skillet over high heat. Add the beef in a single layer and sear briefly, working in batches if needed. Transfer to a plate.",
+    "Add the remaining oil to the wok. Stir-fry the garlic and ginger for about 30 seconds, until fragrant.",
+    "Add the broccoli and stir-fry for 2 minutes.",
+    "Return the beef and any juices to the wok. Stir the sauce mixture again, pour it in, and toss until the sauce thickens and coats the beef and broccoli, about 2 minutes.",
+    "Stir in the sesame oil and spring onions, then serve hot."
   ],
   "tips": [
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "For deeper flavor, marinate the chicken thighs for at least an hour — or overnight — before cooking.",
-    "Avoid crowding the pan when searing the chicken thighs; work in batches so it browns instead of steaming."
+    "Slice the beef thinly across the grain for a tender result.",
+    "Pat the broccoli dry after draining so it stir-fries instead of watering down the sauce.",
+    "Cook the beef in batches if the wok is crowded, keeping the pan hot for a good sear."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

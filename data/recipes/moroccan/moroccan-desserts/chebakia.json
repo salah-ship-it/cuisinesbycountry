@@ -1,39 +1,44 @@
 {
   "slug": "chebakia",
   "name": "Chebakia",
-  "description": "Flower-shaped sesame and honey cookies fried and coated in aromatic honey, a staple of Moroccan celebrations.",
-  "prepTime": "40 mins",
-  "cookTime": "20 mins",
+  "description": "Chebakia are crisp, flower-shaped Moroccan pastries fried until golden, coated in warm honey, and finished with toasted sesame seeds.",
+  "prepTime": "50 mins",
+  "cookTime": "40 mins",
   "difficulty": "Hard",
-  "servings": 30,
+  "servings": 8,
   "ingredients": [
-    "500g lamb shanks",
-    "300g crusty bread",
-    "2 tbsp minced garlic",
-    "1/2 tsp ras el hanout",
-    "3 tbsp smen (preserved butter)",
-    "1 cup zucchini, sliced",
-    "a handful of fresh cilantro, chopped",
-    "toasted almonds, to taste",
-    "2 cups vegetable stock",
-    "1/2 tsp ground ginger",
-    "200g ripe tomatoes",
-    "honey, to taste"
+    "150 g sesame seeds, lightly toasted and finely ground (about 1 cup)",
+    "500 g all-purpose flour (about 4 cups)",
+    "1 tsp ground anise",
+    "1 tsp ground cinnamon",
+    "A pinch of saffron threads, steeped in 1 tbsp warm water",
+    "60 g unsalted butter, melted (4 tbsp)",
+    "60 ml neutral oil (¼ cup)",
+    "1 large egg",
+    "2 tbsp white vinegar",
+    "120 ml orange blossom water (½ cup), plus more as needed",
+    "1 tsp baking powder",
+    "¼ tsp salt",
+    "About 1 litre neutral oil, for frying",
+    "500 g honey (about 1½ cups), for coating",
+    "2 tbsp sesame seeds, toasted, for garnish"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with smen (preserved butter).",
-    "In a large bowl, whisk together the couscous and ground ginger until evenly combined.",
-    "In a separate bowl, blend the orange blossom water with the vegetable stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 20 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with cilantro or a dusting of dried apricots."
+    "Mix the ground sesame, flour, anise, cinnamon, baking powder, and salt in a large bowl.",
+    "Whisk together the melted butter, oil, egg, vinegar, saffron water, and orange blossom water. Pour into the dry ingredients and mix to form a firm dough, adding a little more orange blossom water if needed.",
+    "Knead the dough for 5–8 minutes until smooth. Cover and rest for 20 minutes.",
+    "Divide the dough into portions. Roll each portion thinly, then cut into rectangles. Make several parallel cuts inside each rectangle, leaving the edges intact, and weave the strips into a flower shape.",
+    "Heat the frying oil to about 170°C (340°F). Fry the pastries in batches, turning once, until evenly golden. Drain briefly.",
+    "Warm the honey gently until fluid. Dip each hot pastry in the honey, turn to coat, then lift out and let excess drip away.",
+    "Arrange on a rack or platter and sprinkle with toasted sesame seeds. Cool before serving."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "Bring your orange blossom water to room temperature before mixing for a smoother, more even texture."
+    "Keep unused dough covered while shaping so it does not dry out.",
+    "Fry a small test piece first; adjust the oil temperature if it browns too quickly or takes too long to color.",
+    "Warm the honey gently and keep it fluid, but do not let it boil."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

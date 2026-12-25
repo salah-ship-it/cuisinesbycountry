@@ -1,40 +1,39 @@
 {
   "slug": "tantuni",
   "name": "Tantuni",
-  "description": "Mersin-style sautéed beef with tomato, peppers, and cumin rolled into a thin tortilla-like bread.",
-  "prepTime": "15 mins",
-  "cookTime": "15 mins",
-  "difficulty": "Easy",
-  "servings": 2,
+  "description": "Tantuni is a Turkish street-food wrap filled with finely chopped halal beef, seasoned with red pepper and served with onion, parsley, and tomato.",
+  "prepTime": "20 mins",
+  "cookTime": "35 mins",
+  "difficulty": "Medium",
+  "servings": 4,
   "ingredients": [
-    "1 kg beef sirloin",
-    "1 cup yufka pastry",
-    "1 tbsp sliced scallions",
-    "2 tsp ground sumac",
-    "1/4 cup unsalted butter",
-    "a generous handful of ripe tomatoes",
-    "a handful of fresh mint, chopped",
-    "a drizzle of butter-fried pita",
-    "500ml water",
-    "a pinch of Aleppo pepper",
-    "2 baby potatoes, chopped"
+    "500 g halal beef, finely chopped (about 1 lb)",
+    "500 ml water (2 cups)",
+    "2 tbsp sunflower oil",
+    "1 tsp paprika",
+    "½ tsp red pepper flakes",
+    "1 tsp salt, or to taste",
+    "4 thin lavash breads",
+    "1 medium onion, thinly sliced",
+    "1 tsp sumac",
+    "½ cup chopped fresh parsley",
+    "2 medium tomatoes, diced"
   ],
   "instructions": [
-    "Prepare the rice pilaf base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the beef sirloin, cucumber, sliced scallions, and dried mint, mixing well so everything is evenly seasoned.",
-    "Heat olive oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the rice pilaf until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the beef sirloin mixture until cooked through and lightly charred at the edges, about 15 mins.",
-    "Assemble by layering the rice pilaf with the filling, a spoonful of toasted pine nuts, and a scattering of mint.",
-    "Add a final touch of lemon wedges for extra flavor and texture.",
-    "Serve immediately while hot, with extra toasted pine nuts on the side for dipping or drizzling."
+    "Put the chopped beef and water in a saucepan. Bring to a boil, then reduce the heat and simmer until the beef is tender, about 25 minutes.",
+    "Drain the beef, reserving 2 tablespoons of the cooking liquid.",
+    "Heat the sunflower oil in a large skillet over medium-high heat. Add the beef, paprika, red pepper flakes, salt, and reserved cooking liquid.",
+    "Stir-fry for 5–7 minutes, until the beef is hot and lightly browned.",
+    "Toss the sliced onion with the sumac and parsley.",
+    "Warm the lavash briefly in a dry skillet. Divide the beef, onion mixture, and tomatoes among the breads, then roll them up to serve."
   ],
   "tips": [
-    "Keep the olive oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling."
+    "Chop the beef into very small, even pieces so it cooks and fits neatly in the wrap.",
+    "Keep the lavash covered with a clean towel after warming to help it stay soft.",
+    "Adjust the red pepper flakes to suit your preferred level of heat."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

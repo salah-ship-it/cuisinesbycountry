@@ -1,37 +1,39 @@
 {
   "slug": "bocadillo",
   "name": "Bocadillo",
-  "description": "A popular Moroccan street sandwich of canned sardines, harissa, and fresh vegetables in a crusty baguette.",
-  "prepTime": "5 mins",
-  "cookTime": "0 mins",
+  "description": "A crusty Moroccan-style baguette filled with tuna, potato, egg, olives, and a lightly spicy harissa-mayonnaise sauce.",
+  "prepTime": "20 mins",
+  "cookTime": "25 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "400g ground beef",
-    "300g flatbread",
-    "2 tbsp grated fresh ginger",
-    "1 tsp ground cumin",
-    "3 tbsp smen (preserved butter)",
-    "a generous handful of butternut squash",
-    "a handful of fresh parsley, chopped",
-    "green olives, for serving",
-    "2 cups chicken stock",
-    "2 tsp ras el hanout",
-    "200g red bell peppers"
+    "4 small baguettes (about 400 g total)",
+    "2 medium potatoes (about 350 g), peeled and diced",
+    "4 large eggs",
+    "1 can tuna in water, drained (about 150 g drained weight)",
+    "80 g green olives, pitted and sliced",
+    "4 tbsp mayonnaise (about 60 g)",
+    "1–2 tsp harissa, to taste",
+    "1 tbsp olive oil",
+    "2 tbsp chopped fresh parsley",
+    "Salt, to taste",
+    "Black pepper, to taste"
   ],
   "instructions": [
-    "Prepare the couscous base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the lamb shanks, butternut squash, grated fresh ginger, and ground cinnamon, mixing well so everything is evenly seasoned.",
-    "Heat smen (preserved butter) in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the couscous until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the lamb shanks mixture until cooked through and lightly charred at the edges, about 0 mins.",
-    "Assemble by layering the couscous with the filling, a spoonful of honey, and a scattering of mint."
+    "Put the diced potatoes in a saucepan, cover with salted water, and simmer for 10–12 minutes until tender. Drain and let cool slightly.",
+    "Place the eggs in a saucepan, cover with water, bring to a boil, then simmer for 9 minutes. Cool under running water, peel, and slice.",
+    "Mix the mayonnaise with the harissa, adding a little at a time to suit your preferred heat.",
+    "Flake the tuna into a bowl and toss with the olive oil, parsley, and black pepper.",
+    "Split the baguettes lengthwise without cutting all the way through. Spread the harissa mayonnaise inside.",
+    "Fill each baguette with potato, tuna, egg, and olives. Season lightly with salt and serve."
   ],
   "tips": [
-    "Keep the smen (preserved butter) hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling."
+    "Let the potatoes cool before filling the bread so the baguettes stay crisp.",
+    "Adjust the harissa gradually; its heat can vary between brands.",
+    "For a warm sandwich, toast the filled baguettes briefly in a sandwich press."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

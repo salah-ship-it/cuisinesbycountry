@@ -1,35 +1,34 @@
 {
   "slug": "rasgulla",
   "name": "Rasgulla",
-  "description": "Delicate spongy chenna cheese balls simmered in light sugar syrup, a Bengali classic light as a cloud.",
+  "description": "Soft, spongy chenna dumplings simmered in a light sugar syrup make this classic Indian dessert.",
   "prepTime": "30 mins",
-  "cookTime": "20 mins",
-  "difficulty": "Hard",
-  "servings": 12,
+  "cookTime": "45 mins",
+  "difficulty": "Medium",
+  "servings": 6,
   "ingredients": [
-    "500g chicken thighs",
-    "400g roti",
-    "2 tsp crushed green cardamom pods",
-    "1/2 tsp ground coriander",
-    "1/4 cup neutral vegetable oil",
-    "1 cup potatoes, sliced",
-    "a handful of fresh curry leaves, chopped",
-    "a generous spoonful of tamarind paste"
+    "2 L whole milk (8½ cups)",
+    "60 ml lemon juice (¼ cup), mixed with 60 ml water (¼ cup)",
+    "1 tsp fine semolina",
+    "300 g granulated sugar (1½ cups)",
+    "1.5 L water (6¼ cups), for the syrup",
+    "4 green cardamom pods, lightly crushed"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with ghee.",
-    "In a large bowl, whisk together the idli batter and dried fenugreek leaves until evenly combined.",
-    "In a separate bowl, blend the roasted cashews with the coconut milk until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 20 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with cilantro or a dusting of plain yogurt."
+    "Bring the milk to a boil in a heavy pot, stirring often. Remove it from the heat and gradually stir in the diluted lemon juice until the curds separate from the whey.",
+    "Line a colander with clean muslin or a fine cheesecloth and pour in the curds. Rinse gently with cool water, then gather the cloth and drain for 30 minutes.",
+    "Transfer the chenna to a plate and knead for 8–10 minutes, until smooth and soft. Knead in the semolina, then divide into 18–20 portions and roll each into a smooth ball without cracks.",
+    "Combine the sugar and syrup water in a wide pot. Bring to a rolling boil, stirring until the sugar dissolves, then add the cardamom.",
+    "Carefully add the chenna balls, leaving space for them to expand. Cover and simmer briskly for 15–18 minutes, keeping the syrup at a steady boil.",
+    "Remove from the heat and let the rasgulla cool in the syrup. Chill before serving, if desired."
   ],
   "tips": [
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack."
+    "Drain the chenna well but keep it moist; overly wet chenna makes the balls fragile, while dry chenna can make them dense.",
+    "Knead until completely smooth and roll crack-free balls so they expand evenly.",
+    "Use a wide pot with enough room for the balls to double in size as they cook."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

@@ -1,37 +1,42 @@
 {
   "slug": "batagor",
   "name": "Batagor",
-  "description": "Fried fish and tapioca dumplings from Bandung served with a peanut sauce, sweet soy, and sambal.",
-  "prepTime": "20 mins",
-  "cookTime": "15 mins",
+  "description": "Batagor is crisp Indonesian fried fish-and-tofu dumplings served with a rich, tangy peanut sauce.",
+  "prepTime": "30 mins",
+  "cookTime": "30 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "700g large prawns",
-    "300g jasmine rice",
-    "2 tbsp grated fresh ginger",
-    "2 tsp crushed candlenuts",
-    "3 tbsp neutral vegetable oil",
-    "2 chayote, chopped",
-    "a handful of fresh Thai basil, chopped",
-    "lime wedges, to taste",
-    "400ml coconut milk",
-    "1 1/2 tsp ground cumin"
+    "350 g boneless Spanish mackerel, finely minced",
+    "100 g tapioca starch",
+    "1 large egg",
+    "2 garlic cloves, finely minced",
+    "1 tsp salt",
+    "½ tsp ground white pepper",
+    "250 g firm tofu, cut into 8 pieces",
+    "12 square wonton wrappers",
+    "750 ml neutral oil, for frying",
+    "150 g roasted peanuts",
+    "2 garlic cloves, for the sauce",
+    "2 red chilies, stemmed",
+    "3 tbsp kecap manis",
+    "1 tbsp tamarind concentrate mixed with 180 ml warm water"
   ],
   "instructions": [
-    "Prepare the rice noodles base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the whole mackerel, chayote, sliced galangal, and tamarind paste, mixing well so everything is evenly seasoned.",
-    "Heat coconut oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the rice noodles until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the whole mackerel mixture until cooked through and lightly charred at the edges, about 15 mins.",
-    "Assemble by layering the rice noodles with the filling, a spoonful of roasted peanuts, and a scattering of Thai basil.",
-    "Add a final touch of coconut cream for extra flavor and texture."
+    "Mix the minced fish, tapioca starch, egg, minced garlic, salt, and white pepper until evenly combined and slightly sticky.",
+    "Cut a pocket into each tofu piece and fill it with the fish mixture. Place a small spoonful of the mixture in the center of each wonton wrapper and fold the corners over it.",
+    "Heat the oil in a deep pot to 170°C. Fry the tofu and wrapped dumplings in batches until cooked through and golden, about 4–6 minutes per batch. Drain on a rack or paper towels.",
+    "For the sauce, blend the roasted peanuts, sauce garlic, and chilies with the tamarind water until mostly smooth.",
+    "Pour the sauce mixture into a saucepan and simmer gently for 5–7 minutes, stirring often. Stir in the kecap manis and add a little water if needed to reach a pourable consistency.",
+    "Cut the fried tofu and dumplings into bite-size pieces and serve with the warm peanut sauce."
   ],
   "tips": [
-    "Keep the coconut oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Keep the fish mixture chilled while preparing the tofu and wrappers so it stays easy to handle.",
+    "Fry in small batches to keep the oil temperature steady and the coating crisp.",
+    "Adjust the chili and tamarind to taste, adding water gradually if the sauce becomes too thick."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

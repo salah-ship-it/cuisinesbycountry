@@ -1,36 +1,39 @@
 {
   "slug": "karadeniz-pide",
   "name": "Karadeniz Pidesi",
-  "description": "Black Sea pide filled with minced beef, butter, and a cracked egg baked until the dough puffs and blisters.",
-  "prepTime": "25 mins",
+  "description": "Karadeniz pidesi is a boat-shaped Turkish flatbread filled with melting kaşar cheese and finished with egg and butter.",
+  "prepTime": "1 hr 20 mins",
   "cookTime": "15 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "500g beef sirloin",
-    "2 cups rice pilaf",
-    "2 tsp finely chopped red onion",
-    "2 tsp ground sumac",
-    "1/4 cup olive oil",
-    "1 cup eggplant, sliced",
-    "a handful of fresh dill, chopped",
-    "a generous spoonful of crumbled feta",
-    "500ml beef stock"
+    "500 g (4 cups) all-purpose flour",
+    "300 ml (1¼ cups) warm water",
+    "7 g (2¼ tsp) instant yeast",
+    "1 tsp sugar",
+    "1½ tsp salt",
+    "2 tbsp olive oil",
+    "300 g (10½ oz) grated kaşar cheese",
+    "4 eggs",
+    "40 g (3 tbsp) unsalted butter, softened"
   ],
   "instructions": [
-    "Prepare the rice pilaf base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the ground lamb, green peppers, sliced scallions, and ground cumin, mixing well so everything is evenly seasoned.",
-    "Heat olive oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the rice pilaf until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the ground lamb mixture until cooked through and lightly charred at the edges, about 15 mins.",
-    "Assemble by layering the rice pilaf with the filling, a spoonful of butter-fried pita, and a scattering of dill.",
-    "Add a final touch of pomegranate molasses for extra flavor and texture."
+    "Mix the warm water, yeast, and sugar in a bowl. Stir in the flour, salt, and olive oil until a dough forms.",
+    "Knead for 8–10 minutes until smooth. Cover and let rise in a warm place until doubled, about 1 hour.",
+    "Heat the oven to 240°C (465°F). If using a baking stone or steel, heat it in the oven.",
+    "Divide the dough into four pieces. Roll each into an oval, about 25 cm (10 in) long.",
+    "Scatter kaşar over the center of each oval, leaving a border. Fold the long edges inward and pinch the ends to form a boat shape.",
+    "Bake the pides on a hot tray or stone for 8–10 minutes, until the edges are golden and the cheese is melted.",
+    "Make a small well in the cheese on each pide and add an egg. Return to the oven for 3–5 minutes, until the egg is cooked to your liking.",
+    "Brush the crusts with butter and serve warm."
   ],
   "tips": [
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Keep the olive oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "For the best texture, use a hot baking stone or preheated heavy tray.",
+    "If the dough springs back while shaping, let it rest for 5 minutes before continuing.",
+    "Add the eggs near the end of baking so the whites set without overcooking the yolks."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

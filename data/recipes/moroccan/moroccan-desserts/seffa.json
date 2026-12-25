@@ -1,37 +1,38 @@
 {
   "slug": "seffa",
   "name": "Seffa",
-  "description": "Steamed vermicelli or couscous dusted with powdered sugar, cinnamon, and fried almonds as a sweet course.",
-  "prepTime": "15 mins",
-  "cookTime": "30 mins",
+  "description": "Moroccan Seffa is delicately steamed vermicelli tossed with butter and raisins, then finished with powdered sugar, cinnamon, and toasted almonds.",
+  "prepTime": "20 mins",
+  "cookTime": "1 hr",
   "difficulty": "Medium",
   "servings": 6,
   "ingredients": [
-    "600g ground beef",
-    "400g crusty bread",
-    "2 tsp sliced shallots",
-    "1 tsp ground turmeric",
-    "2 tbsp butter",
-    "2 potatoes, chopped",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of preserved lemon",
-    "500ml vegetable stock",
-    "2 tsp ground cumin",
-    "1 cup ripe tomatoes, sliced"
+    "500 g thin vermicelli noodles (about 1 lb), plain and made without added seasoning",
+    "2 tbsp neutral oil",
+    "150 g raisins (about 1 cup)",
+    "100 g unsalted butter (7 tbsp), divided",
+    "700 ml water (about 3 cups), for steaming and moistening",
+    "1/2 tsp fine salt",
+    "80 g powdered sugar (about 2/3 cup), plus extra to serve",
+    "1 tsp ground cinnamon, plus extra to serve",
+    "100 g blanched almonds (about 3/4 cup), toasted and roughly chopped"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with olive oil.",
-    "In a large bowl, whisk together the couscous and ground ginger until evenly combined.",
-    "In a separate bowl, blend the dried apricots with the water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 30 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Separate the vermicelli gently with your fingers and toss it with the oil in a large bowl.",
+    "Bring water to a simmer in the base of a couscoussier or steamer. Place the vermicelli in the steamer basket, cover, and steam for 20 minutes.",
+    "Transfer the vermicelli to the bowl. Sprinkle with about 200 ml water mixed with the salt, separating the strands with a fork. Let it rest for 5 minutes.",
+    "Return the vermicelli to the steamer and steam for 15 minutes. Transfer it to the bowl, sprinkle with another 200 ml water, and separate the strands again.",
+    "Steam for a final 15 minutes, until the vermicelli is tender. If needed, steam a little longer, adding a splash of water if it seems dry.",
+    "Toss the hot vermicelli with the butter and raisins until the butter melts and the raisins are warmed through.",
+    "Pile onto a serving platter. Dust with powdered sugar and cinnamon, then scatter the toasted almonds over the top. Serve warm with extra sugar and cinnamon."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Keep the vermicelli loose in the steamer so steam can circulate evenly.",
+    "Add water gradually when moistening; the strands should be tender and separate, not soggy.",
+    "Toast the almonds in a dry pan over medium-low heat, stirring often, until lightly golden."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

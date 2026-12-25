@@ -1,36 +1,37 @@
 {
   "slug": "ile-flottante",
   "name": "Île Flottante",
-  "description": "Pillowy poached meringue islands floating on crème anglaise, scattered with toasted almonds and caramel threads.",
+  "description": "Île flottante features soft meringue islands served on silky vanilla custard with a light caramel drizzle.",
   "prepTime": "20 mins",
-  "cookTime": "15 mins",
+  "cookTime": "25 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "1 kg beef chuck",
-    "1 cup baguette",
-    "1 tbsp sliced shallots",
-    "1/2 tsp grated nutmeg",
-    "3 tbsp extra-virgin olive oil",
-    "a generous handful of shallots",
-    "a handful of fresh parsley, chopped",
-    "a drizzle of unsalted butter"
+    "600 ml whole milk (2½ cups)",
+    "4 large eggs, separated",
+    "150 g granulated sugar (¾ cup), divided",
+    "1 vanilla bean, split lengthwise",
+    "A pinch of fine salt",
+    "60 ml water (¼ cup)",
+    "30 g sliced almonds (¼ cup), lightly toasted (optional)"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with unsalted butter.",
-    "In a large bowl, whisk together the egg noodles and bay leaves until evenly combined.",
-    "In a separate bowl, blend the Gruyère cheese with the beef stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 15 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with parsley or a dusting of lemon zest.",
-    "Slice or portion into servings and serve."
+    "Pour the milk into a wide saucepan. Scrape in the vanilla seeds and add the pod; warm over medium-low heat until steaming but not boiling.",
+    "Whisk the egg yolks with 50 g (¼ cup) of the sugar in a bowl until pale and smooth.",
+    "Slowly whisk about 120 ml (½ cup) of the warm milk into the yolks. Pour the mixture back into the saucepan and cook over low heat, stirring constantly, until it lightly coats the back of a spoon. Do not let it boil.",
+    "Strain the custard into a serving bowl, remove the vanilla pod, and let it cool. Cover and chill until ready to serve.",
+    "Beat the egg whites with the salt until foamy. Gradually add 50 g (¼ cup) of the sugar and beat until the whites form glossy, firm peaks.",
+    "Bring the remaining milk in the saucepan to a gentle simmer. Shape the meringue into four large spoonfuls and poach them in batches for about 2 minutes per side. Lift out with a slotted spoon and drain.",
+    "For the caramel, heat the remaining 50 g (¼ cup) sugar with the water in a small saucepan over medium heat. Swirl the pan gently until the syrup turns golden, then remove from the heat.",
+    "Divide the chilled custard among serving bowls. Set a meringue on each portion, drizzle with caramel, and finish with toasted almonds if using."
   ],
   "tips": [
-    "Bring your Gruyère cheese to room temperature before mixing for a smoother, more even texture.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Keep the milk at a gentle simmer so the meringues hold their shape while poaching.",
+    "Stir the custard continuously over low heat for a smooth texture.",
+    "Drizzle the caramel just before serving, as it firms up as it cools."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

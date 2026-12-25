@@ -1,38 +1,39 @@
 {
   "slug": "french-onion-soup",
   "name": "French Onion Soup",
-  "description": "Caramelized onions slow-cooked in beef broth, ladled into crocks and blanketed under gratinéed Gruyère.",
+  "description": "A rich, savory soup of slowly caramelized onions in halal beef stock, served with toasted bread and melted Gruyère.",
   "prepTime": "15 mins",
-  "cookTime": "1 hr 15 mins",
+  "cookTime": "1 hr 20 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "500g fresh mussels",
-    "1 cup brioche",
-    "2 tsp sliced leeks",
-    "1 1/2 tsp fresh thyme",
-    "2 tbsp extra-virgin olive oil",
-    "2 button mushrooms, chopped",
-    "a handful of fresh chervil, chopped",
-    "a drizzle of crème fraîche",
-    "1 cup chicken stock",
-    "1 tsp cracked black peppercorns",
-    "1 cup shallots, sliced"
+    "1 kg yellow onions, thinly sliced",
+    "45 g unsalted butter",
+    "15 ml olive oil",
+    "1.5 L halal beef stock",
+    "2 garlic cloves, finely chopped",
+    "1 bay leaf",
+    "2 sprigs fresh thyme",
+    "Salt and freshly ground black pepper, to taste",
+    "4 slices baguette, about 2 cm thick",
+    "160 g Gruyère cheese, grated"
   ],
   "instructions": [
-    "Heat unsalted butter in a large pot over medium heat and cook the sliced leeks and minced garlic gently until soft and fragrant.",
-    "Stir in the bay leaves and grated nutmeg, toasting briefly until the kitchen fills with their aroma.",
-    "Add the sea bass fillets and shallots, stirring well to coat everything in the spiced base.",
-    "Pour in the beef stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the sea bass fillets is tender, about 1 hr 15 mins.",
-    "Stir in the egg noodles and continue simmering for a few minutes more, until heated through.",
-    "Finish with the Gruyère cheese and adjust the seasoning to taste."
+    "Melt the butter with the olive oil in a large heavy pot over medium heat.",
+    "Add the onions and a pinch of salt. Cook, stirring often, for 40–50 minutes until deeply golden and soft; lower the heat if they begin to scorch.",
+    "Stir in the garlic and cook for 1 minute.",
+    "Pour in the halal beef stock, add the bay leaf and thyme, and bring to a gentle simmer.",
+    "Simmer uncovered for 25 minutes. Remove the bay leaf and thyme stems, then season with salt and pepper.",
+    "Meanwhile, toast the baguette slices until crisp.",
+    "Divide the soup among oven-safe bowls, top each with a slice of toast and grated Gruyère, and broil until the cheese is melted and golden. Serve hot."
   ],
   "tips": [
-    "Taste and adjust the seasoning right at the end — the beef stock reduces as it simmers, concentrating the flavor.",
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later."
+    "Slice the onions evenly so they cook at the same rate.",
+    "Give the onions time to caramelize slowly; their browned edges add depth to the soup.",
+    "Use oven-safe bowls for broiling, and place them on a sturdy baking tray."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

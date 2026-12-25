@@ -1,36 +1,38 @@
 {
   "slug": "sekerpare",
   "name": "Şekerpare",
-  "description": "Soft semolina and almond cookies baked then bathed in lemon sugar syrup with a whole almond on each.",
-  "prepTime": "20 mins",
-  "cookTime": "25 mins",
-  "difficulty": "Easy",
+  "description": "Şekerpare are tender Turkish semolina cookies soaked in lemon-scented sugar syrup.",
+  "prepTime": "25 mins",
+  "cookTime": "35 mins",
+  "difficulty": "Medium",
   "servings": 20,
   "ingredients": [
-    "500g fresh mussels",
-    "300g pide bread",
-    "2 tbsp finely chopped red onion",
-    "1 tsp dried mint",
-    "1/4 cup olive oil",
-    "2 baby potatoes, chopped",
-    "a handful of fresh mint, chopped",
-    "a drizzle of lemon wedges"
+    "250 g unsalted butter, softened (1 cup plus 1 tbsp)",
+    "100 g powdered sugar (¾ cup)",
+    "2 large eggs, at room temperature",
+    "80 g fine semolina (½ cup)",
+    "350 g all-purpose flour (about 2¾ cups)",
+    "10 g baking powder (2 tsp)",
+    "20 blanched almonds or hazelnuts, for topping",
+    "400 g granulated sugar (2 cups)",
+    "500 ml water (2 cups)",
+    "1 tbsp lemon juice"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with unsalted butter.",
-    "In a large bowl, whisk together the yufka pastry and Aleppo pepper until evenly combined.",
-    "In a separate bowl, blend the crumbled feta with the chicken stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 25 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with parsley or a dusting of butter-fried pita."
+    "Combine the sugar and water in a saucepan. Bring to a boil, stirring until the sugar dissolves, then simmer for 8 minutes. Stir in the lemon juice and let the syrup cool completely.",
+    "Heat the oven to 180°C (350°F). Line a baking sheet with parchment paper.",
+    "Beat the softened butter and powdered sugar until creamy. Beat in the eggs one at a time.",
+    "Mix in the semolina and baking powder. Gradually add the flour and mix just until a soft, manageable dough forms.",
+    "Shape the dough into walnut-sized ovals and arrange them on the baking sheet. Press an almond or hazelnut into the top of each.",
+    "Bake for 25–30 minutes, until golden. Pour the cooled syrup evenly over the hot cookies, then leave them to soak for at least 2 hours before serving."
   ],
   "tips": [
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "Bring your crumbled feta to room temperature before mixing for a smoother, more even texture."
+    "Keep the syrup cool and the cookies hot when combining them so the syrup absorbs well.",
+    "Add the flour gradually; the dough should be soft and easy to shape, not stiff.",
+    "Let the cookies rest until they have absorbed the syrup before serving."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

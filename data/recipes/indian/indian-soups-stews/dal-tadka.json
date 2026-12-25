@@ -1,38 +1,41 @@
 {
   "slug": "dal-tadka",
   "name": "Dal Tadka",
-  "description": "Yellow toor lentils cooked until creamy, finished with a sizzling tarka of ghee, cumin, garlic, and dried chilies.",
-  "prepTime": "10 mins",
-  "cookTime": "35 mins",
+  "description": "Toor dal simmered until creamy and finished with a fragrant tempering of cumin, garlic, tomato, and spices.",
+  "prepTime": "15 mins",
+  "cookTime": "50 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "600g paneer cubes",
-    "400g idli batter",
-    "2 tbsp crushed green cardamom pods",
-    "a pinch of dried fenugreek leaves",
-    "2 tbsp ghee",
-    "200g potatoes",
-    "a handful of fresh mint, chopped",
-    "a generous spoonful of lemon wedges",
-    "400ml water",
-    "2 tsp ground cumin"
+    "200 g (1 cup) toor dal (split pigeon peas), rinsed",
+    "900 ml (3¾ cups) water, plus more as needed",
+    "½ tsp ground turmeric",
+    "1 tsp salt, or to taste",
+    "2 tbsp ghee or neutral oil",
+    "1 tsp cumin seeds",
+    "¼ tsp pure asafoetida",
+    "4 garlic cloves, finely chopped",
+    "1 small onion (about 100 g), finely chopped",
+    "1 medium tomato (about 150 g), chopped",
+    "1 green chili, slit lengthwise",
+    "½ tsp Kashmiri chili powder",
+    "2 tbsp chopped fresh cilantro"
   ],
   "instructions": [
-    "Heat ghee in a large pot over medium heat and cook the crushed green cardamom pods and minced garlic gently until soft and fragrant.",
-    "Stir in the red chili powder and dried fenugreek leaves, toasting briefly until the kitchen fills with their aroma.",
-    "Add the chickpeas and ripe tomatoes, stirring well to coat everything in the spiced base.",
-    "Pour in the coconut milk, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the chickpeas is tender, about 35 mins.",
-    "Stir in the semolina and continue simmering for a few minutes more, until heated through.",
-    "Finish with the tamarind paste and adjust the seasoning to taste.",
-    "Ladle into bowls, scatter over the cilantro, and serve piping hot."
+    "Rinse the dal until the water runs mostly clear. For a quicker cook, soak it in water for 20 minutes, then drain.",
+    "Put the dal, 900 ml water, turmeric, and salt in a pot. Bring to a boil, skim any foam, then cover and simmer gently until very soft, about 40–50 minutes. Stir occasionally and add water if needed.",
+    "Whisk or mash the cooked dal until creamy. Adjust the consistency with hot water, then keep it warm over low heat.",
+    "Heat the ghee or oil in a small pan over medium heat. Add the cumin seeds and cook until fragrant and beginning to crackle.",
+    "Stir in the asafoetida, garlic, and green chili. Cook briefly, then add the onion and cook until softened and lightly golden.",
+    "Add the tomato and chili powder. Cook until the tomato softens and the mixture looks thick and glossy.",
+    "Pour the hot tempering into the dal and stir well. Simmer together for 2–3 minutes, taste and adjust the salt, then finish with cilantro."
   ],
   "tips": [
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth."
+    "Soaking the dal helps it cook more evenly, but it is optional.",
+    "For a richer, smoother dal, mash it thoroughly and loosen it with hot water just before serving."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

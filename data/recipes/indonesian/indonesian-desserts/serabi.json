@@ -1,39 +1,38 @@
 {
   "slug": "serabi",
   "name": "Serabi",
-  "description": "Traditional Javanese coconut milk pancakes with crispy edges cooked in a clay mold over charcoal, topped with palm sugar.",
-  "prepTime": "15 mins",
-  "cookTime": "15 mins",
+  "description": "Serabi are soft Indonesian rice-flour and coconut-milk pancakes served with a fragrant palm-sugar coconut sauce.",
+  "prepTime": "20 mins",
+  "cookTime": "30 mins",
   "difficulty": "Medium",
-  "servings": 6,
+  "servings": 4,
   "ingredients": [
-    "400g whole mackerel",
-    "2 cups rice noodles",
-    "a handful of grated fresh ginger",
-    "1 1/2 tsp tamarind paste",
-    "3 tbsp coconut oil",
-    "2 cherry tomatoes, chopped",
-    "a handful of fresh cilantro, chopped",
-    "crispy fried shallots, to taste",
-    "400ml chicken stock",
-    "1 tsp ground cumin",
-    "a generous handful of shallots"
+    "200 g rice flour (about 1⅔ cups)",
+    "30 g tapioca starch (about ¼ cup)",
+    "300 ml coconut milk (1¼ cups), plus 200 ml (¾ cup) for the sauce",
+    "100 ml warm water (⅓ cup)",
+    "4 g instant yeast (1¼ tsp)",
+    "25 g granulated sugar (2 tbsp)",
+    "½ tsp fine salt, divided",
+    "100 g palm sugar, finely chopped (about ½ cup packed)",
+    "1 pandan leaf, tied in a knot, or ½ tsp pandan paste"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with neutral vegetable oil.",
-    "In a large bowl, whisk together the rice noodles and coriander seeds until evenly combined.",
-    "In a separate bowl, blend the lime wedges with the water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 15 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with Thai basil or a dusting of roasted peanuts."
+    "Whisk the rice flour, tapioca starch, yeast, granulated sugar, and ¼ teaspoon salt in a bowl.",
+    "Gradually whisk in 300 ml coconut milk and the warm water until smooth. Cover and leave in a warm place for 45–60 minutes, until slightly bubbly.",
+    "Meanwhile, combine the palm sugar, 200 ml coconut milk, pandan, and remaining salt in a small saucepan. Warm over low heat, stirring until the sugar dissolves; do not let it boil. Keep warm.",
+    "Stir the pancake batter gently. Heat a small nonstick pan over low heat and lightly grease it.",
+    "Pour in a small ladleful of batter and cover the pan. Cook for 3–5 minutes, until the top is set and the underside is lightly golden. Do not flip.",
+    "Repeat with the remaining batter, lightly greasing the pan as needed.",
+    "Serve the serabi warm with the palm-sugar coconut sauce."
   ],
   "tips": [
-    "Bring your lime wedges to room temperature before mixing for a smoother, more even texture.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Keep the pan over low heat so the pancakes cook through without browning too quickly.",
+    "If the batter thickens while resting, stir in a little water until it pours easily.",
+    "Strain the warm sauce for a smoother texture, if desired."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

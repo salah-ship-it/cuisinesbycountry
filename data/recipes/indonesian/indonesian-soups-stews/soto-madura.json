@@ -1,36 +1,43 @@
 {
   "slug": "soto-madura",
   "name": "Soto Madura",
-  "description": "A bold Madurese beef soup with a golden broth of lemongrass, turmeric, and candlenut, served with compressed rice.",
-  "prepTime": "20 mins",
-  "cookTime": "1 hr",
+  "description": "Soto Madura is a fragrant yellow Indonesian beef soup served with rice vermicelli, fresh herbs, and lime.",
+  "prepTime": "25 mins",
+  "cookTime": "1 hr 45 mins",
   "difficulty": "Medium",
-  "servings": 4,
+  "servings": 6,
   "ingredients": [
-    "500g firm tofu",
-    "400g jasmine rice",
-    "1 tbsp minced garlic",
-    "1/2 tsp coriander seeds",
-    "3 tbsp neutral vegetable oil",
-    "1 cup bean sprouts, sliced",
-    "a handful of fresh Thai basil, chopped",
-    "coconut cream, to taste",
-    "2 cups chicken stock"
+    "900 g halal beef shank or brisket (2 lb), cut into large pieces",
+    "2.5 L water (10½ cups)",
+    "200 g rice vermicelli (7 oz)",
+    "6 shallots, peeled",
+    "5 garlic cloves, peeled",
+    "3 cm fresh ginger (1¼ in), peeled",
+    "3 cm galangal (1¼ in), peeled",
+    "4 candlenuts",
+    "2 tsp ground coriander",
+    "½ tsp ground cumin and 1 tsp ground turmeric",
+    "2 stalks lemongrass, bruised, and 4 kaffir lime leaves",
+    "2 tbsp neutral cooking oil",
+    "2 tsp salt, or to taste",
+    "200 g bean sprouts (7 oz), 3 scallions, 2 limes, and 4 tbsp fried shallots, for serving"
   ],
   "instructions": [
-    "Heat neutral vegetable oil in a large pot over medium heat and cook the minced garlic and sliced shallots gently until soft and fragrant.",
-    "Stir in the palm sugar and crushed candlenuts, toasting briefly until the kitchen fills with their aroma.",
-    "Add the chicken thighs and chayote, stirring well to coat everything in the spiced base.",
-    "Pour in the water, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the chicken thighs is tender, about 1 hr.",
-    "Stir in the rice noodles and continue simmering for a few minutes more, until heated through.",
-    "Finish with the roasted peanuts and adjust the seasoning to taste."
+    "Place the beef and water in a large pot. Bring to a boil, skim the surface, then lower the heat and simmer until the beef is tender, about 1½ hours.",
+    "Meanwhile, soak the vermicelli in hot water until just tender. Drain and set aside.",
+    "Blend the shallots, garlic, ginger, galangal, candlenuts, coriander, cumin, and turmeric with a splash of water into a smooth paste.",
+    "Heat the oil in a skillet over medium heat. Cook the spice paste, stirring often, until fragrant and slightly darker, about 6–8 minutes.",
+    "Add the cooked paste, bruised lemongrass, and kaffir lime leaves to the beef broth. Simmer for 20 minutes, then season with salt.",
+    "Lift out the beef, slice or shred it, and return it to the broth. Discard the lemongrass and lime leaves.",
+    "Divide vermicelli and bean sprouts among bowls. Ladle in the hot soup and beef, then top with sliced scallions and fried shallots. Serve with lime wedges."
   ],
   "tips": [
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth.",
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later."
+    "For a clearer broth, keep the soup at a gentle simmer and skim it regularly.",
+    "Pour boiling water over the bean sprouts briefly before serving for a softer texture.",
+    "Adjust the lime and salt at the table to balance the rich broth."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

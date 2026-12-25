@@ -1,39 +1,41 @@
 {
   "slug": "samosa",
   "name": "Samosa",
-  "description": "Crispy fried pastry triangles stuffed with spiced potatoes and peas, served hot with tamarind and mint chutney.",
-  "prepTime": "30 mins",
-  "cookTime": "25 mins",
+  "description": "Crisp, golden pastry parcels filled with spiced potatoes and peas, served as a savory Indian street food.",
+  "prepTime": "35 mins",
+  "cookTime": "35 mins",
   "difficulty": "Medium",
-  "servings": 8,
+  "servings": 4,
   "ingredients": [
-    "700g large prawns",
-    "400g idli batter",
-    "2 tsp crushed green cardamom pods",
-    "1 tsp ground cumin",
-    "1/4 cup ghee",
-    "1 cup ripe tomatoes, sliced",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of tamarind paste",
-    "1 cup coconut milk",
-    "1/2 tsp mustard seeds",
-    "200g green chilies",
-    "roasted cashews, to taste"
+    "250 g (2 cups) all-purpose flour",
+    "60 ml (¼ cup) neutral oil or melted ghee, plus more for frying",
+    "120 ml (½ cup) water, approximately",
+    "500 g (about 1 lb) potatoes, peeled and diced",
+    "100 g (¾ cup) green peas, fresh or thawed",
+    "1 tsp cumin seeds",
+    "1 tsp ground coriander",
+    "½ tsp garam masala",
+    "½ tsp chili powder, or to taste",
+    "1 tsp amchur (dried mango powder) or 1 tbsp lemon juice",
+    "1 tsp salt, or to taste"
   ],
   "instructions": [
-    "Prepare the roti base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the basmati rice, ripe tomatoes, minced garlic, and ground turmeric, mixing well so everything is evenly seasoned.",
-    "Heat ghee in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the roti until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the basmati rice mixture until cooked through and lightly charred at the edges, about 25 mins.",
-    "Assemble by layering the roti with the filling, a spoonful of plain yogurt, and a scattering of mint.",
-    "Add a final touch of heavy cream for extra flavor and texture."
+    "Mix the flour and salt in a bowl. Rub in 60 ml oil or melted ghee until the mixture resembles coarse crumbs.",
+    "Add water a little at a time and knead into a firm, smooth dough. Cover and rest for 30 minutes.",
+    "Boil the diced potatoes until just tender, about 10 minutes. Drain and lightly mash, leaving some small pieces.",
+    "Warm a little oil in a pan. Add cumin seeds and cook until fragrant, then stir in the ground coriander, garam masala, and chili powder.",
+    "Add the potatoes, peas, and amchur or lemon juice. Season to taste, cook for 2 minutes, then let the filling cool.",
+    "Divide the dough into 8 balls. Roll each into an oval about 15 cm (6 inches) long, then cut it in half.",
+    "Shape each half into a cone, sealing the straight edge with a little water. Fill with potato mixture, moisten the open edge, and press it firmly closed.",
+    "Fry the samosas in batches in oil over medium-low heat until crisp and golden, about 8–10 minutes per batch. Drain and serve warm."
   ],
   "tips": [
-    "Double the plain yogurt so you have plenty for dipping — it tends to disappear fast.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling."
+    "Keep the dough firm and avoid overfilling so the samosas seal neatly.",
+    "Fry over medium-low heat for crisp pastry that cooks through without browning too quickly.",
+    "Cool the filling before assembling to help keep the pastry crisp."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

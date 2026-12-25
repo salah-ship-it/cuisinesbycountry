@@ -1,37 +1,37 @@
 {
   "slug": "yayla-corbasi",
   "name": "Yayla Çorbası",
-  "description": "A comforting highland yogurt and rice soup tempered with eggs and finished with a mint-butter drizzle.",
-  "prepTime": "10 mins",
-  "cookTime": "25 mins",
-  "difficulty": "Easy",
+  "description": "Yayla Çorbası is a creamy Turkish yogurt soup with tender rice and a fragrant butter-and-mint topping.",
+  "prepTime": "15 mins",
+  "cookTime": "30 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "1 kg fresh mussels",
-    "1 cup simit rings",
-    "2 tsp minced garlic",
-    "1/2 tsp ground cumin",
-    "1/4 cup unsalted butter",
-    "1 cup eggplant, sliced",
-    "a handful of fresh mint, chopped",
-    "plain yogurt, to taste",
-    "500ml chicken stock",
-    "1 tsp Aleppo pepper"
+    "100 g (½ cup) short-grain rice, rinsed",
+    "1.2 L (5 cups) water",
+    "300 g (1¼ cups) plain full-fat yogurt",
+    "1 large egg yolk",
+    "15 g (2 tbsp) all-purpose flour",
+    "30 g (2 tbsp) unsalted butter",
+    "2 tsp dried mint",
+    "1 tsp salt, or to taste"
   ],
   "instructions": [
-    "Heat olive oil in a large pot over medium heat and cook the finely chopped red onion and minced garlic gently until soft and fragrant.",
-    "Stir in the ground sumac and dried mint, toasting briefly until the kitchen fills with their aroma.",
-    "Add the beef sirloin and eggplant, stirring well to coat everything in the spiced base.",
-    "Pour in the chicken stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the beef sirloin is tender, about 25 mins.",
-    "Stir in the pide bread and continue simmering for a few minutes more, until heated through."
+    "Add the rice and water to a pot. Bring to a boil, then simmer until the rice is tender, about 15–20 minutes.",
+    "Whisk the yogurt, egg yolk, and flour in a bowl until completely smooth.",
+    "Slowly whisk a ladleful of hot rice broth into the yogurt mixture to warm it gradually.",
+    "Pour the warmed yogurt mixture into the pot in a thin stream, stirring constantly.",
+    "Cook over low heat for 8–10 minutes, stirring often; keep the soup below a boil so the yogurt stays smooth.",
+    "Stir in the salt. Melt the butter in a small pan, add the dried mint, and warm briefly until fragrant.",
+    "Spoon the mint butter over the soup and serve warm."
   ],
   "tips": [
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving."
+    "Whisk the yogurt mixture until smooth before adding it, and warm it gradually with hot broth.",
+    "Keep the soup at a gentle simmer after adding the yogurt; boiling can make it separate.",
+    "If the soup thickens while standing, stir in a little hot water before serving."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

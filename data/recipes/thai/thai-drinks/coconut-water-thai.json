@@ -1,37 +1,35 @@
 {
   "slug": "coconut-water-thai",
   "name": "Nam Maprao On",
-  "description": "Ice-cold coconut water drunk straight from a young green coconut hacked open at the street market.",
-  "prepTime": "2 mins",
-  "cookTime": "0 mins",
+  "description": "Nam Maprao On is a refreshing Thai drink of chilled young coconut water served with tender coconut flesh.",
+  "prepTime": "15 mins",
+  "cookTime": "5 mins",
   "difficulty": "Easy",
-  "servings": 1,
+  "servings": 4,
   "ingredients": [
-    "600g chicken thighs",
-    "400g rice vermicelli",
-    "a handful of minced garlic",
-    "2 tsp red curry paste",
-    "3 tbsp neutral vegetable oil",
-    "2 Thai bird's eye chilies, chopped",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of roasted peanuts",
-    "1 cup coconut milk",
-    "a pinch of palm sugar"
+    "4 young coconuts",
+    "50 g (¼ cup) granulated sugar",
+    "60 ml (¼ cup) water",
+    "1 pandan leaf, knotted",
+    "⅛ tsp fine salt",
+    "2 cups ice cubes"
   ],
   "instructions": [
-    "Combine the glutinous rice and coconut milk in a saucepan, blender, or pitcher, stirring well.",
-    "Add the white pepper and fish sauce, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 0 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with crispy fried shallots, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot."
+    "Carefully open the coconuts and pour the water into a bowl or jug. Strain it if needed to remove any shell fragments.",
+    "Scoop out the tender coconut flesh and cut it into bite-sized strips.",
+    "Combine the sugar, water, pandan leaf, and salt in a small saucepan.",
+    "Bring to a gentle simmer, stirring until the sugar dissolves. Remove from the heat and let the syrup cool, then discard the pandan leaf.",
+    "Stir the cooled syrup into the coconut water, adding it gradually and tasting as you go.",
+    "Add the coconut flesh and chill until cold.",
+    "Serve over ice."
   ],
   "tips": [
-    "Adjust the sweetness gradually, tasting as you go — you can always add more crispy fried shallots, but you cannot take it away.",
-    "Serve in a chilled glass for the most refreshing result on a hot day.",
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours."
+    "Use young coconuts with plenty of clear water and soft, tender flesh.",
+    "Adjust the syrup to taste; very sweet coconut water may need little or none.",
+    "Chill the drink before serving so the ice does not dilute it too quickly."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

@@ -1,36 +1,38 @@
 {
   "slug": "balik-ekmek",
   "name": "Balık Ekmek",
-  "description": "Grilled mackerel fillets tucked into a crusty white roll with onion, lettuce, and a squeeze of lemon.",
-  "prepTime": "5 mins",
+  "description": "Balık Ekmek is a Turkish street-food sandwich filled with grilled mackerel, crisp vegetables, and a squeeze of lemon.",
+  "prepTime": "20 mins",
   "cookTime": "10 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "1 kg fresh mussels",
-    "300g rice pilaf",
-    "2 tsp minced garlic",
-    "1/2 tsp sweet paprika",
-    "1/4 cup olive oil",
-    "2 eggplant, chopped",
-    "a handful of fresh parsley, chopped",
-    "a drizzle of lemon wedges",
-    "500ml beef stock"
+    "4 mackerel fillets, about 600 g (1 lb 5 oz) total",
+    "2 tbsp olive oil",
+    "1 tsp salt",
+    "½ tsp ground black pepper",
+    "2 medium onions, thinly sliced",
+    "1 tsp sumac",
+    "2 tomatoes, thinly sliced",
+    "4 small lettuce leaves",
+    "4 crusty rolls, about 250 g (9 oz) total",
+    "1 lemon, cut into wedges"
   ],
   "instructions": [
-    "Prepare the bulgur wheat base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the chicken thighs, eggplant, finely chopped red onion, and dried mint, mixing well so everything is evenly seasoned.",
-    "Heat olive oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the bulgur wheat until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the chicken thighs mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the bulgur wheat with the filling, a spoonful of toasted pine nuts, and a scattering of parsley.",
-    "Add a final touch of plain yogurt for extra flavor and texture."
+    "Pat the mackerel dry, then brush both sides with olive oil and season with salt and pepper.",
+    "Toss the sliced onions with the sumac and set aside.",
+    "Heat a grill pan or outdoor grill over medium-high heat. Grill the mackerel for 3–5 minutes per side, until browned and cooked through.",
+    "Warm the rolls briefly on the grill, then split them lengthwise without cutting all the way through.",
+    "Divide the lettuce, tomatoes, sumac onions, and grilled mackerel among the rolls.",
+    "Serve immediately with lemon wedges for squeezing over the fish."
   ],
   "tips": [
-    "Double the toasted pine nuts so you have plenty for dipping — it tends to disappear fast.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Check for any remaining fish bones before assembling the sandwiches.",
+    "Grill the fish skin-side down first if the fillets have skin, and turn them gently to keep them intact.",
+    "For extra crunch, add thinly sliced green peppers to the filling."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

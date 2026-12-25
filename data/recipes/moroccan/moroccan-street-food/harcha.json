@@ -1,37 +1,38 @@
 {
   "slug": "harcha",
   "name": "Harcha",
-  "description": "Rustic semolina griddle cakes with a crumbly, buttery texture, sold at Moroccan street stalls every morning.",
-  "prepTime": "10 mins",
-  "cookTime": "15 mins",
+  "description": "Harcha is a tender Moroccan semolina griddle bread with a lightly crisp, golden exterior.",
+  "prepTime": "20 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
   "servings": 6,
   "ingredients": [
-    "600g ground beef",
-    "400g flatbread",
-    "2 tsp minced garlic",
-    "1 1/2 tsp ground cumin",
-    "1/4 cup smen (preserved butter)",
-    "2 ripe tomatoes, chopped",
-    "a handful of fresh parsley, chopped",
-    "a generous spoonful of pitted dates",
-    "2 cups chicken stock",
-    "1 1/2 tsp sweet paprika"
+    "300 g fine semolina (about 1¾ cups)",
+    "60 g unsalted butter, melted (4 tbsp)",
+    "2 tbsp neutral oil",
+    "1 tbsp sugar",
+    "1 tsp baking powder",
+    "½ tsp salt",
+    "180 ml milk (¾ cup), plus a little more if needed",
+    "30 g semolina for shaping and dusting (about 3 tbsp)"
   ],
   "instructions": [
-    "Prepare the couscous base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the ground beef, carrots, sliced shallots, and saffron threads, mixing well so everything is evenly seasoned.",
-    "Heat smen (preserved butter) in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the couscous until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the ground beef mixture until cooked through and lightly charred at the edges, about 15 mins.",
-    "Assemble by layering the couscous with the filling, a spoonful of dried apricots, and a scattering of mint."
+    "Combine the fine semolina, sugar, baking powder, and salt in a bowl.",
+    "Stir in the melted butter and oil until the mixture resembles coarse crumbs.",
+    "Gradually add the milk, mixing gently until the semolina is evenly moistened and holds together when pressed.",
+    "Let the mixture rest for 10 minutes so the semolina can absorb the liquid.",
+    "Dust a work surface with some of the extra semolina. Shape the mixture into a round about 1.5 cm thick, then cut it into 6 wedges or rounds.",
+    "Heat a heavy skillet over low to medium-low heat and dust it lightly with semolina.",
+    "Cook the pieces for 5–7 minutes per side, turning carefully, until golden and cooked through.",
+    "Serve warm."
   ],
   "tips": [
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Keep the smen (preserved butter) hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Double the dried apricots so you have plenty for dipping — it tends to disappear fast."
+    "Keep the heat moderate so the centers cook through before the outsides become too dark.",
+    "If the mixture feels too dry to hold together, add milk a tablespoon at a time.",
+    "Turn the pieces gently with a wide spatula to help them keep their shape."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

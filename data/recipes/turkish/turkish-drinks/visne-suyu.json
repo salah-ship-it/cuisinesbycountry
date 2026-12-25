@@ -1,37 +1,32 @@
 {
   "slug": "visne-suyu",
   "name": "Vişne Suyu",
-  "description": "Chilled sour cherry juice pressed from morello cherries, sweet-tart and brilliantly red, a beloved Turkish classic.",
-  "prepTime": "5 mins",
-  "cookTime": "0 mins",
+  "description": "Vişne Suyu is a bright, tart-sweet Turkish drink made by simmering sour cherries with sugar and water, then serving it chilled.",
+  "prepTime": "15 mins",
+  "cookTime": "25 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 6,
   "ingredients": [
-    "1 kg lamb shoulder",
-    "300g simit rings",
-    "2 tbsp finely chopped red onion",
-    "a pinch of dried mint",
-    "3 tbsp unsalted butter",
-    "200g green peppers",
-    "a handful of fresh parsley, chopped",
-    "butter-fried pita, for serving",
-    "2 cups water",
-    "2 tsp ground cumin",
-    "1 cup eggplant, sliced"
+    "1 kg (2.2 lb) fresh or frozen sour cherries, stems removed",
+    "1.5 litres (6 cups) water",
+    "200 g (1 cup) granulated sugar",
+    "1 tbsp fresh lemon juice, optional"
   ],
   "instructions": [
-    "Combine the yufka pastry and water in a saucepan, blender, or pitcher, stirring well.",
-    "Add the Aleppo pepper and pomegranate molasses, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 0 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with lemon wedges, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot."
+    "Rinse the cherries and remove any stems. If using frozen cherries, thaw them first and keep their juices.",
+    "Add the cherries and water to a large saucepan and bring to a gentle boil over medium-high heat.",
+    "Reduce the heat and simmer uncovered for 20 minutes, stirring occasionally, until the cherries soften and release their color.",
+    "Stir in the sugar until dissolved, then simmer for 2 more minutes. Add lemon juice if desired.",
+    "Set a fine-mesh strainer over a bowl or jug and pour in the cherry mixture. Let it drain, gently pressing the fruit to extract its juice.",
+    "Cool the juice, then refrigerate until thoroughly chilled. Serve cold over ice."
   ],
   "tips": [
-    "Adjust the sweetness gradually, tasting as you go — you can always add more lemon wedges, but you cannot take it away.",
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil."
+    "Taste the juice after straining and adjust the sweetness to suit your cherries.",
+    "For a clearer drink, strain the juice a second time without pressing the fruit.",
+    "Store covered in the refrigerator and shake or stir before serving."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

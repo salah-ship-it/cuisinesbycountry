@@ -1,40 +1,40 @@
 {
   "slug": "sev-puri",
   "name": "Sev Puri",
-  "description": "Flat puris topped with potato, chutneys, and a blizzard of crispy chickpea-flour sev for a bold chaat bite.",
-  "prepTime": "15 mins",
-  "cookTime": "0 mins",
+  "description": "Crisp papdi topped with spiced potatoes, fresh vegetables, tangy chutneys, and crunchy sev makes a bright, savory Indian street-food snack.",
+  "prepTime": "20 mins",
+  "cookTime": "15 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "500g paneer cubes",
-    "1 cup naan bread",
-    "2 tsp crushed green cardamom pods",
-    "1/2 tsp ground cumin",
-    "1/4 cup ghee",
-    "a generous handful of green chilies",
-    "a handful of fresh curry leaves, chopped",
-    "roasted cashews, for serving",
-    "400ml whole milk",
-    "a pinch of ground coriander",
-    "1 cup cauliflower florets, sliced",
-    "a generous spoonful of heavy cream"
+    "24 papdi (about 120 g)",
+    "300 g potatoes (about 2 medium), boiled, peeled, and diced",
+    "100 g tomato (about 1 medium), finely diced",
+    "60 g red onion (about ½ small), finely diced",
+    "60 ml green chutney (¼ cup)",
+    "80 ml tamarind-date chutney (⅓ cup)",
+    "100 g fine sev (about 1 cup)",
+    "15 g fresh cilantro (about ½ cup), chopped",
+    "1 tsp chaat masala",
+    "½ tsp roasted ground cumin",
+    "¼ tsp red chili powder, or to taste",
+    "1 lemon, cut into wedges"
   ],
   "instructions": [
-    "Prepare the semolina base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the basmati rice, yellow onions, curry leaves, and red chili powder, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the semolina until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the basmati rice mixture until cooked through and lightly charred at the edges, about 0 mins.",
-    "Assemble by layering the semolina with the filling, a spoonful of heavy cream, and a scattering of curry leaves.",
-    "Add a final touch of roasted cashews for extra flavor and texture."
+    "Arrange the papdi in a single layer on a large serving platter.",
+    "Mix the diced potatoes with the chaat masala, roasted cumin, and red chili powder.",
+    "Spoon a little spiced potato onto each papdi.",
+    "Top with diced tomato and red onion.",
+    "Drizzle green chutney and tamarind-date chutney over the papdi.",
+    "Scatter sev and chopped cilantro over the top, then serve right away with lemon wedges."
   ],
   "tips": [
-    "Double the heavy cream so you have plenty for dipping — it tends to disappear fast.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling."
+    "Assemble just before serving so the papdi stays crisp.",
+    "Adjust the two chutneys to balance tangy, sweet, and spicy flavors.",
+    "Keep the sev separate until the last moment for the best crunch."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

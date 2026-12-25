@@ -1,40 +1,37 @@
 {
   "slug": "pisang-goreng",
   "name": "Pisang Goreng",
-  "description": "Battered and deep-fried plantain bananas with a crispy golden crust and caramelized sweetness inside.",
-  "prepTime": "5 mins",
-  "cookTime": "10 mins",
+  "description": "Pisang Goreng is ripe banana coated in a light batter and fried until crisp and golden.",
+  "prepTime": "15 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "500g whole mackerel",
-    "300g compressed rice cakes (lontong)",
-    "1 tbsp sliced shallots",
-    "a pinch of coriander seeds",
-    "2 tbsp coconut oil",
-    "a generous handful of bean sprouts",
-    "a handful of fresh cilantro, chopped",
-    "lime wedges, for serving",
-    "2 cups chicken stock",
-    "2 tsp palm sugar",
-    "200g long beans",
-    "a drizzle of coconut cream"
+    "4 ripe but firm saba or plantain bananas (about 600 g / 1 lb 5 oz), peeled",
+    "100 g (¾ cup) all-purpose flour",
+    "40 g (⅓ cup) rice flour",
+    "1 tbsp granulated sugar",
+    "½ tsp baking powder",
+    "¼ tsp fine salt",
+    "150 ml (⅔ cup) cold water",
+    "500 ml (2 cups) neutral vegetable oil, or enough for frying"
   ],
   "instructions": [
-    "Prepare the rice noodles base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the large prawns, cabbage, grated fresh ginger, and coriander seeds, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the rice noodles until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the large prawns mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the rice noodles with the filling, a spoonful of coconut cream, and a scattering of Thai basil.",
-    "Add a final touch of lime wedges for extra flavor and texture.",
-    "Serve immediately while hot, with extra coconut cream on the side for dipping or drizzling."
+    "Slice each banana lengthwise into halves or thirds.",
+    "Whisk the all-purpose flour, rice flour, sugar, baking powder, and salt in a bowl.",
+    "Gradually whisk in the cold water until the batter is smooth and thick enough to coat a spoon.",
+    "Heat the oil in a deep, heavy pot to 170–180°C (340–355°F).",
+    "Dip the banana pieces in the batter, letting excess drip back into the bowl.",
+    "Fry in batches for 3–4 minutes, turning once, until crisp and golden. Avoid crowding the pot.",
+    "Transfer to a rack or paper towels to drain, then serve warm."
   ],
   "tips": [
-    "Keep the neutral vegetable oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling."
+    "Choose ripe bananas that are fragrant but still firm so they hold their shape while frying.",
+    "Keep the oil temperature steady; if it is too cool, the coating can turn greasy.",
+    "For an extra crisp coating, keep the batter cold and fry each batch as soon as it is dipped."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

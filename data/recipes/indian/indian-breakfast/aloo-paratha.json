@@ -1,37 +1,40 @@
 {
   "slug": "aloo-paratha",
   "name": "Aloo Paratha",
-  "description": "Whole wheat flatbreads stuffed with spiced mashed potato, pan-fried in butter and served with yogurt and pickle.",
-  "prepTime": "20 mins",
+  "description": "Aloo paratha is a golden, pan-cooked flatbread filled with spiced mashed potatoes and served warm.",
+  "prepTime": "25 mins",
   "cookTime": "20 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "400g paneer cubes",
-    "400g naan bread",
-    "a handful of crushed green cardamom pods",
-    "2 tsp ground coriander",
-    "2 tbsp neutral vegetable oil",
-    "a generous handful of fresh spinach",
-    "a handful of fresh mint, chopped",
-    "a generous spoonful of plain yogurt"
+    "300 g (2½ cups) whole-wheat flour",
+    "180 ml (¾ cup) water, plus more as needed",
+    "½ tsp salt, divided",
+    "500 g (about 1 lb) potatoes",
+    "1 tsp ground cumin",
+    "½ tsp ground coriander",
+    "¼ tsp chili powder",
+    "1 tbsp chopped fresh cilantro",
+    "1 tbsp lemon juice",
+    "3 tbsp ghee or neutral oil, for cooking"
   ],
   "instructions": [
-    "Gather and prep the basmati rice and chickpeas, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the curry leaves and ripe tomatoes, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the chickpeas, season with garam masala, and cook until just done, about 20 mins.",
-    "Warm the basmati rice alongside, turning once, until heated through and lightly toasted.",
-    "Plate the basmati rice and spoon the cooked mixture over the top.",
-    "Drizzle with tamarind paste and finish with a sprinkle of mint.",
-    "Serve immediately while everything is warm."
+    "Boil the potatoes until tender, about 15–20 minutes. Drain, cool slightly, peel, and mash until smooth.",
+    "Mix the flour with half the salt. Add the water gradually and knead until a soft, smooth dough forms. Cover and rest for 15 minutes.",
+    "Stir the cumin, coriander, chili powder, cilantro, lemon juice, and remaining salt into the mashed potatoes.",
+    "Divide the dough and potato mixture into 8 equal portions. Roll each dough portion into a small circle.",
+    "Place a portion of potato filling in the center of each circle. Gather the edges over the filling and pinch to seal.",
+    "Gently flatten each filled dough ball, then roll it into a 15–18 cm (6–7 in) round, dusting lightly with flour as needed.",
+    "Heat a skillet over medium heat. Cook each paratha for about 1–2 minutes per side, turning as it browns and brushing with ghee or oil until golden and cooked through.",
+    "Serve warm."
   ],
   "tips": [
-    "A squeeze of citrus or a sprinkle of mint just before serving brightens up the whole plate.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Prep the basmati rice and chickpeas the night before to make busy mornings much easier."
+    "Make sure the potato filling is cool and smooth so it is easier to seal inside the dough.",
+    "Roll gently and evenly to help prevent the filling from breaking through.",
+    "Keep cooked parathas covered with a clean cloth while you finish the batch."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

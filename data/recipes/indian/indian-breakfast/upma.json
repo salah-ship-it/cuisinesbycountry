@@ -1,35 +1,42 @@
 {
   "slug": "upma",
   "name": "Upma",
-  "description": "Roasted semolina porridge cooked with ghee, mustard seeds, vegetables, and curry leaves until fluffy and dry.",
+  "description": "Upma is a savory South Indian breakfast of toasted semolina cooked with spices, curry leaves, and aromatics until soft and fluffy.",
   "prepTime": "10 mins",
-  "cookTime": "15 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "500g lamb shoulder",
-    "1 cup roti",
-    "2 tsp minced garlic",
-    "2 tsp red chili powder",
-    "2 tbsp neutral vegetable oil",
-    "2 ripe tomatoes, chopped",
-    "a handful of fresh mint, chopped",
-    "tamarind paste, for serving"
+    "200 g fine semolina (1 cup)",
+    "750 ml water (3 cups)",
+    "2 tbsp ghee or neutral oil",
+    "1 tsp mustard seeds",
+    "1 tsp split urad dal",
+    "1 tbsp split chana dal",
+    "10 fresh curry leaves",
+    "1 green chili, finely chopped",
+    "1 tsp grated fresh ginger",
+    "1 small onion, finely chopped",
+    "1 tsp salt, or to taste",
+    "2 tbsp chopped fresh cilantro and 1 tbsp lemon juice"
   ],
   "instructions": [
-    "Gather and prep the basmati rice and lamb shoulder, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the crushed green cardamom pods and potatoes, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the lamb shoulder, season with ground turmeric, and cook until just done, about 15 mins.",
-    "Warm the basmati rice alongside, turning once, until heated through and lightly toasted.",
-    "Plate the basmati rice and spoon the cooked mixture over the top.",
-    "Drizzle with lemon wedges and finish with a sprinkle of cilantro."
+    "Toast the semolina in a dry pan over medium-low heat, stirring often, until fragrant and lightly golden, about 5 minutes. Transfer to a bowl.",
+    "Bring the water to a boil in a saucepan.",
+    "Heat the ghee or oil in the pan. Add the mustard seeds and cook until they begin to pop.",
+    "Stir in the urad dal and chana dal; cook until lightly golden. Add the curry leaves, chili, ginger, and onion, and cook until the onion softens.",
+    "Carefully pour in the boiling water and stir in the salt.",
+    "Lower the heat. Gradually sprinkle in the toasted semolina while stirring continuously to prevent lumps.",
+    "Cover and cook on low for 3 to 5 minutes, until the semolina has absorbed the water and is tender.",
+    "Fluff with a fork, then stir in the cilantro and lemon juice before serving."
   ],
   "tips": [
-    "Prep the basmati rice and lamb shoulder the night before to make busy mornings much easier.",
-    "A squeeze of citrus or a sprinkle of cilantro just before serving brightens up the whole plate."
+    "Toast the semolina gently and stir often so it turns fragrant without browning too much.",
+    "Pour in the semolina gradually while stirring to keep the upma smooth and lump-free.",
+    "For a softer texture, add a little extra boiling water; for a firmer texture, use slightly less."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

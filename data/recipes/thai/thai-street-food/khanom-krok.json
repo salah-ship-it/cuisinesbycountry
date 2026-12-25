@@ -1,39 +1,36 @@
 {
   "slug": "khanom-krok",
   "name": "Khanom Krok",
-  "description": "Coconut milk rice pudding baked in a cast-iron pan with a crispy outer shell and a molten sweet coconut center.",
-  "prepTime": "15 mins",
-  "cookTime": "10 mins",
+  "description": "Khanom krok are crisp-edged Thai coconut rice pancakes with a soft, creamy center and a lightly savory spring onion topping.",
+  "prepTime": "20 mins",
+  "cookTime": "25 mins",
   "difficulty": "Medium",
-  "servings": 6,
+  "servings": 4,
   "ingredients": [
-    "1 kg firm tofu",
-    "300g glutinous rice",
-    "1 tbsp minced garlic",
-    "1 tsp ground turmeric",
-    "1/4 cup neutral vegetable oil",
-    "1 cup cherry tomatoes, sliced",
-    "a handful of fresh Thai basil, chopped",
-    "a drizzle of coconut cream",
-    "2 cups coconut milk",
-    "a pinch of white pepper",
-    "200g bean sprouts"
+    "150 g rice flour (about 1¼ cups), divided",
+    "30 g cooked rice (about 2 tablespoons)",
+    "250 ml coconut milk (1 cup)",
+    "180 ml water (¾ cup)",
+    "2 tablespoons sugar, divided",
+    "¾ teaspoon fine salt, divided",
+    "250 ml coconut cream (1 cup)",
+    "2 spring onions, thinly sliced"
   ],
   "instructions": [
-    "Prepare the jasmine rice base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the firm tofu, baby corn, sliced shallots, and ground turmeric, mixing well so everything is evenly seasoned.",
-    "Heat coconut oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the jasmine rice until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the firm tofu mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the jasmine rice with the filling, a spoonful of fish sauce, and a scattering of mint.",
-    "Add a final touch of lime wedges for extra flavor and texture.",
-    "Serve immediately while hot, with extra fish sauce on the side for dipping or drizzling."
+    "Blend the cooked rice, 100 g of the rice flour, coconut milk, water, 1 tablespoon sugar, and ½ teaspoon salt until smooth. Rest the batter for 15 minutes.",
+    "In a small bowl, whisk the coconut cream with the remaining 50 g rice flour, 1 tablespoon sugar, and ¼ teaspoon salt until smooth. Stir in the sliced spring onions.",
+    "Heat a khanom krok pan over medium heat. Lightly brush each well with oil.",
+    "Stir the rice batter, then pour it into each well until about two-thirds full. Cover and cook for 2–3 minutes, until the edges begin to set.",
+    "Spoon a little coconut cream mixture into the center of each pancake. Cover and cook for another 3–5 minutes, until the tops are just set and the bottoms are golden.",
+    "Lift the pancakes out carefully and serve warm. Repeat with the remaining batter and topping."
   ],
   "tips": [
-    "Double the fish sauce so you have plenty for dipping — it tends to disappear fast.",
-    "Keep the coconut oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "If you do not have a khanom krok pan, use a well-seasoned takoyaki pan or a small, heavy pan with shallow wells.",
+    "Keep the heat at medium or medium-low so the bottoms turn golden before the centers overcook.",
+    "Stir both mixtures between batches, as the rice flour can settle."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

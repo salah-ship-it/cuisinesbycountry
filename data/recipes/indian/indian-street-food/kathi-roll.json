@@ -1,38 +1,42 @@
 {
   "slug": "kathi-roll",
   "name": "Kathi Roll",
-  "description": "A Kolkata street classic of flaky paratha wrapped around marinated chicken or paneer with onion and chutney.",
-  "prepTime": "20 mins",
-  "cookTime": "20 mins",
+  "description": "A flaky paratha wraps spiced halal chicken, sliced onion, green chili, and fresh coriander for a savory Indian street-food roll.",
+  "prepTime": "30 mins",
+  "cookTime": "25 mins",
   "difficulty": "Medium",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "600g basmati rice",
-    "400g flattened rice (poha)",
-    "2 tbsp crushed green cardamom pods",
-    "a pinch of dried fenugreek leaves",
-    "3 tbsp ghee",
-    "1 cup cauliflower florets, sliced",
-    "a handful of fresh curry leaves, chopped",
-    "a generous spoonful of tamarind paste",
-    "1 cup chicken stock",
-    "2 tsp ground turmeric"
+    "400 g halal chicken thighs, cut into bite-size pieces (14 oz)",
+    "300 g plain flour, plus extra for rolling (2½ cups)",
+    "150 ml warm water (⅔ cup)",
+    "60 ml plain yogurt (¼ cup)",
+    "30 ml neutral oil, plus extra for cooking (2 tbsp)",
+    "15 g ginger-garlic paste (1 tbsp)",
+    "1 tsp ground cumin",
+    "1 tsp ground coriander",
+    "½ tsp turmeric",
+    "½ tsp Kashmiri chili powder",
+    "1 lemon, juiced",
+    "1 medium red onion, thinly sliced",
+    "1 green chili, finely sliced",
+    "15 g fresh coriander leaves, roughly chopped (½ cup)"
   ],
   "instructions": [
-    "Prepare the roti base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the chicken thighs, potatoes, crushed green cardamom pods, and ground coriander, mixing well so everything is evenly seasoned.",
-    "Heat ghee in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the roti until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the chicken thighs mixture until cooked through and lightly charred at the edges, about 20 mins.",
-    "Assemble by layering the roti with the filling, a spoonful of lemon wedges, and a scattering of mint.",
-    "Add a final touch of roasted cashews for extra flavor and texture."
+    "Mix the flour, warm water, and 1 tablespoon of oil into a soft dough. Knead for 5 minutes, cover, and rest for 20 minutes.",
+    "Stir together the yogurt, ginger-garlic paste, cumin, coriander, turmeric, chili powder, and half the lemon juice. Coat the chicken and leave to marinate while the dough rests.",
+    "Divide the dough into four balls. Roll each into a thin round, brush lightly with oil, fold into a loose coil, then roll out again.",
+    "Cook each paratha in a hot skillet with a little oil, turning until golden and cooked through. Keep warm.",
+    "Cook the chicken in the same skillet over medium-high heat, stirring until browned and thoroughly cooked, about 8–10 minutes.",
+    "Top each paratha with chicken, sliced onion, green chili, and coriander. Add the remaining lemon juice, roll up, and serve warm."
   ],
   "tips": [
-    "Keep the ghee hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Double the lemon wedges so you have plenty for dipping — it tends to disappear fast.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling."
+    "Resting the dough makes the parathas easier to roll and helps keep them tender.",
+    "Cook the parathas over medium-high heat so they brown without drying out.",
+    "Adjust the green chili to suit your preferred level of heat."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

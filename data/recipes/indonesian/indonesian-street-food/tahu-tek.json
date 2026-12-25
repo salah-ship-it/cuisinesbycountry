@@ -1,36 +1,44 @@
 {
   "slug": "tahu-tek",
   "name": "Tahu Tek",
-  "description": "A Surabayan dish of fried tofu, tempeh, and potato cut tableside and smothered in shrimp paste peanut sauce.",
-  "prepTime": "10 mins",
-  "cookTime": "15 mins",
-  "difficulty": "Easy",
-  "servings": 2,
+  "description": "Tahu tek is a savory Indonesian street food of fried tofu, potato, rice cakes, and vegetables coated in a rich peanut and shrimp-paste sauce.",
+  "prepTime": "20 mins",
+  "cookTime": "20 mins",
+  "difficulty": "Medium",
+  "servings": 4,
   "ingredients": [
-    "600g beef shin",
-    "300g compressed rice cakes (lontong)",
-    "2 tbsp grated fresh ginger",
-    "2 tsp ground turmeric",
-    "3 tbsp neutral vegetable oil",
-    "a generous handful of long beans",
-    "a handful of fresh kaffir lime leaves, chopped",
-    "a generous spoonful of lime wedges"
+    "400 g firm tofu, cut into bite-size pieces (14 oz)",
+    "300 g potatoes, peeled and cut into chunks (10½ oz)",
+    "200 g cooked lontong (Indonesian rice cakes), sliced (7 oz)",
+    "150 g bean sprouts (5 oz)",
+    "1 cucumber, thinly sliced",
+    "100 g roasted peanuts, unsalted (3½ oz)",
+    "2 tbsp petis udang (Indonesian shrimp paste)",
+    "2 garlic cloves, peeled",
+    "1–2 red chilies, to taste",
+    "2 tbsp tamarind paste",
+    "2 tbsp palm sugar, grated",
+    "3 tbsp sweet soy sauce",
+    "½ tsp salt",
+    "120 ml warm water (½ cup)",
+    "2 tbsp neutral oil, for frying"
   ],
   "instructions": [
-    "Prepare the rice noodles base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the beef shin, shallots, sliced lemongrass, and coriander seeds, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the rice noodles until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the beef shin mixture until cooked through and lightly charred at the edges, about 15 mins.",
-    "Assemble by layering the rice noodles with the filling, a spoonful of sambal, and a scattering of kaffir lime leaves.",
-    "Add a final touch of coconut cream for extra flavor and texture.",
-    "Serve immediately while hot, with extra sambal on the side for dipping or drizzling."
+    "Boil the potatoes until tender, about 12–15 minutes. Drain and set aside.",
+    "Heat the oil in a frying pan and fry the tofu pieces until golden on the outside. Drain on a plate.",
+    "Blanch the bean sprouts in boiling water for about 30 seconds, then drain.",
+    "Pound or blend the peanuts, petis udang, garlic, chilies, tamarind paste, palm sugar, and salt into a thick sauce.",
+    "Gradually mix the warm water and sweet soy sauce into the peanut mixture until smooth and pourable. Taste and adjust the seasoning.",
+    "Arrange the sliced lontong, potatoes, tofu, bean sprouts, and cucumber on serving plates.",
+    "Spoon the sauce generously over the ingredients and serve promptly."
   ],
   "tips": [
-    "Keep the neutral vegetable oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Fry the tofu just before serving so it stays crisp around the edges.",
+    "Add warm water a little at a time to get a thick sauce that coats the ingredients.",
+    "Adjust the chili to your preferred heat level."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

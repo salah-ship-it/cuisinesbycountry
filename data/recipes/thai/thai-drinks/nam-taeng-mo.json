@@ -1,36 +1,34 @@
 {
   "slug": "nam-taeng-mo",
   "name": "Nam Taeng Mo",
-  "description": "Fresh watermelon juice blended smooth and poured over ice, vibrantly pink and naturally sweet.",
-  "prepTime": "5 mins",
-  "cookTime": "0 mins",
+  "description": "Nam Taeng Mo is a refreshing Thai watermelon drink blended with lime, a little sugar syrup, and ice.",
+  "prepTime": "10 mins",
+  "cookTime": "5 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "600g large prawns",
-    "300g glutinous rice",
-    "1 tbsp minced garlic",
-    "2 tsp white pepper",
-    "2 tbsp neutral vegetable oil",
-    "2 Thai bird's eye chilies, chopped",
-    "a handful of fresh Thai basil, chopped",
-    "a generous spoonful of tamarind paste",
-    "400ml coconut milk"
+    "800 g seedless watermelon, cubed (about 5 cups)",
+    "100 g granulated sugar (½ cup)",
+    "120 ml water (½ cup)",
+    "30 ml fresh lime juice (2 tbsp)",
+    "1 small pinch fine salt",
+    "400 g ice cubes (about 4 cups)"
   ],
   "instructions": [
-    "Combine the jasmine rice and tamarind water in a saucepan, blender, or pitcher, stirring well.",
-    "Add the ground turmeric and coconut cream, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 0 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with fish sauce, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with mint just before serving."
+    "Combine the sugar and water in a small saucepan and warm gently, stirring until the sugar dissolves.",
+    "Remove the syrup from the heat and let it cool completely.",
+    "Blend the watermelon until smooth, then strain it through a fine sieve if you prefer a smoother drink.",
+    "Add 60 ml (¼ cup) of the cooled syrup, the lime juice, and salt; blend briefly to combine.",
+    "Add the ice and blend until slushy, or serve the watermelon mixture over ice.",
+    "Taste and add more syrup if desired, then serve immediately."
   ],
   "tips": [
-    "Serve in a chilled glass for the most refreshing result on a hot day.",
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours."
+    "Chill the watermelon before blending for a colder drink with less dilution.",
+    "Start with less syrup and adjust to the sweetness of the watermelon.",
+    "For a smoother texture, strain the blended watermelon before adding the ice."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

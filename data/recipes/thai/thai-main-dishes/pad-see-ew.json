@@ -1,35 +1,39 @@
 {
   "slug": "pad-see-ew",
   "name": "Pad See Ew",
-  "description": "Wide rice noodles wok-charred with egg, Chinese broccoli, and tender beef in a sweet dark soy caramel.",
-  "prepTime": "10 mins",
-  "cookTime": "10 mins",
-  "difficulty": "Easy",
-  "servings": 2,
+  "description": "Pad See Ew is a savory Thai stir-fry of wide rice noodles, halal chicken, egg, and Chinese broccoli in a rich soy-based sauce.",
+  "prepTime": "20 mins",
+  "cookTime": "15 mins",
+  "difficulty": "Medium",
+  "servings": 4,
   "ingredients": [
-    "400g firm tofu",
-    "400g glutinous rice",
-    "a handful of minced garlic",
-    "a pinch of white pepper",
-    "3 tbsp neutral vegetable oil",
-    "2 snake beans, chopped",
-    "a handful of fresh mint, chopped",
-    "a drizzle of roasted peanuts"
+    "600 g fresh wide rice noodles (about 1.3 lb)",
+    "400 g halal chicken thighs, thinly sliced (about 14 oz)",
+    "250 g Chinese broccoli (gai lan), cut into bite-size pieces (about 9 oz)",
+    "2 large eggs",
+    "3 cloves garlic, finely chopped",
+    "2 tbsp neutral cooking oil",
+    "2 tbsp light soy sauce",
+    "1 tbsp dark soy sauce",
+    "2 tbsp halal-certified oyster sauce",
+    "1 tbsp granulated sugar",
+    "¼ tsp ground white pepper"
   ],
   "instructions": [
-    "Pat the firm tofu dry, season generously with salt, pepper, and red curry paste, and let it sit for a few minutes to absorb the flavors.",
-    "Heat neutral vegetable oil in a wide pan or heavy pot over medium-high heat and sear the firm tofu until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the torn kaffir lime leaves and sliced shallots over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the palm sugar and snake beans, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the firm tofu to the pan, pour in the chicken stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the firm tofu is tender and cooked through, roughly 10 mins.",
-    "Stir in the crispy fried shallots, taste, and adjust the seasoning with salt and pepper as needed."
+    "If the fresh noodles are clumped, gently separate them by hand. Cut any extra-wide sheets into manageable strips.",
+    "Stir together the light soy sauce, dark soy sauce, oyster sauce, sugar, and white pepper.",
+    "Heat a wok or large skillet over high heat. Add 1 tablespoon oil and stir-fry the chicken until cooked through, about 4–5 minutes. Transfer to a plate.",
+    "Add the remaining oil to the wok. Stir-fry the garlic for about 10 seconds, then add the Chinese broccoli and cook for 1–2 minutes, until crisp-tender.",
+    "Push the vegetables to one side. Crack in the eggs and scramble until just set.",
+    "Add the noodles and sauce. Toss gently over high heat until the noodles are hot and evenly coated, taking care not to break them.",
+    "Return the chicken to the wok and toss everything together for about 1 minute. Serve hot."
   ],
   "tips": [
-    "Avoid crowding the pan when searing the firm tofu; work in batches so it browns instead of steaming.",
-    "A squeeze of lemon or a final scattering of Thai basil just before serving brightens up all the deep, slow-cooked flavors."
+    "Cook in batches if your wok is small so the noodles sear instead of steaming.",
+    "Fresh rice noodles are delicate; separate them gently and toss rather than stirring vigorously."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

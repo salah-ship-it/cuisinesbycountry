@@ -1,34 +1,43 @@
 {
   "slug": "blanquette-de-veau",
   "name": "Blanquette de Veau",
-  "description": "Veal and vegetables poached in a pale broth enriched with cream and egg yolks for a delicate white stew.",
+  "description": "Tender halal veal simmers with vegetables and mushrooms in a delicate, creamy white sauce brightened with lemon.",
   "prepTime": "25 mins",
-  "cookTime": "1 hr 30 mins",
+  "cookTime": "1 hr 45 mins",
   "difficulty": "Medium",
-  "servings": 6,
+  "servings": 4,
   "ingredients": [
-    "600g beef chuck",
-    "400g puff pastry",
-    "2 tbsp sliced shallots",
-    "1 tsp fresh thyme",
-    "2 tbsp unsalted butter",
-    "1 cup celery stalks, sliced",
-    "a handful of fresh tarragon, chopped",
-    "a drizzle of Gruyère cheese"
+    "900 g halal veal shoulder, cut into 4 cm pieces (2 lb)",
+    "1.5 L water or halal veal stock (6 cups)",
+    "2 medium carrots, peeled and sliced",
+    "1 leek, trimmed and sliced",
+    "1 small onion, peeled and studded with 2 cloves",
+    "1 bouquet garni of parsley stems, thyme, and bay leaf",
+    "250 g button mushrooms, quartered (9 oz)",
+    "45 g unsalted butter, divided (3 tbsp)",
+    "35 g plain flour (¼ cup)",
+    "150 ml heavy cream (⅔ cup)",
+    "2 egg yolks",
+    "1 tbsp lemon juice, plus more to taste",
+    "Salt and white pepper, to taste"
   ],
   "instructions": [
-    "Pat the sea bass fillets dry, season generously with salt, pepper, and herbes de Provence, and let it sit for a few minutes to absorb the flavors.",
-    "Heat unsalted butter in a wide pan or heavy pot over medium-high heat and sear the sea bass fillets until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the sliced shallots and sliced leeks over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the fresh thyme and pearl onions, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the sea bass fillets to the pan, pour in the chicken stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the sea bass fillets is tender and cooked through, roughly 1 hr 30 mins."
+    "Put the veal in a large pot and cover with cold water. Bring just to a boil, then drain and rinse the veal and pot.",
+    "Return the veal to the pot with the water or stock, carrots, leek, studded onion, and bouquet garni. Bring to a gentle simmer, skimming the surface as needed.",
+    "Cover partially and simmer gently for about 1 hour 15 minutes, until the veal is tender.",
+    "Meanwhile, melt 15 g of the butter in a pan. Add the mushrooms and cook until tender, about 6–8 minutes; set aside.",
+    "Lift the veal and vegetables from the pot and keep warm. Strain the cooking liquid, measure 750 ml (3 cups), and keep it hot.",
+    "Melt the remaining butter in a saucepan. Stir in the flour and cook gently for 2 minutes without browning. Gradually whisk in the hot cooking liquid and simmer for 8–10 minutes, stirring until smooth and lightly thickened.",
+    "Whisk the cream and egg yolks together in a bowl. Slowly whisk in a ladleful of hot sauce, then stir the mixture back into the saucepan over low heat; do not let it boil.",
+    "Add the veal, vegetables, and mushrooms to the sauce. Season with salt, white pepper, and lemon juice, then warm gently and serve."
   ],
   "tips": [
-    "Avoid crowding the pan when searing the sea bass fillets; work in batches so it browns instead of steaming.",
-    "A squeeze of lemon or a final scattering of chives just before serving brightens up all the deep, slow-cooked flavors."
+    "Keep the veal at a gentle simmer so it stays tender and the cooking liquid remains clear.",
+    "Temper the egg-yolk mixture gradually with hot sauce to help keep the finished sauce smooth.",
+    "Add lemon juice a little at a time and taste as you go for a balanced, delicate sauce."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

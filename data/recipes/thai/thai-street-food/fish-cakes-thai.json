@@ -1,38 +1,37 @@
 {
   "slug": "fish-cakes-thai",
   "name": "Tod Mun Pla",
-  "description": "Bouncy Thai fish cakes kneaded with red curry paste and kaffir lime, fried until golden and served with cucumber relish.",
-  "prepTime": "15 mins",
-  "cookTime": "10 mins",
+  "description": "Tod Mun Pla are Thai fish cakes seasoned with red curry paste, lime leaves, and crisp long beans, fried until golden.",
+  "prepTime": "25 mins",
+  "cookTime": "15 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "700g chicken thighs",
-    "400g roti dough",
-    "2 tbsp minced garlic",
-    "2 tsp palm sugar",
-    "1/4 cup neutral vegetable oil",
-    "1 cup baby corn, sliced",
-    "a handful of fresh Thai basil, chopped",
-    "a drizzle of lime wedges",
-    "500ml water"
+    "500 g (1 lb 2 oz) skinless, boneless firm white fish fillets, such as cod",
+    "2 tbsp halal-certified Thai red curry paste",
+    "1 large egg",
+    "1 tbsp halal-certified fish sauce",
+    "1 tsp sugar",
+    "5 kaffir lime leaves, very finely sliced",
+    "75 g (2½ oz) long beans, finely sliced",
+    "240 ml (1 cup) neutral oil, for frying"
   ],
   "instructions": [
-    "Prepare the glutinous rice base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the chicken thighs, snake beans, minced garlic, and ground turmeric, mixing well so everything is evenly seasoned.",
-    "Heat coconut oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the glutinous rice until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the chicken thighs mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the glutinous rice with the filling, a spoonful of crispy fried shallots, and a scattering of Thai basil.",
-    "Add a final touch of coconut cream for extra flavor and texture.",
-    "Serve immediately while hot, with extra crispy fried shallots on the side for dipping or drizzling."
+    "Pat the fish dry, cut it into chunks, and chill it for 10 minutes so it stays firm while mixing.",
+    "In a food processor, blend the fish, curry paste, egg, fish sauce, and sugar until thick and sticky.",
+    "Transfer the mixture to a bowl and fold in the lime leaves and sliced long beans.",
+    "Wet your hands lightly and shape the mixture into 12 small, flat patties.",
+    "Heat the oil in a skillet over medium heat until shimmering.",
+    "Fry the patties in batches for 2–3 minutes per side, until cooked through and golden brown.",
+    "Drain on a rack or paper towels and serve warm."
   ],
   "tips": [
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Double the crispy fried shallots so you have plenty for dipping — it tends to disappear fast.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Keep the fish cold before blending for a springier texture.",
+    "Fry one small test patty first and adjust the seasoning if needed.",
+    "Avoid crowding the skillet so the oil stays hot and the patties brown evenly."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

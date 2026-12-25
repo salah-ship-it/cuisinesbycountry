@@ -1,37 +1,44 @@
 {
   "slug": "nasi-lemak-indonesian",
   "name": "Nasi Lemak",
-  "description": "Coconut milk rice wrapped in banana leaf and served with sambal, fried anchovies, cucumber, and boiled egg.",
-  "prepTime": "15 mins",
-  "cookTime": "30 mins",
+  "description": "Fragrant coconut rice served with spicy anchovy sambal, crisp anchovies, peanuts, boiled eggs, and cucumber.",
+  "prepTime": "25 mins",
+  "cookTime": "40 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "500g firm tofu",
-    "400g compressed rice cakes (lontong)",
-    "2 tbsp grated fresh ginger",
-    "1 tsp palm sugar",
-    "3 tbsp neutral vegetable oil",
-    "200g long beans",
-    "a handful of fresh kaffir lime leaves, chopped",
-    "kecap manis (sweet soy sauce), to taste",
-    "400ml coconut milk",
-    "2 tsp crushed candlenuts",
-    "a generous handful of bean sprouts"
+    "300 g (1½ cups) jasmine rice, rinsed",
+    "250 ml (1 cup) coconut milk",
+    "250 ml (1 cup) water",
+    "2 pandan leaves, knotted",
+    "1 tsp salt",
+    "75 g dried anchovies, rinsed and patted dry",
+    "75 g raw peanuts",
+    "4 eggs",
+    "1 cucumber, sliced",
+    "4 tbsp neutral oil",
+    "1 medium onion, roughly chopped, and 3 garlic cloves",
+    "8 dried red chilies, stems removed",
+    "1 tbsp tamarind paste mixed with 3 tbsp water",
+    "2 tsp sugar"
   ],
   "instructions": [
-    "Gather and prep the jasmine rice and large prawns, measuring everything out so it is ready to go.",
-    "Heat coconut oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the grated fresh ginger and long beans, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the large prawns, season with ground turmeric, and cook until just done, about 30 mins.",
-    "Warm the jasmine rice alongside, turning once, until heated through and lightly toasted.",
-    "Plate the jasmine rice and spoon the cooked mixture over the top."
+    "Soak the dried chilies in hot water for 15 minutes, then drain. Blend them with the onion and garlic, adding a little water if needed, until smooth.",
+    "Combine the rice, coconut milk, water, pandan leaves, and salt in a rice cooker or saucepan. Cook until the rice is tender and the liquid is absorbed; discard the pandan leaves and fluff the rice.",
+    "Boil the eggs for 9–10 minutes, cool them in cold water, peel, and halve.",
+    "Heat 2 tablespoons of oil in a pan. Fry the peanuts over medium-low heat until golden, then remove and drain.",
+    "In the same pan, fry the anchovies until crisp. Remove and drain, reserving a few for the sambal if desired.",
+    "Add the remaining oil to the pan and cook the blended chili mixture over medium-low heat for 8–10 minutes, stirring often.",
+    "Stir in the tamarind mixture and sugar. Simmer for 3–5 minutes, then mix in a small handful of the fried anchovies if desired.",
+    "Serve the coconut rice with sambal, remaining anchovies, peanuts, egg halves, and cucumber."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "A squeeze of citrus or a sprinkle of Thai basil just before serving brightens up the whole plate."
+    "Keep the sambal over medium-low heat and stir often so it cooks evenly without scorching.",
+    "For softer rice, let it rest covered for 10 minutes after cooking, then fluff gently.",
+    "Fry the anchovies and peanuts separately so each stays crisp."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

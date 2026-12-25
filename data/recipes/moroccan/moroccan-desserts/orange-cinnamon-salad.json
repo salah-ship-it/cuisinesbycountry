@@ -1,37 +1,32 @@
 {
   "slug": "orange-cinnamon-salad",
   "name": "Orange and Cinnamon Salad",
-  "description": "Thinly sliced fresh oranges dressed with cinnamon, orange blossom water, and a scatter of dates.",
-  "prepTime": "10 mins",
+  "description": "Fresh orange slices are dressed with fragrant cinnamon and orange blossom water for a light Moroccan dessert.",
+  "prepTime": "15 mins",
   "cookTime": "0 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "400g lamb shanks",
-    "1 cup crusty bread",
-    "1 tbsp grated fresh ginger",
-    "1 1/2 tsp harissa paste",
-    "1/4 cup smen (preserved butter)",
-    "a generous handful of potatoes",
-    "a handful of fresh parsley, chopped",
-    "preserved lemon, for serving",
-    "2 cups vegetable stock"
+    "4 large sweet oranges (about 800 g / 1¾ lb)",
+    "1 tbsp orange blossom water",
+    "1 tsp ground cinnamon",
+    "1 tbsp granulated sugar, or to taste",
+    "2 tbsp fresh mint leaves, finely sliced (optional)"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with smen (preserved butter).",
-    "In a large bowl, whisk together the vermicelli noodles and ground cumin until evenly combined.",
-    "In a separate bowl, blend the honey with the chicken stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 0 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with cilantro or a dusting of orange blossom water.",
-    "Slice or portion into servings and serve."
+    "Peel the oranges, removing as much of the white pith as possible.",
+    "Slice the oranges into thin rounds and arrange them on a serving plate, overlapping slightly.",
+    "Drizzle the orange blossom water evenly over the slices.",
+    "Sprinkle with sugar and ground cinnamon.",
+    "Scatter with mint, if using, and serve right away or chill for 20 minutes before serving."
   ],
   "tips": [
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "Bring your honey to room temperature before mixing for a smoother, more even texture."
+    "Use ripe, sweet oranges and taste before adding the sugar.",
+    "For neat slices, use a sharp knife and catch any juice to drizzle over the plate.",
+    "Add the mint just before serving so it stays fresh."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

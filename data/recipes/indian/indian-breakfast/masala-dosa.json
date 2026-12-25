@@ -1,39 +1,44 @@
 {
   "slug": "masala-dosa",
   "name": "Masala Dosa",
-  "description": "A crispy, wafer-thin fermented crepe from South India filled with spiced potato masala and served with chutneys.",
-  "prepTime": "20 mins",
-  "cookTime": "10 mins",
+  "description": "Crisp, fermented rice-and-lentil crepes filled with warmly spiced potato masala make a satisfying Indian breakfast.",
+  "prepTime": "10 hrs",
+  "cookTime": "30 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "400g chickpeas",
-    "300g semolina",
-    "a handful of minced garlic",
-    "1 1/2 tsp garam masala",
-    "3 tbsp ghee",
-    "1 cup potatoes, sliced",
-    "a handful of fresh mint, chopped",
-    "roasted cashews, for serving",
-    "2 cups coconut milk",
-    "1 tsp ground coriander",
-    "2 green chilies, chopped"
+    "300 g (1½ cups) idli rice or short-grain rice",
+    "100 g (½ cup) skinned urad dal",
+    "½ tsp fenugreek seeds",
+    "1½ tsp salt, divided",
+    "750 ml (3 cups) water, plus more as needed",
+    "3 tbsp neutral oil, divided",
+    "500 g (1 lb) potatoes",
+    "1 medium onion, thinly sliced",
+    "1 tsp mustard seeds",
+    "½ tsp ground cumin",
+    "½ tsp ground turmeric",
+    "8 curry leaves",
+    "1 green chili, finely chopped",
+    "2 tbsp chopped cilantro"
   ],
   "instructions": [
-    "Gather and prep the flattened rice (poha) and chicken thighs, measuring everything out so it is ready to go.",
-    "Heat ghee in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the curry leaves and cauliflower florets, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the chicken thighs, season with red chili powder, and cook until just done, about 10 mins.",
-    "Warm the flattened rice (poha) alongside, turning once, until heated through and lightly toasted.",
-    "Plate the flattened rice (poha) and spoon the cooked mixture over the top.",
-    "Drizzle with lemon wedges and finish with a sprinkle of mint.",
-    "Serve immediately while everything is warm."
+    "Rinse the rice and urad dal separately until the water runs mostly clear. Soak them separately with the fenugreek seeds for 4–6 hours.",
+    "Drain the rice and dal. Blend the dal and fenugreek with some of the measured water until fluffy; blend the rice with the remaining water until smooth but slightly grainy. Combine in a large bowl, cover, and ferment in a warm place for 8–12 hours, until risen and lightly bubbly.",
+    "Stir 1 teaspoon salt into the fermented batter. Add a little water if needed; it should spread easily but not be watery.",
+    "Boil the potatoes until tender, about 20 minutes. Drain, cool slightly, peel, and break into rough chunks.",
+    "Heat 1 tablespoon oil in a pan over medium heat. Add the mustard seeds and let them pop, then add the cumin, curry leaves, and green chili. Stir briefly.",
+    "Add the onion and cook until soft. Stir in the turmeric, potatoes, remaining ½ teaspoon salt, and cilantro. Add a splash of water, gently mash some of the potatoes, and cook until the filling is moist but not runny.",
+    "Heat a flat griddle over medium-high heat and lightly grease it. Pour on about 80 ml (⅓ cup) batter and spread it in a thin circle. Drizzle the edges with a little oil.",
+    "Cook until the underside is golden and crisp, about 2–3 minutes. Spoon potato masala down the center, fold the dosa over it, and serve hot. Repeat with the remaining batter and filling."
   ],
   "tips": [
-    "Prep the flattened rice (poha) and chicken thighs the night before to make busy mornings much easier.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast."
+    "Fermentation time depends on room temperature; keep the batter somewhere warm and allow extra time in a cool kitchen.",
+    "Stir the batter gently before cooking, and thin it with a little water if it has become too thick.",
+    "For crisp dosas, let the griddle heat fully and spread each portion of batter in a thin, even layer."
   ],
   "cuisineName": "Indian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇳"
+  "countryFlag": "🇮🇳",
+  "updatedAt": "2026-12-25"
 }

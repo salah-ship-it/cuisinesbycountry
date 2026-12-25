@@ -1,37 +1,38 @@
 {
   "slug": "panna-cotta",
   "name": "Panna Cotta",
-  "description": "A silky set cream dessert from Piedmont, typically served with a fresh berry coulis or caramel sauce.",
-  "prepTime": "10 mins",
-  "cookTime": "10 mins",
+  "description": "Silky vanilla panna cotta made with cream and milk, set with agar and served with a simple berry sauce.",
+  "prepTime": "15 mins",
+  "cookTime": "5 mins",
   "difficulty": "Easy",
   "servings": 6,
   "ingredients": [
-    "400g sea bass fillets",
-    "1 cup pizza dough",
-    "2 tbsp sliced shallots",
-    "1/2 tsp cracked black pepper",
-    "2 tbsp unsalted butter",
-    "200g baby spinach",
-    "a handful of fresh rosemary, chopped",
-    "extra-virgin olive oil, for serving",
-    "1 cup whole milk",
-    "a pinch of grated nutmeg"
+    "500 ml (2 cups) heavy cream",
+    "150 ml (⅔ cup) whole milk",
+    "70 g (⅓ cup) granulated sugar",
+    "1.5 g powdered agar-agar (about ¾ tsp, depending on brand)",
+    "1 vanilla bean",
+    "150 g (1 cup) mixed berries, fresh or frozen",
+    "15 ml (1 tbsp) water",
+    "1 tsp lemon juice"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with unsalted butter.",
-    "In a large bowl, whisk together the ladyfingers and fennel seeds until evenly combined.",
-    "In a separate bowl, blend the lemon zest with the whole milk until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 10 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Rinse six small ramekins with cold water and set them aside.",
+    "Split the vanilla bean lengthwise and scrape out the seeds.",
+    "Whisk the agar-agar into the milk in a small saucepan until evenly dispersed.",
+    "Add the cream, sugar, vanilla seeds, and vanilla pod. Bring to a gentle boil over medium heat, whisking frequently, then boil for 1 minute.",
+    "Remove the pan from the heat and discard the vanilla pod. Pour the mixture into the ramekins.",
+    "Let cool, then refrigerate for at least 3 hours until set.",
+    "For the sauce, simmer the berries and water for 3–5 minutes, stirring until the berries soften. Stir in the lemon juice and cool.",
+    "Unmold the panna cotta onto plates or serve in the ramekins, topped with the berry sauce."
   ],
   "tips": [
-    "Bring your lemon zest to room temperature before mixing for a smoother, more even texture.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Measure the agar carefully; too much can make the panna cotta firm rather than delicate.",
+    "Keep whisking as the mixture heats so the agar disperses evenly.",
+    "To unmold, briefly dip the base of each ramekin in warm water, then loosen the edge with a thin knife."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

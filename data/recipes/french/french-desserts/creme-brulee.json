@@ -1,39 +1,35 @@
 {
   "slug": "creme-brulee",
   "name": "Crème Brûlée",
-  "description": "A silky vanilla baked custard chilled until set, then torched with sugar into a crackling caramel crust.",
-  "prepTime": "15 mins",
-  "cookTime": "45 mins",
+  "description": "Silky baked vanilla custard topped with a thin, crisp layer of caramelized sugar.",
+  "prepTime": "20 mins",
+  "cookTime": "40 mins",
   "difficulty": "Medium",
-  "servings": 6,
+  "servings": 4,
   "ingredients": [
-    "500g beef chuck",
-    "400g egg noodles",
-    "a handful of minced garlic",
-    "a pinch of cracked black peppercorns",
-    "3 tbsp unsalted butter",
-    "200g celery stalks",
-    "a handful of fresh parsley, chopped",
-    "Dijon mustard, for serving",
-    "1 cup whole milk",
-    "2 tsp fresh thyme",
-    "2 ripe tomatoes, chopped",
-    "Gruyère cheese, for serving"
+    "500 ml (2 cups) heavy cream",
+    "1 vanilla bean",
+    "5 large egg yolks",
+    "75 g (⅓ cup plus 1 tbsp) granulated sugar",
+    "¼ tsp fine salt",
+    "40 g (about 3 tbsp) granulated sugar, for the topping"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with extra-virgin olive oil.",
-    "In a large bowl, whisk together the baguette and fresh thyme until evenly combined.",
-    "In a separate bowl, blend the Dijon mustard with the chicken stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 45 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Heat the oven to 150°C (300°F). Set four shallow oven-safe ramekins in a deep baking dish.",
+    "Split the vanilla bean lengthwise and scrape out the seeds. Warm the cream with the seeds and pod in a saucepan over medium-low heat until steaming, but not boiling. Remove from the heat and let steep for 10 minutes, then remove the pod.",
+    "Whisk the egg yolks, 75 g sugar, and salt in a bowl until smooth. Slowly whisk in the warm cream.",
+    "Pour the custard through a fine sieve into the ramekins. Pour hot water into the baking dish until it reaches halfway up the sides of the ramekins.",
+    "Bake for 30–40 minutes, until the edges are set and the centers still wobble slightly. Carefully remove the ramekins from the water bath and cool.",
+    "Cover and refrigerate for at least 4 hours, until thoroughly chilled.",
+    "Just before serving, sprinkle each custard evenly with the topping sugar. Caramelize with a kitchen torch until golden and crisp, then let the tops set for 1–2 minutes."
   ],
   "tips": [
-    "Bring your Dijon mustard to room temperature before mixing for a smoother, more even texture.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack."
+    "Keep the cream below a boil so the custard stays smooth.",
+    "Strain the custard before baking to remove any lumps and bubbles.",
+    "Caramelize the sugar shortly before serving for the crispest topping."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

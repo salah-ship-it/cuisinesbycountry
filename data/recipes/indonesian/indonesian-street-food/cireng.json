@@ -1,35 +1,37 @@
 {
   "slug": "cireng",
   "name": "Cireng",
-  "description": "Crispy Sundanese tapioca fritters—crunchy outside and chewy within—dipped in a spicy sambal rujak sauce.",
-  "prepTime": "10 mins",
-  "cookTime": "10 mins",
-  "difficulty": "Easy",
+  "description": "Cireng are crisp-edged Indonesian tapioca fritters with a soft, chewy center, seasoned with garlic and scallions.",
+  "prepTime": "20 mins",
+  "cookTime": "20 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "1 kg chicken thighs",
-    "2 cups rice noodles",
-    "2 tsp sliced lemongrass",
-    "1 1/2 tsp ground turmeric",
-    "3 tbsp neutral vegetable oil",
-    "1 cup chayote, sliced",
-    "a handful of fresh kaffir lime leaves, chopped",
-    "sambal, to taste",
-    "400ml coconut milk"
+    "250 g tapioca starch (about 2 cups), divided",
+    "30 g all-purpose flour (about ¼ cup)",
+    "2 garlic cloves, finely grated",
+    "2 scallions, thinly sliced",
+    "1 tsp salt",
+    "¼ tsp ground white pepper",
+    "180 ml water (¾ cup)",
+    "500 ml neutral oil, or enough for frying"
   ],
   "instructions": [
-    "Prepare the jasmine rice base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the beef shin, bean sprouts, grated fresh ginger, and palm sugar, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the jasmine rice until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the beef shin mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the jasmine rice with the filling, a spoonful of lime wedges, and a scattering of Thai basil."
+    "Set aside 2 tablespoons of the tapioca starch. Put the remaining tapioca starch and the all-purpose flour in a large bowl.",
+    "In a small saucepan, combine the water, garlic, salt, and white pepper. Bring to a boil, then lower the heat.",
+    "Whisk the reserved tapioca starch with 2 tablespoons of the hot water until smooth. Stir this mixture back into the saucepan and cook, stirring, until thick and partly translucent.",
+    "Pour the hot mixture over the flour and starch in the bowl. Stir with a spoon until shaggy, then fold in the scallions. When cool enough to handle, gently bring the dough together; avoid kneading it smooth.",
+    "Pinch off pieces and flatten them into rough discs about 5 cm (2 inches) wide. Dust your hands lightly with tapioca starch if the dough sticks.",
+    "Heat the oil in a deep, heavy pan to about 170°C (340°F). Fry the discs in batches for 2–3 minutes, turning once, until lightly crisp and cooked through.",
+    "Drain on a rack or paper towels and serve warm."
   ],
   "tips": [
-    "Double the lime wedges so you have plenty for dipping — it tends to disappear fast.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Keep the dough slightly rough and handle it gently for a tender, chewy center.",
+    "Fry in small batches so the oil temperature stays steady.",
+    "The fritters are best eaten soon after frying, while their edges are still crisp."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

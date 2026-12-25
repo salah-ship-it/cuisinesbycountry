@@ -1,39 +1,39 @@
 {
   "slug": "kue-lumpur",
   "name": "Kue Lumpur",
-  "description": "Soft, steamed coconut milk and mashed potato cakes baked in rounded molds with a raisin pressed into each center.",
-  "prepTime": "15 mins",
-  "cookTime": "20 mins",
-  "difficulty": "Easy",
-  "servings": 10,
+  "description": "Kue Lumpur is a soft Indonesian potato cake made with coconut milk, eggs, and a fragrant pandan aroma.",
+  "prepTime": "25 mins",
+  "cookTime": "35 mins",
+  "difficulty": "Medium",
+  "servings": 12,
   "ingredients": [
-    "400g whole mackerel",
-    "400g fried shallot crackers (krupuk)",
-    "2 tsp minced garlic",
-    "a pinch of tamarind paste",
-    "2 tbsp coconut oil",
-    "1 cup bean sprouts, sliced",
-    "a handful of fresh Thai basil, chopped",
-    "a drizzle of crispy fried shallots",
-    "1 cup coconut milk",
-    "1/2 tsp ground cumin",
-    "2 cherry tomatoes, chopped"
+    "250 g peeled potatoes (about 1 3/4 cups, diced)",
+    "400 ml coconut milk (1 2/3 cups)",
+    "2 pandan leaves, knotted",
+    "150 g granulated sugar (3/4 cup)",
+    "2 large eggs",
+    "200 g all-purpose flour (1 2/3 cups)",
+    "75 g melted unsalted butter (5 tbsp)",
+    "1/4 tsp fine salt",
+    "30 g raisins (about 3 tbsp), for topping",
+    "Butter or neutral oil, for greasing the molds"
   ],
   "instructions": [
-    "Prepare the compressed rice cakes (lontong) base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the whole mackerel, bean sprouts, minced garlic, and ground turmeric, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the compressed rice cakes (lontong) until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the whole mackerel mixture until cooked through and lightly charred at the edges, about 20 mins.",
-    "Assemble by layering the compressed rice cakes (lontong) with the filling, a spoonful of lime wedges, and a scattering of cilantro.",
-    "Add a final touch of crispy fried shallots for extra flavor and texture."
+    "Steam the diced potatoes until very tender, about 15 minutes, then mash until smooth.",
+    "Warm the coconut milk with the knotted pandan leaves until fragrant, without bringing it to a boil. Remove the leaves and let the coconut milk cool until lukewarm.",
+    "Whisk the sugar and eggs in a large bowl until combined. Stir in the mashed potato and lukewarm coconut milk.",
+    "Add the flour and salt, and whisk just until the batter is smooth. Stir in the melted butter.",
+    "Heat a kue lumpur mold or a muffin pan over low heat and lightly grease each cavity. Fill each cavity about three-quarters full.",
+    "Cover and cook over low heat until the cakes are nearly set, about 8 to 12 minutes. Add a few raisins on top of each cake.",
+    "Cover again and cook until the tops are set and the edges are lightly golden. Remove the cakes carefully and serve warm or at room temperature."
   ],
   "tips": [
-    "Keep the neutral vegetable oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Double the lime wedges so you have plenty for dipping — it tends to disappear fast.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Mash the potatoes while warm for a smoother batter.",
+    "Keep the heat low so the bottoms cook gently before the tops set.",
+    "If using a muffin pan, bake at 180°C (350°F) until set, checking after about 18 minutes."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }

@@ -1,39 +1,43 @@
 {
   "slug": "laksa",
   "name": "Laksa",
-  "description": "A spicy coconut milk noodle soup of Peranakan origin with shrimp, tofu puffs, and laksa leaves.",
-  "prepTime": "20 mins",
-  "cookTime": "30 mins",
+  "description": "Laksa Betawi is a fragrant Indonesian coconut broth served with rice vermicelli, chicken, shrimp, bean sprouts, and fresh herbs.",
+  "prepTime": "25 mins",
+  "cookTime": "45 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "400g whole mackerel",
-    "1 cup rice noodles",
-    "a handful of sliced shallots",
-    "2 tsp crushed candlenuts",
-    "2 tbsp coconut oil",
-    "200g bean sprouts",
-    "a handful of fresh cilantro, chopped",
-    "sambal, to taste",
-    "400ml coconut milk",
-    "1 1/2 tsp tamarind paste",
-    "a generous handful of cherry tomatoes",
-    "a generous spoonful of kecap manis (sweet soy sauce)"
+    "300 g halal chicken thighs (about 10½ oz), boneless",
+    "200 g peeled shrimp (7 oz)",
+    "200 g rice vermicelli (7 oz)",
+    "400 ml coconut milk (1⅔ cups)",
+    "1.2 L water (5 cups)",
+    "4 shallots, peeled",
+    "4 garlic cloves, peeled",
+    "3 cm fresh turmeric (1¼ in), peeled",
+    "3 cm fresh ginger (1¼ in), peeled",
+    "2 stalks lemongrass, bruised",
+    "3 kaffir lime leaves",
+    "150 g bean sprouts (5 oz)",
+    "20 g Thai basil leaves (¾ oz)",
+    "2 tbsp neutral cooking oil, plus salt to taste"
   ],
   "instructions": [
-    "Heat neutral vegetable oil in a large pot over medium heat and cook the sliced shallots and grated fresh ginger gently until soft and fragrant.",
-    "Stir in the palm sugar and crushed candlenuts, toasting briefly until the kitchen fills with their aroma.",
-    "Add the beef shin and shallots, stirring well to coat everything in the spiced base.",
-    "Pour in the chicken stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the beef shin is tender, about 30 mins.",
-    "Stir in the jasmine rice and continue simmering for a few minutes more, until heated through."
+    "Blend the shallots, garlic, turmeric, and ginger with a splash of water into a smooth spice paste.",
+    "Heat the oil in a pot over medium heat. Add the paste and cook for 5–7 minutes, stirring often, until fragrant.",
+    "Add the lemongrass and lime leaves, then pour in the water. Add the chicken and simmer gently for 20–25 minutes, until cooked through.",
+    "Lift out the chicken and shred it. Stir the coconut milk into the pot and simmer gently for 8 minutes; avoid a hard boil.",
+    "Add the shrimp and cook for 3–4 minutes, until opaque. Season the broth with salt, then remove the lemongrass and lime leaves.",
+    "Prepare the rice vermicelli according to its package directions and divide it among four bowls.",
+    "Top each bowl with shredded chicken, shrimp, bean sprouts, and basil. Ladle the hot broth over everything and serve."
   ],
   "tips": [
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving.",
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later."
+    "Soak or cook the vermicelli just until tender, then drain well so it does not dilute the broth.",
+    "Keep the broth at a gentle simmer after adding the coconut milk for a smooth texture.",
+    "For a brighter finish, serve with lime wedges and sliced fresh chili."
   ],
   "cuisineName": "Indonesian Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇮🇩"
+  "countryFlag": "🇮🇩",
+  "updatedAt": "2026-12-25"
 }
