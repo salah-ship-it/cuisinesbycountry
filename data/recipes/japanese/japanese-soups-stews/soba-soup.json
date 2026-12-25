@@ -1,36 +1,39 @@
 {
   "slug": "soba-soup",
   "name": "Soba Noodle Soup",
-  "description": "Earthy buckwheat soba noodles served hot in a subtly smoky tsuyu broth with nori and a sprinkle of wasabi.",
-  "prepTime": "10 mins",
-  "cookTime": "15 mins",
-  "difficulty": "Easy",
+  "description": "Buckwheat soba noodles are served in a savory kombu and bonito broth with scallions and shiitake mushrooms.",
+  "prepTime": "15 mins",
+  "cookTime": "25 mins",
+  "difficulty": "Medium",
   "servings": 2,
   "ingredients": [
-    "700g thinly sliced beef",
-    "400g soba noodles",
-    "1 tbsp grated fresh ginger",
-    "2 tsp white sesame seeds",
-    "1/4 cup neutral vegetable oil",
-    "a generous handful of shiitake mushrooms",
-    "a handful of fresh mitsuba, chopped",
-    "mirin, for serving",
-    "2 cups dashi stock",
-    "1 tsp wasabi paste"
+    "20 g dried kombu",
+    "15 g dried bonito flakes",
+    "1 litre water",
+    "2 tbsp soy sauce",
+    "1 tbsp rice vinegar",
+    "1 tsp sugar",
+    "180 g dried soba noodles",
+    "100 g shiitake mushrooms, sliced",
+    "2 scallions, thinly sliced",
+    "1 tsp toasted sesame oil"
   ],
   "instructions": [
-    "Heat toasted sesame oil in a large pot over medium heat and cook the sliced scallion whites and grated fresh ginger gently until soft and fragrant.",
-    "Stir in the wasabi paste and cracked black pepper, toasting briefly until the kitchen fills with their aroma.",
-    "Add the pork loin and shiitake mushrooms, stirring well to coat everything in the spiced base.",
-    "Pour in the dashi stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the pork loin is tender, about 15 mins.",
-    "Stir in the nori sheets and continue simmering for a few minutes more, until heated through."
+    "Wipe the kombu clean, place it in a saucepan with the water, and soak for 10 minutes.",
+    "Warm the water and kombu over medium-low heat. Remove the kombu just before the water boils.",
+    "Add the bonito flakes, bring the broth briefly to a gentle simmer, then turn off the heat and steep for 5 minutes. Strain the broth into a clean saucepan.",
+    "Stir the soy sauce, rice vinegar, and sugar into the broth. Add the shiitake mushrooms and simmer gently for 8 minutes.",
+    "Meanwhile, cook the soba noodles in a separate pot of boiling water according to the package instructions. Drain and rinse briefly under cool water.",
+    "Divide the noodles between two bowls and ladle the hot broth and mushrooms over them.",
+    "Finish with scallions and a few drops of toasted sesame oil."
   ],
   "tips": [
-    "Taste and adjust the seasoning right at the end — the dashi stock reduces as it simmers, concentrating the flavor.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth."
+    "Cook the noodles separately so their starch does not cloud the broth.",
+    "Adjust the broth to taste with a little more soy sauce or sugar.",
+    "Check the noodle package ingredients if you need to avoid wheat."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

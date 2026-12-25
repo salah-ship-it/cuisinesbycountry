@@ -1,35 +1,40 @@
 {
   "slug": "ciambella",
   "name": "Ciambella",
-  "description": "A classic Italian ring cake flavored with lemon zest and vanilla, simple and light for the morning table.",
+  "description": "A soft, ring-shaped Italian breakfast cake flavored with lemon and vanilla.",
   "prepTime": "20 mins",
-  "cookTime": "35 mins",
+  "cookTime": "40 mins",
   "difficulty": "Easy",
-  "servings": 8,
+  "servings": 10,
   "ingredients": [
-    "500g Italian sausage",
-    "300g arborio rice",
-    "1 tbsp sliced shallots",
-    "2 tsp fennel seeds",
-    "3 tbsp unsalted butter",
-    "a generous handful of baby spinach",
-    "a handful of fresh basil, chopped",
-    "a drizzle of balsamic vinegar"
+    "300 g all-purpose flour (2½ cups)",
+    "200 g granulated sugar (1 cup)",
+    "3 large eggs",
+    "120 ml neutral vegetable oil (½ cup)",
+    "180 ml whole milk (¾ cup)",
+    "10 g baking powder (2½ tsp)",
+    "Zest of 1 lemon",
+    "1 tsp vanilla powder",
+    "1 pinch fine salt",
+    "Powdered sugar, for serving (optional)"
   ],
   "instructions": [
-    "Gather and prep the fresh lasagna sheets and fresh mozzarella, measuring everything out so it is ready to go.",
-    "Heat unsalted butter in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and carrots, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the fresh mozzarella, season with cracked black pepper, and cook until just done, about 35 mins.",
-    "Warm the fresh lasagna sheets alongside, turning once, until heated through and lightly toasted.",
-    "Plate the fresh lasagna sheets and spoon the cooked mixture over the top.",
-    "Drizzle with mascarpone and finish with a sprinkle of parsley."
+    "Heat the oven to 180°C (350°F). Grease and flour a ring-shaped cake pan, about 22–24 cm (9–10 inches) wide.",
+    "Whisk the flour, baking powder, and salt together in a bowl.",
+    "In a separate bowl, beat the eggs and granulated sugar until pale and slightly thickened.",
+    "Whisk in the oil, milk, lemon zest, and vanilla powder.",
+    "Add the dry ingredients to the wet ingredients and mix just until smooth; avoid overmixing.",
+    "Pour the batter into the prepared pan and level the surface.",
+    "Bake for 35–40 minutes, until golden and a skewer inserted into the cake comes out clean.",
+    "Cool in the pan for 10 minutes, then turn out onto a rack to cool completely. Dust with powdered sugar if desired."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "A squeeze of citrus or a sprinkle of parsley just before serving brightens up the whole plate."
+    "Bring the eggs and milk to room temperature for an evenly mixed batter.",
+    "Check the cake near the end of baking; oven times can vary.",
+    "Grease the pan carefully around the center tube to help the cake release cleanly."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

@@ -1,39 +1,39 @@
 {
   "slug": "shaobing",
   "name": "Shaobing",
-  "description": "Sesame-encrusted baked flatbreads with flaky layers, eaten plain or stuffed with sweet paste or smoked beef.",
-  "prepTime": "20 mins",
-  "cookTime": "15 mins",
+  "description": "Shaobing is a crisp, flaky Chinese flatbread topped with sesame seeds and made with thin layers of dough.",
+  "prepTime": "30 mins",
+  "cookTime": "20 mins",
   "difficulty": "Medium",
   "servings": 6,
   "ingredients": [
-    "700g beef sirloin",
-    "1 cup steamed buns",
-    "2 tbsp crushed Sichuan peppercorns",
-    "a pinch of doubanjiang (chili bean paste)",
-    "3 tbsp toasted sesame oil",
-    "2 bamboo shoots, chopped",
-    "a handful of fresh chives, chopped",
-    "a generous spoonful of toasted sesame seeds",
-    "2 cups water",
-    "1 tsp chili oil"
+    "400 g (3⅓ cups) all-purpose flour, plus extra for dusting",
+    "240 ml (1 cup) warm water",
+    "4 g (¾ tsp) fine salt",
+    "45 ml (3 tbsp) neutral oil",
+    "60 g (½ cup) all-purpose flour, for the layering paste",
+    "30 g (2 tbsp) tahini",
+    "15 g (1 tbsp) sugar",
+    "30 ml (2 tbsp) water, for brushing",
+    "35 g (¼ cup) sesame seeds"
   ],
   "instructions": [
-    "Gather and prep the wonton wrappers and pork belly, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the grated fresh ginger and scallions, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the pork belly, season with five-spice powder, and cook until just done, about 15 mins.",
-    "Warm the wonton wrappers alongside, turning once, until heated through and lightly toasted.",
-    "Plate the wonton wrappers and spoon the cooked mixture over the top.",
-    "Drizzle with black vinegar and finish with a sprinkle of scallion greens.",
-    "Serve immediately while everything is warm."
+    "Mix the 400 g flour and salt in a bowl. Gradually add the warm water, stirring until a dough forms.",
+    "Knead the dough on a lightly floured surface for 8–10 minutes until smooth. Cover and rest for 20 minutes.",
+    "Whisk the oil and 60 g flour in a small bowl to make a smooth layering paste.",
+    "Roll the dough into a large rectangle, spread the paste evenly over it, then roll it up tightly from one long side. Cut into 6 equal pieces.",
+    "Pinch the ends of each piece closed, flatten gently, then roll each into an oval about 1 cm (½ inch) thick.",
+    "Stir the tahini, sugar, and 30 ml water until smooth. Brush a thin layer over each oval and press the sesame seeds onto the surface.",
+    "Arrange the breads sesame-side up on a lined baking sheet. Bake at 220°C (425°F) for 18–20 minutes, until puffed and golden.",
+    "Cool on a rack for a few minutes before serving."
   ],
   "tips": [
-    "Keep the heat moderate so the pork belly cooks through gently without drying out or turning rubbery.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Prep the wonton wrappers and pork belly the night before to make busy mornings much easier."
+    "Keep the dough covered while shaping so it does not dry out.",
+    "Roll the dough evenly for distinct, flaky layers.",
+    "For extra crunch, toast the sesame seeds lightly before pressing them onto the breads."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

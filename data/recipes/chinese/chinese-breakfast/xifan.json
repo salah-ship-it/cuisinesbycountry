@@ -1,39 +1,35 @@
 {
   "slug": "xifan",
   "name": "Xifan",
-  "description": "Shanghai-style thin rice porridge topped with pickled mustard greens, pork floss, and a drizzle of chili oil.",
+  "description": "A simple Chinese breakfast of soft rice simmered in plenty of water until it becomes a light, comforting porridge.",
   "prepTime": "5 mins",
-  "cookTime": "30 mins",
+  "cookTime": "1 hr",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "600g large prawns",
-    "2 cups jasmine rice",
-    "2 tsp grated fresh ginger",
-    "a pinch of star anise",
-    "1/4 cup neutral vegetable oil",
-    "a generous handful of carrots",
-    "a handful of fresh chives, chopped",
-    "oyster sauce, to taste",
-    "1 cup pork stock",
-    "1/2 tsp doubanjiang (chili bean paste)",
-    "2 scallions, chopped"
+    "200 g (1 cup) short-grain white rice",
+    "2 litres (8½ cups) water, plus more as needed",
+    "2 g (½ tsp) fine salt, or to taste",
+    "2 scallions, thinly sliced",
+    "10 ml (2 tsp) toasted sesame oil",
+    "5 g (1 tbsp) toasted sesame seeds"
   ],
   "instructions": [
-    "Gather and prep the wonton wrappers and ground pork, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and scallions, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the ground pork, season with five-spice powder, and cook until just done, about 30 mins.",
-    "Warm the wonton wrappers alongside, turning once, until heated through and lightly toasted.",
-    "Plate the wonton wrappers and spoon the cooked mixture over the top.",
-    "Drizzle with toasted sesame seeds and finish with a sprinkle of chives.",
-    "Serve immediately while everything is warm."
+    "Rinse the rice in cool water until the water is mostly clear, then drain.",
+    "Combine the rice and water in a large, heavy-bottomed pot.",
+    "Bring to a boil over medium-high heat, stirring occasionally.",
+    "Reduce the heat to low and simmer uncovered, stirring every 10 to 15 minutes to prevent sticking.",
+    "Cook for about 50 to 60 minutes, until the rice has softened and the porridge is thin and creamy. Add hot water if it becomes thicker than you like.",
+    "Stir in the salt and taste for seasoning.",
+    "Ladle into bowls and finish with scallions, sesame oil, and sesame seeds."
   ],
   "tips": [
-    "Keep the heat moderate so the ground pork cooks through gently without drying out or turning rubbery.",
-    "A squeeze of citrus or a sprinkle of chives just before serving brightens up the whole plate."
+    "For a smoother texture, stir more frequently during the final 15 minutes of cooking.",
+    "Xifan thickens as it cools; loosen leftovers with a little hot water when reheating.",
+    "Adjust the final consistency with hot water, adding it gradually until the porridge is as light or thick as you prefer."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

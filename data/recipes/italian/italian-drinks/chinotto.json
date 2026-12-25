@@ -1,36 +1,38 @@
 {
   "slug": "chinotto",
   "name": "Chinotto",
-  "description": "A dark, bittersweet Italian soft drink made from chinotto citrus fruit, popular as a non-alcoholic aperitivo.",
-  "prepTime": "3 mins",
-  "cookTime": "0 mins",
-  "difficulty": "Easy",
-  "servings": 2,
+  "description": "A bittersweet Italian citrus soda made with chinotto fruit syrup and sparkling water.",
+  "prepTime": "20 mins",
+  "cookTime": "15 mins",
+  "difficulty": "Medium",
+  "servings": 6,
   "ingredients": [
-    "700g ground pork",
-    "400g ciabatta bread",
-    "a handful of sliced leeks",
-    "a pinch of fennel seeds",
-    "3 tbsp unsalted butter",
-    "a generous handful of zucchini",
-    "a handful of fresh parsley, chopped",
-    "a drizzle of Parmesan cheese"
+    "6 chinotto fruits (about 600 g), washed and thinly sliced",
+    "500 g granulated sugar (2½ cups)",
+    "750 ml water (3 cups)",
+    "1 lemon, zest and juice",
+    "1 cinnamon stick",
+    "4 whole cloves",
+    "1 tsp coriander seeds",
+    "750 ml chilled sparkling water (3 cups)",
+    "Ice, for serving"
   ],
   "instructions": [
-    "Combine the pizza dough and whole milk in a saucepan, blender, or pitcher, stirring well.",
-    "Add the dried oregano and mascarpone, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 0 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with pine nuts, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with basil just before serving.",
-    "Pour into your favorite glass or cup and enjoy."
+    "Put the sliced chinotto fruit, sugar, water, lemon zest and juice, cinnamon, cloves, and coriander seeds in a saucepan.",
+    "Bring to a gentle simmer, stirring until the sugar dissolves.",
+    "Cover and simmer gently for 15 minutes, then remove from the heat.",
+    "Let the mixture cool, cover, and refrigerate for 12 to 24 hours to develop its flavor.",
+    "Strain the syrup through a fine sieve, pressing the fruit gently; discard the solids and keep the syrup chilled.",
+    "To serve, pour about 60 ml syrup into each glass, top with 125 ml sparkling water, and stir gently.",
+    "Serve over ice."
   ],
   "tips": [
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil.",
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours."
+    "Taste the syrup before mixing and adjust the amount in each glass to suit your preferred bitterness and sweetness.",
+    "Keep the strained syrup in a clean, sealed bottle in the refrigerator and use within one week.",
+    "If fresh chinotto fruit is unavailable, use bitter oranges for a similar bittersweet citrus character."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

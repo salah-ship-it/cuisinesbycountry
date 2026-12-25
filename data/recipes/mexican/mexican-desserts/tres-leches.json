@@ -1,38 +1,41 @@
 {
   "slug": "tres-leches",
   "name": "Tres Leches Cake",
-  "description": "A light sponge soaked in three milks—evaporated, condensed, and heavy cream—topped with whipped cream and cinnamon.",
+  "description": "A light sponge cake soaked in three milks and finished with a soft whipped-cream topping.",
   "prepTime": "25 mins",
   "cookTime": "30 mins",
   "difficulty": "Medium",
   "servings": 12,
   "ingredients": [
-    "600g pork shoulder",
-    "400g pinto beans",
-    "1 tbsp minced garlic",
-    "1/2 tsp smoked paprika",
-    "3 tbsp lard",
-    "a generous handful of red bell peppers",
-    "a handful of fresh cilantro, chopped",
-    "crumbled cotija cheese, for serving",
-    "500ml chicken stock"
+    "180 g (1½ cups) all-purpose flour",
+    "2 tsp baking powder",
+    "¼ tsp fine salt",
+    "5 large eggs, separated",
+    "200 g (1 cup) granulated sugar, divided",
+    "80 ml (⅓ cup) whole milk",
+    "1 tsp vanilla bean paste or seeds from 1 vanilla bean",
+    "395 g (14 oz) sweetened condensed milk",
+    "350 ml (1½ cups) evaporated milk",
+    "240 ml (1 cup) heavy cream, divided",
+    "30 g (2 tbsp) granulated sugar, for the topping"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with lard.",
-    "In a large bowl, whisk together the corn tortillas and dried oregano until evenly combined.",
-    "In a separate bowl, blend the toasted pumpkin seeds with the chicken stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 30 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with epazote or a dusting of lime wedges.",
-    "Slice or portion into servings and serve."
+    "Heat the oven to 175°C (350°F). Grease a 23 × 33 cm (9 × 13 in) baking pan.",
+    "Whisk the flour, baking powder, and salt together in a bowl.",
+    "Beat the egg yolks with 150 g (¾ cup) of the sugar until pale and thick. Mix in the whole milk and vanilla bean paste or seeds, then gently fold in the flour mixture.",
+    "In a clean bowl, beat the egg whites until soft peaks form. Gradually add the remaining 50 g (¼ cup) sugar and beat until the whites are glossy and hold firm peaks.",
+    "Fold the egg whites into the batter in three additions, keeping the mixture as airy as possible. Spread it evenly in the prepared pan.",
+    "Bake for 25–30 minutes, until the cake is golden and a toothpick inserted in the center comes out clean. Cool completely in the pan.",
+    "Whisk the condensed milk, evaporated milk, and 120 ml (½ cup) of the heavy cream. Poke holes all over the cooled cake with a skewer, then slowly pour the milk mixture over it. Cover and chill for at least 4 hours.",
+    "Beat the remaining 120 ml (½ cup) heavy cream with 30 g (2 tbsp) sugar until soft peaks form. Spread over the chilled cake and serve."
   ],
   "tips": [
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack."
+    "Pour the milk mixture slowly so it has time to soak evenly into the cake.",
+    "Chill the cake for at least 4 hours; overnight chilling gives the best texture.",
+    "For neat slices, wipe the knife between cuts."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

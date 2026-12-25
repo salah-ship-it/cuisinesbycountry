@@ -1,0 +1,33 @@
+{
+  "slug": "kusburnu-cayi",
+  "name": "Kuşburnu Çayı (Rosehip Tea)",
+  "description": "A tart, fruity Turkish herbal tea made by gently simmering dried rosehips and straining the infusion.",
+  "prepTime": "10 mins",
+  "cookTime": "45 mins",
+  "difficulty": "Easy",
+  "servings": 4,
+  "ingredients": [
+    "60 g dried rosehips (about 2 oz)",
+    "1 litre water (4 cups)",
+    "Honey, to taste (optional)",
+    "Lemon slices, to serve (optional)"
+  ],
+  "instructions": [
+    "Rinse the dried rosehips briefly under cool water.",
+    "Lightly crush the rosehips with the back of a spoon to help release their flavor.",
+    "Add the rosehips and water to a saucepan and bring to a gentle boil.",
+    "Reduce the heat, cover partially, and simmer gently for 30–40 minutes.",
+    "Remove from the heat and let the tea steep for 10 minutes.",
+    "Strain carefully through a fine-mesh sieve, then strain again through a clean, fine cloth to catch any fine hairs.",
+    "Serve warm or chilled, adding honey or lemon if desired."
+  ],
+  "tips": [
+    "Avoid a vigorous boil, which can make the tea taste harsher.",
+    "Strain thoroughly, as rosehips can leave fine hairs in the infusion.",
+    "For a stronger flavor, steep the strained tea in the refrigerator for several hours."
+  ],
+  "cuisineName": "Turkish Cuisine",
+  "categoryName": "Drinks",
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
+}

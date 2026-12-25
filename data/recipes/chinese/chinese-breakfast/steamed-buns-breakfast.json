@@ -1,35 +1,36 @@
 {
   "slug": "steamed-buns-breakfast",
   "name": "Steamed Milk Buns",
-  "description": "Cloud-soft mantou steamed buns eaten plain with condensed milk or alongside a warm bowl of soy milk.",
-  "prepTime": "25 mins",
+  "description": "Soft, lightly sweet Chinese steamed buns made with milk and wheat flour.",
+  "prepTime": "1 hr 30 mins",
   "cookTime": "15 mins",
-  "difficulty": "Medium",
+  "difficulty": "Easy",
   "servings": 8,
   "ingredients": [
-    "600g large prawns",
-    "300g steamed buns",
-    "2 tsp sliced scallion whites",
-    "1 tsp chili oil",
-    "3 tbsp neutral vegetable oil",
-    "a generous handful of shiitake mushrooms",
-    "a handful of fresh cilantro, chopped",
-    "black vinegar, for serving"
+    "300 g (2½ cups) all-purpose flour, plus extra for dusting",
+    "160 ml (⅔ cup) warm milk",
+    "25 g (2 tbsp) granulated sugar",
+    "4 g (1¼ tsp) instant yeast",
+    "10 ml (2 tsp) neutral oil",
+    "2 g (⅓ tsp) fine salt",
+    "15 ml (1 tbsp) water, as needed"
   ],
   "instructions": [
-    "Gather and prep the steamed buns and ground pork, measuring everything out so it is ready to go.",
-    "Heat toasted sesame oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced scallion whites and scallions, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the ground pork, season with white pepper, and cook until just done, about 15 mins.",
-    "Warm the steamed buns alongside, turning once, until heated through and lightly toasted.",
-    "Plate the steamed buns and spoon the cooked mixture over the top."
+    "Stir the warm milk, sugar, and yeast together in a bowl and leave for 5 minutes.",
+    "Add the flour, oil, and salt. Mix until a shaggy dough forms, adding the water a little at a time only if the dough feels dry.",
+    "Knead for 8–10 minutes, until smooth and elastic. Cover and let rise in a warm place until doubled, about 60 minutes.",
+    "Gently press the dough to release excess air. Divide into 8 equal pieces and shape each into a smooth ball.",
+    "Place the buns on small squares of baking paper, cover, and let rise for 20–25 minutes, until puffy.",
+    "Arrange the buns in a steamer with space between them. Steam over gently simmering water for 12 minutes.",
+    "Turn off the heat and leave the lid closed for 3 minutes before opening, then serve warm."
   ],
   "tips": [
-    "Prep the steamed buns and ground pork the night before to make busy mornings much easier.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "A squeeze of citrus or a sprinkle of cilantro just before serving brightens up the whole plate."
+    "Keep the milk warm rather than hot so the yeast stays active.",
+    "Make sure the buns have room to expand in the steamer.",
+    "Letting the buns rest briefly with the lid closed helps prevent them from collapsing."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

@@ -1,36 +1,42 @@
 {
   "slug": "japanese-rice-set",
   "name": "Japanese Rice Set",
-  "description": "The classic ichiju-sansai breakfast of steamed rice, miso soup, grilled fish, pickles, and simmered vegetables.",
+  "description": "A Japanese-style breakfast of steamed rice served with grilled salmon, rolled omelet, and tofu-and-seaweed soup.",
   "prepTime": "20 mins",
-  "cookTime": "20 mins",
+  "cookTime": "35 mins",
   "difficulty": "Medium",
   "servings": 2,
   "ingredients": [
-    "400g thinly sliced beef",
-    "300g soba noodles",
-    "a handful of sliced scallion whites",
-    "1 1/2 tsp wasabi paste",
-    "2 tbsp neutral vegetable oil",
-    "a generous handful of napa cabbage",
-    "a handful of fresh mitsuba, chopped",
-    "bonito flakes, for serving",
-    "500ml water"
+    "200 g Japanese short-grain rice (1 cup)",
+    "300 ml water (1¼ cups), plus extra for soaking",
+    "2 salmon fillets, about 120 g each",
+    "2 g salt (⅓ tsp)",
+    "3 large eggs",
+    "5 g sugar (1 tsp)",
+    "5 ml soy sauce (1 tsp)",
+    "5 ml neutral oil (1 tsp)",
+    "5 g dried kombu (about 10 cm piece)",
+    "2 dried shiitake mushrooms",
+    "30 g halal-certified miso (2 tbsp)",
+    "100 g firm tofu, cubed",
+    "2 g dried wakame (1 tsp)",
+    "1 scallion, thinly sliced"
   ],
   "instructions": [
-    "Gather and prep the nori sheets and sushi-grade tuna, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and shiitake mushrooms, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the sushi-grade tuna, season with cracked black pepper, and cook until just done, about 20 mins.",
-    "Warm the nori sheets alongside, turning once, until heated through and lightly toasted.",
-    "Plate the nori sheets and spoon the cooked mixture over the top.",
-    "Drizzle with mirin and finish with a sprinkle of chives."
+    "Rinse the rice several times until the water is mostly clear. Soak for 20 minutes, drain, then combine with 300 ml water in a saucepan. Cover, bring to a boil, lower the heat, and cook for 12 minutes. Turn off the heat and leave covered for 10 minutes.",
+    "Meanwhile, place the kombu and dried shiitake in a saucepan with 600 ml water. Warm gently for 15 minutes without boiling, then remove the kombu and mushrooms. Slice the mushrooms and return them to the broth.",
+    "Season the salmon with salt. Grill or broil for 4–6 minutes per side, until cooked through and lightly browned.",
+    "Beat the eggs with the sugar and soy sauce. Heat the oil in a small nonstick pan over medium-low heat, add a thin layer of egg, and roll it up as it sets. Repeat with the remaining egg, then slice the omelet.",
+    "Bring the broth to a gentle simmer. Add the tofu and wakame and cook for 2 minutes. Turn off the heat, dissolve the miso in a little broth, then stir it back into the pot.",
+    "Fluff the rice and divide it between two bowls. Serve with the salmon, sliced omelet, and soup, garnished with scallion."
   ],
   "tips": [
-    "Keep the heat moderate so the sushi-grade tuna cooks through gently without drying out or turning rubbery.",
-    "A squeeze of citrus or a sprinkle of chives just before serving brightens up the whole plate."
+    "Keep the broth below a boil after adding the miso to preserve its delicate flavor.",
+    "For evenly cooked rice, keep the lid on throughout cooking and resting.",
+    "Cook the omelet over low heat so it sets gently and is easier to roll."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

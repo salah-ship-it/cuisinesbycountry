@@ -1,35 +1,43 @@
 {
   "slug": "bombolone",
   "name": "Bombolone",
-  "description": "Fluffy Italian filled doughnuts piped full of vanilla custard cream and rolled in granulated sugar.",
-  "prepTime": "20 mins",
-  "cookTime": "20 mins",
+  "description": "Soft, sugar-coated Italian doughnuts filled with smooth vanilla pastry cream.",
+  "prepTime": "40 mins",
+  "cookTime": "25 mins",
   "difficulty": "Medium",
-  "servings": 10,
+  "servings": 8,
   "ingredients": [
-    "600g ground pork",
-    "1 cup spaghetti",
-    "a handful of sliced shallots",
-    "a pinch of dried oregano",
-    "3 tbsp unsalted butter",
-    "200g yellow onions",
-    "a handful of fresh basil, chopped",
-    "a generous spoonful of balsamic vinegar"
+    "500 g (4 cups) all-purpose flour",
+    "180 ml (¾ cup) lukewarm whole milk",
+    "7 g (2¼ tsp) instant yeast",
+    "75 g (⅓ cup plus 1 tbsp) granulated sugar, divided",
+    "2 large eggs, plus 3 egg yolks",
+    "75 g (5 tbsp) unsalted butter, softened",
+    "1 lemon, finely zested",
+    "1 vanilla bean, split and scraped",
+    "1 tsp fine salt",
+    "500 ml (2 cups) whole milk, for the pastry cream",
+    "40 g (⅓ cup) cornstarch",
+    "Neutral oil, enough for deep-frying",
+    "Powdered sugar, for dusting"
   ],
   "instructions": [
-    "Prepare the arborio rice base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the sea bass fillets, San Marzano tomatoes, minced garlic, and cracked black pepper, mixing well so everything is evenly seasoned.",
-    "Heat unsalted butter in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the arborio rice until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the sea bass fillets mixture until cooked through and lightly charred at the edges, about 20 mins.",
-    "Assemble by layering the arborio rice with the filling, a spoonful of pine nuts, and a scattering of sage."
+    "Whisk the lukewarm milk with the yeast and 1 tablespoon of the sugar. Let stand for 5 minutes, until foamy.",
+    "Combine the flour, remaining dough sugar, salt, lemon zest, and 2 eggs. Add the yeast mixture and knead until a soft dough forms.",
+    "Knead in the softened butter a little at a time, then continue kneading until the dough is smooth and elastic, about 8 minutes. Cover and let rise until doubled, about 1½ hours.",
+    "Meanwhile, whisk the egg yolks with 50 g (¼ cup) sugar and the cornstarch. Warm 500 ml milk with the vanilla bean and seeds until steaming. Slowly whisk the warm milk into the yolk mixture, then return everything to the saucepan.",
+    "Cook the pastry cream over medium-low heat, whisking constantly, until thick and bubbling. Transfer to a bowl, cover the surface, and chill until cold.",
+    "Roll the risen dough to about 1.5 cm (⅝ inch) thick. Cut into 8 rounds, place on a lined tray, cover, and let rise until puffy, about 30–45 minutes.",
+    "Heat oil in a deep, heavy pot to 170°C (340°F). Fry the dough rounds in batches for about 2 minutes per side, until golden and cooked through. Drain on a wire rack.",
+    "When the bomboloni are cool enough to handle, fill a piping bag with the chilled pastry cream and pipe it into each doughnut. Dust with powdered sugar and serve."
   ],
   "tips": [
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Keep the unsalted butter hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "Keep the frying temperature steady so the doughnuts cook through without browning too quickly.",
+    "Let the pastry cream chill fully before filling for a neat, creamy center.",
+    "For even-sized bomboloni, cut the dough rounds with a floured cutter and avoid twisting it."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

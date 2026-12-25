@@ -1,37 +1,41 @@
 {
   "slug": "chiles-en-nogada",
   "name": "Chiles en Nogada",
-  "description": "Roasted poblano peppers stuffed with a sweet-savory picadillo, draped in walnut cream sauce and pomegranate seeds.",
-  "prepTime": "45 mins",
-  "cookTime": "30 mins",
+  "description": "Roasted poblano chiles are filled with a fragrant beef and fruit picadillo, covered in creamy walnut sauce, and finished with pomegranate and parsley.",
+  "prepTime": "35 mins",
+  "cookTime": "1 hr",
   "difficulty": "Hard",
   "servings": 6,
   "ingredients": [
-    "700g cured chorizo",
-    "1 cup masa dough",
-    "2 tbsp minced garlic",
-    "a pinch of smoked paprika",
-    "2 tbsp olive oil",
-    "2 red bell peppers, chopped",
-    "a handful of fresh epazote, chopped",
-    "a drizzle of toasted pumpkin seeds"
+    "6 large poblano chiles",
+    "400 g (14 oz) halal ground beef",
+    "1 small white onion, finely chopped, plus 1 garlic clove, minced",
+    "2 ripe tomatoes, peeled and finely chopped",
+    "1 small apple, 1 small pear, and 1 small peach, peeled and diced",
+    "40 g (¼ cup) raisins and 40 g (⅓ cup) chopped almonds",
+    "¼ tsp ground cinnamon, ⅛ tsp ground cloves, and salt to taste",
+    "200 g (7 oz) shelled walnuts, preferably with skins removed",
+    "120 g (4 oz) queso fresco",
+    "180 ml (¾ cup) whole milk, plus more as needed",
+    "1 tbsp sugar, or to taste",
+    "1 large pomegranate, seeds removed",
+    "½ small bunch fresh parsley, finely chopped"
   ],
   "instructions": [
-    "Pat the black beans dry, season generously with salt, pepper, and dried oregano, and let it sit for a few minutes to absorb the flavors.",
-    "Heat lard in a wide pan or heavy pot over medium-high heat and sear the black beans until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the finely chopped white onion and minced garlic over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the ground cinnamon and avocado, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the black beans to the pan, pour in the chicken stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the black beans is tender and cooked through, roughly 30 mins.",
-    "Stir in the toasted pumpkin seeds, taste, and adjust the seasoning with salt and pepper as needed.",
-    "Scatter over the epazote and serve hot alongside white rice."
+    "Char the poblanos over a gas flame or under a broiler, turning until blistered all over. Place in a covered bowl for 10 minutes, then rub off the skins, make a slit in each chile, and remove the seeds and veins carefully.",
+    "Warm a little oil in a skillet over medium heat. Cook the onion until softened, add the garlic and beef, and cook until the beef is browned, breaking it up as it cooks.",
+    "Stir in the tomatoes, apple, pear, peach, raisins, almonds, cinnamon, cloves, and salt. Simmer gently for 20–25 minutes, stirring occasionally, until the fruit is tender and the filling is thick. Let it cool slightly.",
+    "Blend the walnuts, queso fresco, milk, and sugar until smooth and creamy. Add a little more milk if needed to make a pourable sauce; taste and adjust the sweetness.",
+    "Fill each poblano with the picadillo and arrange them on a serving platter with the slit side down.",
+    "Spoon the walnut sauce over the chiles and garnish with pomegranate seeds and parsley. Serve at room temperature or lightly chilled."
   ],
   "tips": [
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "A squeeze of lemon or a final scattering of epazote just before serving brightens up all the deep, slow-cooked flavors.",
-    "Avoid crowding the pan when searing the black beans; work in batches so it browns instead of steaming."
+    "Roast and peel the poblanos gently so they stay intact for filling.",
+    "If the walnut sauce tastes bitter, blend it longer and adjust with a little more milk and sugar.",
+    "Prepare the filling and walnut sauce ahead, then assemble shortly before serving."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

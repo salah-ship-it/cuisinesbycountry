@@ -1,0 +1,41 @@
+{
+  "slug": "chicken-katsu",
+  "name": "Chicken Katsu",
+  "description": "Crisp, golden chicken cutlets coated in panko and served with a tangy-sweet Japanese-style dipping sauce.",
+  "prepTime": "20 mins",
+  "cookTime": "15 mins",
+  "difficulty": "Easy",
+  "servings": 4,
+  "ingredients": [
+    "600 g halal chicken breast, cut into 4 thin cutlets (about 1⅓ lb)",
+    "1 tsp fine salt",
+    "½ tsp black pepper",
+    "60 g all-purpose flour (½ cup)",
+    "2 large eggs",
+    "120 g panko breadcrumbs (about 2½ cups)",
+    "300 ml neutral oil, for shallow frying (1¼ cups)",
+    "80 g ketchup (⅓ cup)",
+    "1 tbsp soy sauce",
+    "1 tbsp rice vinegar",
+    "1 tsp sugar",
+    "1 tsp Dijon mustard"
+  ],
+  "instructions": [
+    "Pound the chicken cutlets to an even thickness, then season both sides with salt and pepper.",
+    "Set out three shallow bowls: one with flour, one with beaten eggs, and one with panko.",
+    "Coat each cutlet in flour, dip it in egg, then press it into the panko until evenly covered.",
+    "Stir together the ketchup, soy sauce, rice vinegar, sugar, and mustard in a small bowl to make the dipping sauce.",
+    "Heat the oil in a large skillet over medium heat until it reaches about 170°C (340°F).",
+    "Fry the cutlets in batches for 3–4 minutes per side, until deeply golden and cooked through. Drain on a wire rack or paper towels.",
+    "Slice the chicken and serve hot with the dipping sauce."
+  ],
+  "tips": [
+    "Keep the cutlets an even thickness so they cook at the same rate.",
+    "Fry in batches without crowding the skillet to help the coating stay crisp.",
+    "Use a thermometer to check that the thickest part of each cutlet reaches 74°C (165°F)."
+  ],
+  "cuisineName": "Japanese Cuisine",
+  "categoryName": "Main Dishes",
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
+}

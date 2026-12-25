@@ -1,0 +1,34 @@
+{
+  "slug": "sirop-grenadine",
+  "name": "Sirop de Grenadine",
+  "description": "A fragrant French-style pomegranate syrup with a bright sweet-tart flavor, perfect for diluting into a refreshing drink.",
+  "prepTime": "20 mins",
+  "cookTime": "15 mins",
+  "difficulty": "Easy",
+  "servings": 12,
+  "ingredients": [
+    "700 g pomegranate seeds (about 4 large pomegranates)",
+    "120 ml water (½ cup)",
+    "500 g granulated sugar (2½ cups)",
+    "15 ml fresh lemon juice (1 tbsp)",
+    "5 ml orange blossom water (1 tsp)",
+    "1 small pinch fine salt"
+  ],
+  "instructions": [
+    "Place the pomegranate seeds in a saucepan with the water and warm over medium heat for 5–7 minutes, stirring until the seeds release their juice.",
+    "Gently press the seeds with the back of a spoon, then strain the mixture through a fine-mesh sieve into a clean saucepan, pressing to extract the juice without forcing through the pale pith.",
+    "Add the sugar and salt to the strained juice and stir over low heat until the sugar dissolves.",
+    "Bring to a gentle simmer and cook for 5–8 minutes, skimming any foam from the surface.",
+    "Remove from the heat and stir in the lemon juice and orange blossom water.",
+    "Cool completely, then pour into a clean bottle and refrigerate."
+  ],
+  "tips": [
+    "For a smooth syrup, strain the juice through fine muslin after the sieve.",
+    "Keep refrigerated in a clean, sealed bottle and use a clean spoon when serving.",
+    "Dilute to taste with chilled water or sparkling water."
+  ],
+  "cuisineName": "French Cuisine",
+  "categoryName": "Drinks",
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
+}

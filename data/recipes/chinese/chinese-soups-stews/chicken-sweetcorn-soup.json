@@ -1,35 +1,40 @@
 {
   "slug": "chicken-sweetcorn-soup",
   "name": "Chicken and Sweetcorn Soup",
-  "description": "Creamed corn and shredded chicken bound in a silky egg-thickened broth, a Cantonese takeaway staple worldwide.",
-  "prepTime": "10 mins",
-  "cookTime": "15 mins",
+  "description": "A comforting Chinese-style soup with tender chicken, sweetcorn, a silky broth and ribbons of egg.",
+  "prepTime": "15 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "400g pork belly",
-    "1 cup jasmine rice",
-    "2 tsp sliced scallion whites",
-    "2 tsp star anise",
-    "3 tbsp toasted sesame oil",
-    "200g scallions",
-    "a handful of fresh scallion greens, chopped",
-    "oyster sauce, to taste"
+    "250 g halal chicken breast, finely diced (about 9 oz)",
+    "1 litre halal chicken stock (4 cups)",
+    "300 g sweetcorn kernels, fresh or thawed (about 2 cups)",
+    "2 eggs, lightly beaten",
+    "2 tbsp cornflour (cornstarch)",
+    "3 tbsp cold water",
+    "1 tsp finely grated fresh ginger",
+    "1 tbsp light soy sauce",
+    "¼ tsp ground white pepper",
+    "1 tsp sesame oil",
+    "2 spring onions, thinly sliced"
   ],
   "instructions": [
-    "Heat neutral vegetable oil in a large pot over medium heat and cook the sliced scallion whites and grated fresh ginger gently until soft and fragrant.",
-    "Stir in the five-spice powder and white pepper, toasting briefly until the kitchen fills with their aroma.",
-    "Add the whole duck and bok choy, stirring well to coat everything in the spiced base.",
-    "Pour in the water, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the whole duck is tender, about 15 mins.",
-    "Stir in the egg noodles and continue simmering for a few minutes more, until heated through."
+    "Whisk the cornflour and cold water together in a small bowl until smooth.",
+    "Bring the chicken stock and ginger to a gentle boil in a saucepan.",
+    "Add the diced chicken and simmer for 8–10 minutes, stirring occasionally, until cooked through.",
+    "Stir in the sweetcorn, soy sauce and white pepper, then simmer for 3 minutes.",
+    "Stir the cornflour mixture again and slowly pour it into the soup while stirring. Simmer until the broth thickens slightly.",
+    "Pour in the beaten eggs in a thin stream while gently stirring the soup to form ribbons.",
+    "Stir in the sesame oil and most of the spring onions, then ladle into bowls and garnish with the remaining spring onions."
   ],
   "tips": [
-    "Taste and adjust the seasoning right at the end — the water reduces as it simmers, concentrating the flavor.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving."
+    "For a smoother soup, blend half the sweetcorn with a little stock before adding it.",
+    "Keep the broth at a gentle simmer when adding the egg so it forms delicate ribbons.",
+    "Adjust the thickness by adding a little extra stock or simmering briefly after adding the cornflour mixture."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

@@ -1,39 +1,35 @@
 {
   "slug": "hong-kong-milk-tea",
   "name": "Hong Kong Milk Tea",
-  "description": "Coarse Ceylon tea blended through a silk stocking filter and combined with evaporated milk for a rich, smooth cup.",
+  "description": "A robust black tea is strained and blended with smooth evaporated milk and sugar for a rich, comforting drink.",
   "prepTime": "5 mins",
   "cookTime": "10 mins",
-  "difficulty": "Medium",
-  "servings": 2,
+  "difficulty": "Easy",
+  "servings": 4,
   "ingredients": [
-    "700g whole duck",
-    "1 cup wonton wrappers",
-    "2 tsp grated fresh ginger",
-    "a pinch of five-spice powder",
-    "1/4 cup neutral vegetable oil",
-    "a generous handful of bean sprouts",
-    "a handful of fresh chives, chopped",
-    "oyster sauce, for serving",
-    "500ml chicken stock",
-    "1/2 tsp doubanjiang (chili bean paste)",
-    "2 bok choy, chopped",
-    "a drizzle of black vinegar"
+    "1 L water (4¼ cups)",
+    "20 g Ceylon black tea leaves (about ⅓ cup)",
+    "10 g Assam black tea leaves (about 2 tbsp)",
+    "180 ml evaporated milk (¾ cup)",
+    "2 tbsp granulated sugar, or to taste",
+    "2 tbsp sweetened condensed milk, or to taste"
   ],
   "instructions": [
-    "Combine the steamed buns and chicken stock in a saucepan, blender, or pitcher, stirring well.",
-    "Add the white pepper and toasted sesame oil, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 10 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with Shaoxing wine, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with scallion greens just before serving."
+    "Bring the water to a boil in a saucepan.",
+    "Add the Ceylon and Assam tea leaves, lower the heat, and simmer gently for 5 minutes.",
+    "Remove the pan from the heat and let the tea steep for another 3 minutes.",
+    "Strain the tea through a fine-mesh sieve into a heatproof jug.",
+    "Stir in the evaporated milk, sugar, and condensed milk until smooth.",
+    "Pour between two heatproof jugs several times from a safe, low height to blend and lightly aerate the tea.",
+    "Serve hot."
   ],
   "tips": [
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours.",
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil."
+    "Keep the tea at a gentle simmer rather than a vigorous boil to avoid a harsh flavor.",
+    "Adjust the tea-to-milk balance and sweetness to taste.",
+    "For a smoother drink, strain the brewed tea twice through a fine-mesh sieve."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

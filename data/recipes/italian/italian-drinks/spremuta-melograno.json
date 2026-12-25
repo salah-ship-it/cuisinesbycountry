@@ -1,0 +1,33 @@
+{
+  "slug": "spremuta-melograno",
+  "name": "Spremuta di Melograno (Fresh Pomegranate Juice)",
+  "description": "Freshly pressed pomegranate juice with optional lemon and honey for a bright, lightly sweet drink.",
+  "prepTime": "20 mins",
+  "cookTime": "0 mins",
+  "difficulty": "Easy",
+  "servings": 4,
+  "ingredients": [
+    "4 large ripe pomegranates",
+    "15 ml (1 tbsp) fresh lemon juice, optional",
+    "15 ml (1 tbsp) honey, optional",
+    "60 ml (¼ cup) cold water, optional, for blending",
+    "200 g (about 2 cups) ice",
+    "4 small mint sprigs, optional"
+  ],
+  "instructions": [
+    "Cut each pomegranate in half and remove the seeds, discarding the pale pith.",
+    "Press the seeds in a citrus press in small batches, or pulse them briefly in a blender with the cold water.",
+    "Strain the juice through a fine-mesh sieve, pressing gently to extract the liquid.",
+    "Stir in the lemon juice and honey, if using, until combined.",
+    "Pour over ice, garnish with mint if desired, and serve immediately."
+  ],
+  "tips": [
+    "Choose heavy pomegranates with firm, unblemished skins for juicy seeds.",
+    "If using a blender, pulse briefly so the seeds do not become bitter.",
+    "Chill the pomegranates before juicing for a refreshingly cold drink."
+  ],
+  "cuisineName": "Italian Cuisine",
+  "categoryName": "Drinks",
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
+}

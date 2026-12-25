@@ -1,40 +1,38 @@
 {
   "slug": "huaraches",
   "name": "Huaraches",
-  "description": "Sandal-shaped thick masa flatbreads topped with refried beans, salsa, avocado, and your choice of protein.",
-  "prepTime": "20 mins",
-  "cookTime": "15 mins",
+  "description": "Oval corn masa cakes filled with savory beans, griddled until crisp, and topped with fresh salsa, lettuce, and queso fresco.",
+  "prepTime": "25 mins",
+  "cookTime": "25 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "600g pork shoulder",
-    "1 cup masa dough",
-    "2 tbsp finely chopped white onion",
-    "1/2 tsp smoked paprika",
-    "3 tbsp lard",
-    "a generous handful of red bell peppers",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of lime wedges",
-    "2 cups beef stock",
-    "2 tsp ground cinnamon",
-    "a generous handful of ripe tomatoes",
-    "a drizzle of pickled red onions"
+    "300 g masa harina (about 2½ cups)",
+    "400 ml warm water (about 1⅔ cups), plus more as needed",
+    "½ tsp salt",
+    "240 g cooked pinto beans, mashed (about 1½ cups)",
+    "2 tbsp olive oil, divided",
+    "200 g ripe tomatoes, finely chopped (about 1½ cups)",
+    "¼ small white onion, finely chopped",
+    "10 g fresh cilantro, chopped (about ¼ cup)",
+    "120 g queso fresco, crumbled (about 1 cup)",
+    "60 g shredded lettuce (about 2 cups)",
+    "1 lime, cut into wedges"
   ],
   "instructions": [
-    "Prepare the corn tortillas base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the cured chorizo, tomatillos, rehydrated dried chilies, and ground cumin, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the corn tortillas until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the cured chorizo mixture until cooked through and lightly charred at the edges, about 15 mins.",
-    "Assemble by layering the corn tortillas with the filling, a spoonful of toasted pumpkin seeds, and a scattering of oregano.",
-    "Add a final touch of Mexican crema for extra flavor and texture.",
-    "Serve immediately while hot, with extra toasted pumpkin seeds on the side for dipping or drizzling."
+    "Mix the masa harina and salt in a bowl. Gradually add warm water, mixing until a soft, pliable dough forms. Cover and rest for 10 minutes.",
+    "Stir the mashed beans with 1 tablespoon olive oil. In a separate bowl, combine the tomatoes, onion, and cilantro to make a fresh salsa.",
+    "Divide the dough into 4 equal portions. With damp hands, pat each portion into an oval about 15 cm (6 inches) long. Spread one-quarter of the beans down the center, fold the dough over to enclose them, and gently pat and stretch into a long oval.",
+    "Heat a large skillet or griddle over medium heat and lightly brush with some of the remaining olive oil. Cook the huaraches in batches for about 4–5 minutes per side, until cooked through with golden spots.",
+    "Top each huarache with salsa, shredded lettuce, and queso fresco. Serve with lime wedges."
   ],
   "tips": [
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Keep the neutral vegetable oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "Keep your hands damp while shaping so the dough is easier to handle and less likely to crack.",
+    "If the dough cracks at the edges, knead in water a teaspoon at a time until it becomes pliable.",
+    "Cook over medium heat so the masa cooks through before the outside gets too dark."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

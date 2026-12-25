@@ -1,37 +1,42 @@
 {
   "slug": "minestrone",
   "name": "Minestrone",
-  "description": "A hearty vegetable soup with seasonal produce, cannellini beans, and pasta in a rich tomato broth.",
+  "description": "A hearty Italian vegetable soup with beans, pasta, tomatoes, and leafy greens.",
   "prepTime": "20 mins",
   "cookTime": "45 mins",
   "difficulty": "Easy",
   "servings": 6,
   "ingredients": [
-    "600g ground beef",
-    "2 cups fresh lasagna sheets",
-    "2 tsp sliced leeks",
-    "1/2 tsp grated nutmeg",
-    "1/4 cup unsalted butter",
-    "200g celery stalks",
-    "a handful of fresh rosemary, chopped",
-    "pine nuts, to taste",
-    "2 cups chicken stock"
+    "2 tbsp (30 ml) olive oil",
+    "1 medium onion, diced",
+    "1 medium carrot, diced",
+    "2 celery stalks, diced",
+    "2 garlic cloves, minced",
+    "1 medium potato, diced",
+    "1 small zucchini, diced",
+    "1 can (400 g / 14 oz) chopped tomatoes",
+    "1 can (400 g / 14 oz) cannellini beans, drained and rinsed",
+    "1.5 litres (6 cups) vegetable stock",
+    "100 g (3.5 oz) small pasta",
+    "100 g (3.5 oz) chopped kale or spinach",
+    "Salt and black pepper, to taste"
   ],
   "instructions": [
-    "Heat unsalted butter in a large pot over medium heat and cook the sliced shallots and sliced leeks gently until soft and fragrant.",
-    "Stir in the dried oregano and fennel seeds, toasting briefly until the kitchen fills with their aroma.",
-    "Add the ground pork and zucchini, stirring well to coat everything in the spiced base.",
-    "Pour in the whole milk, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the ground pork is tender, about 45 mins.",
-    "Stir in the ciabatta bread and continue simmering for a few minutes more, until heated through.",
-    "Finish with the balsamic vinegar and adjust the seasoning to taste."
+    "Warm the olive oil in a large pot over medium heat.",
+    "Add the onion, carrot, and celery. Cook for 6–8 minutes, stirring occasionally, until softened.",
+    "Stir in the garlic and cook for 30 seconds.",
+    "Add the potato, zucchini, chopped tomatoes, cannellini beans, and vegetable stock. Season with salt and pepper.",
+    "Bring to a boil, then lower the heat and simmer for 20 minutes, until the vegetables are nearly tender.",
+    "Stir in the pasta and simmer according to its package directions, until just tender.",
+    "Add the kale or spinach and cook for 2–3 minutes, until wilted. Taste and adjust the seasoning before serving."
   ],
   "tips": [
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth.",
-    "Taste and adjust the seasoning right at the end — the whole milk reduces as it simmers, concentrating the flavor."
+    "Use any seasonal vegetables you have, keeping the total amount similar.",
+    "For a thicker soup, mash a few beans against the side of the pot before adding the pasta.",
+    "If making ahead, cook and store the pasta separately, then add it to each bowl before serving."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

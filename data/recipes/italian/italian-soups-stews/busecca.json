@@ -1,34 +1,39 @@
 {
   "slug": "busecca",
   "name": "Busecca",
-  "description": "A Milanese tripe stew slow-cooked with beans, tomatoes, and vegetables in a deeply savory broth.",
-  "prepTime": "20 mins",
-  "cookTime": "2 hrs",
-  "difficulty": "Hard",
-  "servings": 4,
+  "description": "A hearty Lombard-style soup of tender beef tripe, borlotti beans, and vegetables in a savory tomato broth.",
+  "prepTime": "25 mins",
+  "cookTime": "1 hr 30 mins",
+  "difficulty": "Medium",
+  "servings": 6,
   "ingredients": [
-    "500g pancetta",
-    "2 cups pizza dough",
-    "a handful of minced garlic",
-    "a pinch of red pepper flakes",
-    "3 tbsp unsalted butter",
-    "2 yellow onions, chopped",
-    "a handful of fresh sage, chopped",
-    "pine nuts, for serving"
+    "700 g cleaned halal beef tripe, cut into bite-size strips (1½ lb)",
+    "250 g cooked borlotti beans, drained (1½ cups)",
+    "1 medium onion, finely chopped",
+    "1 carrot, finely chopped",
+    "1 celery stalk, finely chopped",
+    "2 tbsp olive oil",
+    "400 g crushed tomatoes (14 oz)",
+    "1.5 litres halal beef stock (6 cups)",
+    "1 bay leaf",
+    "2 tbsp chopped fresh parsley",
+    "Salt and black pepper, to taste"
   ],
   "instructions": [
-    "Heat extra-virgin olive oil in a large pot over medium heat and cook the minced garlic and sliced shallots gently until soft and fragrant.",
-    "Stir in the dried oregano and fennel seeds, toasting briefly until the kitchen fills with their aroma.",
-    "Add the ground beef and baby spinach, stirring well to coat everything in the spiced base.",
-    "Pour in the chicken stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the ground beef is tender, about 2 hrs.",
-    "Stir in the ladyfingers and continue simmering for a few minutes more, until heated through."
+    "Rinse the tripe and cut it into bite-size strips. If it is not already cooked, simmer it in water until tender, then drain.",
+    "Warm the olive oil in a large pot over medium heat. Add the onion, carrot, and celery and cook for 6–8 minutes, stirring until softened.",
+    "Stir in the tripe and crushed tomatoes, then cook for 3 minutes.",
+    "Pour in the beef stock and add the bay leaf. Bring to a gentle boil, then reduce the heat and simmer, partially covered, for about 1 hour or until the tripe is tender.",
+    "Add the borlotti beans and simmer for 15 minutes more.",
+    "Remove the bay leaf. Season with salt and black pepper, stir in the parsley, and serve hot."
   ],
   "tips": [
-    "Taste and adjust the seasoning right at the end — the chicken stock reduces as it simmers, concentrating the flavor.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving."
+    "If using dried beans, soak and cook them until tender before adding them to the soup.",
+    "Keep the soup at a gentle simmer so the tripe becomes tender without the broth reducing too quickly.",
+    "The soup tastes even better after resting overnight; reheat it gently with a splash of stock if it has thickened."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

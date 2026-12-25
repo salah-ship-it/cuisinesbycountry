@@ -1,39 +1,41 @@
 {
   "slug": "gyoza",
   "name": "Gyoza",
-  "description": "Pan-fried Japanese dumplings filled with pork and cabbage, crispy on the bottom and steamed to tender on top.",
+  "description": "Japanese-style pan-fried dumplings filled with seasoned halal chicken, cabbage, ginger, and garlic.",
   "prepTime": "30 mins",
   "cookTime": "15 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "400g large prawns",
-    "2 cups nori sheets",
-    "a handful of sliced scallion whites",
-    "1 1/2 tsp white sesame seeds",
-    "2 tbsp toasted sesame oil",
-    "1 cup carrots, sliced",
-    "a handful of fresh mitsuba, chopped",
-    "mirin, to taste",
-    "400ml chicken stock",
-    "1/2 tsp wasabi paste",
-    "a generous handful of scallions",
-    "pickled ginger, to taste"
+    "300 g halal ground chicken thighs",
+    "150 g finely chopped napa cabbage",
+    "2 spring onions, finely chopped",
+    "2 garlic cloves, minced",
+    "2 tsp freshly grated ginger",
+    "1 tbsp soy sauce",
+    "1 tsp sesame oil",
+    "¼ tsp ground white pepper",
+    "24 round gyoza wrappers",
+    "1 tbsp neutral cooking oil",
+    "120 ml water, for steaming",
+    "2 tbsp rice vinegar, for serving"
   ],
   "instructions": [
-    "Pat the fresh salmon fillets dry, season generously with salt, pepper, and white sesame seeds, and let it sit for a few minutes to absorb the flavors.",
-    "Heat toasted sesame oil in a wide pan or heavy pot over medium-high heat and sear the fresh salmon fillets until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the grated fresh ginger and minced garlic over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the shichimi togarashi and scallions, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the fresh salmon fillets to the pan, pour in the dashi stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the fresh salmon fillets is tender and cooked through, roughly 15 mins."
+    "Place the chopped cabbage in a bowl, sprinkle with a small pinch of salt, and leave for 10 minutes. Squeeze out and discard the excess liquid.",
+    "Mix the chicken, cabbage, spring onions, garlic, ginger, soy sauce, sesame oil, and white pepper until evenly combined.",
+    "Place a wrapper in your palm and add about 1 teaspoon of filling to its center. Moisten the edge with water, fold the wrapper over, and pleat one side to seal. Repeat with the remaining wrappers and filling.",
+    "Heat the oil in a large nonstick skillet over medium heat. Arrange the gyoza flat-side down in a single layer and cook for 2–3 minutes until golden underneath.",
+    "Carefully pour in the water and cover the skillet. Steam for 5–7 minutes, until the wrappers are tender and the chicken is fully cooked.",
+    "Remove the lid and cook for another 1–2 minutes, until any remaining water evaporates and the bottoms crisp again.",
+    "Serve hot with rice vinegar for dipping."
   ],
   "tips": [
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "For deeper flavor, marinate the fresh salmon fillets for at least an hour — or overnight — before cooking.",
-    "Avoid crowding the pan when searing the fresh salmon fillets; work in batches so it browns instead of steaming."
+    "Keep unused wrappers covered with a damp towel so they do not dry out.",
+    "Avoid overfilling the wrappers; a teaspoon of filling leaves room to seal them securely.",
+    "Cook the dumplings in batches if needed so they sit in a single layer."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

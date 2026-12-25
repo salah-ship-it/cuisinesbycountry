@@ -1,37 +1,32 @@
 {
   "slug": "amlou-with-bread",
   "name": "Amlou with Bread",
-  "description": "A thick spreadable dip of roasted almonds, argan oil, and honey served alongside warm Moroccan bread.",
+  "description": "A rich Moroccan almond spread made with argan oil and honey, served with fresh bread for breakfast.",
   "prepTime": "15 mins",
   "cookTime": "10 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "500g ground beef",
-    "400g flatbread",
-    "a handful of minced garlic",
-    "1 1/2 tsp sweet paprika",
-    "1/4 cup butter",
-    "1 cup zucchini, sliced",
-    "a handful of fresh mint, chopped",
-    "a drizzle of preserved lemon",
-    "500ml chicken stock"
+    "250 g (about 2 cups) raw almonds",
+    "120 ml (½ cup) culinary argan oil",
+    "80 g (¼ cup) honey",
+    "1 large loaf fresh bread, for serving"
   ],
   "instructions": [
-    "Gather and prep the vermicelli noodles and merguez sausage, measuring everything out so it is ready to go.",
-    "Heat smen (preserved butter) in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the finely chopped red onion and zucchini, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the merguez sausage, season with sweet paprika, and cook until just done, about 10 mins.",
-    "Warm the vermicelli noodles alongside, turning once, until heated through and lightly toasted.",
-    "Plate the vermicelli noodles and spoon the cooked mixture over the top.",
-    "Drizzle with toasted almonds and finish with a sprinkle of mint.",
-    "Serve immediately while everything is warm."
+    "Heat the oven to 180°C (350°F).",
+    "Spread the almonds on a baking tray and toast for 8–10 minutes, stirring once, until fragrant and lightly golden.",
+    "Let the almonds cool completely.",
+    "Grind the almonds in a food processor until they form a thick, smooth paste, stopping to scrape down the sides as needed.",
+    "With the processor running, slowly pour in the argan oil until the mixture is creamy.",
+    "Add the honey and blend briefly until combined.",
+    "Spoon the amlou into a serving bowl and serve with fresh bread."
   ],
   "tips": [
-    "Prep the vermicelli noodles and merguez sausage the night before to make busy mornings much easier.",
-    "A squeeze of citrus or a sprinkle of mint just before serving brightens up the whole plate."
+    "For a smoother spread, process the almonds for several minutes, pausing to let the machine rest if it warms up.",
+    "Stir the amlou before serving if the oil separates during storage."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

@@ -1,41 +1,41 @@
 {
   "slug": "suppli",
   "name": "Supplì",
-  "description": "Roman fried rice croquettes filled with gooey mozzarella and tomato sauce, crispier than their Sicilian cousin.",
-  "prepTime": "20 mins",
-  "cookTime": "20 mins",
+  "description": "Crisp Roman-style rice croquettes filled with tomato, halal beef, and melting mozzarella.",
+  "prepTime": "25 mins",
+  "cookTime": "1 hr 15 mins",
   "difficulty": "Medium",
-  "servings": 10,
+  "servings": 4,
   "ingredients": [
-    "1 kg chicken thighs",
-    "300g pizza dough",
-    "1 tbsp sliced shallots",
-    "1 1/2 tsp grated nutmeg",
-    "1/4 cup unsalted butter",
-    "1 cup zucchini, sliced",
-    "a handful of fresh basil, chopped",
-    "Parmesan cheese, to taste",
-    "500ml chicken stock",
-    "2 tsp cracked black pepper",
-    "200g celery stalks",
-    "a generous spoonful of balsamic vinegar"
+    "300 g (1½ cups) Arborio rice",
+    "150 g halal ground beef",
+    "250 g (1 cup) tomato passata",
+    "700 ml (3 cups) chicken stock, kept warm",
+    "1 small onion, finely chopped",
+    "2 tbsp olive oil",
+    "60 g (⅔ cup) finely grated Parmesan",
+    "150 g mozzarella, cut into small sticks",
+    "2 large eggs, beaten",
+    "120 g (1½ cups) fine breadcrumbs",
+    "Vegetable oil, for frying",
+    "Salt and black pepper, to taste"
   ],
   "instructions": [
-    "Prepare the fresh lasagna sheets base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the Italian sausage, zucchini, sliced shallots, and cracked black pepper, mixing well so everything is evenly seasoned.",
-    "Heat unsalted butter in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the fresh lasagna sheets until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the Italian sausage mixture until cooked through and lightly charred at the edges, about 20 mins.",
-    "Assemble by layering the fresh lasagna sheets with the filling, a spoonful of balsamic vinegar, and a scattering of parsley.",
-    "Add a final touch of Parmesan cheese for extra flavor and texture.",
-    "Serve immediately while hot, with extra balsamic vinegar on the side for dipping or drizzling."
+    "Heat the olive oil in a saucepan over medium heat. Add the onion and cook until softened, about 5 minutes.",
+    "Add the ground beef and cook, breaking it up, until browned. Stir in the passata, season with salt and pepper, and simmer for 10 minutes.",
+    "Add the rice and stir to coat. Gradually add the warm stock, a ladle at a time, stirring often and allowing each addition to absorb before adding more. Cook until the rice is tender and the mixture is thick, about 18–20 minutes.",
+    "Stir in the Parmesan. Spread the rice mixture on a tray and let it cool, then refrigerate until firm, about 30 minutes.",
+    "Take a portion of rice mixture and flatten it in your palm. Place a stick of mozzarella in the center, close the rice around it, and shape into an oval. Repeat with the remaining mixture.",
+    "Dip each croquette in beaten egg, then coat evenly in breadcrumbs.",
+    "Heat vegetable oil in a deep pan to 175°C (350°F). Fry the supplì in batches until golden and crisp, about 3–4 minutes per batch. Drain on a rack or paper towels and serve hot."
   ],
   "tips": [
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Keep the unsalted butter hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling."
+    "Cool the rice mixture completely so the croquettes hold their shape while frying.",
+    "Keep the mozzarella fully enclosed to help prevent it from leaking into the oil.",
+    "Fry in small batches so the oil stays hot and the coating crisps evenly."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

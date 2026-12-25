@@ -1,38 +1,35 @@
 {
   "slug": "chongos-zamoranos",
   "name": "Chongos Zamoranos",
-  "description": "Tender curd knots simmered slowly in a cinnamon and piloncillo syrup until caramelized and silky in texture.",
+  "description": "Soft milk curds simmered slowly in a sweet cinnamon syrup.",
   "prepTime": "20 mins",
-  "cookTime": "3 hrs",
+  "cookTime": "2 hrs",
   "difficulty": "Medium",
   "servings": 6,
   "ingredients": [
-    "400g cured chorizo",
-    "2 cups pinto beans",
-    "a handful of minced garlic",
-    "1 tsp dried oregano",
-    "1/4 cup neutral vegetable oil",
-    "2 white onions, chopped",
-    "a handful of fresh oregano, chopped",
-    "a drizzle of Mexican crema",
-    "1 cup orange juice",
-    "1/2 tsp chili powder",
-    "2 ripe tomatoes, chopped",
-    "a drizzle of toasted pumpkin seeds"
+    "2 L (8½ cups) whole milk",
+    "250 g (1¼ cups) granulated sugar",
+    "30 ml (2 tbsp) fresh lemon juice",
+    "Microbial rennet for 2 L milk, prepared according to package directions",
+    "2 cinnamon sticks",
+    "60 ml (¼ cup) cool water"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with lard.",
-    "In a large bowl, whisk together the bolillo rolls and ground cumin until evenly combined.",
-    "In a separate bowl, blend the salsa verde with the chicken stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 3 hrs.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Pour the milk into a heavy, wide pot and warm gently to about 35°C (95°F); do not let it boil.",
+    "Stir in the lemon juice, then add the prepared microbial rennet and mix gently for a few seconds.",
+    "Cover and leave undisturbed for 45–60 minutes, until the milk has set into soft curds.",
+    "Cut the curd into roughly 2.5 cm (1-inch) squares, leaving it in the pot.",
+    "Sprinkle the sugar over the curds and add the cinnamon sticks and cool water.",
+    "Warm over very low heat until the sugar dissolves, then simmer uncovered for 1½–2 hours without stirring, until the curds are firm and the syrup is golden.",
+    "Cool in the syrup, then serve at room temperature or chilled."
   ],
   "tips": [
-    "Bring your salsa verde to room temperature before mixing for a smoother, more even texture.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight."
+    "Check the rennet package for the correct amount for your milk volume; use microbial rennet.",
+    "Keep the heat low and avoid stirring after adding the sugar so the curds hold their shape.",
+    "The curds and syrup can be made a day ahead and refrigerated together."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

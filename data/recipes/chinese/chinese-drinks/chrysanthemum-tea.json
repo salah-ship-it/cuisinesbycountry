@@ -1,39 +1,34 @@
 {
   "slug": "chrysanthemum-tea",
   "name": "Chrysanthemum Tea",
-  "description": "Dried chrysanthemum blossoms steeped in hot water with rock sugar for a floral, cooling herbal infusion.",
+  "description": "A fragrant Chinese herbal tea of dried chrysanthemum flowers gently steeped with goji berries, red dates, and a touch of rock sugar.",
   "prepTime": "5 mins",
-  "cookTime": "5 mins",
+  "cookTime": "10 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "700g whole duck",
-    "300g glutinous rice",
-    "a handful of minced garlic",
-    "2 tsp white pepper",
-    "2 tbsp toasted sesame oil",
-    "2 bok choy, chopped",
-    "a handful of fresh scallion greens, chopped",
-    "a generous spoonful of soy sauce",
-    "500ml pork stock",
-    "1 1/2 tsp doubanjiang (chili bean paste)",
-    "a generous handful of bamboo shoots",
-    "Shaoxing wine, for serving"
+    "1.5 litres water (6¼ cups)",
+    "15 g dried chrysanthemum flowers (about ½ oz)",
+    "10 g goji berries (about 2 tbsp)",
+    "3 dried red dates, pitted and halved",
+    "1 small piece dried licorice root, about 2 g (optional)",
+    "20 g rock sugar (about 1 tbsp), or to taste"
   ],
   "instructions": [
-    "Combine the steamed buns and water in a saucepan, blender, or pitcher, stirring well.",
-    "Add the doubanjiang (chili bean paste) and toasted sesame oil, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 5 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with toasted sesame seeds, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with scallion greens just before serving."
+    "Rinse the chrysanthemum flowers, goji berries, and red dates briefly under cool water.",
+    "Bring the water to a gentle boil in a saucepan.",
+    "Add the red dates and licorice root, if using, and simmer gently for 5 minutes.",
+    "Turn off the heat and stir in the chrysanthemum flowers, goji berries, and rock sugar.",
+    "Cover and steep for 5 minutes, until fragrant.",
+    "Strain into cups and serve warm, or cool and refrigerate to serve over ice."
   ],
   "tips": [
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours.",
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil."
+    "Use food-grade dried chrysanthemum flowers from a trusted tea supplier.",
+    "Adjust the steeping time and rock sugar to taste; a longer steep makes the floral flavor more pronounced.",
+    "Store leftover tea covered in the refrigerator and enjoy within 2 days."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

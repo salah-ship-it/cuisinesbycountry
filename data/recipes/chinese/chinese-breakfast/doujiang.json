@@ -1,37 +1,34 @@
 {
   "slug": "doujiang",
   "name": "Doujiang",
-  "description": "Fresh-pressed hot soy milk served sweet or savory with vinegar and chili, paired with you tiao or shaobing.",
-  "prepTime": "10 mins",
-  "cookTime": "10 mins",
-  "difficulty": "Easy",
+  "description": "Doujiang is a smooth Chinese soy milk served warm or chilled, sweetened to taste.",
+  "prepTime": "8 hrs 15 mins",
+  "cookTime": "25 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "1 kg beef sirloin",
-    "400g jasmine rice",
-    "2 tsp sliced scallion whites",
-    "1 tsp white pepper",
-    "2 tbsp neutral vegetable oil",
-    "1 cup bamboo shoots, sliced",
-    "a handful of fresh chives, chopped",
-    "a drizzle of black vinegar",
-    "1 cup pork stock"
+    "200 g dried soybeans",
+    "1 litre water, for soaking",
+    "1.5 litres water, for blending and cooking",
+    "2–4 tbsp sugar, to taste",
+    "⅛ tsp fine salt, optional",
+    "1 tsp toasted sesame seeds, optional for serving"
   ],
   "instructions": [
-    "Gather and prep the glutinous rice and firm tofu, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the grated fresh ginger and shiitake mushrooms, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the firm tofu, season with star anise, and cook until just done, about 10 mins.",
-    "Warm the glutinous rice alongside, turning once, until heated through and lightly toasted.",
-    "Plate the glutinous rice and spoon the cooked mixture over the top.",
-    "Drizzle with oyster sauce and finish with a sprinkle of chives.",
-    "Serve immediately while everything is warm."
+    "Rinse the soybeans, cover them with the soaking water, and soak for 8–12 hours.",
+    "Drain and rinse the beans. Blend them in batches with some of the 1.5 litres of fresh water until finely pulverized.",
+    "Pour the blended mixture through a fine sieve lined with clean cheesecloth or a nut-milk bag into a large saucepan. Squeeze gently to extract the liquid.",
+    "Stir in the remaining fresh water and bring the soy milk to a boil over medium heat, stirring often and watching closely so it does not boil over.",
+    "Reduce the heat and simmer gently for 15 minutes, stirring frequently.",
+    "Stir in sugar and optional salt to taste. Serve warm or chill before serving, with sesame seeds if desired."
   ],
   "tips": [
-    "Prep the glutinous rice and firm tofu the night before to make busy mornings much easier.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast."
+    "Use a large saucepan, as soy milk foams up quickly when heated.",
+    "Blend in batches and strain carefully for a smoother drink.",
+    "Refrigerate leftovers promptly and use within 3 days; shake or stir before serving."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

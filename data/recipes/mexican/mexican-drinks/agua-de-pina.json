@@ -1,0 +1,34 @@
+{
+  "slug": "agua-de-pina",
+  "name": "Agua de Piña (Pineapple Water)",
+  "description": "A refreshing Mexican drink made by blending ripe pineapple with water and a touch of lime.",
+  "prepTime": "20 mins",
+  "cookTime": "0 mins",
+  "difficulty": "Easy",
+  "servings": 6,
+  "ingredients": [
+    "700 g ripe pineapple, peeled, cored, and chopped (about 5 cups)",
+    "1.5 L cold water (6 cups), plus more to adjust",
+    "50 g granulated sugar (¼ cup), or to taste",
+    "30 ml fresh lime juice (2 tbsp)",
+    "2 cups ice cubes, for serving",
+    "1 lime, thinly sliced, for garnish"
+  ],
+  "instructions": [
+    "Add the pineapple and 750 ml of the water to a blender.",
+    "Blend until smooth, working in batches if needed.",
+    "Strain through a fine-mesh sieve into a large pitcher, pressing gently on the pulp.",
+    "Stir in the remaining water, sugar, and lime juice until the sugar dissolves.",
+    "Taste and adjust the sweetness or add more water to suit your preference.",
+    "Chill, then serve over ice and garnish with lime slices."
+  ],
+  "tips": [
+    "Use very ripe pineapple for the sweetest, most flavorful drink.",
+    "For a pulpy texture, skip straining.",
+    "Refrigerate leftovers in a covered pitcher and stir before serving."
+  ],
+  "cuisineName": "Mexican Cuisine",
+  "categoryName": "Drinks",
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
+}

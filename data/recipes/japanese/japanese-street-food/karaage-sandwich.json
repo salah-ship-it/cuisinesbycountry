@@ -1,38 +1,38 @@
 {
   "slug": "karaage-sandwich",
   "name": "Karaage Sandwich",
-  "description": "Crispy Japanese fried chicken nestled in a pillowy milk bread bun with shredded cabbage and Japanese mayo.",
-  "prepTime": "20 mins",
-  "cookTime": "15 mins",
+  "description": "Crispy ginger-and-garlic marinated halal chicken thighs are tucked into soft rolls with shredded cabbage and creamy mayonnaise.",
+  "prepTime": "25 mins",
+  "cookTime": "20 mins",
   "difficulty": "Medium",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "500g thinly sliced beef",
-    "400g soba noodles",
-    "2 tsp sliced scallion whites",
-    "a pinch of cracked black pepper",
-    "2 tbsp neutral vegetable oil",
-    "200g bean sprouts",
-    "a handful of fresh chives, chopped",
-    "mirin, for serving",
-    "400ml chicken stock",
-    "1 1/2 tsp white sesame seeds",
-    "200g carrots"
+    "600 g halal chicken thighs, boneless and skinless, cut into 8 pieces (1⅓ lb)",
+    "30 ml halal-certified soy sauce (2 tbsp)",
+    "15 g fresh ginger, finely grated (1 tbsp)",
+    "2 garlic cloves, finely grated",
+    "100 g potato starch (about ¾ cup)",
+    "750 ml neutral frying oil, or enough for deep-frying (3 cups)",
+    "4 soft halal sandwich rolls",
+    "150 g finely shredded cabbage (about 2 cups)",
+    "60 g halal mayonnaise (¼ cup)",
+    "1 tsp toasted sesame seeds"
   ],
   "instructions": [
-    "Prepare the soba noodles base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the chicken thighs, bean sprouts, sliced scallion whites, and wasabi paste, mixing well so everything is evenly seasoned.",
-    "Heat toasted sesame oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the soba noodles until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the chicken thighs mixture until cooked through and lightly charred at the edges, about 15 mins.",
-    "Assemble by layering the soba noodles with the filling, a spoonful of sake, and a scattering of shiso leaves.",
-    "Add a final touch of pickled ginger for extra flavor and texture."
+    "Mix the soy sauce, grated ginger, and garlic in a bowl. Add the chicken and turn to coat; marinate for 15 minutes.",
+    "Heat the oil in a deep, heavy pot to 170°C (340°F). Set a wire rack over a tray.",
+    "Lift the chicken from the marinade and let excess drip off. Coat each piece evenly in potato starch, pressing it on lightly.",
+    "Fry the chicken in batches for 5–7 minutes, turning once, until deeply golden and cooked through. Keep the oil temperature steady and avoid crowding the pot.",
+    "Transfer the chicken to the rack to drain and rest for 3 minutes.",
+    "Split the rolls and spread mayonnaise on the cut sides. Add cabbage, place two pieces of karaage in each roll, and finish with sesame seeds."
   ],
   "tips": [
-    "Double the sake so you have plenty for dipping — it tends to disappear fast.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Check the thickest piece of chicken reaches 74°C (165°F) before serving.",
+    "Fry in small batches so the oil stays hot and the coating turns crisp.",
+    "Toast the cut sides of the rolls briefly for extra texture."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

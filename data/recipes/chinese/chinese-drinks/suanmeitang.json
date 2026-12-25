@@ -1,0 +1,36 @@
+{
+  "slug": "suanmeitang",
+  "name": "Suanmeitang (Sour Plum Drink)",
+  "description": "A refreshing Chinese drink of tart dried plums, hawthorn, licorice, and citrus peel, gently sweetened with rock sugar.",
+  "prepTime": "10 mins",
+  "cookTime": "1 hr",
+  "difficulty": "Easy",
+  "servings": 6,
+  "ingredients": [
+    "80 g (about 2.8 oz) dried sour plums",
+    "30 g (about 1 oz) dried hawthorn slices",
+    "8 g (about 0.3 oz) dried licorice root",
+    "6 g (about 0.2 oz) dried tangerine peel",
+    "2.5 liters (10½ cups) water",
+    "120 g (about 4 oz) rock sugar, or to taste",
+    "1 tsp dried osmanthus flowers, optional"
+  ],
+  "instructions": [
+    "Rinse the dried plums, hawthorn, licorice root, and tangerine peel under cool water.",
+    "Put the rinsed ingredients in a large pot with the water and bring to a boil.",
+    "Reduce the heat, cover partly, and simmer gently for 45 minutes.",
+    "Stir in the rock sugar until dissolved, then simmer for 5 more minutes.",
+    "Remove the pot from the heat and add the osmanthus, if using. Let steep for 10 minutes.",
+    "Strain the drink into a heatproof container and discard the solids.",
+    "Cool to room temperature, then refrigerate until thoroughly chilled. Serve cold."
+  ],
+  "tips": [
+    "Taste before chilling and adjust the sweetness while the drink is still warm.",
+    "For a fuller flavor, refrigerate the strained drink for several hours before serving.",
+    "Serve over ice, or dilute with a little cold water if the flavor is especially concentrated."
+  ],
+  "cuisineName": "Chinese Cuisine",
+  "categoryName": "Drinks",
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
+}

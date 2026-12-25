@@ -1,36 +1,40 @@
 {
   "slug": "calzone",
   "name": "Calzone",
-  "description": "A folded pizza pocket stuffed with ricotta, salami, and mozzarella, baked or fried until golden and puffed.",
-  "prepTime": "20 mins",
+  "description": "A golden folded Italian dough pocket filled with creamy ricotta, mozzarella, tomato, and fresh basil.",
+  "prepTime": "25 mins",
   "cookTime": "20 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "700g fresh mozzarella",
-    "400g arborio rice",
-    "a handful of sliced leeks",
-    "1/2 tsp fennel seeds",
-    "1/4 cup unsalted butter",
-    "1 cup carrots, sliced",
-    "a handful of fresh rosemary, chopped",
-    "balsamic vinegar, for serving",
-    "1 cup chicken stock"
+    "500 g (4 cups) bread flour, plus extra for shaping",
+    "7 g (2¼ tsp) instant yeast",
+    "1 tsp fine salt",
+    "300 ml (1¼ cups) warm water",
+    "2 tbsp olive oil, plus a little for brushing",
+    "200 g (¾ cup) ricotta",
+    "200 g (7 oz) mozzarella, drained and diced",
+    "100 g (⅓ cup) thick tomato passata",
+    "8 fresh basil leaves, torn",
+    "¼ tsp ground black pepper"
   ],
   "instructions": [
-    "Prepare the fresh lasagna sheets base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the sea bass fillets, eggplant, minced garlic, and cracked black pepper, mixing well so everything is evenly seasoned.",
-    "Heat extra-virgin olive oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the fresh lasagna sheets until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the sea bass fillets mixture until cooked through and lightly charred at the edges, about 20 mins.",
-    "Assemble by layering the fresh lasagna sheets with the filling, a spoonful of pine nuts, and a scattering of rosemary.",
-    "Add a final touch of balsamic vinegar for extra flavor and texture."
+    "Combine the flour, yeast, and salt in a large bowl. Add the warm water and olive oil, then mix until a rough dough forms.",
+    "Knead on a lightly floured surface for 8–10 minutes, until smooth and elastic. Place in an oiled bowl, cover, and let rise for about 1 hour, until doubled.",
+    "Heat the oven to 230°C (450°F). If using a baking stone or steel, place it in the oven while it heats.",
+    "Mix the ricotta, mozzarella, passata, basil, and black pepper in a bowl.",
+    "Divide the dough into four equal pieces. Roll each into a circle about 20 cm (8 inches) wide.",
+    "Spoon the filling onto one half of each circle, leaving a border around the edge. Fold the other half over the filling and press the edges firmly together; crimp to seal.",
+    "Place the calzones on a lined baking tray, brush lightly with olive oil, and cut a small slit in the top of each.",
+    "Bake for 15–20 minutes, until puffed and golden. Let rest for 5 minutes before serving."
   ],
   "tips": [
-    "Keep the extra-virgin olive oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Double the pine nuts so you have plenty for dipping — it tends to disappear fast."
+    "Drain the mozzarella well so the filling stays thick and the dough seals easily.",
+    "Keep the filling away from the dough edges to make a secure seal.",
+    "Let the calzones rest briefly after baking so the hot filling settles."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

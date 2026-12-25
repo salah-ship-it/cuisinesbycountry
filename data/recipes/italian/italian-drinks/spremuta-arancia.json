@@ -1,0 +1,34 @@
+{
+  "slug": "spremuta-arancia",
+  "name": "Spremuta d'Arancia (Fresh Orange Juice)",
+  "description": "Freshly squeezed oranges make a bright, naturally sweet Italian-style juice.",
+  "prepTime": "10 mins",
+  "cookTime": "0 mins",
+  "difficulty": "Easy",
+  "servings": 2,
+  "ingredients": [
+    "6 large sweet oranges",
+    "1 blood orange, optional, for a deeper citrus flavor",
+    "1 teaspoon granulated sugar, optional",
+    "4 ice cubes, optional",
+    "2 thin orange slices, optional garnish",
+    "2 small fresh mint sprigs, optional garnish"
+  ],
+  "instructions": [
+    "Wash and dry the oranges.",
+    "Roll each orange firmly on the counter to help release its juice.",
+    "Cut the oranges in half crosswise.",
+    "Squeeze the oranges with a citrus juicer into a jug, straining out seeds if desired.",
+    "Taste the juice and stir in the sugar if you prefer it sweeter.",
+    "Pour into glasses and serve right away, with ice and optional garnishes."
+  ],
+  "tips": [
+    "Use room-temperature oranges for easier juicing.",
+    "Choose oranges that feel heavy for their size; they tend to be juicier.",
+    "For the freshest flavor, squeeze the juice just before serving."
+  ],
+  "cuisineName": "Italian Cuisine",
+  "categoryName": "Drinks",
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
+}

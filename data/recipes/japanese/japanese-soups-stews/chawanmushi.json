@@ -1,39 +1,40 @@
 {
   "slug": "chawanmushi",
   "name": "Chawanmushi",
-  "description": "Silky steamed egg custard infused with dashi and concealing morsels of shrimp, chicken, and ginkgo nuts.",
-  "prepTime": "15 mins",
-  "cookTime": "20 mins",
+  "description": "A delicate Japanese steamed egg custard with halal chicken, shrimp, shiitake mushrooms, and savory dashi.",
+  "prepTime": "20 mins",
+  "cookTime": "25 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "600g pork loin",
-    "2 cups nori sheets",
-    "1 tbsp sliced scallion whites",
-    "1 1/2 tsp cracked black pepper",
-    "1/4 cup neutral vegetable oil",
-    "2 scallions, chopped",
-    "a handful of fresh chives, chopped",
-    "a drizzle of toasted sesame oil",
-    "400ml water",
-    "1 tsp white sesame seeds",
-    "200g daikon radish",
-    "a drizzle of pickled ginger"
+    "500 ml (2 cups) dashi stock, made with kombu and bonito flakes",
+    "3 large eggs",
+    "150 g halal chicken thighs, cut into small pieces",
+    "100 g peeled shrimp",
+    "2 dried shiitake mushrooms, soaked and thinly sliced",
+    "4 small ginkgo nuts, shelled (optional)",
+    "1 tbsp soy sauce",
+    "1 tsp sugar",
+    "¼ tsp salt",
+    "4 small portions mitsuba or thinly sliced spring onion, for garnish"
   ],
   "instructions": [
-    "Heat toasted sesame oil in a large pot over medium heat and cook the minced garlic and sliced scallion whites gently until soft and fragrant.",
-    "Stir in the wasabi paste and white sesame seeds, toasting briefly until the kitchen fills with their aroma.",
-    "Add the fresh salmon fillets and scallions, stirring well to coat everything in the spiced base.",
-    "Pour in the water, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the fresh salmon fillets is tender, about 20 mins.",
-    "Stir in the short-grain rice and continue simmering for a few minutes more, until heated through."
+    "If making the dashi, steep a piece of kombu in 500 ml water, warm gently, remove the kombu just before the water boils, then add bonito flakes. Steep for 2 minutes and strain; let the stock cool.",
+    "Briefly simmer the chicken in a little of the dashi until just cooked through. Set aside.",
+    "Beat the eggs gently without making them foamy. Stir in the cooled dashi, soy sauce, sugar, and salt.",
+    "Strain the egg mixture through a fine sieve for a smooth custard.",
+    "Divide the chicken, shrimp, shiitake, and ginkgo nuts among four heatproof cups. Pour the egg mixture over them.",
+    "Cover each cup with foil. Set them in a steamer over gently simmering water, leaving space around each cup.",
+    "Steam over low heat for 18–22 minutes, until the custard is just set and a skewer inserted in the center comes out mostly clear.",
+    "Garnish with mitsuba or spring onion and serve warm."
   ],
   "tips": [
-    "Taste and adjust the seasoning right at the end — the water reduces as it simmers, concentrating the flavor.",
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth."
+    "Keep the water at a gentle simmer; strong steam can make the custard uneven or bubbly.",
+    "Straining the egg mixture and beating it gently helps create a silky texture.",
+    "Check that each cup is fully set before serving, as cooking time varies with cup size."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

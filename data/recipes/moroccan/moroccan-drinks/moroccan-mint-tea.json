@@ -1,40 +1,34 @@
 {
   "slug": "moroccan-mint-tea",
   "name": "Moroccan Mint Tea",
-  "description": "Ceremonial gunpowder green tea steeped with fresh spearmint and poured high for a characteristic frothy crown.",
-  "prepTime": "5 mins",
+  "description": "A fragrant, sweet green tea infused with fresh spearmint.",
+  "prepTime": "10 mins",
   "cookTime": "10 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "1 kg merguez sausage",
-    "1 cup flatbread",
-    "2 tsp sliced shallots",
-    "1 tsp ground cumin",
-    "1/4 cup smen (preserved butter)",
-    "2 butternut squash, chopped",
-    "a handful of fresh cilantro, chopped",
-    "dried apricots, for serving",
-    "400ml water",
-    "1 1/2 tsp harissa paste",
-    "200g carrots",
-    "a drizzle of green olives"
+    "1 litre water (4¼ cups), divided",
+    "2 tablespoons gunpowder green tea (about 10 g)",
+    "30 g fresh spearmint sprigs (about 1 oz), rinsed",
+    "60 g granulated sugar (¼ cup), or to taste",
+    "10 g fresh spearmint sprigs (about ⅓ oz), for serving",
+    "1–2 tablespoons granulated sugar, for serving if desired"
   ],
   "instructions": [
-    "Combine the crusty bread and chicken stock in a saucepan, blender, or pitcher, stirring well.",
-    "Add the ground ginger and preserved lemon, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 10 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with pitted dates, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with cilantro just before serving."
+    "Bring about 250 ml (1 cup) of the water to a boil.",
+    "Put the green tea in a heatproof teapot. Pour in the boiling water, swirl gently for a few seconds, then pour off and discard this first infusion.",
+    "Bring the remaining water to a boil and pour it into the teapot over the tea leaves.",
+    "Let the tea steep for 3 minutes, then pour a small glass and return it to the teapot to mix the brew.",
+    "Add the sugar and 30 g of spearmint. Stir gently and steep for another 2–3 minutes.",
+    "Pour the tea from a little height into glasses, dividing the mint among them. Serve with extra mint and sugar if desired."
   ],
   "tips": [
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours.",
-    "Serve in a chilled glass for the most refreshing result on a hot day.",
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil."
+    "Taste before serving and adjust the sugar to suit your preference.",
+    "Pouring the tea back into the pot helps blend the sweetness and strength.",
+    "Use fresh, fragrant spearmint and avoid steeping it for too long, which can make the tea taste bitter."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

@@ -1,35 +1,43 @@
 {
   "slug": "profiteroles",
   "name": "Profiteroles",
-  "description": "Choux puffs filled with vanilla ice cream and blanketed in a warm dark chocolate sauce at the table.",
-  "prepTime": "30 mins",
-  "cookTime": "25 mins",
+  "description": "Light choux pastry puffs filled with vanilla pastry cream and topped with warm chocolate sauce.",
+  "prepTime": "35 mins",
+  "cookTime": "35 mins",
   "difficulty": "Medium",
   "servings": 6,
   "ingredients": [
-    "1 kg sea bass fillets",
-    "2 cups baguette",
-    "1 tbsp sliced shallots",
-    "2 tsp cracked black peppercorns",
-    "3 tbsp unsalted butter",
-    "a generous handful of button mushrooms",
-    "a handful of fresh tarragon, chopped",
-    "a drizzle of Dijon mustard"
+    "250 ml water (1 cup)",
+    "85 g unsalted butter, cubed (6 tbsp)",
+    "125 g plain flour (1 cup)",
+    "4 large eggs",
+    "1 g fine salt (¼ tsp)",
+    "500 ml whole milk (2 cups)",
+    "100 g granulated sugar (½ cup)",
+    "4 large egg yolks",
+    "35 g cornstarch (¼ cup)",
+    "1 tsp vanilla bean powder",
+    "150 g dark chocolate, finely chopped",
+    "150 ml heavy cream (⅔ cup)"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with extra-virgin olive oil.",
-    "In a large bowl, whisk together the baguette and cracked black peppercorns until evenly combined.",
-    "In a separate bowl, blend the cognac with the chicken stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 25 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with parsley or a dusting of crème fraîche."
+    "Heat the oven to 200°C (400°F). Line a baking sheet with parchment paper.",
+    "Bring the water, butter, and salt to a boil in a saucepan. Remove from the heat, add the flour all at once, and stir until a smooth dough forms.",
+    "Return the pan to low heat and stir for 1–2 minutes, until the dough pulls away from the sides and a thin film forms on the pan. Transfer to a bowl and cool for 5 minutes.",
+    "Beat in the eggs one at a time until the dough is glossy and falls from a spoon in a thick ribbon. Pipe or spoon 18 small mounds onto the baking sheet, leaving space between them.",
+    "Bake for 10 minutes, then reduce the oven to 180°C (350°F) and bake for 20–25 minutes, until puffed and golden. Make a small slit in each puff and let them cool completely.",
+    "For the filling, whisk the sugar, egg yolks, cornstarch, and vanilla bean powder in a bowl. Warm the milk in a saucepan until steaming, then gradually whisk it into the egg mixture.",
+    "Return the mixture to the saucepan and cook over medium heat, whisking constantly, until thick and bubbling. Transfer to a bowl, cover the surface, and chill until cold.",
+    "Spoon or pipe the chilled pastry cream into the cooled puffs through the slits.",
+    "Warm the cream until steaming, pour it over the chopped chocolate, and let stand for 2 minutes. Stir until smooth, then drizzle over the profiteroles before serving."
   ],
   "tips": [
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight."
+    "Let the dough cool briefly before adding the eggs so they blend in smoothly.",
+    "Bake the puffs until deeply golden; underbaked centers can collapse as they cool.",
+    "Fill the puffs shortly before serving for the crispest pastry."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

@@ -1,36 +1,41 @@
 {
   "slug": "okonomiyaki",
   "name": "Okonomiyaki",
-  "description": "A savory Japanese pancake of shredded cabbage, batter, and your choice of fillings topped with mayo and bonito flakes.",
-  "prepTime": "15 mins",
+  "description": "A savory Japanese cabbage pancake with shrimp, topped with a tangy homemade sauce, mayonnaise, dried bonito flakes, and aonori.",
+  "prepTime": "20 mins",
   "cookTime": "20 mins",
   "difficulty": "Medium",
   "servings": 2,
   "ingredients": [
-    "1 kg firm tofu",
-    "400g soba noodles",
-    "2 tbsp grated fresh ginger",
-    "2 tsp cracked black pepper",
-    "1/4 cup neutral vegetable oil",
-    "200g carrots",
-    "a handful of fresh chives, chopped",
-    "toasted sesame oil, to taste",
-    "2 cups dashi stock"
+    "150 g all-purpose flour (1¼ cups)",
+    "120 ml kombu dashi (½ cup)",
+    "300 g finely shredded cabbage (about 4 cups)",
+    "2 large eggs",
+    "100 g grated nagaimo (Japanese mountain yam; about ½ cup)",
+    "2 scallions, thinly sliced",
+    "150 g peeled shrimp, chopped",
+    "2 tbsp neutral oil",
+    "3 tbsp ketchup",
+    "1 tbsp soy sauce",
+    "1 tsp rice vinegar and 1 tsp sugar",
+    "4 tbsp mayonnaise",
+    "2 tbsp dried bonito flakes and 1 tsp aonori"
   ],
   "instructions": [
-    "Pat the pork loin dry, season generously with salt, pepper, and shichimi togarashi, and let it sit for a few minutes to absorb the flavors.",
-    "Heat neutral vegetable oil in a wide pan or heavy pot over medium-high heat and sear the pork loin until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the grated fresh ginger and sliced scallion whites over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the cracked black pepper and bean sprouts, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the pork loin to the pan, pour in the water, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the pork loin is tender and cooked through, roughly 20 mins."
+    "Whisk the flour and kombu dashi in a large bowl until smooth. Stir in the eggs and grated nagaimo.",
+    "Fold in the cabbage, scallions, and shrimp until everything is evenly coated.",
+    "Mix the ketchup, soy sauce, rice vinegar, and sugar in a small bowl to make the topping sauce.",
+    "Heat 1 tablespoon of oil in a large nonstick skillet over medium heat. Add half the batter and shape it into a round pancake about 2 cm thick.",
+    "Cook for 5–6 minutes, until the underside is golden and the pancake holds together. Flip carefully, cover, and cook for another 5–6 minutes, until cooked through. Repeat with the remaining oil and batter.",
+    "Spread the sauce over the pancakes, drizzle with mayonnaise, and finish with dried bonito flakes and aonori."
   ],
   "tips": [
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "For deeper flavor, marinate the pork loin for at least an hour — or overnight — before cooking.",
-    "Avoid crowding the pan when searing the pork loin; work in batches so it browns instead of steaming."
+    "Keep the cabbage finely shredded so the pancakes hold together well.",
+    "Cook over medium heat and cover after flipping to help the center cook without over-browning the outside.",
+    "Check that the kombu dashi, soy sauce, mayonnaise, and toppings have suitable halal certification."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

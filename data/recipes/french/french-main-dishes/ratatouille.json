@@ -1,37 +1,39 @@
 {
   "slug": "ratatouille",
   "name": "Ratatouille",
-  "description": "A Provençal vegetable braise of aubergine, courgette, tomato, and peppers in olive oil and fresh herbs.",
-  "prepTime": "20 mins",
-  "cookTime": "45 mins",
-  "difficulty": "Easy",
+  "description": "A rustic French vegetable stew of eggplant, zucchini, bell pepper, and tomatoes simmered with olive oil, garlic, and herbs.",
+  "prepTime": "25 mins",
+  "cookTime": "1 hr",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "700g sea bass fillets",
-    "300g egg noodles",
-    "1 tbsp sliced shallots",
-    "1 1/2 tsp herbes de Provence",
-    "3 tbsp extra-virgin olive oil",
-    "2 shallots, chopped",
-    "a handful of fresh tarragon, chopped",
-    "a generous spoonful of cognac"
+    "60 ml (¼ cup) olive oil, divided",
+    "1 medium eggplant (about 350 g), cut into 2 cm cubes",
+    "2 medium zucchini (about 400 g), cut into 2 cm pieces",
+    "1 red bell pepper, seeded and diced",
+    "1 yellow onion, diced",
+    "3 garlic cloves, minced",
+    "500 g (about 1 lb) ripe tomatoes, chopped, or 400 g (14 oz) canned chopped tomatoes",
+    "1 tsp fresh thyme leaves, or ½ tsp dried thyme",
+    "2 tbsp chopped fresh basil, plus extra to serve",
+    "¾ tsp fine salt, plus more to taste",
+    "¼ tsp freshly ground black pepper"
   ],
   "instructions": [
-    "Pat the sea bass fillets dry, season generously with salt, pepper, and fresh thyme, and let it sit for a few minutes to absorb the flavors.",
-    "Heat extra-virgin olive oil in a wide pan or heavy pot over medium-high heat and sear the sea bass fillets until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the sliced shallots and minced garlic over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the bay leaves and pearl onions, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the sea bass fillets to the pan, pour in the dry white wine, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the sea bass fillets is tender and cooked through, roughly 45 mins.",
-    "Stir in the crème fraîche, taste, and adjust the seasoning with salt and pepper as needed.",
-    "Scatter over the tarragon and serve hot alongside brioche."
+    "Heat 2 tablespoons of olive oil in a large heavy pot over medium-high heat. Cook the eggplant in batches until browned and tender, adding a little oil as needed. Transfer to a plate.",
+    "Add another tablespoon of oil to the pot. Cook the zucchini until lightly browned and tender, then transfer it to the plate with the eggplant.",
+    "Add the remaining oil and cook the bell pepper and onion over medium heat for 7–8 minutes, stirring occasionally, until softened.",
+    "Stir in the garlic and thyme and cook for 30 seconds, until fragrant.",
+    "Add the tomatoes, salt, and pepper. Bring to a gentle simmer and cook for 10 minutes, stirring occasionally.",
+    "Return the eggplant and zucchini to the pot. Cover partially and simmer gently for 25–35 minutes, stirring carefully now and then, until the vegetables are tender and the sauce has thickened.",
+    "Stir in the basil, taste, and adjust the seasoning. Serve warm or at room temperature."
   ],
   "tips": [
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "For deeper flavor, marinate the sea bass fillets for at least an hour — or overnight — before cooking.",
-    "Avoid crowding the pan when searing the sea bass fillets; work in batches so it browns instead of steaming."
+    "Brown the eggplant and zucchini in batches so they sear rather than steam.",
+    "For deeper flavor, let the finished ratatouille rest for 20 minutes before serving."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

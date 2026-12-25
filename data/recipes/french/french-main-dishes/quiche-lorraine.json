@@ -1,35 +1,38 @@
 {
   "slug": "quiche-lorraine",
-  "name": "Quiche Lorraine",
-  "description": "A buttery shortcrust tart filled with a custard of eggs, cream, and smoked lardons, baked until just set.",
-  "prepTime": "20 mins",
-  "cookTime": "40 mins",
+  "name": "Quiche Lorraine with Smoked Beef",
+  "description": "A buttery pastry case filled with smoked beef and a savory egg-and-cream custard.",
+  "prepTime": "25 mins",
+  "cookTime": "1 hr 10 mins",
   "difficulty": "Medium",
   "servings": 6,
   "ingredients": [
-    "1 kg pork lardons",
-    "300g egg noodles",
-    "a handful of sliced leeks",
-    "1 1/2 tsp herbes de Provence",
-    "2 tbsp extra-virgin olive oil",
-    "a generous handful of pearl onions",
-    "a handful of fresh parsley, chopped",
-    "a drizzle of Dijon mustard",
-    "400ml beef stock"
+    "200 g (1⅔ cups) plain flour",
+    "100 g (7 tbsp) cold unsalted butter, cubed",
+    "¼ tsp fine salt",
+    "3–4 tbsp cold water",
+    "150 g (5 oz) halal smoked beef, diced",
+    "3 large eggs",
+    "200 ml (¾ cup plus 1 tbsp) heavy cream",
+    "100 ml (scant ½ cup) whole milk",
+    "⅛ tsp freshly grated nutmeg",
+    "¼ tsp black pepper"
   ],
   "instructions": [
-    "Pat the sea bass fillets dry, season generously with salt, pepper, and grated nutmeg, and let it sit for a few minutes to absorb the flavors.",
-    "Heat extra-virgin olive oil in a wide pan or heavy pot over medium-high heat and sear the sea bass fillets until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the minced garlic and sliced shallots over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the herbes de Provence and leeks, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the sea bass fillets to the pan, pour in the beef stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the sea bass fillets is tender and cooked through, roughly 40 mins."
+    "Combine the flour and salt in a bowl. Rub in the cold butter until the mixture resembles coarse crumbs, then add cold water a spoonful at a time until the dough comes together.",
+    "Shape the dough into a disc, wrap, and chill for 30 minutes. Heat the oven to 190°C (375°F).",
+    "Roll the dough out on a lightly floured surface and fit it into a 23 cm (9-inch) tart tin. Trim the edges, prick the base with a fork, and chill for 10 minutes.",
+    "Line the pastry with baking paper and fill with baking weights or dried beans. Bake for 15 minutes, remove the lining and weights, then bake for 5 minutes more.",
+    "Scatter the diced smoked beef over the pastry base. Whisk the eggs, cream, milk, nutmeg, and black pepper together, then pour into the pastry case.",
+    "Bake for 30–35 minutes, until the custard is just set with a slight wobble in the center. Rest for 10 minutes before slicing."
   ],
   "tips": [
-    "For deeper flavor, marinate the sea bass fillets for at least an hour — or overnight — before cooking.",
-    "Avoid crowding the pan when searing the sea bass fillets; work in batches so it browns instead of steaming."
+    "Keep the butter and water cold for a tender, flaky pastry.",
+    "Bake the pastry case until dry to help keep the base crisp.",
+    "Let the quiche rest before cutting so the custard can settle."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

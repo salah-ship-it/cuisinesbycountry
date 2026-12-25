@@ -1,36 +1,34 @@
 {
   "slug": "yaourt-fruits",
   "name": "Yaourt avec Fruits",
-  "description": "Creamy French whole-milk yogurt topped with seasonal fruits and a drizzle of lavender or acacia honey.",
-  "prepTime": "5 mins",
+  "description": "Creamy plain yogurt topped with fresh fruit, a drizzle of honey, and crunchy toasted oats.",
+  "prepTime": "15 mins",
   "cookTime": "0 mins",
   "difficulty": "Easy",
-  "servings": 1,
+  "servings": 4,
   "ingredients": [
-    "700g duck legs",
-    "400g brioche",
-    "1 tbsp sliced shallots",
-    "1 1/2 tsp cracked black peppercorns",
-    "2 tbsp extra-virgin olive oil",
-    "a generous handful of carrots",
-    "a handful of fresh chives, chopped",
-    "a drizzle of unsalted butter",
-    "1 cup beef stock",
-    "2 tsp fresh thyme"
+    "600 g plain unsweetened yogurt (about 2½ cups)",
+    "200 g strawberries, hulled and sliced (about 1½ cups)",
+    "2 ripe bananas, sliced",
+    "1 apple, cored and diced",
+    "30 g rolled oats (⅓ cup)",
+    "2 tbsp honey",
+    "4 fresh mint leaves, finely chopped"
   ],
   "instructions": [
-    "Gather and prep the egg noodles and pork lardons, measuring everything out so it is ready to go.",
-    "Heat extra-virgin olive oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced leeks and celery stalks, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the pork lardons, season with cracked black peppercorns, and cook until just done, about 0 mins.",
-    "Warm the egg noodles alongside, turning once, until heated through and lightly toasted.",
-    "Plate the egg noodles and spoon the cooked mixture over the top."
+    "Rinse and prepare the strawberries, bananas, and apple.",
+    "Divide the yogurt among four bowls.",
+    "Arrange the fruit over the yogurt.",
+    "Sprinkle the oats and chopped mint over each bowl.",
+    "Drizzle with honey and serve immediately."
   ],
   "tips": [
-    "Prep the egg noodles and pork lardons the night before to make busy mornings much easier.",
-    "Keep the heat moderate so the pork lardons cooks through gently without drying out or turning rubbery."
+    "Use ripe, seasonal fruit for the best flavor.",
+    "For extra crunch, toast the oats in a dry pan over medium heat for 3–4 minutes, then cool before serving.",
+    "Keep the fruit chilled and add it just before serving."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

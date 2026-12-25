@@ -1,0 +1,33 @@
+{
+  "slug": "orange-pressee",
+  "name": "Orange Pressée",
+  "description": "Freshly squeezed orange juice served chilled, with optional ice and a squeeze of lemon.",
+  "prepTime": "10 mins",
+  "cookTime": "0 mins",
+  "difficulty": "Easy",
+  "servings": 2,
+  "ingredients": [
+    "6 large juicy oranges (about 750 g)",
+    "1 small lemon (about 50 g), optional",
+    "100 g ice cubes, optional",
+    "2 thin orange slices, to garnish, optional"
+  ],
+  "instructions": [
+    "Wash and dry the oranges and lemon.",
+    "Roll each orange firmly on the counter to help release its juice.",
+    "Cut the oranges in half across the middle.",
+    "Squeeze the oranges by hand or with a citrus juicer.",
+    "If desired, squeeze in a little lemon juice and stir.",
+    "Strain the juice if you prefer it without pulp.",
+    "Pour into glasses over ice, garnish with orange slices if desired, and serve immediately."
+  ],
+  "tips": [
+    "Bring oranges to room temperature before squeezing for more juice.",
+    "Taste before adding lemon, since the oranges may already be pleasantly tart.",
+    "Serve promptly for the freshest flavor."
+  ],
+  "cuisineName": "French Cuisine",
+  "categoryName": "Drinks",
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
+}

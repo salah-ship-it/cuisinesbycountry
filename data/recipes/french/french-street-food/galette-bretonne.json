@@ -1,37 +1,36 @@
 {
   "slug": "galette-bretonne",
   "name": "Galette Bretonne",
-  "description": "A buckwheat crêpe from Brittany filled with ham, Emmental, and a runny egg cooked directly on the galette.",
-  "prepTime": "10 mins",
-  "cookTime": "10 mins",
-  "difficulty": "Easy",
-  "servings": 2,
+  "description": "A crisp buckwheat crêpe filled with egg, melted cheese and halal turkey slices.",
+  "prepTime": "15 mins",
+  "cookTime": "20 mins",
+  "difficulty": "Medium",
+  "servings": 4,
   "ingredients": [
-    "700g beef chuck",
-    "2 cups brioche",
-    "a handful of sliced shallots",
-    "1 tsp fresh thyme",
-    "2 tbsp extra-virgin olive oil",
-    "a generous handful of button mushrooms",
-    "a handful of fresh parsley, chopped",
-    "unsalted butter, for serving",
-    "1 cup whole milk"
+    "250 g buckwheat flour (about 2 cups)",
+    "500 ml water (2 cups)",
+    "5 g fine salt (1 tsp)",
+    "4 eggs",
+    "160 g halal turkey slices",
+    "160 g grated Emmental cheese (about 1½ cups)",
+    "30 g butter, plus extra for the pan (2 tbsp)",
+    "Black pepper, to taste"
   ],
   "instructions": [
-    "Prepare the brioche base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the fresh mussels, celery stalks, minced garlic, and cracked black peppercorns, mixing well so everything is evenly seasoned.",
-    "Heat unsalted butter in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the brioche until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the fresh mussels mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the brioche with the filling, a spoonful of Gruyère cheese, and a scattering of parsley.",
-    "Add a final touch of crème fraîche for extra flavor and texture.",
-    "Serve immediately while hot, with extra Gruyère cheese on the side for dipping or drizzling."
+    "Whisk the buckwheat flour and salt in a large bowl. Gradually whisk in the water until smooth.",
+    "Cover the batter and rest it for at least 30 minutes.",
+    "Heat a wide nonstick pan over medium-high heat and lightly butter it.",
+    "Pour in a ladleful of batter, swirling the pan to make a thin layer. Cook until the edges lift and the underside is lightly browned, about 2 minutes.",
+    "Flip the galette. Add turkey slices and cheese over one half, then crack an egg into the center. Season with pepper.",
+    "Fold the uncovered edges inward around the filling, leaving the egg yolk visible. Cook until the cheese melts and the egg white sets, then serve hot. Repeat with the remaining batter and fillings."
   ],
   "tips": [
-    "Double the Gruyère cheese so you have plenty for dipping — it tends to disappear fast.",
-    "Keep the unsalted butter hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "Resting the batter helps the flour hydrate and makes the galettes easier to handle.",
+    "Keep the pan well heated so each galette browns quickly without becoming dry.",
+    "For an evenly set egg, cover the pan briefly while the galette cooks."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

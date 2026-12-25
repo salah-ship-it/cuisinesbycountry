@@ -1,38 +1,41 @@
 {
   "slug": "dan-dan-noodles",
   "name": "Dan Dan Noodles",
-  "description": "Sichuan wheat noodles in a sesame and chili oil sauce topped with crispy pork mince and preserved Yibin vegetables.",
-  "prepTime": "15 mins",
-  "cookTime": "15 mins",
+  "description": "Chewy wheat noodles are served with a savory, spicy sesame sauce, halal ground beef, preserved mustard greens, and scallions.",
+  "prepTime": "20 mins",
+  "cookTime": "20 mins",
   "difficulty": "Medium",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "600g beef sirloin",
-    "2 cups steamed buns",
-    "a handful of crushed Sichuan peppercorns",
-    "1/2 tsp chili oil",
-    "2 tbsp toasted sesame oil",
-    "1 cup carrots, sliced",
-    "a handful of fresh chives, chopped",
-    "black vinegar, to taste",
-    "1 cup chicken stock",
-    "1 1/2 tsp white pepper"
+    "400 g (14 oz) dried wheat noodles",
+    "250 g (9 oz) halal ground beef",
+    "2 tbsp neutral oil",
+    "100 g (3½ oz) preserved mustard greens, finely chopped",
+    "3 tbsp Chinese sesame paste or tahini",
+    "2 tbsp light soy sauce",
+    "2 tbsp Chinese black vinegar",
+    "2 tbsp chili oil, or to taste",
+    "2 garlic cloves, finely grated",
+    "1 tsp ground Sichuan pepper",
+    "250 ml (1 cup) halal chicken stock",
+    "2 scallions, thinly sliced",
+    "1 tsp sugar"
   ],
   "instructions": [
-    "Pat the large prawns dry, season generously with salt, pepper, and doubanjiang (chili bean paste), and let it sit for a few minutes to absorb the flavors.",
-    "Heat toasted sesame oil in a wide pan or heavy pot over medium-high heat and sear the large prawns until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the minced garlic and sliced scallion whites over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the white pepper and shiitake mushrooms, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the large prawns to the pan, pour in the water, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the large prawns is tender and cooked through, roughly 15 mins.",
-    "Stir in the toasted sesame oil, taste, and adjust the seasoning with salt and pepper as needed.",
-    "Scatter over the chives and serve hot alongside wonton wrappers."
+    "Whisk the sesame paste, soy sauce, black vinegar, chili oil, garlic, Sichuan pepper, sugar, and chicken stock in a bowl until smooth.",
+    "Heat the neutral oil in a skillet over medium-high heat. Add the halal ground beef and cook, breaking it up, until browned and cooked through.",
+    "Stir in the preserved mustard greens and cook for 2 minutes. Set the beef mixture aside.",
+    "Cook the noodles according to the package directions. Drain, reserving a little cooking water.",
+    "Divide the sauce among four bowls. Add the hot noodles and toss, loosening the sauce with a splash of noodle water if needed.",
+    "Top each bowl with the beef mixture and sliced scallions. Serve hot."
   ],
   "tips": [
-    "Avoid crowding the pan when searing the large prawns; work in batches so it browns instead of steaming.",
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat."
+    "Stir the sesame sauce again just before serving, as it can thicken while standing.",
+    "Adjust the chili oil to suit your preferred heat level.",
+    "Rinse preserved mustard greens briefly if they taste especially salty."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

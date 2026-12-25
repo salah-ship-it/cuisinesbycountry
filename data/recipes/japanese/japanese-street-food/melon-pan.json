@@ -1,36 +1,42 @@
 {
   "slug": "melon-pan",
   "name": "Melon Pan",
-  "description": "Fluffy soft-centered Japanese sweet bread encased in a thin, crisp cookie crust with a distinctive grid pattern.",
-  "prepTime": "30 mins",
+  "description": "Soft, lightly sweet Japanese buns are wrapped in a crisp cookie layer and scored in a melon-like pattern.",
+  "prepTime": "1 hr 45 mins",
   "cookTime": "15 mins",
   "difficulty": "Medium",
   "servings": 8,
   "ingredients": [
-    "600g large prawns",
-    "1 cup panko breadcrumbs",
-    "1 tbsp sliced scallion whites",
-    "1 tsp white sesame seeds",
-    "3 tbsp neutral vegetable oil",
-    "200g carrots",
-    "a handful of fresh shiso leaves, chopped",
-    "a generous spoonful of bonito flakes"
+    "250 g bread flour (about 2 cups)",
+    "35 g granulated sugar (about 3 tbsp)",
+    "4 g instant yeast (about 1¼ tsp)",
+    "4 g fine salt (about ⅔ tsp)",
+    "150 ml warm milk (⅔ cup)",
+    "50 g beaten egg, divided (about 1 large egg)",
+    "25 g unsalted butter, softened (about 1¾ tbsp), for the dough",
+    "150 g all-purpose flour (about 1¼ cups), for the cookie layer",
+    "50 g unsalted butter, softened (about 3½ tbsp), for the cookie layer",
+    "60 g granulated sugar (about 5 tbsp), for the cookie layer",
+    "2 g baking powder (½ tsp)",
+    "¼ tsp vanilla powder"
   ],
   "instructions": [
-    "Prepare the nori sheets base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the pork loin, shiitake mushrooms, grated fresh ginger, and white sesame seeds, mixing well so everything is evenly seasoned.",
-    "Heat toasted sesame oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the nori sheets until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the pork loin mixture until cooked through and lightly charred at the edges, about 15 mins.",
-    "Assemble by layering the nori sheets with the filling, a spoonful of bonito flakes, and a scattering of mitsuba.",
-    "Add a final touch of sake for extra flavor and texture.",
-    "Serve immediately while hot, with extra bonito flakes on the side for dipping or drizzling."
+    "Mix the bread flour, sugar, yeast, and salt in a large bowl. Add the warm milk and 25 g beaten egg; mix until a rough dough forms.",
+    "Knead for 5 minutes, then work in the dough butter. Knead for another 8–10 minutes, until smooth and elastic.",
+    "Cover the dough and let it rise in a warm place until doubled, about 60–90 minutes.",
+    "Meanwhile, beat the cookie-layer butter and sugar until creamy. Mix in the remaining beaten egg and vanilla powder, then fold in the all-purpose flour and baking powder until a soft dough forms.",
+    "Divide the cookie dough into 8 portions, flatten each between sheets of baking paper into a circle, and chill until firm enough to handle.",
+    "Divide the risen bread dough into 8 pieces, shape into smooth balls, cover, and rest for 10 minutes.",
+    "Wrap a cookie-dough circle around each bun, leaving the base uncovered. Roll each bun in a little sugar, then score a shallow crisscross pattern on top.",
+    "Place the buns on a lined baking tray and let them rise for 30–40 minutes. Bake at 170°C (340°F) for 12–15 minutes, until lightly golden. Cool on a rack."
   ],
   "tips": [
-    "Keep the toasted sesame oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling."
+    "Keep the cookie layer cool while shaping so it is easier to wrap around the buns.",
+    "Score the tops gently; cutting too deeply can cause the cookie layer to split during baking.",
+    "For evenly sized buns, weigh the dough and divide it into 8 equal portions."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

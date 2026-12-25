@@ -1,0 +1,33 @@
+{
+  "slug": "agua-de-sandia",
+  "name": "Agua de Sandía (Watermelon Water)",
+  "description": "A refreshing Mexican drink made by blending ripe watermelon with water, lime, and a little sugar.",
+  "prepTime": "15 mins",
+  "cookTime": "0 mins",
+  "difficulty": "Easy",
+  "servings": 6,
+  "ingredients": [
+    "1.2 kg (2 lb 10 oz) seedless watermelon flesh, cubed",
+    "750 ml (3 cups) cold water",
+    "30 g (2 tbsp) granulated sugar, or to taste",
+    "30 ml (2 tbsp) fresh lime juice",
+    "Ice, for serving"
+  ],
+  "instructions": [
+    "Cut the watermelon into cubes, removing any seeds if needed.",
+    "Blend the watermelon with the water in batches until smooth.",
+    "For a smoother drink, strain the mixture through a fine-mesh sieve into a pitcher.",
+    "Stir in the sugar and lime juice until the sugar dissolves.",
+    "Taste and adjust the sugar or lime juice as desired.",
+    "Chill until cold, or serve immediately over ice."
+  ],
+  "tips": [
+    "Use very ripe, chilled watermelon for the sweetest flavor.",
+    "Add the sugar gradually, since ripe watermelon may need little or none.",
+    "Stir the pitcher before serving, as the drink can separate."
+  ],
+  "cuisineName": "Mexican Cuisine",
+  "categoryName": "Drinks",
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
+}

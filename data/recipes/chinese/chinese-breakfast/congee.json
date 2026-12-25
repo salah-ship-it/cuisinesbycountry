@@ -1,35 +1,35 @@
 {
   "slug": "congee",
   "name": "Congee",
-  "description": "Smooth Cantonese rice porridge slowly cooked until silky, served with century egg, pork slices, and fried dough.",
+  "description": "A gentle Chinese rice porridge simmered until creamy and served with fresh scallions and sesame oil.",
   "prepTime": "5 mins",
-  "cookTime": "1 hr",
+  "cookTime": "1 hr 15 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "600g large prawns",
-    "2 cups wonton wrappers",
-    "2 tsp crushed Sichuan peppercorns",
-    "2 tsp chili oil",
-    "2 tbsp neutral vegetable oil",
-    "a generous handful of bean sprouts",
-    "a handful of fresh chives, chopped",
-    "a generous spoonful of toasted sesame oil",
-    "2 cups water"
+    "200 g (1 cup) jasmine or other long-grain white rice",
+    "2.4 litres (10 cups) water",
+    "15 g (about 1 tbsp) fresh ginger, thinly sliced",
+    "5 g (1 tsp) fine salt, or to taste",
+    "1 g (¼ tsp) ground white pepper",
+    "2 scallions, thinly sliced",
+    "10 ml (2 tsp) toasted sesame oil"
   ],
   "instructions": [
-    "Gather and prep the jasmine rice and pork belly, measuring everything out so it is ready to go.",
-    "Heat toasted sesame oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the crushed Sichuan peppercorns and carrots, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the pork belly, season with star anise, and cook until just done, about 1 hr.",
-    "Warm the jasmine rice alongside, turning once, until heated through and lightly toasted.",
-    "Plate the jasmine rice and spoon the cooked mixture over the top."
+    "Rinse the rice under cool water until the water runs mostly clear, then drain.",
+    "Combine the rice, water, and ginger in a large heavy-bottomed pot.",
+    "Bring to a boil over medium-high heat, stirring occasionally so the rice does not stick.",
+    "Reduce the heat to low and simmer uncovered, stirring every 10 to 15 minutes, until the rice has broken down and the porridge is creamy, about 60 to 75 minutes.",
+    "Stir in the salt and white pepper. Add a little hot water if you prefer a thinner consistency.",
+    "Remove the ginger slices, ladle into bowls, and finish with scallions and sesame oil."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "A squeeze of citrus or a sprinkle of cilantro just before serving brightens up the whole plate."
+    "Stir more often toward the end of cooking, when the rice thickens and can stick to the pot.",
+    "For a quicker cooking time, soak the rinsed rice in water for 30 minutes, then drain before simmering.",
+    "Congee thickens as it cools; loosen leftovers with hot water while reheating."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

@@ -1,0 +1,43 @@
+{
+  "slug": "barbacoa-de-borrego",
+  "name": "Barbacoa de Borrego (Slow-Cooked Lamb)",
+  "description": "Halal lamb is slow-cooked with a fragrant chile and spice marinade until tender enough to shred.",
+  "prepTime": "30 mins",
+  "cookTime": "4 hrs",
+  "difficulty": "Medium",
+  "servings": 6,
+  "ingredients": [
+    "1.8 kg halal lamb shoulder, bone-in (4 lb)",
+    "4 dried guajillo chiles, stemmed and seeded",
+    "2 dried ancho chiles, stemmed and seeded",
+    "4 garlic cloves",
+    "1 medium white onion, roughly chopped",
+    "2 tsp ground cumin",
+    "1 tsp dried Mexican oregano",
+    "2 whole cloves",
+    "1 tsp black peppercorns",
+    "2 tbsp apple cider vinegar",
+    "2 bay leaves",
+    "500 ml halal lamb or beef stock (2 cups)",
+    "2 tsp salt, or to taste",
+    "2 large banana leaves, thawed if frozen (optional)"
+  ],
+  "instructions": [
+    "Heat the oven to 150°C (300°F). Place the dried chiles in a bowl, cover with boiling water, and soak for 15 minutes until softened.",
+    "Drain the chiles, reserving 120 ml (½ cup) of the soaking liquid. Blend the chiles with the garlic, onion, cumin, oregano, cloves, peppercorns, vinegar, salt, and reserved liquid until smooth.",
+    "Rub the chile mixture over the lamb, coating all sides. Let it sit for 20 minutes while you prepare the roasting dish.",
+    "Line a deep, oven-safe dish with banana leaves if using. Add the lamb and bay leaves, then pour the stock around the meat. Fold the leaves over the lamb or cover the dish tightly with a lid or foil.",
+    "Cook for about 4 hours, turning the lamb once halfway through, until very tender and easy to pull apart with a fork.",
+    "Transfer the lamb to a board and shred it, discarding bones and bay leaves. Skim excess fat from the cooking liquid, then stir some of the liquid into the shredded lamb to moisten it.",
+    "Serve hot with the remaining cooking juices."
+  ],
+  "tips": [
+    "For deeper flavor, marinate the coated lamb, covered, in the refrigerator for up to 12 hours; bring it close to room temperature before cooking.",
+    "If the cooking liquid reduces too much, add a little hot stock or water and keep the dish tightly covered.",
+    "Serve with warm corn tortillas, chopped onion, cilantro, and lime wedges."
+  ],
+  "cuisineName": "Mexican Cuisine",
+  "categoryName": "Main Dishes",
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
+}

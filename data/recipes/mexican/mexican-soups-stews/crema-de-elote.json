@@ -1,35 +1,39 @@
 {
   "slug": "crema-de-elote",
   "name": "Crema de Elote",
-  "description": "A velvety sweet corn cream soup blended with butter, epazote, and a swirl of crema for a rich autumn bowl.",
-  "prepTime": "10 mins",
+  "description": "A smooth Mexican sweet-corn soup blended with onion, garlic, and cream.",
+  "prepTime": "15 mins",
   "cookTime": "25 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "1 kg chicken thighs",
-    "1 cup bolillo rolls",
-    "1 tbsp rehydrated dried chilies",
-    "1/2 tsp smoked paprika",
-    "2 tbsp lard",
-    "200g red bell peppers",
-    "a handful of fresh cilantro, chopped",
-    "toasted pumpkin seeds, for serving",
-    "1 cup beef stock"
+    "600 g fresh sweet corn kernels (about 4 cups), cut from 4–5 ears",
+    "30 g unsalted butter (2 tbsp)",
+    "100 g white onion, roughly chopped (about ¾ cup)",
+    "2 garlic cloves, peeled",
+    "750 ml vegetable stock (3 cups)",
+    "120 ml whole milk (½ cup)",
+    "120 ml heavy cream (½ cup)",
+    "½ tsp fine salt, plus more to taste",
+    "¼ tsp ground black pepper",
+    "2 tbsp chopped fresh cilantro, for serving",
+    "60 g queso fresco, crumbled (½ cup), for serving"
   ],
   "instructions": [
-    "Heat neutral vegetable oil in a large pot over medium heat and cook the rehydrated dried chilies and finely chopped white onion gently until soft and fragrant.",
-    "Stir in the chili powder and ground cumin, toasting briefly until the kitchen fills with their aroma.",
-    "Add the ground beef and ripe tomatoes, stirring well to coat everything in the spiced base.",
-    "Pour in the chicken stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the ground beef is tender, about 25 mins.",
-    "Stir in the bolillo rolls and continue simmering for a few minutes more, until heated through."
+    "Melt the butter in a large saucepan over medium heat. Add the onion and cook for 4–5 minutes, stirring occasionally, until softened.",
+    "Add the garlic and corn, then cook for 3 minutes, stirring to coat the kernels in butter.",
+    "Pour in the vegetable stock. Bring to a gentle boil, then reduce the heat and simmer uncovered for 12–15 minutes, until the corn is tender.",
+    "Let the soup cool briefly, then blend until smooth. Work in batches if needed, and take care when blending hot liquid.",
+    "Return the soup to the saucepan. Stir in the milk, cream, salt, and pepper, and warm gently without boiling.",
+    "Taste and adjust the seasoning. Serve hot, topped with cilantro and crumbled queso fresco."
   ],
   "tips": [
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving."
+    "For an especially silky texture, pass the blended soup through a fine-mesh sieve.",
+    "If using frozen corn, thaw it first and simmer the soup until the kernels are tender.",
+    "Add a splash of stock or milk when reheating if the soup has thickened."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

@@ -1,39 +1,39 @@
 {
   "slug": "pain-au-chocolat",
   "name": "Pain au Chocolat",
-  "description": "A rectangular flaky puff pastry encasing two dark chocolate batons, buttery and warm from the boulangerie oven.",
-  "prepTime": "30 mins",
-  "cookTime": "20 mins",
+  "description": "Flaky, golden French pastries made with buttery laminated dough and filled with dark chocolate.",
+  "prepTime": "3 hrs",
+  "cookTime": "18 mins",
   "difficulty": "Hard",
-  "servings": 8,
+  "servings": 12,
   "ingredients": [
-    "500g beef chuck",
-    "1 cup puff pastry",
-    "a handful of sliced shallots",
-    "a pinch of grated nutmeg",
-    "3 tbsp unsalted butter",
-    "a generous handful of ripe tomatoes",
-    "a handful of fresh tarragon, chopped",
-    "a generous spoonful of cognac",
-    "500ml whole milk",
-    "a pinch of herbes de Provence",
-    "2 button mushrooms, chopped"
+    "500 g strong white bread flour (about 4 cups)",
+    "250 ml cold whole milk (1 cup)",
+    "50 g granulated sugar (¼ cup)",
+    "10 g instant yeast (about 1 tbsp)",
+    "10 g fine salt (about 1¾ tsp)",
+    "50 g unsalted butter, softened (3½ tbsp)",
+    "250 g cold unsalted butter for laminating (1 cup plus 2 tbsp)",
+    "200 g dark chocolate, cut into 24 narrow batons (7 oz)",
+    "1 large egg, beaten, for egg wash"
   ],
   "instructions": [
-    "Prepare the baguette base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the fresh mussels, button mushrooms, sliced shallots, and herbes de Provence, mixing well so everything is evenly seasoned.",
-    "Heat unsalted butter in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the baguette until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the fresh mussels mixture until cooked through and lightly charred at the edges, about 20 mins.",
-    "Assemble by layering the baguette with the filling, a spoonful of crème fraîche, and a scattering of tarragon.",
-    "Add a final touch of lemon zest for extra flavor and texture."
+    "Mix the flour, sugar, yeast, and salt in a large bowl. Add the cold milk and softened butter; mix until a rough dough forms.",
+    "Knead for 5–7 minutes until smooth. Shape into a rectangle, wrap, and chill for 1 hour.",
+    "Place the laminating butter between sheets of baking paper and pound or roll it into a flat rectangle about 20 × 15 cm (8 × 6 in). Chill until firm but pliable.",
+    "Roll the dough into a rectangle about 40 × 20 cm (16 × 8 in). Place the butter in the center and fold the dough over it to enclose it completely.",
+    "Roll the dough into a long rectangle, then fold it into thirds like a letter. Wrap and chill for 30 minutes. Repeat the rolling, folding, and chilling twice more.",
+    "Roll the dough into a rectangle about 30 × 40 cm (12 × 16 in), then cut it into 12 rectangles. Place two chocolate batons near one short edge of each piece and roll the dough around them.",
+    "Arrange the pastries seam-side down on lined baking trays. Cover loosely and let rise in a warm place for 1½–2 hours, until puffy. Heat the oven to 200°C (400°F).",
+    "Brush with beaten egg and bake for 15–18 minutes, until deeply golden and crisp. Cool briefly on a rack before serving."
   ],
   "tips": [
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Double the crème fraîche so you have plenty for dipping — it tends to disappear fast.",
-    "Keep the unsalted butter hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "Keep the dough and butter cool while rolling; if either becomes soft, chill it before continuing.",
+    "Use chocolate batons or evenly sized pieces so each pastry has chocolate distributed through the center.",
+    "Leave plenty of space between pastries on the trays so they can expand as they rise and bake."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

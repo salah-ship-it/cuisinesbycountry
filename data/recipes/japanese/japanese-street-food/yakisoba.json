@@ -1,36 +1,41 @@
 {
   "slug": "yakisoba",
   "name": "Yakisoba",
-  "description": "Stir-fried buckwheat noodles tossed with pork, cabbage, and a tangy Worcester-based sauce, topped with pickled ginger.",
-  "prepTime": "10 mins",
-  "cookTime": "10 mins",
+  "description": "Stir-fried wheat noodles with halal chicken, crisp vegetables, and a savory-sweet sauce.",
+  "prepTime": "20 mins",
+  "cookTime": "15 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 3,
   "ingredients": [
-    "400g firm tofu",
-    "400g ramen noodles",
-    "1 tbsp grated fresh ginger",
-    "a pinch of white sesame seeds",
-    "1/4 cup neutral vegetable oil",
-    "200g napa cabbage",
-    "a handful of fresh chives, chopped",
-    "toasted sesame oil, to taste"
+    "500 g fresh yakisoba wheat noodles",
+    "250 g halal chicken thighs, thinly sliced",
+    "2 tbsp neutral cooking oil",
+    "150 g cabbage, roughly chopped",
+    "1 small onion (about 100 g), thinly sliced",
+    "1 medium carrot (about 80 g), cut into thin matchsticks",
+    "100 g bean sprouts",
+    "3 tbsp soy sauce",
+    "2 tbsp oyster sauce",
+    "2 tbsp tomato ketchup",
+    "1 tbsp rice vinegar",
+    "1 tsp sugar"
   ],
   "instructions": [
-    "Prepare the soba noodles base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the fresh salmon fillets, scallions, minced garlic, and wasabi paste, mixing well so everything is evenly seasoned.",
-    "Heat toasted sesame oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the soba noodles until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the fresh salmon fillets mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the soba noodles with the filling, a spoonful of pickled ginger, and a scattering of chives.",
-    "Add a final touch of toasted sesame oil for extra flavor and texture."
+    "Stir together the soy sauce, oyster sauce, ketchup, rice vinegar, and sugar in a small bowl.",
+    "Loosen the noodles according to the package directions. Drain well if needed.",
+    "Heat 1 tablespoon of oil in a large pan or wok over medium-high heat. Add the chicken and stir-fry until cooked through, about 5–7 minutes. Transfer to a plate.",
+    "Add the remaining oil to the pan. Stir-fry the onion and carrot for 2 minutes.",
+    "Add the cabbage and stir-fry for 2–3 minutes, until just tender.",
+    "Return the chicken to the pan and add the noodles and sauce.",
+    "Toss everything together for 2–3 minutes, until the noodles are hot and evenly coated. Fold in the bean sprouts and cook for 1 minute before serving."
   ],
   "tips": [
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Double the pickled ginger so you have plenty for dipping — it tends to disappear fast.",
-    "Keep the toasted sesame oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "Use a wide pan and cook in batches if needed so the ingredients sear rather than steam.",
+    "If the noodles stick together, loosen them with a small splash of water before adding them to the pan.",
+    "Taste the sauce before tossing and adjust the sweetness or tang with a little extra sugar or rice vinegar."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

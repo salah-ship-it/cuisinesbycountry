@@ -1,37 +1,43 @@
 {
   "slug": "birria",
   "name": "Birria de Res",
-  "description": "Jalisco-style beef slow-cooked in a dried chili adobo until falling apart, served in its rich consommé broth.",
-  "prepTime": "30 mins",
+  "description": "Tender halal beef simmers in a rich, gently spiced chile broth with tomatoes, garlic, and warm spices.",
+  "prepTime": "25 mins",
   "cookTime": "3 hrs",
-  "difficulty": "Hard",
-  "servings": 8,
+  "difficulty": "Medium",
+  "servings": 6,
   "ingredients": [
-    "600g black beans",
-    "400g masa dough",
-    "a handful of minced garlic",
-    "1/2 tsp smoked paprika",
-    "1/4 cup neutral vegetable oil",
-    "200g red bell peppers",
-    "a handful of fresh epazote, chopped",
-    "toasted pumpkin seeds, for serving",
-    "400ml orange juice"
+    "1.5 kg halal beef chuck, cut into large pieces (3 lb)",
+    "3 dried guajillo chiles, stemmed and seeded",
+    "2 dried ancho chiles, stemmed and seeded",
+    "400 g ripe tomatoes (about 3 medium)",
+    "1 medium white onion, quartered",
+    "5 garlic cloves, peeled",
+    "30 ml apple cider vinegar (2 tbsp)",
+    "1 tsp ground cumin",
+    "1 tsp dried Mexican oregano",
+    "¼ tsp ground cinnamon and 2 whole cloves",
+    "1 bay leaf",
+    "1.5 L halal beef stock (6 cups)",
+    "2 tsp fine salt, or to taste",
+    "Chopped white onion, chopped cilantro, and lime wedges, for serving"
   ],
   "instructions": [
-    "Heat olive oil in a large pot over medium heat and cook the minced garlic and rehydrated dried chilies gently until soft and fragrant.",
-    "Stir in the ground cinnamon and dried oregano, toasting briefly until the kitchen fills with their aroma.",
-    "Add the pork shoulder and tomatillos, stirring well to coat everything in the spiced base.",
-    "Pour in the orange juice, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the pork shoulder is tender, about 3 hrs.",
-    "Stir in the pinto beans and continue simmering for a few minutes more, until heated through.",
-    "Finish with the Mexican crema and adjust the seasoning to taste."
+    "Toast the dried chiles in a dry skillet over medium heat for about 20 seconds per side, just until fragrant. Transfer them to a bowl, cover with hot water, and soak for 15 minutes.",
+    "Char the tomatoes and onion in the same skillet, turning occasionally, until softened and lightly blistered.",
+    "Drain the chiles and blend them with the tomatoes, onion, garlic, vinegar, cumin, oregano, cinnamon, cloves, and 250 ml of the stock until smooth.",
+    "Put the beef in a large pot and pour the chile mixture over it. Add the remaining stock, bay leaf, and salt; stir to coat the beef.",
+    "Bring to a gentle simmer, cover, and cook over low heat for about 2½ to 3 hours, until the beef is very tender.",
+    "Remove the beef and bay leaf. Shred the beef with two forks, then return it to the pot and stir. Taste and adjust the salt.",
+    "Serve hot in bowls, topped with chopped onion and cilantro, with lime wedges on the side."
   ],
   "tips": [
-    "Taste and adjust the seasoning right at the end — the orange juice reduces as it simmers, concentrating the flavor.",
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving."
+    "Keep the pot at a gentle simmer so the beef becomes tender without the broth reducing too quickly.",
+    "For a smoother broth, strain the blended chile mixture before adding it to the pot.",
+    "Make the stew a day ahead and refrigerate it; reheat gently and finish with fresh onion, cilantro, and lime."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

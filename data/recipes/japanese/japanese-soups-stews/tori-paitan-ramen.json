@@ -1,0 +1,41 @@
+{
+  "slug": "tori-paitan-ramen",
+  "name": "Tori Paitan Ramen (Creamy Chicken Ramen)",
+  "description": "A rich, cloudy chicken broth served with ramen noodles, tender chicken, and classic Japanese-style toppings.",
+  "prepTime": "25 mins",
+  "cookTime": "3 hrs",
+  "difficulty": "Medium",
+  "servings": 4,
+  "ingredients": [
+    "1.5 kg halal chicken carcasses and wings, chopped into smaller pieces",
+    "2.5 litres water, plus extra as needed",
+    "1 large onion, halved",
+    "40 g fresh ginger, sliced",
+    "6 garlic cloves, lightly crushed",
+    "1 piece kombu, about 10 g",
+    "60 ml halal-certified soy sauce",
+    "1 tsp fine salt, or to taste",
+    "400 g halal-certified ramen noodles",
+    "300 g halal chicken thighs, boneless and skinless",
+    "2 eggs",
+    "2 spring onions, thinly sliced",
+    "1 tbsp toasted sesame oil"
+  ],
+  "instructions": [
+    "Place the chicken carcasses and wings in a large pot and cover with cold water. Bring to a boil, simmer for 5 minutes, then drain and rinse the chicken pieces and pot.",
+    "Return the chicken to the clean pot and add 2.5 litres fresh water. Bring to a boil, skim the surface, then simmer vigorously for 2 hours, topping up with hot water as needed to keep the chicken covered.",
+    "Add the onion, ginger, garlic, and kombu. Simmer for 45 minutes, then remove the kombu. Continue simmering vigorously for 15 minutes, stirring occasionally to help create a cloudy, creamy broth.",
+    "Meanwhile, cook the chicken thighs in a covered pan over medium-low heat until fully cooked, turning once. Rest for 5 minutes, then slice. Boil the eggs for 7 minutes, cool in cold water, peel, and halve.",
+    "Strain the broth, pressing the solids gently to extract their liquid. Whisk the broth vigorously or blend briefly until emulsified. Stir in the soy sauce, salt, and sesame oil, then taste and adjust the seasoning.",
+    "Cook the ramen noodles according to the package directions and drain. Divide among four bowls, pour over the hot broth, and top with sliced chicken, halved eggs, and spring onions."
+  ],
+  "tips": [
+    "Keep the broth at a lively simmer so the chicken fat and stock emulsify into a creamy texture.",
+    "Use halal-certified noodles and soy sauce, and check their ingredient labels before cooking.",
+    "For a smoother broth, blend it in batches and take care not to overfill the blender."
+  ],
+  "cuisineName": "Japanese Cuisine",
+  "categoryName": "Soups & Stews",
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
+}

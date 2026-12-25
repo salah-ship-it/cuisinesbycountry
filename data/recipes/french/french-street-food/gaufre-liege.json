@@ -1,36 +1,38 @@
 {
   "slug": "gaufre-liege",
   "name": "Gaufre de Liège",
-  "description": "A caramelized yeasted Belgian-style waffle studded with pearl sugar, eaten warm from a street iron.",
-  "prepTime": "20 mins",
+  "description": "A rich, yeast-raised Belgian waffle with a soft center and crisp, caramelized pearl sugar.",
+  "prepTime": "1 hr 45 mins",
   "cookTime": "20 mins",
   "difficulty": "Medium",
-  "servings": 6,
+  "servings": 8,
   "ingredients": [
-    "500g chicken thighs",
-    "400g baguette",
-    "2 tbsp sliced leeks",
-    "2 tsp grated nutmeg",
-    "2 tbsp extra-virgin olive oil",
-    "a generous handful of button mushrooms",
-    "a handful of fresh chives, chopped",
-    "Dijon mustard, for serving"
+    "500 g (4 cups) all-purpose flour",
+    "120 ml (½ cup) lukewarm milk",
+    "7 g (2¼ tsp) active dry yeast",
+    "50 g (¼ cup) granulated sugar",
+    "2 large eggs, room temperature",
+    "200 g (14 tbsp) unsalted butter, softened",
+    "1 tsp vanilla powder",
+    "½ tsp fine salt",
+    "200 g (1 cup) Belgian pearl sugar"
   ],
   "instructions": [
-    "Prepare the brioche base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the pork lardons, shallots, minced garlic, and fresh thyme, mixing well so everything is evenly seasoned.",
-    "Heat unsalted butter in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the brioche until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the pork lardons mixture until cooked through and lightly charred at the edges, about 20 mins.",
-    "Assemble by layering the brioche with the filling, a spoonful of cognac, and a scattering of chervil.",
-    "Add a final touch of unsalted butter for extra flavor and texture."
+    "Stir the yeast and a pinch of the granulated sugar into the lukewarm milk. Leave for 5–10 minutes, until foamy.",
+    "Combine the flour, remaining sugar, vanilla powder, and salt in a large bowl. Add the yeast mixture and eggs, then mix until a rough dough forms.",
+    "Knead for about 5 minutes, then work in the softened butter a few pieces at a time. Continue kneading until the dough is smooth and elastic.",
+    "Cover the bowl and let the dough rise in a warm place until doubled, about 1 hour.",
+    "Gently knead in the pearl sugar, distributing it evenly. Divide the dough into 8 portions and rest them, covered, for 15 minutes.",
+    "Preheat a waffle iron to medium heat and lightly grease it if needed. Cook each portion for about 3–5 minutes, until golden and caramelized.",
+    "Carefully remove the waffles and let them cool briefly on a rack before serving."
   ],
   "tips": [
-    "Double the cognac so you have plenty for dipping — it tends to disappear fast.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Keep the unsalted butter hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "Use softened, not melted, butter so the dough stays supple and the waffles hold their shape.",
+    "Pearl sugar can caramelize quickly; wipe the waffle iron between batches if sugar builds up.",
+    "Cook a small test portion first and adjust the iron’s heat to get a golden exterior without scorching."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

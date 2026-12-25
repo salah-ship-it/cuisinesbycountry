@@ -1,36 +1,41 @@
 {
   "slug": "cassata",
   "name": "Cassata Siciliana",
-  "description": "A festive Sicilian sponge cake soaked in liqueur and filled with sweetened ricotta, marzipan, and candied fruits.",
-  "prepTime": "60 mins",
-  "cookTime": "30 mins",
+  "description": "A layered sponge cake filled with sweetened sheep’s-milk ricotta, candied fruit, and chocolate, then covered with almond paste and sugar icing.",
+  "prepTime": "45 mins",
+  "cookTime": "25 mins",
   "difficulty": "Hard",
-  "servings": 12,
+  "servings": 10,
   "ingredients": [
-    "700g ground pork",
-    "300g ciabatta bread",
-    "1 tbsp sliced leeks",
-    "1 1/2 tsp red pepper flakes",
-    "1/4 cup extra-virgin olive oil",
-    "200g baby spinach",
-    "a handful of fresh rosemary, chopped",
-    "Parmesan cheese, for serving"
+    "4 large eggs",
+    "120 g (½ cup) granulated sugar for the sponge",
+    "120 g (1 cup) all-purpose flour, sifted",
+    "700 g (1½ lb) sheep’s-milk ricotta, well drained",
+    "200 g (1 cup) granulated sugar for the filling",
+    "100 g (3½ oz) mixed candied citrus peel, finely chopped, plus extra for decoration",
+    "50 g (⅓ cup) dark chocolate chips",
+    "300 g (10½ oz) green almond paste or marzipan",
+    "250 g (2 cups) powdered sugar",
+    "45–60 ml (3–4 tbsp) water, as needed for the icing",
+    "1 vanilla bean, seeds scraped",
+    "Zest of 1 lemon"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with unsalted butter.",
-    "In a large bowl, whisk together the arborio rice and fennel seeds until evenly combined.",
-    "In a separate bowl, blend the pine nuts with the whole milk until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 30 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with parsley or a dusting of extra-virgin olive oil.",
-    "Slice or portion into servings and serve."
+    "Heat the oven to 180°C (350°F). Line the base of a 23 cm (9-inch) round cake pan with baking paper and grease the sides.",
+    "Beat the eggs and sponge sugar until very thick, pale, and ribbon-like, about 8 minutes. Fold in the sifted flour gently in two additions.",
+    "Pour the batter into the pan and bake for 20–25 minutes, until golden and a skewer comes out clean. Cool completely, then slice horizontally into two even layers.",
+    "Beat the drained ricotta with the filling sugar, vanilla seeds, and lemon zest until smooth. Fold in the chopped candied peel and chocolate chips.",
+    "Roll the almond paste into a thin sheet and line the sides of a 23 cm (9-inch) springform pan. Trim as needed. Place one sponge layer in the base.",
+    "Spread the ricotta filling evenly over the sponge, top with the second layer, and cover. Chill for at least 6 hours, or until firm.",
+    "Turn the cake out onto a serving plate. Mix the powdered sugar with water a little at a time to make a thick, smooth icing, then spread it over the top. Decorate with candied fruit and let the icing set before slicing."
   ],
   "tips": [
-    "Bring your pine nuts to room temperature before mixing for a smoother, more even texture.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack."
+    "Drain the ricotta in a fine sieve in the refrigerator for several hours so the filling stays thick.",
+    "Fold the flour into the beaten eggs gently to keep the sponge light.",
+    "Chill the assembled cake thoroughly before turning it out for cleaner layers and easier slicing."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

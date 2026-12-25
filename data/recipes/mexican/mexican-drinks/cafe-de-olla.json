@@ -1,0 +1,34 @@
+{
+  "slug": "cafe-de-olla",
+  "name": "Café de Olla",
+  "description": "A warmly spiced Mexican coffee sweetened with piloncillo and infused with cinnamon.",
+  "prepTime": "5 mins",
+  "cookTime": "10 mins",
+  "difficulty": "Easy",
+  "servings": 4,
+  "ingredients": [
+    "1 litre water (4¼ cups)",
+    "80 g piloncillo, roughly chopped (about ⅓ cup packed)",
+    "1 Mexican cinnamon stick, about 8 g (3 in)",
+    "45 g coarsely ground coffee (about ½ cup)",
+    "2 whole cloves",
+    "1 strip orange peel, about 5 cm (2 in), optional"
+  ],
+  "instructions": [
+    "Add the water, piloncillo, cinnamon, cloves, and orange peel to a saucepan.",
+    "Bring to a gentle simmer, stirring until the piloncillo dissolves.",
+    "Simmer for 5 minutes to infuse the spices.",
+    "Remove the saucepan from the heat and stir in the ground coffee.",
+    "Steep for 5 minutes, then strain through a fine-mesh sieve into cups or a heatproof serving pot.",
+    "Serve hot."
+  ],
+  "tips": [
+    "For a stronger brew, steep the coffee for an extra minute before straining.",
+    "Adjust the piloncillo to taste, especially if serving with sweet pastries.",
+    "Strain carefully to keep coffee grounds out of the cups."
+  ],
+  "cuisineName": "Mexican Cuisine",
+  "categoryName": "Drinks",
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
+}

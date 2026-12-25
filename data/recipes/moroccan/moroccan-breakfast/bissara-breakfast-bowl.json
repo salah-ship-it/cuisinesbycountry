@@ -1,39 +1,39 @@
 {
   "slug": "bissara-breakfast-bowl",
   "name": "Bissara Breakfast Bowl",
-  "description": "A warm bowl of blended fava bean soup topped with cumin, paprika, and a generous pour of olive oil.",
+  "description": "A smooth Moroccan fava bean soup served warm with olive oil, cumin, and crusty bread.",
   "prepTime": "10 mins",
-  "cookTime": "1 hr 30 mins",
+  "cookTime": "1 hr 15 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "600g merguez sausage",
-    "1 cup flatbread",
-    "a handful of finely chopped red onion",
-    "1/2 tsp ground ginger",
-    "3 tbsp butter",
-    "200g red bell peppers",
-    "a handful of fresh mint, chopped",
-    "green olives, for serving",
-    "500ml vegetable stock",
-    "a pinch of saffron threads",
-    "2 red onions, chopped"
+    "300 g dried split fava beans (about 1½ cups), rinsed",
+    "1.5 L water (6 cups), plus more as needed",
+    "3 garlic cloves, peeled",
+    "1 tsp ground cumin, plus extra to serve",
+    "1 tsp sweet paprika",
+    "1 tsp salt, or to taste",
+    "3 tbsp extra-virgin olive oil, plus extra to serve",
+    "¼ tsp cayenne pepper, optional",
+    "1 tbsp fresh lemon juice, optional",
+    "Crusty bread, for serving"
   ],
   "instructions": [
-    "Gather and prep the couscous and lamb shanks, measuring everything out so it is ready to go.",
-    "Heat butter in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the finely chopped red onion and butternut squash, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the lamb shanks, season with ground cumin, and cook until just done, about 1 hr 30 mins.",
-    "Warm the couscous alongside, turning once, until heated through and lightly toasted.",
-    "Plate the couscous and spoon the cooked mixture over the top.",
-    "Drizzle with honey and finish with a sprinkle of parsley.",
-    "Serve immediately while everything is warm."
+    "Rinse the split fava beans well and check for any debris.",
+    "Add the beans, water, and garlic to a large pot. Bring to a boil, skimming any foam from the surface.",
+    "Reduce the heat, cover partially, and simmer until the beans are very tender, about 60–75 minutes. Stir occasionally and add water if needed.",
+    "Stir in the cumin, paprika, salt, and cayenne, if using.",
+    "Blend until smooth with an immersion blender, or carefully transfer in batches to a blender.",
+    "Stir in the olive oil and lemon juice, if using. Add a little hot water to reach a thick, spoonable consistency.",
+    "Ladle into bowls and finish with a drizzle of olive oil and a pinch of cumin. Serve warm with crusty bread."
   ],
   "tips": [
-    "A squeeze of citrus or a sprinkle of parsley just before serving brightens up the whole plate.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast."
+    "For a quicker cook, soak the beans in plenty of water overnight and drain before cooking.",
+    "Bissara thickens as it cools; loosen leftovers with a splash of hot water while reheating.",
+    "Adjust the cumin and cayenne at the table to suit your taste."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

@@ -1,40 +1,38 @@
 {
   "slug": "tangyuan",
   "name": "Tangyuan",
-  "description": "Glutinous rice balls filled with black sesame or peanut paste, served in a sweet ginger broth at the Lantern Festival.",
-  "prepTime": "20 mins",
-  "cookTime": "10 mins",
+  "description": "Soft glutinous rice balls filled with sweet black sesame and served in a light ginger syrup.",
+  "prepTime": "35 mins",
+  "cookTime": "15 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "700g firm tofu",
-    "2 cups wonton wrappers",
-    "a handful of minced garlic",
-    "1 1/2 tsp star anise",
-    "2 tbsp neutral vegetable oil",
-    "200g bok choy",
-    "a handful of fresh cilantro, chopped",
-    "soy sauce, for serving",
-    "500ml pork stock",
-    "2 tsp five-spice powder",
-    "200g bamboo shoots",
-    "toasted sesame oil, for serving"
+    "120 g black sesame seeds",
+    "70 g granulated sugar",
+    "45 g unsalted butter, softened",
+    "250 g glutinous rice flour",
+    "190 ml warm water, plus extra as needed",
+    "1.2 litres water, for the syrup",
+    "30 g fresh ginger, sliced",
+    "60 g rock sugar"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with neutral vegetable oil.",
-    "In a large bowl, whisk together the jasmine rice and five-spice powder until evenly combined.",
-    "In a separate bowl, blend the toasted sesame seeds with the water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 10 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with chives or a dusting of black vinegar.",
-    "Slice or portion into servings and serve."
+    "Toast the sesame seeds in a dry pan over medium-low heat for 3–5 minutes, stirring until fragrant. Cool completely.",
+    "Grind the sesame seeds with the granulated sugar until finely ground. Mix in the softened butter, then chill the filling for 15 minutes until firm enough to shape.",
+    "Divide the filling into 16 small portions and roll each into a ball. Keep chilled while making the dough.",
+    "Put the glutinous rice flour in a bowl. Gradually add the warm water, mixing and kneading until a soft, smooth dough forms. Add a little extra water if it feels dry.",
+    "Divide the dough into 16 portions. Flatten each portion, place a sesame filling ball in the centre, and pinch the dough closed around it. Roll gently into a smooth ball.",
+    "Bring 1.2 litres of water, the ginger, and rock sugar to a simmer. Stir until the sugar dissolves, then simmer for 5 minutes.",
+    "Bring a separate pot of water to a gentle boil. Add the tangyuan in batches and cook until they float, then continue cooking for 1 minute.",
+    "Lift the tangyuan into serving bowls and ladle over the warm ginger syrup."
   ],
   "tips": [
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Keep the dough covered while shaping so it does not dry out and crack.",
+    "If a ball splits, patch it with a small piece of dough before cooking.",
+    "Cook tangyuan gently and avoid overcrowding the pot."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

@@ -1,37 +1,37 @@
 {
   "slug": "omelette-fines-herbes",
   "name": "Omelette aux Fines Herbes",
-  "description": "A softly set, barely rolled French omelette flecked with chervil, tarragon, chives, and flat-leaf parsley.",
-  "prepTime": "5 mins",
-  "cookTime": "3 mins",
-  "difficulty": "Medium",
-  "servings": 1,
+  "description": "A tender French omelette filled with finely chopped parsley, chives, chervil, and tarragon.",
+  "prepTime": "10 mins",
+  "cookTime": "5 mins",
+  "difficulty": "Easy",
+  "servings": 2,
   "ingredients": [
-    "500g sea bass fillets",
-    "400g arborio rice",
-    "2 tsp sliced leeks",
-    "1/2 tsp herbes de Provence",
-    "1/4 cup unsalted butter",
-    "200g celery stalks",
-    "a handful of fresh tarragon, chopped",
-    "Dijon mustard, for serving",
-    "2 cups dry red wine"
+    "4 large eggs",
+    "15 ml (1 tbsp) water",
+    "15 g (1 tbsp) unsalted butter",
+    "1 tbsp finely chopped fresh parsley",
+    "1 tbsp finely chopped fresh chives",
+    "1 tsp finely chopped fresh chervil",
+    "1 tsp finely chopped fresh tarragon",
+    "1/4 tsp fine salt",
+    "1/8 tsp freshly ground black pepper"
   ],
   "instructions": [
-    "Gather and prep the puff pastry and sea bass fillets, measuring everything out so it is ready to go.",
-    "Heat extra-virgin olive oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced leeks and shallots, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the sea bass fillets, season with cracked black peppercorns, and cook until just done, about 3 mins.",
-    "Warm the puff pastry alongside, turning once, until heated through and lightly toasted.",
-    "Plate the puff pastry and spoon the cooked mixture over the top.",
-    "Drizzle with lemon zest and finish with a sprinkle of parsley."
+    "Finely chop the parsley, chives, chervil, and tarragon.",
+    "In a bowl, beat the eggs with the water, salt, and pepper just until blended.",
+    "Stir the chopped herbs into the eggs.",
+    "Melt the butter in a nonstick skillet over medium-low heat, tilting the pan to coat the base.",
+    "Pour in the egg mixture and let it begin to set around the edges, then gently draw the cooked edges toward the center while tilting the skillet so uncooked egg flows underneath.",
+    "When the omelette is softly set but still slightly moist on top, fold it in half and slide it onto a plate."
   ],
   "tips": [
-    "Keep the heat moderate so the sea bass fillets cooks through gently without drying out or turning rubbery.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Prep the puff pastry and sea bass fillets the night before to make busy mornings much easier."
+    "Keep the heat moderate so the omelette stays tender and lightly colored.",
+    "Chop the herbs finely and add them just before cooking to preserve their fresh flavor.",
+    "Remove the omelette from the pan while its center is still slightly moist; residual heat will finish cooking it."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

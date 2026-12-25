@@ -1,38 +1,39 @@
 {
   "slug": "mochi",
   "name": "Mochi Ice Cream",
-  "description": "Soft, pounded glutinous rice dough wrapped around a ball of ice cream in flavors like matcha, strawberry, and red bean.",
-  "prepTime": "20 mins",
-  "cookTime": "10 mins",
+  "description": "Soft, chewy rice-dough wrappers surround creamy vanilla ice cream for a chilled Japanese-inspired dessert.",
+  "prepTime": "30 mins",
+  "cookTime": "2 mins",
   "difficulty": "Medium",
   "servings": 8,
   "ingredients": [
-    "600g chicken thighs",
-    "400g nori sheets",
-    "1 tbsp sliced scallion whites",
-    "1 tsp wasabi paste",
-    "3 tbsp neutral vegetable oil",
-    "a generous handful of scallions",
-    "a handful of fresh mitsuba, chopped",
-    "a generous spoonful of sake",
-    "500ml chicken stock",
-    "1 tsp cracked black pepper",
-    "1 cup bean sprouts, sliced",
-    "a drizzle of toasted sesame oil"
+    "240 g vanilla ice cream, made with milk, cream, sugar, and vanilla bean",
+    "100 g glutinous rice flour",
+    "50 g granulated sugar",
+    "150 ml water",
+    "30 g cornstarch, for dusting",
+    "300 ml whole milk",
+    "300 ml heavy cream",
+    "75 g granulated sugar",
+    "1 vanilla bean, split and scraped"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with neutral vegetable oil.",
-    "In a large bowl, whisk together the soba noodles and shichimi togarashi until evenly combined.",
-    "In a separate bowl, blend the mirin with the dashi stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 10 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Scoop the ice cream into 8 small balls, about 30 g each. Place them on a lined tray and freeze until very firm, at least 2 hours.",
+    "For homemade vanilla ice cream, warm the milk, cream, 75 g sugar, and vanilla seeds in a saucepan until steaming. Chill completely, churn in an ice cream maker, then freeze until firm before scooping.",
+    "Combine the glutinous rice flour, 50 g sugar, and water in a microwave-safe bowl. Stir until smooth.",
+    "Cover loosely and microwave for 1 minute. Stir, then microwave in 30-second intervals, stirring each time, until the dough is thick, glossy, and translucent.",
+    "Dust a clean surface and rolling pin generously with cornstarch. Turn out the warm dough, dust the top, and roll it to about 3 mm thick.",
+    "Cut the dough into 8 squares, trimming the edges if needed. Let them cool until no longer warm.",
+    "Working with one piece at a time, place a frozen ice cream ball in the center. Gather the dough around it, pinch to seal, and set seam-side down in a paper cup.",
+    "Freeze the finished mochi ice cream until firm, about 1 hour. Let stand at room temperature for a few minutes before serving."
   ],
   "tips": [
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight."
+    "Keep the ice cream balls frozen solid and assemble one at a time so they do not soften.",
+    "Dust your hands and tools well with cornstarch to keep the sticky dough manageable.",
+    "Store the finished mochi in an airtight container in the freezer and let it soften briefly before eating."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

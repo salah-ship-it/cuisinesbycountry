@@ -1,38 +1,37 @@
 {
   "slug": "merguez-sandwich",
   "name": "Merguez Sandwich",
-  "description": "Sizzling spicy merguez sausages tucked into a crusty roll with harissa, tomatoes, and fresh herbs.",
-  "prepTime": "5 mins",
-  "cookTime": "10 mins",
+  "description": "Spicy halal lamb and beef merguez are grilled and served in crusty bread with harissa, roasted peppers, and onion.",
+  "prepTime": "15 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "700g white fish fillets",
-    "1 cup vermicelli noodles",
-    "1 tbsp minced garlic",
-    "a pinch of ground cinnamon",
-    "2 tbsp butter",
-    "a generous handful of zucchini",
-    "a handful of fresh mint, chopped",
-    "a drizzle of pitted dates",
-    "2 cups vegetable stock",
-    "1 tsp ras el hanout"
+    "8 halal lamb and beef merguez sausages (about 600 g)",
+    "4 crusty baguette rolls (about 400 g total)",
+    "2 red bell peppers (about 300 g), sliced",
+    "1 large onion (about 200 g), thinly sliced",
+    "1 tbsp olive oil (15 ml)",
+    "4 tbsp harissa paste (about 60 g), or to taste",
+    "2 tbsp chopped fresh parsley (about 8 g)",
+    "1 lemon, cut into wedges"
   ],
   "instructions": [
-    "Prepare the vermicelli noodles base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the chicken thighs, potatoes, sliced shallots, and ground cinnamon, mixing well so everything is evenly seasoned.",
-    "Heat olive oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the vermicelli noodles until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the chicken thighs mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the vermicelli noodles with the filling, a spoonful of orange blossom water, and a scattering of cilantro.",
-    "Add a final touch of toasted almonds for extra flavor and texture."
+    "Heat a grill pan or outdoor grill over medium heat.",
+    "Toss the sliced peppers and onion with the olive oil.",
+    "Grill the vegetables for 8–10 minutes, turning occasionally, until tender and lightly charred. Set aside.",
+    "Grill the merguez for 8–10 minutes, turning often, until browned and cooked through.",
+    "Warm the rolls briefly on the grill, then split them lengthwise without cutting all the way through.",
+    "Spread harissa inside each roll and fill with the grilled merguez, peppers, and onion.",
+    "Sprinkle with parsley and serve with lemon wedges."
   ],
   "tips": [
-    "Keep the olive oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Double the orange blossom water so you have plenty for dipping — it tends to disappear fast.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling."
+    "Check that the merguez are made with halal-certified lamb and beef.",
+    "Adjust the harissa to taste; it can be quite spicy.",
+    "Warm the rolls just before serving so they stay crisp outside and soft inside."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

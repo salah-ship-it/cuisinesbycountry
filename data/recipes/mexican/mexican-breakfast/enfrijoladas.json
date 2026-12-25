@@ -1,35 +1,39 @@
 {
   "slug": "enfrijoladas",
   "name": "Enfrijoladas",
-  "description": "Corn tortillas dipped in a smooth black bean sauce and folded around chicken or cheese, topped with crema.",
+  "description": "Warm corn tortillas are coated in a smooth black bean sauce and served with fresh cheese, crema, and onion.",
   "prepTime": "15 mins",
-  "cookTime": "15 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "700g white fish fillets",
-    "400g bolillo rolls",
-    "2 tsp minced garlic",
-    "1 1/2 tsp smoked paprika",
-    "3 tbsp olive oil",
-    "2 tomatillos, chopped",
-    "a handful of fresh epazote, chopped",
-    "pickled red onions, for serving",
-    "1 cup chicken stock"
+    "600 g cooked black beans, with 250 ml (1 cup) of their cooking liquid",
+    "1 tbsp vegetable oil",
+    "½ medium white onion, roughly chopped",
+    "2 garlic cloves, peeled",
+    "1 small dried guajillo chile, stemmed and seeded (optional)",
+    "½ tsp ground cumin",
+    "8 corn tortillas",
+    "120 ml (½ cup) Mexican crema or sour cream",
+    "100 g (3½ oz) queso fresco made with microbial rennet, crumbled",
+    "¼ medium white onion, thinly sliced"
   ],
   "instructions": [
-    "Gather and prep the corn tortillas and cured chorizo, measuring everything out so it is ready to go.",
-    "Heat olive oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the finely chopped white onion and tomatillos, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the cured chorizo, season with dried oregano, and cook until just done, about 15 mins.",
-    "Warm the corn tortillas alongside, turning once, until heated through and lightly toasted.",
-    "Plate the corn tortillas and spoon the cooked mixture over the top."
+    "If using the optional guajillo chile, toast it in a dry skillet for a few seconds per side, then soak it in hot water for 10 minutes and drain.",
+    "Heat the oil in a saucepan over medium heat. Add the chopped onion and cook for 4–5 minutes until soft, then add the garlic and cook for 30 seconds.",
+    "Blend the cooked beans with their cooking liquid, the sautéed onion and garlic, the guajillo chile if using, and the cumin until smooth.",
+    "Pour the bean mixture into the saucepan and simmer gently for 8–10 minutes, stirring often. Add a little water if needed; the sauce should be thick but easy to pour.",
+    "Warm the tortillas in a dry skillet until soft and pliable, keeping them covered with a clean towel as you work.",
+    "Dip each tortilla into the warm bean sauce, coating both sides. Fold it in half or roll it up and place it on a serving plate.",
+    "Spoon the remaining sauce over the tortillas and finish with crema, crumbled queso fresco, and sliced onion."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Prep the corn tortillas and cured chorizo the night before to make busy mornings much easier."
+    "Keep the sauce warm over low heat and stir regularly so it stays smooth.",
+    "Warm tortillas just until pliable to help prevent them from cracking when folded.",
+    "For a smoother sauce, strain it after blending."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

@@ -1,38 +1,40 @@
 {
   "slug": "memelas",
   "name": "Memelas",
-  "description": "Oval masa cakes from Mexico City patted thin and topped with frijoles, salsa, and a crumbling of fresh cheese.",
-  "prepTime": "15 mins",
-  "cookTime": "10 mins",
-  "difficulty": "Easy",
+  "description": "Thick, oval corn cakes are griddled until lightly toasted, then topped with refried black beans, salsa, queso fresco, and onion.",
+  "prepTime": "25 mins",
+  "cookTime": "25 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "500g pork shoulder",
-    "300g pinto beans",
-    "a handful of minced garlic",
-    "2 tsp smoked paprika",
-    "2 tbsp olive oil",
-    "a generous handful of white onions",
-    "a handful of fresh oregano, chopped",
-    "pickled red onions, for serving",
-    "2 cups chicken stock"
+    "300 g masa harina (about 2½ cups)",
+    "360 ml warm water (1½ cups), plus more as needed",
+    "½ tsp salt",
+    "240 g cooked black beans (about 1½ cups)",
+    "2 tbsp vegetable oil, divided",
+    "250 g tomatillos, husked and rinsed",
+    "1 jalapeño, stem removed",
+    "100 g queso fresco, crumbled (about 1 cup)",
+    "½ small white onion, finely diced",
+    "10 g fresh cilantro leaves, chopped",
+    "1 lime, cut into wedges"
   ],
   "instructions": [
-    "Prepare the masa dough base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the cured chorizo, jalapeños, minced garlic, and chili powder, mixing well so everything is evenly seasoned.",
-    "Heat olive oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the masa dough until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the cured chorizo mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the masa dough with the filling, a spoonful of pickled red onions, and a scattering of cilantro.",
-    "Add a final touch of lime wedges for extra flavor and texture.",
-    "Serve immediately while hot, with extra pickled red onions on the side for dipping or drizzling."
+    "Combine the masa harina, warm water, and salt in a bowl. Knead until a soft, smooth dough forms; add water a teaspoon at a time if it feels dry. Cover and rest for 10 minutes.",
+    "Simmer the tomatillos and jalapeño in water for 8–10 minutes, until the tomatillos are soft. Drain, then blend with the cilantro and a pinch of salt until smooth.",
+    "Warm 1 tablespoon of oil in a small pan. Add the beans and mash until spreadable, adding a splash of water if needed. Keep warm.",
+    "Divide the dough into 8 equal balls. Flatten each between sheets of plastic or parchment into an oval about 1 cm thick.",
+    "Heat a dry griddle or skillet over medium heat. Cook each oval for about 2 minutes per side, until cooked through and lightly browned.",
+    "While each cake is still warm, pinch its edges to form a shallow rim. Spread a layer of beans over the center.",
+    "Return the memelas to the griddle for 1–2 minutes to warm the toppings. Finish with salsa, queso fresco, diced onion, and lime wedges."
   ],
   "tips": [
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Keep the olive oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "Keep unused dough covered so it stays soft and easy to shape.",
+    "If the edges crack while shaping, knead a little water into the dough.",
+    "Adjust the salsa’s heat by using more or less jalapeño."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

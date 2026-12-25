@@ -1,36 +1,34 @@
 {
   "slug": "chocolat-chaud",
   "name": "Chocolat Chaud",
-  "description": "Rich Parisian-style hot chocolate made with melted dark chocolate and whole milk, thick, intense, and served in a pot.",
+  "description": "A rich French-style hot chocolate made by gently melting dark chocolate into warm milk.",
   "prepTime": "5 mins",
   "cookTime": "10 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "1 kg chicken thighs",
-    "400g brioche",
-    "1 tbsp sliced shallots",
-    "1 1/2 tsp cracked black peppercorns",
-    "2 tbsp extra-virgin olive oil",
-    "1 cup carrots, sliced",
-    "a handful of fresh chervil, chopped",
-    "a drizzle of crème fraîche",
-    "400ml dry white wine"
+    "150 g dark chocolate, finely chopped (about 5.3 oz)",
+    "750 ml whole milk (3 cups)",
+    "100 ml heavy cream (about ⅓ cup plus 1 tablespoon)",
+    "1 tablespoon sugar, or to taste",
+    "½ vanilla bean, split lengthwise",
+    "1 small pinch fine salt"
   ],
   "instructions": [
-    "Combine the puff pastry and dry red wine in a saucepan, blender, or pitcher, stirring well.",
-    "Add the cracked black peppercorns and cognac, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 10 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with crème fraîche, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot."
+    "Add the milk, cream, vanilla bean, and salt to a saucepan.",
+    "Warm over medium-low heat until steaming, stirring occasionally; do not let it boil.",
+    "Remove the vanilla bean and scrape its seeds into the milk.",
+    "Add the chopped chocolate and sugar, then whisk gently until the chocolate is fully melted and the drink is smooth.",
+    "Simmer gently for 2–3 minutes, whisking, until slightly thickened.",
+    "Pour into warmed cups and serve hot."
   ],
   "tips": [
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours.",
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil.",
-    "Serve in a chilled glass for the most refreshing result on a hot day."
+    "Use good-quality dark chocolate and check its ingredients are suitable for your needs.",
+    "Keep the heat low so the milk stays smooth and the chocolate does not scorch.",
+    "Adjust the sugar to taste, depending on how sweet the chocolate is."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

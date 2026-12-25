@@ -1,37 +1,38 @@
 {
   "slug": "unagi-donburi",
   "name": "Unagi Donburi",
-  "description": "Grilled eel lacquered in a rich sweet soy glaze served over a bowl of fluffy steamed rice.",
-  "prepTime": "10 mins",
-  "cookTime": "20 mins",
+  "description": "Grilled freshwater eel glazed with a sweet-savory soy sauce and served over steamed rice.",
+  "prepTime": "15 mins",
+  "cookTime": "30 mins",
   "difficulty": "Medium",
   "servings": 2,
   "ingredients": [
-    "1 kg firm tofu",
-    "300g nori sheets",
-    "a handful of grated fresh ginger",
-    "1/2 tsp shichimi togarashi",
-    "1/4 cup neutral vegetable oil",
-    "200g shiitake mushrooms",
-    "a handful of fresh chives, chopped",
-    "sake, to taste",
-    "1 cup water"
+    "300 g halal-certified freshwater eel fillets, cleaned and butterflied",
+    "200 g Japanese short-grain rice (1 cup)",
+    "300 ml water (1¼ cups), or as needed for the rice",
+    "60 ml soy sauce (¼ cup)",
+    "50 g sugar (¼ cup)",
+    "15 ml rice vinegar (1 tbsp)",
+    "1 tsp neutral cooking oil",
+    "1 tsp toasted sesame seeds",
+    "2 spring onions, thinly sliced"
   ],
   "instructions": [
-    "Pat the large prawns dry, season generously with salt, pepper, and cracked black pepper, and let it sit for a few minutes to absorb the flavors.",
-    "Heat neutral vegetable oil in a wide pan or heavy pot over medium-high heat and sear the large prawns until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the sliced scallion whites and minced garlic over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the shichimi togarashi and shiitake mushrooms, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the large prawns to the pan, pour in the water, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the large prawns is tender and cooked through, roughly 20 mins.",
-    "Stir in the pickled ginger, taste, and adjust the seasoning with salt and pepper as needed."
+    "Rinse the rice until the water runs mostly clear. Cook it with the water according to the package directions, then keep covered while preparing the eel.",
+    "Stir the soy sauce, sugar, and rice vinegar together in a small saucepan. Bring to a gentle simmer and cook for 5–7 minutes, stirring, until slightly thickened. Set aside.",
+    "Pat the eel dry and lightly brush both sides with oil.",
+    "Heat a grill or broiler to medium-high. Grill the eel skin-side down for 4–5 minutes, then turn and cook for another 3–4 minutes, until cooked through and lightly browned.",
+    "Brush the eel generously with the sauce and grill for 1 minute. Turn, brush the other side, and grill for 1 minute more, watching closely so the glaze does not burn.",
+    "Divide the rice between two bowls. Cut the eel into serving pieces and place over the rice.",
+    "Spoon over any remaining sauce and finish with sesame seeds and sliced spring onions."
   ],
   "tips": [
-    "For deeper flavor, marinate the large prawns for at least an hour — or overnight — before cooking.",
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "A squeeze of lemon or a final scattering of chives just before serving brightens up all the deep, slow-cooked flavors."
+    "Ask the fishmonger to clean and butterfly the eel if it is not sold prepared.",
+    "Keep the glaze at a gentle simmer; reducing it too far can make it overly thick and salty.",
+    "For more even cooking, cut the eel into pieces that fit your grill before brushing with the glaze."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

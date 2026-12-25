@@ -1,39 +1,35 @@
 {
   "slug": "tamago-kake-gohan",
   "name": "Tamago Kake Gohan",
-  "description": "Hot steamed rice topped with a raw egg and a dash of soy sauce stirred together for Japan's simplest comfort breakfast.",
-  "prepTime": "2 mins",
-  "cookTime": "0 mins",
+  "description": "Warm Japanese short-grain rice is topped with a pasteurized egg, soy sauce, and simple savory garnishes.",
+  "prepTime": "5 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
-  "servings": 1,
+  "servings": 2,
   "ingredients": [
-    "400g pork loin",
-    "1 cup nori sheets",
-    "1 tbsp sliced scallion whites",
-    "1 tsp white sesame seeds",
-    "2 tbsp neutral vegetable oil",
-    "200g shiitake mushrooms",
-    "a handful of fresh mitsuba, chopped",
-    "mirin, for serving",
-    "400ml chicken stock",
-    "2 tsp shichimi togarashi"
+    "200 g (1 cup) Japanese short-grain rice",
+    "300 ml (1¼ cups) water, or as directed for your rice",
+    "2 pasteurized eggs",
+    "10 ml (2 tsp) halal-certified soy sauce",
+    "1 scallion, thinly sliced",
+    "1 sheet nori, cut into thin strips",
+    "1 tsp toasted sesame seeds"
   ],
   "instructions": [
-    "Gather and prep the soba noodles and pork loin, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced scallion whites and bean sprouts, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the pork loin, season with white sesame seeds, and cook until just done, about 0 mins.",
-    "Warm the soba noodles alongside, turning once, until heated through and lightly toasted.",
-    "Plate the soba noodles and spoon the cooked mixture over the top.",
-    "Drizzle with bonito flakes and finish with a sprinkle of shiso leaves.",
-    "Serve immediately while everything is warm."
+    "Rinse the rice until the water runs mostly clear, then drain.",
+    "Cook the rice with the water in a rice cooker or covered saucepan until tender.",
+    "Divide the hot rice between two bowls.",
+    "Crack a pasteurized egg over each bowl and drizzle each with soy sauce.",
+    "Stir briskly until the egg coats the hot rice and turns creamy.",
+    "Top with scallion, nori, and sesame seeds, then serve right away."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "A squeeze of citrus or a sprinkle of shiso leaves just before serving brightens up the whole plate.",
-    "Prep the soba noodles and pork loin the night before to make busy mornings much easier."
+    "Use freshly cooked, piping-hot rice for the creamiest texture.",
+    "Use pasteurized eggs and keep them refrigerated until serving.",
+    "Adjust the soy sauce to taste, adding a little at a time."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

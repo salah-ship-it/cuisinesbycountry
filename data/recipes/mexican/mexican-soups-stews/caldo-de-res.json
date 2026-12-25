@@ -1,38 +1,40 @@
 {
   "slug": "caldo-de-res",
   "name": "Caldo de Res",
-  "description": "A hearty Mexican beef and vegetable broth with corn on the cob, chayote, and a squeeze of fresh lime.",
-  "prepTime": "20 mins",
-  "cookTime": "2 hrs",
-  "difficulty": "Easy",
+  "description": "A hearty Mexican beef soup with bone-in beef, corn, and tender vegetables in a savory broth.",
+  "prepTime": "25 mins",
+  "cookTime": "2 hrs 15 mins",
+  "difficulty": "Medium",
   "servings": 6,
   "ingredients": [
-    "700g chicken thighs",
-    "2 cups bolillo rolls",
-    "2 tsp rehydrated dried chilies",
-    "1 1/2 tsp ground cinnamon",
-    "1/4 cup lard",
-    "2 avocado, chopped",
-    "a handful of fresh epazote, chopped",
-    "crumbled cotija cheese, for serving",
-    "1 cup orange juice",
-    "a pinch of ground cumin",
-    "2 ripe tomatoes, chopped",
-    "pickled red onions, to taste"
+    "1.2 kg halal beef shank, bone-in (2 lb 10 oz)",
+    "2.5 litres water (10½ cups), plus more as needed",
+    "1 medium white onion, quartered",
+    "4 garlic cloves, peeled",
+    "2 tsp salt, or to taste",
+    "2 ears corn, cut into 5 cm pieces (2-inch pieces)",
+    "3 medium carrots, peeled and cut into thick pieces",
+    "2 medium potatoes, cut into large chunks",
+    "1 chayote, peeled, pitted, and cut into chunks",
+    "2 medium zucchini, cut into thick pieces",
+    "¼ small green cabbage, cut into wedges",
+    "½ cup chopped fresh cilantro (15 g), plus extra to serve"
   ],
   "instructions": [
-    "Heat neutral vegetable oil in a large pot over medium heat and cook the minced garlic and finely chopped white onion gently until soft and fragrant.",
-    "Stir in the ground cinnamon and chili powder, toasting briefly until the kitchen fills with their aroma.",
-    "Add the pork shoulder and tomatillos, stirring well to coat everything in the spiced base.",
-    "Pour in the water, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the pork shoulder is tender, about 2 hrs.",
-    "Stir in the corn tortillas and continue simmering for a few minutes more, until heated through."
+    "Add the beef shank, water, onion, garlic, and salt to a large pot. Bring to a boil, skimming any foam from the surface.",
+    "Lower the heat, cover partially, and simmer gently for about 1 hour 30 minutes, until the beef is beginning to become tender.",
+    "Add the corn, carrots, and potatoes. Simmer for 15 minutes.",
+    "Add the chayote and simmer for 10 minutes.",
+    "Add the zucchini and cabbage. Cook for 10–15 minutes, until all the vegetables are tender but still hold their shape.",
+    "Stir in the cilantro and taste the broth, adjusting the salt as needed. Serve hot with extra cilantro."
   ],
   "tips": [
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth."
+    "Keep the soup at a gentle simmer so the broth stays clear and the beef becomes tender.",
+    "Cut the vegetables into similarly sized, generous pieces so they cook evenly.",
+    "If the broth reduces too much, add hot water and adjust the seasoning before serving."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

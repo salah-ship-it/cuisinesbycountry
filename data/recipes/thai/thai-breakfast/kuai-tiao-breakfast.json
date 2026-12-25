@@ -1,39 +1,40 @@
 {
   "slug": "kuai-tiao-breakfast",
   "name": "Kuai Tiao",
-  "description": "Thai noodle soup of rice noodles in clear pork broth with sliced meat, fish balls, and bean sprouts.",
-  "prepTime": "10 mins",
-  "cookTime": "15 mins",
+  "description": "A comforting Thai rice noodle soup with tender chicken, a savory broth, and fresh crunchy toppings.",
+  "prepTime": "20 mins",
+  "cookTime": "35 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "400g white fish fillets",
-    "400g glutinous rice",
-    "2 tsp sliced galangal",
-    "2 tsp white pepper",
-    "3 tbsp coconut oil",
-    "200g snake beans",
-    "a handful of fresh Thai basil, chopped",
-    "a generous spoonful of coconut cream",
-    "500ml chicken stock",
-    "a pinch of red curry paste",
-    "a generous handful of baby corn",
-    "crispy fried shallots, to taste"
+    "250 g (9 oz) dried flat rice noodles",
+    "500 g (1 lb 2 oz) halal chicken thighs, thinly sliced",
+    "1.5 L (6 cups) halal chicken stock",
+    "3 tbsp fish sauce",
+    "1 tbsp light soy sauce",
+    "1 tsp sugar",
+    "3 garlic cloves, finely chopped",
+    "150 g (5 oz) bean sprouts",
+    "3 scallions, thinly sliced",
+    "15 g (½ oz) fresh cilantro leaves",
+    "2 limes, cut into wedges",
+    "½ tsp chili flakes, or to taste"
   ],
   "instructions": [
-    "Gather and prep the rice noodles and pork shoulder, measuring everything out so it is ready to go.",
-    "Heat coconut oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced lemongrass and cherry tomatoes, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the pork shoulder, season with palm sugar, and cook until just done, about 15 mins.",
-    "Warm the rice noodles alongside, turning once, until heated through and lightly toasted.",
-    "Plate the rice noodles and spoon the cooked mixture over the top.",
-    "Drizzle with coconut cream and finish with a sprinkle of Thai basil."
+    "Soak the rice noodles in warm water according to the package directions, then drain.",
+    "Bring the chicken stock to a gentle boil in a large pot. Add the chicken and chopped garlic.",
+    "Lower the heat and simmer for 12–15 minutes, until the chicken is cooked through.",
+    "Stir in the fish sauce, soy sauce, and sugar. Taste and adjust the seasoning to your preference.",
+    "Divide the drained noodles among four bowls. Ladle the hot broth and chicken over them.",
+    "Top with bean sprouts, scallions, and cilantro. Serve with lime wedges and chili flakes."
   ],
   "tips": [
-    "Keep the heat moderate so the pork shoulder cooks through gently without drying out or turning rubbery.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast."
+    "Prepare the noodles just before serving so they stay springy.",
+    "Keep the broth at a gentle simmer to help the chicken stay tender.",
+    "Set lime and chili at the table so everyone can season their bowl to taste."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

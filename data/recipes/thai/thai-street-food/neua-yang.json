@@ -1,0 +1,42 @@
+{
+  "slug": "neua-yang",
+  "name": "Neua Yang (Thai Grilled Beef)",
+  "description": "Tender Thai-style grilled beef is marinated with garlic, fish sauce, and warm spices, then served with a tangy toasted-rice dipping sauce.",
+  "prepTime": "25 mins",
+  "cookTime": "12 mins",
+  "difficulty": "Medium",
+  "servings": 4,
+  "ingredients": [
+    "700 g halal beef sirloin or flank steak (1½ lb)",
+    "30 ml fish sauce (2 tbsp)",
+    "30 ml halal-certified oyster sauce (2 tbsp)",
+    "15 ml soy sauce (1 tbsp)",
+    "20 g palm sugar or brown sugar (1½ tbsp)",
+    "3 garlic cloves, finely grated",
+    "½ tsp ground white pepper",
+    "30 g uncooked glutinous rice (2 tbsp)",
+    "15 ml tamarind concentrate (1 tbsp)",
+    "30 ml lime juice (2 tbsp)",
+    "1 small shallot, thinly sliced",
+    "1 tsp dried chili flakes, or to taste",
+    "2 tbsp chopped fresh cilantro"
+  ],
+  "instructions": [
+    "In a bowl, mix the fish sauce, oyster sauce, soy sauce, sugar, garlic, and white pepper until the sugar dissolves.",
+    "Add the beef and turn to coat. Cover and refrigerate for at least 1 hour, or up to 8 hours.",
+    "Toast the glutinous rice in a dry skillet over medium heat, stirring often, until golden and fragrant, about 5–7 minutes. Cool, then grind into a coarse powder.",
+    "Stir the tamarind concentrate and lime juice together in a small bowl. Mix in the shallot, chili flakes, cilantro, and 1 tablespoon of the toasted rice powder.",
+    "Heat a grill or grill pan to medium-high and lightly oil the cooking surface. Remove the beef from the marinade and let excess drip off.",
+    "Grill the beef, turning once, until browned and cooked to your preferred doneness, about 4–6 minutes per side depending on thickness.",
+    "Rest the beef for 5–10 minutes, then slice thinly across the grain. Serve with the dipping sauce and remaining toasted rice powder."
+  ],
+  "tips": [
+    "For more even cooking, bring the marinated beef close to room temperature before grilling.",
+    "Use a meat thermometer to check doneness, especially if the steak is thick.",
+    "Grind the toasted rice coarsely so it adds a pleasant crunch to the dipping sauce."
+  ],
+  "cuisineName": "Thai Cuisine",
+  "categoryName": "Street Food",
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
+}

@@ -1,38 +1,44 @@
 {
   "slug": "bastilla",
   "name": "Bastilla",
-  "description": "A flaky warqa pastry pie filled with spiced pigeon or chicken, toasted almonds, eggs, and cinnamon sugar.",
-  "prepTime": "45 mins",
-  "cookTime": "45 mins",
+  "description": "A crisp Moroccan pastry filled with spiced chicken, soft onions and eggs, and sweet cinnamon almonds.",
+  "prepTime": "35 mins",
+  "cookTime": "1 hr 20 mins",
   "difficulty": "Hard",
-  "servings": 8,
+  "servings": 6,
   "ingredients": [
-    "500g ground beef",
-    "400g vermicelli noodles",
-    "2 tbsp finely chopped red onion",
-    "1/2 tsp ground ginger",
-    "2 tbsp smen (preserved butter)",
-    "a generous handful of red bell peppers",
-    "a handful of fresh mint, chopped",
-    "a generous spoonful of dried apricots",
-    "400ml water"
+    "800 g halal chicken thighs, boneless and skinless",
+    "500 g onions, finely sliced",
+    "60 g butter, divided",
+    "2 tbsp olive oil",
+    "20 g fresh parsley, chopped",
+    "20 g fresh cilantro, chopped",
+    "1 tsp ground ginger",
+    "½ tsp ground turmeric, ¼ tsp ground cinnamon, and a pinch of saffron",
+    "5 large eggs",
+    "200 g blanched almonds",
+    "50 g granulated sugar, divided",
+    "10 sheets phyllo pastry, thawed if frozen",
+    "1 tsp ground cinnamon, plus extra for garnish",
+    "20 g powdered sugar, for garnish"
   ],
   "instructions": [
-    "Pat the merguez sausage dry, season generously with salt, pepper, and ground turmeric, and let it sit for a few minutes to absorb the flavors.",
-    "Heat smen (preserved butter) in a wide pan or heavy pot over medium-high heat and sear the merguez sausage until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the sliced shallots and minced garlic over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the ground ginger and butternut squash, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the merguez sausage to the pan, pour in the vegetable stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the merguez sausage is tender and cooked through, roughly 45 mins.",
-    "Stir in the preserved lemon, taste, and adjust the seasoning with salt and pepper as needed.",
-    "Scatter over the parsley and serve hot alongside crusty bread."
+    "Heat the olive oil and 30 g butter in a large covered pan over medium heat. Add the chicken, onions, parsley, cilantro, ginger, turmeric, cinnamon, saffron, and ½ teaspoon salt. Cook, turning the chicken once, until tender, about 35–45 minutes.",
+    "Transfer the chicken to a plate and simmer the onion mixture uncovered until reduced and nearly dry, about 10 minutes. Shred the chicken and set aside.",
+    "Beat the eggs. Stir them into the onion mixture over low heat, cooking gently until just softly set. Remove from the heat and fold in the shredded chicken.",
+    "Toast the almonds in a dry pan until golden. Cool, then pulse with 40 g granulated sugar and 1 teaspoon cinnamon until finely chopped but not pasty.",
+    "Heat the oven to 190°C (375°F). Melt the remaining 30 g butter. Brush a 25 cm (10-inch) round baking pan with butter.",
+    "Layer 6 phyllo sheets in the pan, brushing each lightly with butter and letting the edges hang over the rim. Add half the almond mixture, then the chicken filling, then the remaining almond mixture.",
+    "Fold the overhanging pastry over the filling. Layer the remaining phyllo sheets on top, brushing each with butter, and tuck the edges underneath to seal.",
+    "Bake until deeply golden and crisp, about 30–35 minutes. Rest for 10 minutes, then dust with powdered sugar and a little cinnamon before serving."
   ],
   "tips": [
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "Avoid crowding the pan when searing the merguez sausage; work in batches so it browns instead of steaming.",
-    "A squeeze of lemon or a final scattering of parsley just before serving brightens up all the deep, slow-cooked flavors."
+    "Keep unused phyllo covered with a clean, slightly damp towel so it does not dry out.",
+    "Reduce the onion mixture well before adding the eggs to help keep the pastry crisp.",
+    "For neat slices, let the bastilla rest briefly after baking and use a sharp serrated knife."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

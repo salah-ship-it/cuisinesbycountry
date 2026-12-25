@@ -1,39 +1,37 @@
 {
   "slug": "duck-confit",
   "name": "Duck Confit",
-  "description": "Duck legs cured overnight in salt and herbs then slow-cooked submerged in their own fat until silky and rich.",
+  "description": "Halal duck legs are gently cooked in duck fat until tender, then crisped until the skin is golden.",
   "prepTime": "20 mins",
-  "cookTime": "2 hrs 30 mins",
-  "difficulty": "Hard",
+  "cookTime": "3 hrs 15 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "700g fresh mussels",
-    "1 cup puff pastry",
-    "a handful of minced garlic",
-    "a pinch of cracked black peppercorns",
-    "2 tbsp unsalted butter",
-    "1 cup pearl onions, sliced",
-    "a handful of fresh chervil, chopped",
-    "lemon zest, for serving",
-    "400ml dry white wine",
-    "1 tsp herbes de Provence",
-    "200g celery stalks"
+    "4 halal duck legs, about 1.2 kg (2 lb 10 oz) total",
+    "24 g fine salt (about 4 tsp)",
+    "4 garlic cloves, lightly crushed",
+    "4 sprigs fresh thyme",
+    "2 bay leaves",
+    "1 tsp black peppercorns, lightly crushed",
+    "900 g duck fat, or enough to cover the legs (about 2 lb)",
+    "1 tbsp neutral oil, for crisping"
   ],
   "instructions": [
-    "Pat the chicken thighs dry, season generously with salt, pepper, and herbes de Provence, and let it sit for a few minutes to absorb the flavors.",
-    "Heat extra-virgin olive oil in a wide pan or heavy pot over medium-high heat and sear the chicken thighs until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the minced garlic and sliced shallots over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the bay leaves and pearl onions, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the chicken thighs to the pan, pour in the chicken stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the chicken thighs is tender and cooked through, roughly 2 hrs 30 mins.",
-    "Stir in the cognac, taste, and adjust the seasoning with salt and pepper as needed."
+    "Pat the duck legs dry. Rub them all over with the salt and crushed peppercorns.",
+    "Arrange the legs in a dish with the garlic, thyme, and bay leaves. Cover and refrigerate for 12 to 24 hours.",
+    "Heat the oven to 120°C (250°F). Brush the salt and seasonings from the duck legs and pat them dry.",
+    "Warm the duck fat gently in a heavy, oven-safe pot until just melted. Add the duck legs skin-side down, along with the garlic and herbs, making sure the legs are fully submerged.",
+    "Cover the pot and cook in the oven for about 3 hours, until the meat is very tender and pulls easily from the bone.",
+    "Lift the legs from the fat and let excess fat drain away. For crisp skin, heat the oil in a skillet over medium heat and cook the legs skin-side down for 5 to 8 minutes.",
+    "Serve hot, skin-side up."
   ],
   "tips": [
-    "For deeper flavor, marinate the chicken thighs for at least an hour — or overnight — before cooking.",
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "Avoid crowding the pan when searing the chicken thighs; work in batches so it browns instead of steaming."
+    "Drying the legs well after curing helps the skin crisp more evenly.",
+    "Keep the oven temperature low and the duck fat at a gentle, steady heat.",
+    "Serve with potatoes or a crisp green salad."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

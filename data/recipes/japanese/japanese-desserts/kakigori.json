@@ -1,36 +1,36 @@
 {
   "slug": "kakigori",
   "name": "Kakigori",
-  "description": "Finely shaved ice mounded in a bowl and drenched with flavored syrups like matcha, strawberry, or condensed milk.",
-  "prepTime": "10 mins",
-  "cookTime": "0 mins",
+  "description": "Finely shaved ice is topped with matcha syrup, sweet strawberries, sweetened azuki beans, and condensed milk.",
+  "prepTime": "20 mins",
+  "cookTime": "5 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "500g chicken thighs",
-    "400g soba noodles",
-    "a handful of sliced scallion whites",
-    "a pinch of cracked black pepper",
-    "2 tbsp toasted sesame oil",
-    "a generous handful of daikon radish",
-    "a handful of fresh chives, chopped",
-    "a generous spoonful of sake"
+    "1.2 kg ice, preferably frozen in blocks",
+    "100 g granulated sugar",
+    "120 ml water",
+    "2 tsp matcha powder",
+    "200 g strawberries, hulled and sliced",
+    "150 g sweetened azuki bean paste",
+    "120 ml sweetened condensed milk"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with neutral vegetable oil.",
-    "In a large bowl, whisk together the ramen noodles and cracked black pepper until evenly combined.",
-    "In a separate bowl, blend the toasted sesame oil with the dashi stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 0 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with mitsuba or a dusting of mirin."
+    "Combine the sugar and water in a small saucepan and warm over medium heat, stirring until the sugar dissolves.",
+    "Whisk the matcha with 1 tablespoon of the warm syrup until smooth, then stir it into the saucepan.",
+    "Simmer the matcha syrup gently for 1 minute, then cool completely.",
+    "Place the sliced strawberries in a bowl and lightly crush a few pieces to release their juice.",
+    "Shave the ice into four chilled bowls, piling it loosely into tall mounds.",
+    "Drizzle each mound with matcha syrup and condensed milk.",
+    "Top with strawberries and spoonfuls of sweetened azuki bean paste, then serve immediately."
   ],
   "tips": [
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "Bring your toasted sesame oil to room temperature before mixing for a smoother, more even texture."
+    "Use a shaved-ice machine for the light, fluffy texture typical of kakigori.",
+    "Chill the bowls and syrup beforehand so the ice melts more slowly.",
+    "Add the toppings just before serving to keep the shaved ice airy."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

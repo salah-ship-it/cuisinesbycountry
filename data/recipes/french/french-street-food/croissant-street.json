@@ -1,37 +1,39 @@
 {
   "slug": "croissant-street",
   "name": "Croissant",
-  "description": "The icon of French viennoiserie—hundreds of laminated butter layers rolled into a crescent and baked to a shatter.",
-  "prepTime": "60 mins",
+  "description": "Flaky, golden French pastries made from yeasted dough layered with butter.",
+  "prepTime": "5 hrs",
   "cookTime": "20 mins",
   "difficulty": "Hard",
   "servings": 8,
   "ingredients": [
-    "400g beef chuck",
-    "400g brioche",
-    "a handful of sliced leeks",
-    "a pinch of herbes de Provence",
-    "3 tbsp extra-virgin olive oil",
-    "2 pearl onions, chopped",
-    "a handful of fresh chervil, chopped",
-    "unsalted butter, for serving",
-    "500ml dry red wine"
+    "500 g (4 cups) bread flour",
+    "140 ml (⅔ cup) cold milk",
+    "140 ml (⅔ cup) cold water",
+    "60 g (¼ cup plus 1 tbsp) granulated sugar",
+    "10 g (1¾ tsp) fine salt",
+    "7 g (2¼ tsp) instant yeast",
+    "40 g (3 tbsp) unsalted butter, softened",
+    "250 g (1 cup plus 2 tbsp) cold unsalted butter, for laminating",
+    "1 large egg, beaten, for brushing"
   ],
   "instructions": [
-    "Prepare the egg noodles base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the pork lardons, leeks, minced garlic, and herbes de Provence, mixing well so everything is evenly seasoned.",
-    "Heat unsalted butter in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the egg noodles until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the pork lardons mixture until cooked through and lightly charred at the edges, about 20 mins.",
-    "Assemble by layering the egg noodles with the filling, a spoonful of Dijon mustard, and a scattering of chervil.",
-    "Add a final touch of lemon zest for extra flavor and texture."
+    "Mix the flour, milk, water, sugar, salt, yeast, and softened butter until a shaggy dough forms. Knead briefly until smooth, then cover and chill for 30 minutes.",
+    "Place the cold laminating butter between sheets of baking paper and tap or roll it into a rectangle about 20 × 15 cm. Chill until firm but pliable.",
+    "Roll the dough into a rectangle about 40 × 20 cm. Place the butter on one half, fold the other half over it, and seal the edges.",
+    "Roll the dough into a long rectangle, then fold it into thirds like a letter. Wrap and chill for 30 minutes. Repeat the rolling, folding, and chilling two more times.",
+    "Chill the folded dough for at least 1 hour. Roll it into a rectangle about 40 × 30 cm and cut into 8 long triangles.",
+    "Make a small notch in the wide end of each triangle, gently stretch it, and roll it toward the tip. Place the croissants tip-side down on a lined baking tray and curve the ends slightly.",
+    "Cover loosely and let rise at room temperature until puffy, about 2–3 hours. Heat the oven to 200°C (400°F). Brush gently with beaten egg.",
+    "Bake for 18–20 minutes, until deeply golden and crisp. Cool on a rack before serving."
   ],
   "tips": [
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Keep the unsalted butter hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Double the Dijon mustard so you have plenty for dipping — it tends to disappear fast."
+    "Keep the dough and butter cool while rolling; if either gets soft, chill them before continuing.",
+    "Use light, even pressure when rolling so the layers stay distinct.",
+    "Allow enough time for the final rise; the croissants should look noticeably puffy before baking."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

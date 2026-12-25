@@ -1,36 +1,36 @@
 {
   "slug": "zhou",
   "name": "Cantonese Zhou",
-  "description": "A silky congee cooked with pork and preserved egg, finished with julienned ginger and a drizzle of sesame oil.",
-  "prepTime": "10 mins",
-  "cookTime": "1 hr",
+  "description": "A silky rice porridge simmered with ginger and halal chicken, finished with scallions and sesame oil.",
+  "prepTime": "15 mins",
+  "cookTime": "1 hr 15 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "600g pork belly",
-    "1 cup steamed buns",
-    "2 tbsp grated fresh ginger",
-    "a pinch of doubanjiang (chili bean paste)",
-    "3 tbsp toasted sesame oil",
-    "a generous handful of bok choy",
-    "a handful of fresh chives, chopped",
-    "oyster sauce, for serving",
-    "400ml pork stock"
+    "200 g (1 cup) short-grain rice, rinsed",
+    "2.4 L (10 cups) halal chicken stock",
+    "300 g halal chicken thighs, boneless and skinless",
+    "25 g fresh ginger, thinly sliced",
+    "1 tsp fine salt, plus more to taste",
+    "2 scallions, thinly sliced",
+    "1 tsp toasted sesame oil",
+    "White pepper, to taste"
   ],
   "instructions": [
-    "Gather and prep the wonton wrappers and beef sirloin, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and bean sprouts, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the beef sirloin, season with chili oil, and cook until just done, about 1 hr.",
-    "Warm the wonton wrappers alongside, turning once, until heated through and lightly toasted.",
-    "Plate the wonton wrappers and spoon the cooked mixture over the top."
+    "Rinse the rice until the water runs mostly clear, then drain well.",
+    "Add the rice, chicken stock, ginger, and salt to a large heavy pot. Bring to a boil over medium-high heat, stirring occasionally.",
+    "Add the chicken thighs. Reduce the heat to low and simmer gently, partially covered, for 60 to 70 minutes, stirring every 10 minutes to prevent sticking.",
+    "When the rice has broken down and the porridge is creamy, lift out the chicken and shred it into bite-size pieces.",
+    "Return the shredded chicken to the pot and simmer for 5 minutes. Add a little hot water if the porridge is thicker than you like.",
+    "Taste and adjust the salt. Serve hot with scallions, sesame oil, and white pepper."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "A squeeze of citrus or a sprinkle of cilantro just before serving brightens up the whole plate.",
-    "Keep the heat moderate so the beef sirloin cooks through gently without drying out or turning rubbery."
+    "Keep the porridge at a gentle simmer and stir regularly for an even, creamy texture.",
+    "For a smoother porridge, soak the rinsed rice in water for 20 minutes, then drain before cooking.",
+    "Add hot water when reheating, since the rice thickens as it cools."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

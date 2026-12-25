@@ -1,39 +1,36 @@
 {
   "slug": "chinese-herbal-tea",
   "name": "Chinese Herbal Tea",
-  "description": "A cooling tong sui brewed from a blend of chrysanthemum, honeysuckle, and dried fruit to clear heat and toxins.",
+  "description": "A gently sweet, fragrant Chinese herbal infusion made with chrysanthemum, honeysuckle, dried citrus peel, and monk fruit.",
   "prepTime": "10 mins",
-  "cookTime": "20 mins",
+  "cookTime": "35 mins",
   "difficulty": "Easy",
-  "servings": 4,
+  "servings": 6,
   "ingredients": [
-    "600g whole duck",
-    "400g egg noodles",
-    "2 tbsp minced garlic",
-    "1/2 tsp star anise",
-    "3 tbsp neutral vegetable oil",
-    "1 cup bok choy, sliced",
-    "a handful of fresh scallion greens, chopped",
-    "a drizzle of soy sauce",
-    "500ml chicken stock",
-    "1 1/2 tsp white pepper",
-    "2 napa cabbage, chopped"
+    "2 L water (8½ cups)",
+    "15 g dried chrysanthemum flowers (about ½ cup)",
+    "10 g dried honeysuckle flowers (about ⅓ cup)",
+    "8 g dried tangerine peel (about ¼ cup)",
+    "5 g dried licorice root (about 2 tablespoons)",
+    "½ dried monk fruit, lightly cracked",
+    "25 g rock sugar (about 2 tablespoons), or to taste"
   ],
   "instructions": [
-    "Combine the steamed buns and chicken stock in a saucepan, blender, or pitcher, stirring well.",
-    "Add the chili oil and Shaoxing wine, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 20 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with oyster sauce, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with cilantro just before serving.",
-    "Pour into your favorite glass or cup and enjoy."
+    "Rinse the chrysanthemum, honeysuckle, tangerine peel, and licorice root briefly under cool water.",
+    "Add the water, tangerine peel, licorice root, and cracked monk fruit to a pot.",
+    "Bring to a gentle boil, then lower the heat and simmer uncovered for 25 minutes.",
+    "Add the chrysanthemum and honeysuckle, then simmer gently for 5 minutes.",
+    "Remove the pot from the heat and stir in the rock sugar until dissolved.",
+    "Let the tea steep for 5 minutes, then strain into a heatproof jug.",
+    "Serve warm, or cool and refrigerate to serve chilled."
   ],
   "tips": [
-    "Adjust the sweetness gradually, tasting as you go — you can always add more oyster sauce, but you cannot take it away.",
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours."
+    "Use dried ingredients sold for culinary tea and follow their package guidance.",
+    "Adjust the sweetness with more or less rock sugar after straining.",
+    "Refrigerate leftovers promptly and enjoy within 2 days."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

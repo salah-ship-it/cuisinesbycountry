@@ -1,40 +1,40 @@
 {
   "slug": "chicken-parmigiana",
   "name": "Chicken Parmigiana",
-  "description": "Breaded chicken breast fried golden then baked with tomato sauce and melted mozzarella in the Italian-American tradition.",
+  "description": "Crispy breaded chicken is topped with tomato sauce, melted mozzarella, and savory Parmesan.",
   "prepTime": "25 mins",
-  "cookTime": "30 mins",
+  "cookTime": "35 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "600g fresh mozzarella",
-    "300g pizza dough",
-    "2 tsp sliced shallots",
-    "2 tsp grated nutmeg",
-    "2 tbsp extra-virgin olive oil",
-    "a generous handful of celery stalks",
-    "a handful of fresh parsley, chopped",
-    "a generous spoonful of pine nuts",
-    "500ml whole milk",
-    "2 tsp red pepper flakes",
-    "a generous handful of San Marzano tomatoes",
-    "a generous spoonful of balsamic vinegar"
+    "2 halal chicken breasts, about 600 g (1⅓ lb), halved horizontally",
+    "100 g (¾ cup) plain flour",
+    "2 large eggs, beaten",
+    "150 g (1½ cups) Italian breadcrumbs",
+    "60 g (½ cup) finely grated halal-certified Parmesan, divided",
+    "1 tsp dried oregano",
+    "½ tsp salt, plus more to taste",
+    "¼ tsp black pepper",
+    "120 ml (½ cup) olive oil, for frying",
+    "400 g (14 oz) passata",
+    "1 garlic clove, finely chopped",
+    "200 g (7 oz) halal-certified mozzarella, sliced or grated"
   ],
   "instructions": [
-    "Pat the Italian sausage dry, season generously with salt, pepper, and dried oregano, and let it sit for a few minutes to absorb the flavors.",
-    "Heat unsalted butter in a wide pan or heavy pot over medium-high heat and sear the Italian sausage until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the sliced shallots and sliced leeks over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the grated nutmeg and San Marzano tomatoes, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the Italian sausage to the pan, pour in the chicken stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the Italian sausage is tender and cooked through, roughly 30 mins.",
-    "Stir in the Parmesan cheese, taste, and adjust the seasoning with salt and pepper as needed."
+    "Heat the oven to 200°C (400°F). Season the chicken with salt and pepper.",
+    "Set out three shallow bowls: one with flour, one with beaten eggs, and one with breadcrumbs mixed with oregano and half the Parmesan.",
+    "Coat each chicken piece in flour, dip it in egg, then press it into the breadcrumb mixture until evenly covered.",
+    "Warm the olive oil in a large frying pan over medium heat. Fry the chicken in batches for 3–4 minutes per side, until golden, then transfer to a baking dish.",
+    "Warm the passata and garlic in a small saucepan for 5 minutes; season to taste. Spoon the sauce over the chicken, then top with mozzarella and the remaining Parmesan.",
+    "Bake for 12–15 minutes, until the cheese is melted and bubbling and the chicken is cooked through."
   ],
   "tips": [
-    "Avoid crowding the pan when searing the Italian sausage; work in batches so it browns instead of steaming.",
-    "A squeeze of lemon or a final scattering of basil just before serving brightens up all the deep, slow-cooked flavors.",
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat."
+    "Pound thicker parts of the chicken to an even thickness so the pieces cook evenly.",
+    "Fry in batches without crowding the pan to keep the coating crisp.",
+    "Check the thickest part of the chicken reaches 74°C (165°F) before serving."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

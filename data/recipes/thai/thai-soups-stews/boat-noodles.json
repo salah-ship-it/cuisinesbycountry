@@ -1,39 +1,43 @@
 {
   "slug": "boat-noodles",
   "name": "Kuai Tiao Ruea",
-  "description": "Dark, intensely flavored boat noodles in a pork blood–enriched broth with pork slices and crispy garlic.",
-  "prepTime": "15 mins",
-  "cookTime": "30 mins",
-  "difficulty": "Hard",
+  "description": "A richly spiced Thai noodle soup with tender beef, rice noodles, crisp greens, and a savory, aromatic broth.",
+  "prepTime": "25 mins",
+  "cookTime": "1 hr 15 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "700g pork shoulder",
-    "1 cup jasmine rice",
-    "1 tbsp torn kaffir lime leaves",
-    "1/2 tsp red curry paste",
-    "3 tbsp coconut oil",
-    "a generous handful of cherry tomatoes",
-    "a handful of fresh Thai basil, chopped",
-    "a generous spoonful of roasted peanuts",
-    "400ml tamarind water",
-    "1 1/2 tsp white pepper",
-    "a generous handful of bean sprouts"
+    "1.5 L (6 cups) beef stock",
+    "400 g (14 oz) halal beef chuck, thinly sliced",
+    "250 g (9 oz) halal beef meatballs",
+    "300 g (10.5 oz) flat rice noodles",
+    "150 g (5 oz) water spinach, cut into bite-size lengths",
+    "150 g (5 oz) bean sprouts",
+    "4 garlic cloves, lightly crushed",
+    "3 coriander roots, bruised",
+    "1 cinnamon stick and 2 star anise",
+    "3 tbsp fish sauce",
+    "2 tbsp light soy sauce",
+    "1 tbsp dark soy sauce",
+    "1 tbsp palm sugar",
+    "2 tbsp rice vinegar, plus ground dried chili and lime wedges to serve"
   ],
   "instructions": [
-    "Heat neutral vegetable oil in a large pot over medium heat and cook the sliced galangal and sliced lemongrass gently until soft and fragrant.",
-    "Stir in the red curry paste and dried shrimp, toasting briefly until the kitchen fills with their aroma.",
-    "Add the chicken thighs and Thai eggplant, stirring well to coat everything in the spiced base.",
-    "Pour in the coconut milk, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the chicken thighs is tender, about 30 mins.",
-    "Stir in the roti dough and continue simmering for a few minutes more, until heated through.",
-    "Finish with the fish sauce and adjust the seasoning to taste.",
-    "Ladle into bowls, scatter over the Thai basil, and serve piping hot."
+    "Bring the beef stock to a gentle boil in a pot. Add the garlic, coriander roots, cinnamon, and star anise.",
+    "Stir in the fish sauce, light soy sauce, dark soy sauce, and palm sugar. Simmer gently for 45 minutes so the broth becomes deeply aromatic.",
+    "Add the beef meatballs and simmer for 8–10 minutes, until cooked through. Remove the whole spices and coriander roots.",
+    "Prepare the rice noodles according to their package directions. Drain and divide among four bowls.",
+    "Blanch the water spinach and bean sprouts briefly in boiling water, then divide them among the bowls.",
+    "Add the thinly sliced beef to the simmering broth and cook just until tender and cooked through. Ladle the broth, beef, and meatballs into the bowls.",
+    "Serve with rice vinegar, ground dried chili, and lime wedges so everyone can season their bowl to taste."
   ],
   "tips": [
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth.",
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later."
+    "Keep the broth at a gentle simmer to preserve its clear, fragrant flavor.",
+    "Slice the beef thinly across the grain so it cooks quickly and stays tender.",
+    "Cook noodles just before serving; soaking them in broth can make them soft."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

@@ -1,35 +1,40 @@
 {
   "slug": "hot-sour-soup",
   "name": "Hot and Sour Soup",
-  "description": "A thick northern Chinese broth of wood ear mushrooms, tofu, bamboo shoots, and egg, sharp with vinegar and white pepper.",
-  "prepTime": "15 mins",
-  "cookTime": "20 mins",
-  "difficulty": "Easy",
+  "description": "A warming Chinese soup with tender chicken, tofu, mushrooms, bamboo shoots, vinegar, and white pepper.",
+  "prepTime": "20 mins",
+  "cookTime": "25 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "400g ground pork",
-    "400g glutinous rice",
-    "1 tbsp sliced scallion whites",
-    "a pinch of chili oil",
-    "3 tbsp toasted sesame oil",
-    "200g shiitake mushrooms",
-    "a handful of fresh chives, chopped",
-    "a generous spoonful of black vinegar",
-    "1 cup pork stock"
+    "1.5 litres (6 cups) halal chicken stock",
+    "200 g (7 oz) halal chicken thighs, thinly sliced",
+    "150 g (5 oz) firm tofu, cut into thin strips",
+    "100 g (3.5 oz) shiitake mushrooms, thinly sliced",
+    "15 g (½ oz) dried wood ear mushrooms, soaked and sliced",
+    "100 g (3.5 oz) bamboo shoots, drained and cut into thin strips",
+    "2 tbsp light soy sauce",
+    "3 tbsp rice vinegar",
+    "1 tsp ground white pepper",
+    "2 tbsp cornstarch mixed with 3 tbsp cold water",
+    "2 eggs, lightly beaten",
+    "2 spring onions, thinly sliced"
   ],
   "instructions": [
-    "Heat neutral vegetable oil in a large pot over medium heat and cook the minced garlic and sliced scallion whites gently until soft and fragrant.",
-    "Stir in the star anise and five-spice powder, toasting briefly until the kitchen fills with their aroma.",
-    "Add the large prawns and bamboo shoots, stirring well to coat everything in the spiced base.",
-    "Pour in the water, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the large prawns is tender, about 20 mins.",
-    "Stir in the glutinous rice and continue simmering for a few minutes more, until heated through."
+    "Bring the chicken stock to a gentle boil in a large pot.",
+    "Add the chicken, shiitake mushrooms, wood ear mushrooms, and bamboo shoots. Simmer for 8–10 minutes, until the chicken is cooked through.",
+    "Stir in the tofu, soy sauce, rice vinegar, and white pepper.",
+    "Stir the cornstarch mixture, then drizzle it into the soup while stirring. Simmer for 1–2 minutes until lightly thickened.",
+    "Slowly pour in the beaten eggs in a thin stream while gently stirring the soup.",
+    "Simmer for 1 minute, then ladle into bowls and garnish with spring onions."
   ],
   "tips": [
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth.",
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later."
+    "Adjust the rice vinegar and white pepper at the end to balance the soup’s sourness and heat.",
+    "Slice the chicken and vegetables into thin, even strips so they cook quickly and are easy to eat.",
+    "Stir the cornstarch mixture again just before adding it, as it settles quickly."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

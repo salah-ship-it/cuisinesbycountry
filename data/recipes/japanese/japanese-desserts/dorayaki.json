@@ -1,38 +1,37 @@
 {
   "slug": "dorayaki",
   "name": "Dorayaki",
-  "description": "Two fluffy honey pancakes sandwiched together with a generous filling of sweet azuki red bean paste.",
-  "prepTime": "15 mins",
+  "description": "Soft, lightly sweet Japanese pancakes sandwich a smooth red bean paste filling.",
+  "prepTime": "20 mins",
   "cookTime": "20 mins",
   "difficulty": "Easy",
   "servings": 6,
   "ingredients": [
-    "400g sushi-grade tuna",
-    "1 cup nori sheets",
-    "a handful of grated fresh ginger",
-    "2 tsp wasabi paste",
-    "2 tbsp toasted sesame oil",
-    "1 cup napa cabbage, sliced",
-    "a handful of fresh chives, chopped",
-    "a drizzle of mirin",
-    "2 cups water",
-    "1 1/2 tsp shichimi togarashi",
-    "200g shiitake mushrooms"
+    "2 large eggs",
+    "80 g sugar (⅓ cup plus 1 tbsp)",
+    "1 tbsp honey",
+    "120 g all-purpose flour (1 cup)",
+    "½ tsp baking soda",
+    "2 tbsp water",
+    "1 tbsp neutral oil, plus extra for the pan",
+    "240 g sweetened red bean paste (about ¾ cup)"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with neutral vegetable oil.",
-    "In a large bowl, whisk together the ramen noodles and cracked black pepper until evenly combined.",
-    "In a separate bowl, blend the soy sauce with the water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 20 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with chives or a dusting of sake."
+    "Whisk the eggs, sugar, and honey in a bowl until smooth.",
+    "Sift in the flour and baking soda, then fold gently until just combined.",
+    "Stir in the water to make a thick, smooth batter. Rest for 10 minutes.",
+    "Warm a nonstick pan over low-medium heat and lightly brush with oil; wipe away any excess.",
+    "Pour about 2 tablespoons of batter for each pancake. Cook until bubbles appear and the edges look set, about 1–2 minutes, then flip and cook for about 30 seconds more.",
+    "Transfer pancakes to a plate and cover with a clean towel to keep them soft. Repeat with the remaining batter.",
+    "Spread red bean paste on the flat side of half the pancakes, then top with the remaining pancakes and gently press the edges together."
   ],
   "tips": [
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Keep the pan at a steady low-medium heat so the pancakes brown evenly without scorching.",
+    "Wipe the pan between batches if excess oil causes uneven browning.",
+    "Cover cooked pancakes while assembling to help retain their softness."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

@@ -1,37 +1,38 @@
 {
   "slug": "dan-bing",
   "name": "Dan Bing",
-  "description": "A Taiwanese egg crepe spread with soy paste and filled with egg, sausage, or vegetables, rolled into a warm cylinder.",
-  "prepTime": "10 mins",
-  "cookTime": "5 mins",
-  "difficulty": "Easy",
-  "servings": 1,
+  "description": "A tender, pan-fried Chinese scallion crepe layered with egg and served with a savory soy dipping sauce.",
+  "prepTime": "30 mins",
+  "cookTime": "15 mins",
+  "difficulty": "Medium",
+  "servings": 4,
   "ingredients": [
-    "400g whole duck",
-    "2 cups egg noodles",
-    "a handful of crushed Sichuan peppercorns",
-    "1 1/2 tsp doubanjiang (chili bean paste)",
-    "3 tbsp toasted sesame oil",
-    "200g napa cabbage",
-    "a handful of fresh chives, chopped",
-    "a drizzle of Shaoxing wine",
-    "1 cup chicken stock",
-    "1/2 tsp chili oil"
+    "250 g all-purpose flour (2 cups)",
+    "150 ml warm water (⅔ cup)",
+    "½ tsp salt",
+    "4 large eggs",
+    "4 scallions, thinly sliced",
+    "2 tbsp neutral cooking oil, plus extra for the pan",
+    "2 tbsp soy sauce",
+    "1 tsp sesame oil"
   ],
   "instructions": [
-    "Prepare the egg noodles base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the ground pork, bean sprouts, sliced scallion whites, and white pepper, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the egg noodles until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the ground pork mixture until cooked through and lightly charred at the edges, about 5 mins.",
-    "Assemble by layering the egg noodles with the filling, a spoonful of Shaoxing wine, and a scattering of scallion greens.",
-    "Add a final touch of toasted sesame seeds for extra flavor and texture."
+    "Mix the flour and salt in a bowl. Gradually add the warm water, stirring until a rough dough forms.",
+    "Knead the dough for about 5 minutes until smooth. Cover and rest for 20 minutes.",
+    "Divide the dough into 4 equal pieces. Roll each piece into a thin circle on a lightly floured surface.",
+    "Beat the eggs in a bowl and stir in the sliced scallions.",
+    "Heat a lightly oiled skillet over medium heat. Cook one dough round for about 1 minute, until bubbles appear underneath, then flip it.",
+    "Pour one-quarter of the egg mixture over the cooked side and spread it evenly. Cook until the egg is mostly set, then flip and cook briefly until the egg is fully set.",
+    "Roll the crepe up in the skillet, transfer to a plate, and repeat with the remaining dough and egg mixture.",
+    "Stir the soy sauce and sesame oil together and serve alongside the warm crepes."
   ],
   "tips": [
-    "Double the Shaoxing wine so you have plenty for dipping — it tends to disappear fast.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Roll the dough as thinly and evenly as possible for a tender, flexible crepe.",
+    "Keep the skillet at medium heat so the dough cooks through before the egg browns too quickly.",
+    "For easier rolling, let each dough ball rest for a few minutes if it springs back."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

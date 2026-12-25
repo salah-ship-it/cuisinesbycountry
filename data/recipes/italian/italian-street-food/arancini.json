@@ -1,40 +1,41 @@
 {
   "slug": "arancini",
   "name": "Arancini",
-  "description": "Golden fried Sicilian rice balls stuffed with ragù, mozzarella, and peas in a crispy breadcrumb shell.",
-  "prepTime": "30 mins",
-  "cookTime": "25 mins",
+  "description": "Crisp, golden Sicilian rice balls filled with mozzarella and peas.",
+  "prepTime": "35 mins",
+  "cookTime": "35 mins",
   "difficulty": "Medium",
-  "servings": 12,
+  "servings": 4,
   "ingredients": [
-    "600g fresh mozzarella",
-    "400g ciabatta bread",
-    "1 tbsp sliced shallots",
-    "1 tsp cracked black pepper",
-    "2 tbsp extra-virgin olive oil",
-    "1 cup San Marzano tomatoes, sliced",
-    "a handful of fresh rosemary, chopped",
-    "a generous spoonful of balsamic vinegar",
-    "1 cup chicken stock",
-    "1 tsp grated nutmeg",
-    "200g celery stalks",
-    "mascarpone, to taste"
+    "300 g (1½ cups) Arborio rice",
+    "900 ml (3¾ cups) halal-certified chicken stock",
+    "1 small onion, finely chopped",
+    "A pinch of saffron threads",
+    "30 g (2 tbsp) butter",
+    "50 g (½ cup) finely grated halal-certified hard cheese",
+    "2 eggs, beaten",
+    "100 g (3½ oz) halal-certified mozzarella, cut into small cubes",
+    "80 g (½ cup) peas, cooked",
+    "100 g (¾ cup) plain flour",
+    "150 g (1½ cups) fine breadcrumbs",
+    "Vegetable oil, for deep-frying"
   ],
   "instructions": [
-    "Prepare the arborio rice base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the Italian sausage, yellow onions, minced garlic, and cracked black pepper, mixing well so everything is evenly seasoned.",
-    "Heat unsalted butter in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the arborio rice until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the Italian sausage mixture until cooked through and lightly charred at the edges, about 25 mins.",
-    "Assemble by layering the arborio rice with the filling, a spoonful of extra-virgin olive oil, and a scattering of basil.",
-    "Add a final touch of lemon zest for extra flavor and texture.",
-    "Serve immediately while hot, with extra extra-virgin olive oil on the side for dipping or drizzling."
+    "Warm the stock in a saucepan and stir in the saffron.",
+    "Melt the butter in a large pan over medium heat. Add the onion and cook until softened, about 5 minutes.",
+    "Stir in the rice and cook for 1 minute. Add the warm stock a ladle at a time, stirring often and letting each addition absorb before adding the next. Cook until the rice is tender and the mixture is thick, about 18–20 minutes.",
+    "Stir in the grated cheese, then spread the rice on a tray to cool completely. Mix in one beaten egg once cool.",
+    "Take a portion of rice and flatten it in your palm. Add a cube of mozzarella and a few peas to the center, then shape the rice around the filling into a firm ball. Repeat with the remaining rice and filling.",
+    "Put the flour, remaining beaten egg, and breadcrumbs in three separate shallow bowls. Coat each rice ball in flour, dip in egg, then roll in breadcrumbs.",
+    "Heat the oil to 175°C (350°F) in a deep, heavy pan. Fry the rice balls in batches until evenly golden, about 4–5 minutes, then drain on a wire rack or paper towels."
   ],
   "tips": [
-    "Keep the unsalted butter hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Cool the rice fully before shaping so the balls hold together.",
+    "Keep the mozzarella cubes small and seal the rice completely around each filling.",
+    "Fry in small batches to keep the oil temperature steady and the coating crisp."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

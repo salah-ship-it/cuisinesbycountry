@@ -1,36 +1,34 @@
 {
   "slug": "red-bean-soup",
   "name": "Red Bean Soup",
-  "description": "Sweet azuki beans slow-simmered with dried tangerine peel and rock sugar into a warming Cantonese morning tong sui.",
-  "prepTime": "10 mins",
-  "cookTime": "1 hr",
+  "description": "A gently sweet Chinese soup of tender adzuki beans, lotus seeds, and fragrant dried tangerine peel.",
+  "prepTime": "8 hrs 15 mins",
+  "cookTime": "1 hr 30 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "1 kg ground pork",
-    "2 cups jasmine rice",
-    "a handful of crushed Sichuan peppercorns",
-    "2 tsp doubanjiang (chili bean paste)",
-    "2 tbsp toasted sesame oil",
-    "a generous handful of bean sprouts",
-    "a handful of fresh cilantro, chopped",
-    "Shaoxing wine, for serving",
-    "500ml chicken stock"
+    "200 g (1 cup) dried adzuki beans",
+    "40 g (¼ cup) dried lotus seeds",
+    "2.2 L (9 cups) water, divided",
+    "1 piece dried tangerine peel, about 5 g",
+    "80 g (⅓ cup) rock sugar, or to taste",
+    "⅛ tsp fine salt"
   ],
   "instructions": [
-    "Gather and prep the egg noodles and ground pork, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the crushed Sichuan peppercorns and bok choy, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the ground pork, season with five-spice powder, and cook until just done, about 1 hr.",
-    "Warm the egg noodles alongside, turning once, until heated through and lightly toasted.",
-    "Plate the egg noodles and spoon the cooked mixture over the top.",
-    "Drizzle with Shaoxing wine and finish with a sprinkle of cilantro."
+    "Rinse the adzuki beans and soak them in plenty of water for 8 hours or overnight. Drain and rinse.",
+    "Rinse the lotus seeds and remove any green centers if present.",
+    "Add the beans, lotus seeds, tangerine peel, and 2 L of fresh water to a pot. Bring to a boil.",
+    "Reduce the heat, cover partially, and simmer gently for 60–75 minutes, stirring occasionally, until the beans and lotus seeds are very tender.",
+    "Add more water during cooking if needed to maintain a soupy consistency.",
+    "Stir in the rock sugar and salt until dissolved. Simmer for 5–10 minutes, then remove the tangerine peel and serve warm."
   ],
   "tips": [
-    "A squeeze of citrus or a sprinkle of cilantro just before serving brightens up the whole plate.",
-    "Prep the egg noodles and ground pork the night before to make busy mornings much easier."
+    "For a thicker soup, mash some of the cooked beans against the side of the pot.",
+    "Add the sugar only after the beans are tender, as it can slow their softening.",
+    "The soup thickens as it cools; loosen leftovers with a little hot water."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

@@ -1,34 +1,41 @@
 {
   "slug": "tempura",
   "name": "Tempura",
-  "description": "Lightly battered and flash-fried prawns and seasonal vegetables served with a delicate dipping broth.",
-  "prepTime": "15 mins",
-  "cookTime": "15 mins",
+  "description": "Crisp, lightly battered shrimp and seasonal vegetables served with a savory dipping sauce.",
+  "prepTime": "25 mins",
+  "cookTime": "20 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "600g chicken thighs",
-    "300g panko breadcrumbs",
-    "a handful of grated fresh ginger",
-    "1/2 tsp cracked black pepper",
-    "2 tbsp neutral vegetable oil",
-    "2 scallions, chopped",
-    "a handful of fresh chives, chopped",
-    "sake, to taste"
+    "300 g (10.5 oz) large shrimp, peeled and deveined",
+    "1 medium sweet potato, sliced into 5 mm (¼-inch) rounds",
+    "1 small zucchini, cut into 5 mm (¼-inch) slices",
+    "100 g (3.5 oz) green beans, trimmed",
+    "150 g (1¼ cups) plain flour, plus 2 tbsp for dusting",
+    "1 large egg, chilled",
+    "240 ml (1 cup) ice-cold water",
+    "1 litre (4 cups) neutral oil, for frying",
+    "120 ml (½ cup) kombu dashi",
+    "60 ml (¼ cup) halal-certified soy sauce",
+    "1 tsp sugar",
+    "100 g (3.5 oz) grated daikon, for serving"
   ],
   "instructions": [
-    "Pat the fresh salmon fillets dry, season generously with salt, pepper, and white sesame seeds, and let it sit for a few minutes to absorb the flavors.",
-    "Heat toasted sesame oil in a wide pan or heavy pot over medium-high heat and sear the fresh salmon fillets until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the sliced scallion whites and minced garlic over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the wasabi paste and carrots, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the fresh salmon fillets to the pan, pour in the dashi stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the fresh salmon fillets is tender and cooked through, roughly 15 mins."
+    "Pat the shrimp and vegetables dry. Dust them lightly with the 2 tablespoons of flour.",
+    "Combine the dashi, soy sauce, and sugar in a small saucepan. Warm until the sugar dissolves, then set aside as the dipping sauce.",
+    "Heat the oil in a deep, heavy pot to 175°C (350°F). Prepare a rack or a plate lined with paper towels.",
+    "Beat the chilled egg with the ice-cold water. Add the flour and mix briefly with chopsticks or a fork; leave the batter lumpy and do not overmix.",
+    "Dip a few pieces of shrimp or vegetables into the batter, letting excess drip off, and carefully lower them into the hot oil.",
+    "Fry in small batches for 2–3 minutes, turning once, until crisp and lightly golden. Keep the oil near 175°C (350°F) between batches.",
+    "Transfer the tempura to the rack or paper towels. Serve hot with the dipping sauce and grated daikon."
   ],
   "tips": [
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "Avoid crowding the pan when searing the fresh salmon fillets; work in batches so it browns instead of steaming."
+    "Keep the batter and water very cold for a crisp, light coating.",
+    "Fry in small batches so the oil temperature stays steady.",
+    "Serve soon after frying to preserve the crisp texture."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

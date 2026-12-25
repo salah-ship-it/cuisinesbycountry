@@ -1,37 +1,42 @@
 {
   "slug": "soupe-au-pistou",
   "name": "Soupe au Pistou",
-  "description": "A Provençal vegetable and bean soup finished tableside with a vibrant basil, garlic, and olive oil pistou.",
+  "description": "A hearty Provençal vegetable soup with beans, small pasta, and a fresh basil-and-garlic pistou.",
   "prepTime": "25 mins",
-  "cookTime": "40 mins",
-  "difficulty": "Easy",
+  "cookTime": "1 hr",
+  "difficulty": "Medium",
   "servings": 6,
   "ingredients": [
-    "500g pork lardons",
-    "2 cups egg noodles",
-    "a handful of sliced leeks",
-    "1 1/2 tsp fresh thyme",
-    "1/4 cup unsalted butter",
-    "200g celery stalks",
-    "a handful of fresh chives, chopped",
-    "crème fraîche, to taste"
+    "2 tbsp olive oil",
+    "1 medium onion, finely chopped (about 150 g)",
+    "2 carrots, diced (about 180 g)",
+    "2 medium potatoes, diced (about 300 g)",
+    "2 medium zucchini, diced (about 350 g)",
+    "200 g green beans, trimmed and cut into short lengths (about 2 cups)",
+    "2 ripe tomatoes, chopped (about 250 g)",
+    "1.5 litres vegetable stock (6¼ cups)",
+    "250 g cooked white beans, drained (about 1½ cups)",
+    "100 g small pasta, such as ditalini (about 1 cup)",
+    "30 g fresh basil leaves (about 1 packed cup)",
+    "2 garlic cloves",
+    "60 ml olive oil (¼ cup), for the pistou",
+    "40 g finely grated halal-certified, vegetarian-rennet hard cheese (about ½ cup)"
   ],
   "instructions": [
-    "Heat unsalted butter in a large pot over medium heat and cook the sliced leeks and minced garlic gently until soft and fragrant.",
-    "Stir in the grated nutmeg and herbes de Provence, toasting briefly until the kitchen fills with their aroma.",
-    "Add the pork lardons and carrots, stirring well to coat everything in the spiced base.",
-    "Pour in the beef stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the pork lardons is tender, about 40 mins.",
-    "Stir in the baguette and continue simmering for a few minutes more, until heated through.",
-    "Finish with the crème fraîche and adjust the seasoning to taste.",
-    "Ladle into bowls, scatter over the tarragon, and serve piping hot."
+    "Heat 2 tablespoons of olive oil in a large pot over medium heat. Add the onion and carrots and cook for 5 minutes, stirring occasionally.",
+    "Add the potatoes, zucchini, green beans, tomatoes, and vegetable stock. Bring to a boil, then reduce the heat and simmer partially covered for 30 minutes.",
+    "Stir in the cooked white beans and simmer for 10 minutes, until the vegetables are tender.",
+    "Add the pasta and cook according to its package directions, stirring occasionally, until just tender.",
+    "While the soup cooks, pound the basil and garlic together in a mortar, or pulse briefly in a food processor. Gradually mix in the pistou olive oil and grated cheese to make a coarse paste.",
+    "Taste the soup and adjust the seasoning as needed. Stir in half the pistou just before serving, then serve the rest at the table."
   ],
   "tips": [
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth."
+    "Add a little hot soup to the pistou before stirring it into the pot to help it blend smoothly.",
+    "Keep the pasta just tender; it will continue to soften if left in hot soup.",
+    "For leftovers, store the soup and extra pistou separately, and loosen the soup with a splash of stock when reheating."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

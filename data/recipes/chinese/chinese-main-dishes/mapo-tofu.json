@@ -1,35 +1,40 @@
 {
   "slug": "mapo-tofu",
   "name": "Mapo Tofu",
-  "description": "Silken tofu and minced pork simmered in a fiery Sichuan sauce of doubanjiang, fermented black beans, and huajiao pepper.",
-  "prepTime": "10 mins",
-  "cookTime": "15 mins",
+  "description": "Soft tofu and halal ground beef simmer in a savory, spicy bean sauce finished with fragrant Sichuan pepper.",
+  "prepTime": "20 mins",
+  "cookTime": "20 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "400g chicken thighs",
-    "2 cups wonton wrappers",
-    "1 tbsp sliced scallion whites",
-    "1 tsp star anise",
-    "2 tbsp neutral vegetable oil",
-    "a generous handful of scallions",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of black vinegar"
+    "600 g soft or medium-firm tofu (about 1⅓ lb), cut into 2 cm (¾-inch) cubes",
+    "200 g halal ground beef (7 oz)",
+    "2 tbsp (30 ml) neutral oil",
+    "2 tbsp (30 g) doubanjiang, Sichuan chili bean paste",
+    "1 tbsp (15 g) fermented black beans, rinsed and lightly crushed",
+    "2 garlic cloves, finely chopped",
+    "2 tsp (10 g) finely chopped fresh ginger",
+    "300 ml (1¼ cups) beef stock",
+    "1 tbsp (15 ml) light soy sauce",
+    "1 tbsp (8 g) cornstarch mixed with 2 tbsp (30 ml) cold water",
+    "½ tsp ground Sichuan pepper, plus more to taste",
+    "2 scallions, thinly sliced"
   ],
   "instructions": [
-    "Pat the ground pork dry, season generously with salt, pepper, and five-spice powder, and let it sit for a few minutes to absorb the flavors.",
-    "Heat neutral vegetable oil in a wide pan or heavy pot over medium-high heat and sear the ground pork until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the crushed Sichuan peppercorns and grated fresh ginger over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the chili oil and scallions, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the ground pork to the pan, pour in the water, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the ground pork is tender and cooked through, roughly 15 mins.",
-    "Stir in the Shaoxing wine, taste, and adjust the seasoning with salt and pepper as needed."
+    "Bring a saucepan of water to a gentle simmer. Add the tofu and cook for 2 minutes, then drain carefully.",
+    "Heat the oil in a wok or deep skillet over medium-high heat. Add the ground beef and cook, breaking it into small pieces, until browned.",
+    "Stir in the doubanjiang and fermented black beans; cook for about 1 minute until fragrant.",
+    "Add the garlic and ginger and stir for 30 seconds. Pour in the stock and soy sauce, then bring to a simmer.",
+    "Gently add the tofu and simmer for 5 minutes, spooning sauce over the cubes without breaking them.",
+    "Stir the cornstarch mixture, pour it into the pan, and simmer gently until the sauce thickens. Finish with Sichuan pepper and scallions."
   ],
   "tips": [
-    "For deeper flavor, marinate the ground pork for at least an hour — or overnight — before cooking.",
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat."
+    "Use a gentle simmer and handle the tofu carefully to keep the cubes intact.",
+    "Doubanjiang varies in saltiness and heat, so adjust the amount to suit your taste.",
+    "For the most fragrant finish, grind Sichuan pepper shortly before using."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

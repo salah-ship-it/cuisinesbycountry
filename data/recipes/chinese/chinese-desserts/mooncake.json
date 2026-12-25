@@ -1,37 +1,36 @@
 {
   "slug": "mooncake",
   "name": "Mooncake",
-  "description": "A dense pastry filled with lotus seed paste and salted egg yolk, gifted during the Mid-Autumn Festival.",
-  "prepTime": "30 mins",
+  "description": "Golden baked Chinese pastries with tender pastry wrapped around sweet lotus seed paste and salted duck egg yolks.",
+  "prepTime": "50 mins",
   "cookTime": "25 mins",
-  "difficulty": "Hard",
+  "difficulty": "Medium",
   "servings": 8,
   "ingredients": [
-    "600g whole duck",
-    "300g glutinous rice",
-    "2 tbsp sliced scallion whites",
-    "1 1/2 tsp doubanjiang (chili bean paste)",
-    "1/4 cup toasted sesame oil",
-    "a generous handful of bamboo shoots",
-    "a handful of fresh scallion greens, chopped",
-    "a drizzle of Shaoxing wine",
-    "400ml pork stock"
+    "200 g all-purpose flour (1⅔ cups)",
+    "130 g golden syrup (about ⅓ cup)",
+    "50 g neutral vegetable oil (3½ tbsp)",
+    "4 g food-grade alkaline water (¾ tsp)",
+    "500 g lotus seed paste (about 1 lb 2 oz)",
+    "8 salted duck egg yolks",
+    "1 egg, beaten, for brushing"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with toasted sesame oil.",
-    "In a large bowl, whisk together the glutinous rice and star anise until evenly combined.",
-    "In a separate bowl, blend the toasted sesame oil with the chicken stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 25 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with scallion greens or a dusting of soy sauce.",
-    "Slice or portion into servings and serve."
+    "Mix the golden syrup, vegetable oil, and alkaline water in a bowl. Add the flour and stir until a soft dough forms.",
+    "Cover the dough and let it rest at room temperature for 30 minutes.",
+    "Divide the lotus paste into 8 portions. Wrap each portion around a salted duck egg yolk and roll into a ball.",
+    "Divide the dough into 8 portions. Flatten each piece, wrap it around a filling ball, and seal the edges.",
+    "Lightly dust each filled ball with flour, press it into a mooncake mold, and release it onto a lined baking tray.",
+    "Bake at 180°C (350°F) for 8 minutes. Remove the tray and let the mooncakes cool for 10 minutes.",
+    "Brush lightly with beaten egg, then bake for another 15–17 minutes until golden. Cool completely before serving."
   ],
   "tips": [
-    "Bring your toasted sesame oil to room temperature before mixing for a smoother, more even texture.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack."
+    "Keep the filling portions and dough portions even so the pastries bake uniformly.",
+    "Use a little flour on the mold to help the mooncakes release cleanly.",
+    "For a softer texture and more defined pattern, store the cooled mooncakes in an airtight container for 1–2 days before serving."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

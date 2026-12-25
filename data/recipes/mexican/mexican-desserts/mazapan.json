@@ -1,34 +1,35 @@
 {
   "slug": "mazapan",
   "name": "Mazapán",
-  "description": "A crumbly, melt-in-the-mouth Mexican peanut candy pressed into rounds, iconic at every corner store.",
-  "prepTime": "10 mins",
+  "description": "A crumbly Mexican peanut confection made by grinding roasted peanuts with powdered sugar and pressing the mixture into small rounds.",
+  "prepTime": "20 mins",
   "cookTime": "0 mins",
   "difficulty": "Easy",
-  "servings": 12,
+  "servings": 10,
   "ingredients": [
-    "700g cured chorizo",
-    "300g masa dough",
-    "a handful of rehydrated dried chilies",
-    "2 tsp chili powder",
-    "2 tbsp neutral vegetable oil",
-    "200g avocado",
-    "a handful of fresh cilantro, chopped",
-    "lime wedges, to taste"
+    "200 g (7 oz) roasted, unsalted peanuts",
+    "180 g (1½ cups) powdered sugar",
+    "1 g (¼ tsp) fine sea salt, optional",
+    "1 g (¼ tsp) vanilla bean powder, optional",
+    "10 g (1 tbsp) powdered sugar, for dusting",
+    "10 small pieces of parchment paper, for wrapping"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with lard.",
-    "In a large bowl, whisk together the masa dough and dried oregano until evenly combined.",
-    "In a separate bowl, blend the toasted pumpkin seeds with the orange juice until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 0 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "If the peanuts are not already roasted, roast them on a baking sheet at 175°C (350°F) until fragrant, about 8–10 minutes, then cool completely.",
+    "Add the peanuts to a food processor and pulse until finely ground, stopping before they turn into peanut butter.",
+    "Add the powdered sugar and, if using, the salt and vanilla bean powder. Pulse until evenly combined.",
+    "Pinch a little mixture together; it should hold its shape when pressed. If it feels too loose, pulse briefly again to release more oil from the peanuts.",
+    "Pack the mixture firmly into small molds or press it into compact rounds by hand.",
+    "Unmold gently and dust lightly with the extra powdered sugar if desired.",
+    "Let the rounds rest for 10 minutes, then wrap individually in parchment."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight."
+    "Process in short pulses and stop as soon as the mixture holds together; overprocessing can make it oily.",
+    "Press the mixture firmly into the mold so the rounds are less likely to crumble.",
+    "Store in an airtight container in a cool, dry place."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

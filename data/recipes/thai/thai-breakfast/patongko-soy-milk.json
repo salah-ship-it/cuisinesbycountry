@@ -1,37 +1,38 @@
 {
   "slug": "patongko-soy-milk",
   "name": "Pa Thong Ko with Soy Milk",
-  "description": "Crispy fried dough sticks served alongside warm sweetened fresh soy milk—a Sino-Thai breakfast pairing.",
-  "prepTime": "5 mins",
-  "cookTime": "5 mins",
-  "difficulty": "Easy",
-  "servings": 2,
+  "description": "Crisp, golden Thai fried dough sticks served with warm soy milk.",
+  "prepTime": "20 mins",
+  "cookTime": "20 mins",
+  "difficulty": "Medium",
+  "servings": 4,
   "ingredients": [
-    "600g white fish fillets",
-    "1 cup rice vermicelli",
-    "a handful of sliced lemongrass",
-    "1 tsp palm sugar",
-    "2 tbsp coconut oil",
-    "2 Thai eggplant, chopped",
-    "a handful of fresh Thai basil, chopped",
-    "fish sauce, for serving",
-    "2 cups water",
-    "1 1/2 tsp ground turmeric"
+    "300 g all-purpose flour (2½ cups)",
+    "4 g instant yeast (1¼ tsp)",
+    "4 g baking powder (1 tsp)",
+    "20 g sugar (1½ tbsp)",
+    "5 g fine salt (¾ tsp)",
+    "220 ml warm water (scant 1 cup)",
+    "15 ml neutral oil (1 tbsp), plus extra for handling",
+    "1 litre neutral oil, for frying",
+    "1 litre plain soy milk, to serve"
   ],
   "instructions": [
-    "Gather and prep the rice vermicelli and pork shoulder, measuring everything out so it is ready to go.",
-    "Heat coconut oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced galangal and cherry tomatoes, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the pork shoulder, season with ground turmeric, and cook until just done, about 5 mins.",
-    "Warm the rice vermicelli alongside, turning once, until heated through and lightly toasted.",
-    "Plate the rice vermicelli and spoon the cooked mixture over the top."
+    "Whisk the flour, yeast, baking powder, sugar, and salt in a large bowl.",
+    "Pour in the warm water and 15 ml oil. Mix until a soft, slightly sticky dough forms.",
+    "Knead for 5 minutes, then cover and leave in a warm place until puffy, about 1 hour.",
+    "Lightly oil your work surface and hands. Gently press the dough into a rectangle about 1 cm thick.",
+    "Cut the dough into strips about 2 cm wide and 10 cm long. Pair the strips, lightly dampen the touching sides, and press them together down the middle.",
+    "Heat the frying oil in a deep pot to 175°C (350°F). Fry a few pieces at a time, turning until puffed and golden, about 2–3 minutes per batch.",
+    "Drain the pa thong ko on a rack or paper towels. Warm the soy milk gently and serve alongside."
   ],
   "tips": [
-    "A squeeze of citrus or a sprinkle of mint just before serving brightens up the whole plate.",
-    "Keep the heat moderate so the pork shoulder cooks through gently without drying out or turning rubbery.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast."
+    "Keep the dough soft; add a little flour only if it is too sticky to handle.",
+    "Fry in small batches so the oil temperature stays steady and the dough puffs evenly.",
+    "Serve the pa thong ko soon after frying for the best crispness."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

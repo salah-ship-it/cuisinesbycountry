@@ -1,40 +1,35 @@
 {
   "slug": "tartine",
   "name": "Tartine",
-  "description": "A thick slice of sourdough or baguette toasted and spread with salted butter and fruit confiture.",
-  "prepTime": "5 mins",
+  "description": "A simple French breakfast of crusty bread topped with butter, fruit preserves, honey, and fresh fruit.",
+  "prepTime": "10 mins",
   "cookTime": "5 mins",
   "difficulty": "Easy",
-  "servings": 1,
+  "servings": 4,
   "ingredients": [
-    "400g sea bass fillets",
-    "1 cup arborio rice",
-    "a handful of sliced leeks",
-    "1/2 tsp herbes de Provence",
-    "3 tbsp unsalted butter",
-    "2 pearl onions, chopped",
-    "a handful of fresh chervil, chopped",
-    "Dijon mustard, to taste",
-    "1 cup dry red wine",
-    "1 tsp bay leaves",
-    "200g ripe tomatoes",
-    "cognac, for serving"
+    "1 baguette (about 250 g), sliced",
+    "60 g unsalted butter, softened",
+    "80 g apricot preserves",
+    "80 g strawberry preserves",
+    "30 g honey",
+    "150 g fresh berries or sliced seasonal fruit",
+    "10 g icing sugar, optional"
   ],
   "instructions": [
-    "Gather and prep the puff pastry and duck legs, measuring everything out so it is ready to go.",
-    "Heat extra-virgin olive oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and button mushrooms, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the duck legs, season with grated nutmeg, and cook until just done, about 5 mins.",
-    "Warm the puff pastry alongside, turning once, until heated through and lightly toasted.",
-    "Plate the puff pastry and spoon the cooked mixture over the top.",
-    "Drizzle with crème fraîche and finish with a sprinkle of chives."
+    "Slice the baguette into pieces about 1.5 cm thick.",
+    "For a warm, crisp tartine, toast the bread lightly; for a softer version, serve it fresh.",
+    "Spread some slices with softened butter, then add apricot or strawberry preserves.",
+    "Spread the remaining slices with butter and drizzle with honey.",
+    "Top with fresh berries or sliced fruit and dust lightly with icing sugar, if desired.",
+    "Arrange on a platter and serve promptly."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "A squeeze of citrus or a sprinkle of chives just before serving brightens up the whole plate.",
-    "Keep the heat moderate so the duck legs cooks through gently without drying out or turning rubbery."
+    "Use a crusty baguette or country loaf that holds its shape when topped.",
+    "Let the butter soften at room temperature so it spreads without tearing the bread.",
+    "Offer the toppings separately so everyone can assemble tartines to taste."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

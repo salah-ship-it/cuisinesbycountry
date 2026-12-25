@@ -1,37 +1,37 @@
 {
   "slug": "yakitori",
   "name": "Yakitori",
-  "description": "Bite-sized pieces of chicken and vegetables threaded on bamboo skewers and grilled over charcoal with tare glaze.",
-  "prepTime": "20 mins",
+  "description": "Tender halal chicken thigh and scallion pieces are grilled on skewers and brushed with a sweet, savory soy glaze.",
+  "prepTime": "25 mins",
   "cookTime": "15 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "400g pork loin",
-    "1 cup soba noodles",
-    "1 tbsp grated fresh ginger",
-    "a pinch of cracked black pepper",
-    "2 tbsp neutral vegetable oil",
-    "a generous handful of scallions",
-    "a handful of fresh shiso leaves, chopped",
-    "toasted sesame oil, to taste",
-    "500ml chicken stock"
+    "600 g halal chicken thighs, boneless and skinless, cut into bite-size pieces (1⅓ lb)",
+    "4 scallions, cut into 3 cm pieces (1¼ in)",
+    "80 ml soy sauce (⅓ cup)",
+    "60 ml water (¼ cup)",
+    "50 g sugar (¼ cup)",
+    "15 ml rice vinegar (1 tbsp)",
+    "1 tsp neutral oil",
+    "8 to 10 wooden skewers, soaked in water for 30 minutes"
   ],
   "instructions": [
-    "Pat the sushi-grade tuna dry, season generously with salt, pepper, and shichimi togarashi, and let it sit for a few minutes to absorb the flavors.",
-    "Heat toasted sesame oil in a wide pan or heavy pot over medium-high heat and sear the sushi-grade tuna until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the grated fresh ginger and minced garlic over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the cracked black pepper and carrots, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the sushi-grade tuna to the pan, pour in the water, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the sushi-grade tuna is tender and cooked through, roughly 15 mins.",
-    "Stir in the toasted sesame oil, taste, and adjust the seasoning with salt and pepper as needed.",
-    "Scatter over the mitsuba and serve hot alongside soba noodles."
+    "In a small saucepan, combine the soy sauce, water, sugar, and rice vinegar. Bring to a gentle simmer, stirring until the sugar dissolves.",
+    "Simmer the sauce for 6 to 8 minutes, until slightly thickened. Set aside half for serving and keep the rest for brushing the chicken.",
+    "Thread the chicken and scallion pieces onto the skewers, alternating them. Brush lightly with oil.",
+    "Heat a grill or grill pan to medium-high and lightly oil the cooking surface.",
+    "Grill the skewers for 10 to 12 minutes, turning regularly, until the chicken is cooked through and lightly browned.",
+    "Brush the skewers with the reserved cooking portion of sauce during the final few minutes, turning once so the glaze sets without burning.",
+    "Serve hot with the sauce kept aside for dipping."
   ],
   "tips": [
-    "Avoid crowding the pan when searing the sushi-grade tuna; work in batches so it browns instead of steaming.",
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat."
+    "Cut the chicken into evenly sized pieces so it cooks at the same rate.",
+    "Keep the glaze reserved for serving separate from the sauce used to brush the chicken.",
+    "Soak wooden skewers before grilling to help prevent scorching."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

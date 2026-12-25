@@ -1,35 +1,37 @@
 {
   "slug": "udon-soup",
   "name": "Udon Noodle Soup",
-  "description": "Thick, chewy wheat udon noodles in a golden dashi, soy, and mirin broth topped with tempura or fish cake.",
-  "prepTime": "10 mins",
-  "cookTime": "20 mins",
+  "description": "Thick udon noodles are served in a savory kombu and bonito broth with scallions and fish cake.",
+  "prepTime": "15 mins",
+  "cookTime": "25 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "1 kg firm tofu",
-    "400g nori sheets",
-    "2 tbsp grated fresh ginger",
-    "1 tsp white sesame seeds",
-    "2 tbsp toasted sesame oil",
-    "a generous handful of carrots",
-    "a handful of fresh shiso leaves, chopped",
-    "a generous spoonful of soy sauce"
+    "1.5 L water (6 1/3 US cups)",
+    "10 g dried kombu",
+    "20 g bonito flakes",
+    "60 ml halal-certified soy sauce (1/4 US cup)",
+    "1 tbsp sugar",
+    "800 g fresh udon noodles",
+    "100 g halal-certified kamaboko or other halal-certified fish cake, thinly sliced",
+    "3 scallions, thinly sliced"
   ],
   "instructions": [
-    "Heat toasted sesame oil in a large pot over medium heat and cook the grated fresh ginger and sliced scallion whites gently until soft and fragrant.",
-    "Stir in the wasabi paste and shichimi togarashi, toasting briefly until the kitchen fills with their aroma.",
-    "Add the thinly sliced beef and napa cabbage, stirring well to coat everything in the spiced base.",
-    "Pour in the chicken stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the thinly sliced beef is tender, about 20 mins.",
-    "Stir in the soba noodles and continue simmering for a few minutes more, until heated through.",
-    "Finish with the toasted sesame oil and adjust the seasoning to taste."
+    "Add the water and kombu to a pot and leave to soak for 15 minutes.",
+    "Warm the pot over medium heat. Just before the water boils, remove the kombu.",
+    "Bring the broth to a boil, add the bonito flakes, then turn off the heat and steep for 5 minutes.",
+    "Strain the broth through a fine sieve and return it to the pot.",
+    "Stir in the soy sauce and sugar, then simmer gently for 5 minutes.",
+    "Cook the udon according to the package directions, drain, and divide among four bowls.",
+    "Pour the hot broth over the noodles and top with sliced fish cake and scallions."
   ],
   "tips": [
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth."
+    "Choose noodles and fish cake with halal certification, and check that the soy sauce is halal-certified.",
+    "Avoid boiling the kombu; removing it just before the broth boils helps keep the flavor clean.",
+    "For a stronger broth, steep the bonito flakes for an extra minute before straining."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

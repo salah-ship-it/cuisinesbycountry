@@ -1,36 +1,38 @@
 {
   "slug": "vichyssoise",
   "name": "Vichyssoise",
-  "description": "A silky chilled leek and potato soup enriched with cream and seasoned delicately, topped with fresh chives.",
-  "prepTime": "15 mins",
-  "cookTime": "30 mins",
+  "description": "A smooth, chilled French soup of potatoes and leeks finished with cream and fresh chives.",
+  "prepTime": "20 mins",
+  "cookTime": "35 mins",
   "difficulty": "Easy",
   "servings": 6,
   "ingredients": [
-    "700g duck legs",
-    "300g egg noodles",
-    "1 tbsp sliced leeks",
-    "1 1/2 tsp cracked black peppercorns",
-    "2 tbsp unsalted butter",
-    "200g pearl onions",
-    "a handful of fresh parsley, chopped",
-    "lemon zest, for serving",
-    "1 cup dry red wine",
-    "1/2 tsp herbes de Provence"
+    "450 g leeks, white and pale green parts, sliced (about 4 cups)",
+    "30 g unsalted butter (2 tbsp)",
+    "700 g potatoes, peeled and diced (about 1½ lb)",
+    "1 litre halal-certified chicken stock or vegetable stock (4¼ cups)",
+    "1 bay leaf",
+    "250 ml heavy cream (1 cup)",
+    "1 tsp fine salt, or to taste",
+    "¼ tsp freshly ground white pepper",
+    "2 tbsp finely chopped fresh chives"
   ],
   "instructions": [
-    "Heat unsalted butter in a large pot over medium heat and cook the minced garlic and sliced leeks gently until soft and fragrant.",
-    "Stir in the fresh thyme and bay leaves, toasting briefly until the kitchen fills with their aroma.",
-    "Add the beef chuck and button mushrooms, stirring well to coat everything in the spiced base.",
-    "Pour in the beef stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the beef chuck is tender, about 30 mins.",
-    "Stir in the puff pastry and continue simmering for a few minutes more, until heated through."
+    "Rinse the sliced leeks thoroughly to remove any grit, then drain well.",
+    "Melt the butter in a large pot over medium-low heat. Add the leeks and cook gently for 8–10 minutes, stirring occasionally, until soft but not browned.",
+    "Add the potatoes, stock, and bay leaf. Bring to a gentle boil, then reduce the heat and simmer for 20–25 minutes, until the potatoes are tender.",
+    "Remove and discard the bay leaf. Blend the soup until completely smooth, working in batches if needed.",
+    "Stir in the cream, salt, and white pepper. Taste and adjust the seasoning.",
+    "Cool the soup, then cover and refrigerate until thoroughly chilled, at least 3 hours.",
+    "Stir well before serving. Ladle into bowls and garnish with chives."
   ],
   "tips": [
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth."
+    "Keep the leeks over low heat so they soften without taking on color.",
+    "For an especially silky texture, pass the blended soup through a fine-mesh sieve.",
+    "Chill the soup fully before serving; its flavor and texture are best when cold."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

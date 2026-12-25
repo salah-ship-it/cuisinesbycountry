@@ -1,34 +1,37 @@
 {
   "slug": "jidan-bing",
   "name": "Jidan Bing",
-  "description": "A thin mung bean crepe folded with egg, scallion, and fermented black bean paste for a savory breakfast parcel.",
+  "description": "Jidan bing is a savory, thin Chinese breakfast pancake topped with egg and sliced scallions.",
   "prepTime": "10 mins",
-  "cookTime": "5 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
-  "servings": 1,
+  "servings": 4,
   "ingredients": [
-    "700g whole duck",
-    "2 cups egg noodles",
-    "a handful of grated fresh ginger",
-    "a pinch of doubanjiang (chili bean paste)",
-    "2 tbsp neutral vegetable oil",
-    "a generous handful of scallions",
-    "a handful of fresh cilantro, chopped",
-    "Shaoxing wine, for serving"
+    "150 g all-purpose flour (1¼ cups)",
+    "300 ml water (1¼ cups)",
+    "3 large eggs",
+    "2 scallions, thinly sliced",
+    "½ tsp fine salt",
+    "2 tbsp neutral cooking oil, divided",
+    "1 tbsp toasted sesame seeds (optional)"
   ],
   "instructions": [
-    "Gather and prep the glutinous rice and chicken thighs, measuring everything out so it is ready to go.",
-    "Heat toasted sesame oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the grated fresh ginger and bok choy, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the chicken thighs, season with star anise, and cook until just done, about 5 mins.",
-    "Warm the glutinous rice alongside, turning once, until heated through and lightly toasted.",
-    "Plate the glutinous rice and spoon the cooked mixture over the top."
+    "Whisk the flour, water, and salt in a bowl until smooth. Let the batter rest for 10 minutes.",
+    "Beat the eggs in a separate bowl, then stir in the sliced scallions.",
+    "Heat a nonstick skillet over medium heat and lightly brush it with oil.",
+    "Pour in about one-quarter of the batter and tilt the skillet to make a thin, even layer.",
+    "Cook until the surface is nearly set, then spread one-quarter of the egg mixture over the pancake.",
+    "Cook until the egg begins to set, carefully flip, and cook the other side until lightly golden and cooked through.",
+    "Repeat with the remaining batter and egg, adding a little oil to the skillet as needed.",
+    "Sprinkle with sesame seeds if desired, fold or roll the pancakes, and serve warm."
   ],
   "tips": [
-    "Prep the glutinous rice and chicken thighs the night before to make busy mornings much easier.",
-    "Keep the heat moderate so the chicken thighs cooks through gently without drying out or turning rubbery."
+    "Whisk the batter again before each pancake so the flour stays evenly mixed.",
+    "Keep the pancakes thin by swirling the batter into a wide layer as soon as it hits the skillet.",
+    "Cook over medium heat so the egg sets before the pancake browns too much."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

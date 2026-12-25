@@ -1,40 +1,40 @@
 {
   "slug": "tom-jued",
   "name": "Tom Jued",
-  "description": "A clean, mild clear soup of minced pork, glass noodles, and tofu in a light broth seasoned with white pepper.",
-  "prepTime": "10 mins",
-  "cookTime": "15 mins",
+  "description": "A light Thai clear soup with seasoned chicken, soft tofu, glass noodles, and tender vegetables.",
+  "prepTime": "20 mins",
+  "cookTime": "25 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "700g white fish fillets",
-    "300g glutinous rice",
-    "2 tsp sliced lemongrass",
-    "a pinch of dried shrimp",
-    "1/4 cup neutral vegetable oil",
-    "1 cup cherry tomatoes, sliced",
-    "a handful of fresh cilantro, chopped",
-    "tamarind paste, to taste",
-    "400ml water",
-    "1/2 tsp white pepper",
-    "200g Thai bird's eye chilies",
-    "crispy fried shallots, to taste"
+    "200 g halal ground chicken (7 oz)",
+    "1.5 litres halal chicken stock (6 cups)",
+    "150 g soft tofu, cut into cubes (5 oz)",
+    "50 g glass noodles, soaked according to package directions (1.75 oz)",
+    "150 g napa cabbage, roughly chopped (5 oz)",
+    "1 medium carrot, thinly sliced",
+    "2 garlic cloves, finely minced",
+    "2 tbsp light soy sauce",
+    "1 tbsp fish sauce",
+    "1/4 tsp ground white pepper",
+    "2 spring onions, sliced",
+    "10 g fresh cilantro leaves (about 1/2 cup)"
   ],
   "instructions": [
-    "Heat coconut oil in a large pot over medium heat and cook the sliced shallots and minced garlic gently until soft and fragrant.",
-    "Stir in the red curry paste and ground turmeric, toasting briefly until the kitchen fills with their aroma.",
-    "Add the white fish fillets and Thai bird's eye chilies, stirring well to coat everything in the spiced base.",
-    "Pour in the water, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the white fish fillets is tender, about 15 mins.",
-    "Stir in the roti dough and continue simmering for a few minutes more, until heated through.",
-    "Finish with the coconut cream and adjust the seasoning to taste.",
-    "Ladle into bowls, scatter over the cilantro, and serve piping hot."
+    "In a bowl, combine the ground chicken, half the garlic, and a pinch of white pepper. Shape into small balls.",
+    "Bring the chicken stock to a gentle boil in a large pot.",
+    "Add the chicken balls one at a time. Simmer for 8–10 minutes, until cooked through.",
+    "Add the carrot and napa cabbage, then simmer for 4–5 minutes until just tender.",
+    "Stir in the tofu, soaked glass noodles, soy sauce, fish sauce, and remaining white pepper. Simmer gently for 2–3 minutes.",
+    "Taste and adjust the seasoning, then serve topped with spring onions and cilantro."
   ],
   "tips": [
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth.",
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later."
+    "Keep the broth at a gentle simmer so it stays clear.",
+    "Soak the glass noodles just until pliable; they will finish softening in the soup.",
+    "For evenly cooked chicken balls, make them about 2.5 cm (1 inch) wide."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

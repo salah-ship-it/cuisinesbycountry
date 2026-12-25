@@ -1,37 +1,44 @@
 {
   "slug": "eclair",
   "name": "Éclair",
-  "description": "A choux pastry log piped with vanilla or coffee cream and glazed with a smooth chocolate fondant on top.",
-  "prepTime": "30 mins",
-  "cookTime": "25 mins",
+  "description": "Light choux pastry filled with vanilla pastry cream and topped with a smooth chocolate glaze.",
+  "prepTime": "35 mins",
+  "cookTime": "35 mins",
   "difficulty": "Hard",
-  "servings": 10,
+  "servings": 12,
   "ingredients": [
-    "500g duck legs",
-    "400g arborio rice",
-    "a handful of sliced leeks",
-    "1 1/2 tsp cracked black peppercorns",
-    "3 tbsp unsalted butter",
-    "1 cup leeks, sliced",
-    "a handful of fresh tarragon, chopped",
-    "a generous spoonful of Gruyère cheese",
-    "500ml dry red wine"
+    "125 ml water (½ cup)",
+    "125 ml whole milk (½ cup)",
+    "115 g unsalted butter, divided (½ cup)",
+    "1 tsp sugar",
+    "¼ tsp fine salt",
+    "140 g plain flour (1 cup plus 2 tbsp)",
+    "4 large eggs, at room temperature",
+    "500 ml whole milk for the pastry cream (2 cups)",
+    "1 vanilla bean, split and scraped",
+    "100 g sugar for the pastry cream (½ cup)",
+    "4 large egg yolks",
+    "40 g cornstarch (⅓ cup)",
+    "150 g semisweet chocolate, finely chopped (5 oz)",
+    "60 ml heavy cream (¼ cup)"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with unsalted butter.",
-    "In a large bowl, whisk together the arborio rice and bay leaves until evenly combined.",
-    "In a separate bowl, blend the Dijon mustard with the whole milk until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 25 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with tarragon or a dusting of unsalted butter."
+    "To make the pastry cream, warm 500 ml milk with the vanilla bean and seeds in a saucepan until steaming. Remove from the heat and let infuse for 10 minutes.",
+    "Whisk the sugar, egg yolks, and cornstarch in a bowl. Slowly whisk in the warm milk, then return the mixture to the saucepan. Cook over medium heat, whisking constantly, until thick and bubbling. Stir in 30 g butter, cover the surface with parchment, and chill until cold.",
+    "Heat the oven to 200°C (400°F). Line a baking sheet with parchment. Bring the water, 125 ml milk, 85 g butter, sugar, and salt to a boil in a saucepan.",
+    "Remove the pan from the heat and stir in the flour all at once. Return to low heat and stir until the dough forms a ball and leaves a thin film on the pan, about 2 minutes. Cool for 5 minutes.",
+    "Beat in the eggs one at a time, mixing until the dough is smooth and glossy. Pipe 12 strips, about 12 cm (5 inches) long, onto the baking sheet.",
+    "Bake for 10 minutes, then reduce the oven to 180°C (350°F) and bake for 20–25 minutes more, until puffed and golden. Pierce each éclair at one end and cool completely on a rack.",
+    "Beat the chilled pastry cream until smooth and pipe it into the cooled éclairs through the pierced ends.",
+    "Melt the chocolate with the cream and remaining 30 g butter, stirring until smooth. Dip the tops of the éclairs in the glaze and let set before serving."
   ],
   "tips": [
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "Bring your Dijon mustard to room temperature before mixing for a smoother, more even texture."
+    "Keep the oven door closed while the éclairs bake so they retain their shape.",
+    "If the pastry cream has lumps, whisk it firmly or press it through a fine sieve before filling.",
+    "Fill the éclairs only after they are completely cool to help keep the pastry crisp."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

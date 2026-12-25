@@ -1,37 +1,43 @@
 {
   "slug": "tacos-al-pastor",
-  "name": "Tacos al Pastor",
-  "description": "Pork marinated in dried chilies and achiote, shaved from a vertical spit onto corn tortillas with pineapple and onion.",
-  "prepTime": "30 mins",
-  "cookTime": "20 mins",
-  "difficulty": "Hard",
-  "servings": 6,
+  "name": "Chicken Tacos al Pastor",
+  "description": "Juicy, chile-marinated halal chicken thighs are cooked with caramelized pineapple and served in warm tortillas with fresh toppings.",
+  "prepTime": "25 mins",
+  "cookTime": "25 mins",
+  "difficulty": "Medium",
+  "servings": 4,
   "ingredients": [
-    "500g cured chorizo",
-    "2 cups masa dough",
-    "1 tbsp rehydrated dried chilies",
-    "a pinch of smoked paprika",
-    "3 tbsp neutral vegetable oil",
-    "200g tomatillos",
-    "a handful of fresh oregano, chopped",
-    "crumbled cotija cheese, for serving"
+    "900 g halal chicken thighs, boneless and skinless",
+    "2 dried guajillo chiles, stemmed and seeded",
+    "1 dried ancho chile, stemmed and seeded",
+    "30 g achiote paste",
+    "120 ml pineapple juice",
+    "30 ml apple cider vinegar",
+    "3 garlic cloves",
+    "1 tsp ground cumin",
+    "1 tsp dried Mexican oregano",
+    "¼ tsp ground cinnamon",
+    "300 g fresh pineapple, cut into small wedges",
+    "12 small corn tortillas",
+    "½ small white onion, finely diced",
+    "15 g fresh cilantro leaves, chopped, and lime wedges for serving"
   ],
   "instructions": [
-    "Pat the pork shoulder dry, season generously with salt, pepper, and dried oregano, and let it sit for a few minutes to absorb the flavors.",
-    "Heat lard in a wide pan or heavy pot over medium-high heat and sear the pork shoulder until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the minced garlic and finely chopped white onion over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the smoked paprika and red bell peppers, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the pork shoulder to the pan, pour in the water, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the pork shoulder is tender and cooked through, roughly 20 mins.",
-    "Stir in the pickled red onions, taste, and adjust the seasoning with salt and pepper as needed.",
-    "Scatter over the cilantro and serve hot alongside pinto beans."
+    "Cover the dried chiles with boiling water and soak for 15 minutes, until softened. Drain.",
+    "Blend the softened chiles with achiote paste, pineapple juice, vinegar, garlic, cumin, oregano, and cinnamon until smooth.",
+    "Coat the chicken with the marinade, cover, and refrigerate for at least 1 hour or up to 8 hours.",
+    "Heat a grill or large skillet over medium-high heat. Cook the pineapple wedges, turning occasionally, until browned and tender; set aside.",
+    "Cook the chicken in batches for 5–7 minutes per side, until browned and fully cooked through. Rest for 5 minutes, then chop into bite-sized pieces.",
+    "Warm the tortillas in a dry skillet or on the grill until pliable.",
+    "Fill each tortilla with chicken and pineapple. Top with diced onion and cilantro, and serve with lime wedges."
   ],
   "tips": [
-    "Avoid crowding the pan when searing the pork shoulder; work in batches so it browns instead of steaming.",
-    "A squeeze of lemon or a final scattering of cilantro just before serving brightens up all the deep, slow-cooked flavors.",
-    "For deeper flavor, marinate the pork shoulder for at least an hour — or overnight — before cooking."
+    "For a smoother marinade, strain it after blending; for more heat, leave some chile seeds in.",
+    "Avoid overcrowding the pan so the chicken browns instead of steaming.",
+    "Warm tortillas just before serving and keep them wrapped in a clean towel to stay soft."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

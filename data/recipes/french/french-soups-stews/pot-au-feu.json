@@ -1,36 +1,42 @@
 {
   "slug": "pot-au-feu",
   "name": "Pot-au-Feu",
-  "description": "France's emblematic one-pot of beef cuts and root vegetables simmered in broth, served in two distinct courses.",
-  "prepTime": "20 mins",
-  "cookTime": "3 hrs",
+  "description": "A comforting French beef stew of slow-simmered halal beef, marrow bones, root vegetables, and herbs.",
+  "prepTime": "25 mins",
+  "cookTime": "3 hrs 30 mins",
   "difficulty": "Medium",
   "servings": 6,
   "ingredients": [
-    "400g sea bass fillets",
-    "300g puff pastry",
-    "2 tbsp sliced leeks",
-    "1 tsp cracked black peppercorns",
-    "1/4 cup unsalted butter",
-    "1 cup celery stalks, sliced",
-    "a handful of fresh chervil, chopped",
-    "a drizzle of lemon zest",
-    "500ml beef stock"
+    "1 kg halal beef chuck, cut into large pieces (2.2 lb)",
+    "700 g halal beef brisket (1.5 lb)",
+    "500 g halal beef shank (1.1 lb)",
+    "2 halal beef marrow bones",
+    "3 L cold water (12 ½ cups)",
+    "2 tsp coarse salt, plus more to taste",
+    "1 tsp whole black peppercorns",
+    "2 onions, halved",
+    "2 whole cloves",
+    "1 bouquet garni: 2 bay leaves, 4 parsley stems, and 2 thyme sprigs",
+    "4 carrots, peeled and cut into large pieces",
+    "3 leeks, trimmed and rinsed",
+    "3 turnips, peeled and quartered",
+    "2 celery stalks, cut into large pieces"
   ],
   "instructions": [
-    "Heat unsalted butter in a large pot over medium heat and cook the sliced shallots and sliced leeks gently until soft and fragrant.",
-    "Stir in the grated nutmeg and fresh thyme, toasting briefly until the kitchen fills with their aroma.",
-    "Add the duck legs and ripe tomatoes, stirring well to coat everything in the spiced base.",
-    "Pour in the dry red wine, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the duck legs is tender, about 3 hrs.",
-    "Stir in the baguette and continue simmering for a few minutes more, until heated through.",
-    "Finish with the cognac and adjust the seasoning to taste."
+    "Put the beef, marrow bones, and cold water in a large stockpot. Bring slowly to a gentle simmer, skimming foam from the surface.",
+    "Add the salt and peppercorns. Stud the onion halves with the cloves and add them to the pot with the bouquet garni.",
+    "Partially cover and simmer gently for 2 hours, skimming occasionally.",
+    "Add the carrots, leeks, turnips, and celery. Simmer gently for 45 to 60 minutes, until the beef and vegetables are tender.",
+    "Remove the meat and vegetables with a slotted spoon. Discard the onion and bouquet garni, then taste and adjust the broth seasoning.",
+    "Serve the beef and vegetables in bowls with the hot broth ladled over or alongside."
   ],
   "tips": [
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth."
+    "Keep the broth at a gentle simmer rather than a boil for a clearer, more tender result.",
+    "Cut the vegetables into similarly sized pieces so they cook evenly.",
+    "Serve with crusty bread and mustard at the table."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

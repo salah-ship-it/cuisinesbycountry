@@ -1,38 +1,39 @@
 {
   "slug": "ozoni",
   "name": "Ozoni",
-  "description": "A celebratory New Year soup of clear or miso broth with mochi rice cakes, vegetables, and seasonal garnishes.",
-  "prepTime": "15 mins",
-  "cookTime": "20 mins",
-  "difficulty": "Easy",
+  "description": "A comforting Japanese soup of toasted mochi, halal chicken, and vegetables in a clear kombu and bonito broth.",
+  "prepTime": "20 mins",
+  "cookTime": "35 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "400g thinly sliced beef",
-    "400g ramen noodles",
-    "1 tbsp grated fresh ginger",
-    "1/2 tsp shichimi togarashi",
-    "3 tbsp neutral vegetable oil",
-    "1 cup shiitake mushrooms, sliced",
-    "a handful of fresh shiso leaves, chopped",
-    "mirin, for serving",
-    "1 cup water"
+    "1.2 L (5 cups) water",
+    "10 g (about 4 in) dried kombu",
+    "15 g (about 1 cup loosely packed) dried bonito flakes",
+    "250 g (9 oz) halal chicken thighs, cut into bite-size pieces",
+    "100 g (3.5 oz) daikon, peeled and thinly sliced",
+    "80 g (2.8 oz) carrot, peeled and cut into thin rounds",
+    "4 fresh shiitake mushrooms, stems removed and caps sliced",
+    "2 tbsp soy sauce",
+    "½ tsp fine salt, or to taste",
+    "4 pieces mochi, about 50 g (1.8 oz) each",
+    "100 g (3.5 oz) komatsuna or spinach, cut into 5 cm (2 in) lengths"
   ],
   "instructions": [
-    "Heat toasted sesame oil in a large pot over medium heat and cook the sliced scallion whites and grated fresh ginger gently until soft and fragrant.",
-    "Stir in the shichimi togarashi and cracked black pepper, toasting briefly until the kitchen fills with their aroma.",
-    "Add the pork loin and bean sprouts, stirring well to coat everything in the spiced base.",
-    "Pour in the chicken stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the pork loin is tender, about 20 mins.",
-    "Stir in the soba noodles and continue simmering for a few minutes more, until heated through.",
-    "Finish with the soy sauce and adjust the seasoning to taste.",
-    "Ladle into bowls, scatter over the mitsuba, and serve piping hot."
+    "Place the water and kombu in a saucepan. Let stand for 20 minutes, then heat gently until steaming; remove the kombu just before the water boils.",
+    "Add the bonito flakes, bring briefly to a gentle simmer, and turn off the heat. Let steep for 5 minutes, then strain the broth.",
+    "Return the broth to the saucepan. Add the chicken, daikon, carrot, and shiitake. Bring to a gentle simmer and cook for 12–15 minutes, until the chicken is cooked through and the vegetables are tender.",
+    "Stir in the soy sauce and salt. Add the komatsuna and simmer for 2–3 minutes, until just tender.",
+    "Meanwhile, toast the mochi under a grill or in a dry pan, turning as needed, until puffed and lightly browned.",
+    "Place a piece of mochi in each bowl and ladle the hot soup, chicken, and vegetables over it."
   ],
   "tips": [
-    "Taste and adjust the seasoning right at the end — the chicken stock reduces as it simmers, concentrating the flavor.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth."
+    "Keep the broth at a gentle simmer so it stays clear and the chicken remains tender.",
+    "Toast the mochi just before serving; it softens quickly once added to the soup.",
+    "Adjust the salt to taste, as soy sauce brands vary in saltiness."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

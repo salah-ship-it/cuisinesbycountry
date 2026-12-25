@@ -1,0 +1,33 @@
+{
+  "slug": "agua-de-pepino",
+  "name": "Agua de Pepino (Cucumber Lime Water)",
+  "description": "A refreshing Mexican drink made with blended cucumber, fresh lime juice, water, and a touch of sugar.",
+  "prepTime": "15 mins",
+  "cookTime": "0 mins",
+  "difficulty": "Easy",
+  "servings": 4,
+  "ingredients": [
+    "2 medium cucumbers (about 600 g / 1⅓ lb), peeled if desired and roughly chopped",
+    "120 ml (½ cup) fresh lime juice, from about 4 limes",
+    "1 litre (4¼ cups) cold water, divided",
+    "50 g (¼ cup) granulated sugar, or to taste",
+    "A small pinch of fine salt",
+    "Ice, for serving"
+  ],
+  "instructions": [
+    "Add the cucumbers, lime juice, sugar, salt, and 500 ml (2 cups) of the water to a blender.",
+    "Blend until smooth.",
+    "Pour the mixture through a fine-mesh strainer into a pitcher, pressing gently to extract the liquid.",
+    "Stir in the remaining 500 ml (2 cups) cold water and taste; add a little more sugar or lime juice if desired.",
+    "Serve over ice."
+  ],
+  "tips": [
+    "For a lighter texture, strain the blended mixture; for a fuller-bodied drink, leave it unstrained.",
+    "Chill the pitcher before serving, or blend in a few ice cubes for an extra-cold drink.",
+    "Use fresh lime juice and adjust the sweetness gradually to suit your taste."
+  ],
+  "cuisineName": "Mexican Cuisine",
+  "categoryName": "Drinks",
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
+}

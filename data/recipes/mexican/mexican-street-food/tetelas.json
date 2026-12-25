@@ -1,35 +1,38 @@
 {
   "slug": "tetelas",
   "name": "Tetelas",
-  "description": "Triangular Oaxacan masa pockets stuffed with black beans and cheese, toasted on a comal until golden.",
-  "prepTime": "20 mins",
-  "cookTime": "10 mins",
+  "description": "Triangular Mexican masa parcels filled with seasoned black beans and cheese, toasted on a hot griddle.",
+  "prepTime": "30 mins",
+  "cookTime": "25 mins",
   "difficulty": "Medium",
-  "servings": 4,
+  "servings": 8,
   "ingredients": [
-    "400g chicken thighs",
-    "400g corn tortillas",
-    "a handful of rehydrated dried chilies",
-    "1/2 tsp smoked paprika",
-    "3 tbsp olive oil",
-    "200g ripe tomatoes",
-    "a handful of fresh epazote, chopped",
-    "Mexican crema, for serving"
+    "500 g (about 4 cups) masa harina",
+    "600 ml (2½ cups) warm water, plus more as needed",
+    "1 tsp fine salt",
+    "1 tbsp vegetable oil",
+    "75 g (½ cup) finely chopped onion",
+    "1 garlic clove, minced",
+    "300 g (about 1½ cups) cooked black beans, drained",
+    "1 tbsp finely chopped epazote or cilantro",
+    "150 g (1½ cups) crumbled queso fresco",
+    "Salsa, to serve (optional)"
   ],
   "instructions": [
-    "Prepare the masa dough base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the pork shoulder, jalapeños, minced garlic, and chili powder, mixing well so everything is evenly seasoned.",
-    "Heat olive oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the masa dough until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the pork shoulder mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the masa dough with the filling, a spoonful of salsa verde, and a scattering of oregano."
+    "Mix the masa harina and salt in a large bowl. Gradually add the warm water, kneading until you have a soft, pliable dough that does not crack when pressed. Cover and rest for 15 minutes.",
+    "Heat the oil in a skillet over medium heat. Cook the onion until soft, about 4 minutes, then add the garlic and cook for 30 seconds.",
+    "Add the black beans and epazote. Mash the beans until mostly smooth but still thick, then cook for 3–4 minutes. Let the filling cool slightly.",
+    "Divide the dough into 8 equal portions and keep them covered. Press each portion between sheets of plastic into a thin round about 18 cm (7 inches) wide.",
+    "Spread a portion of bean filling across the center, leaving a clear border, and sprinkle with queso fresco. Fold three sides toward the center to form a triangle, overlapping the edges and pressing gently to seal.",
+    "Cook each tetela on a hot, dry skillet or comal for about 3–4 minutes per side, until lightly browned and cooked through. Serve warm with salsa if desired."
   ],
   "tips": [
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Double the salsa verde so you have plenty for dipping — it tends to disappear fast.",
-    "Keep the olive oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "If the dough cracks at the edges, knead in water a teaspoon at a time.",
+    "Keep unused dough portions covered so they do not dry out.",
+    "Make the bean filling thick; a loose filling can seep out while the tetelas cook."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

@@ -1,0 +1,35 @@
+{
+  "slug": "nam-matoom",
+  "name": "Nam Matoom (Bael Fruit Drink)",
+  "description": "A gently sweet Thai drink made by simmering dried bael fruit with pandan and serving it hot or chilled.",
+  "prepTime": "5 mins",
+  "cookTime": "40 mins",
+  "difficulty": "Easy",
+  "servings": 6,
+  "ingredients": [
+    "1.5 L water (6¼ cups)",
+    "80 g dried bael fruit slices (about 2¾ oz)",
+    "2 pandan leaves, tied in a knot",
+    "75 g palm sugar or granulated sugar (⅓ cup)",
+    "⅛ tsp fine salt",
+    "Ice, for serving (optional)"
+  ],
+  "instructions": [
+    "Rinse the dried bael slices briefly under cool water.",
+    "Add the water and bael slices to a saucepan and bring to a boil.",
+    "Lower the heat, cover partially, and simmer for 30 minutes.",
+    "Add the pandan leaves and simmer for 5 more minutes.",
+    "Stir in the sugar and salt until dissolved, then remove the pan from the heat.",
+    "Strain the drink into a heatproof jug and discard the solids.",
+    "Serve warm, or let it cool and pour over ice."
+  ],
+  "tips": [
+    "For a deeper toasted flavor, lightly dry-toast the bael slices in a pan before simmering.",
+    "Adjust the sugar to taste after straining; dried bael can vary in sweetness.",
+    "Refrigerate leftovers in a covered container and use within 3 days."
+  ],
+  "cuisineName": "Thai Cuisine",
+  "categoryName": "Drinks",
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
+}

@@ -1,37 +1,35 @@
 {
   "slug": "onigiri",
   "name": "Onigiri",
-  "description": "Triangular or round seasoned rice balls wrapped in nori and filled with tuna mayo, salmon, or pickled plum.",
-  "prepTime": "15 mins",
-  "cookTime": "0 mins",
+  "description": "Japanese rice balls filled with lightly salted salmon and wrapped in crisp nori.",
+  "prepTime": "20 mins",
+  "cookTime": "25 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "1 kg thinly sliced beef",
-    "2 cups panko breadcrumbs",
-    "2 tsp grated fresh ginger",
-    "2 tsp white sesame seeds",
-    "1/4 cup toasted sesame oil",
-    "a generous handful of bean sprouts",
-    "a handful of fresh mitsuba, chopped",
-    "a generous spoonful of mirin",
-    "400ml dashi stock",
-    "1/2 tsp wasabi paste"
+    "300 g Japanese short-grain rice (1½ cups)",
+    "450 ml water (1⅞ cups)",
+    "150 g salmon fillet",
+    "5 g fine salt (about 1 tsp), plus extra for shaping",
+    "2 sheets nori, cut into 8 strips"
   ],
   "instructions": [
-    "Prepare the soba noodles base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the large prawns, shiitake mushrooms, minced garlic, and cracked black pepper, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the soba noodles until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the large prawns mixture until cooked through and lightly charred at the edges, about 0 mins.",
-    "Assemble by layering the soba noodles with the filling, a spoonful of bonito flakes, and a scattering of chives.",
-    "Add a final touch of sake for extra flavor and texture."
+    "Rinse the rice several times until the water is mostly clear, then drain.",
+    "Put the rice and measured water in a saucepan. Bring to a boil, cover, reduce the heat to low, and cook for 15 minutes.",
+    "Turn off the heat and leave the rice covered for 10 minutes.",
+    "While the rice cooks, bake or pan-cook the salmon until fully cooked. Let it cool, remove any skin and bones, and flake it into small pieces.",
+    "Season the warm rice with the measured salt and gently mix.",
+    "Wet your hands and sprinkle them lightly with extra salt. Place a portion of rice in your palm, add some salmon to the center, and cover it with more rice.",
+    "Shape the rice into a firm triangle, pressing gently so it holds together. Repeat with the remaining rice and salmon.",
+    "Wrap each onigiri with a strip of nori and serve."
   ],
   "tips": [
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Keep the neutral vegetable oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "Shape the onigiri while the rice is warm; it is easier to mold and holds together well.",
+    "Keep your hands damp, but not dripping, to prevent the rice from sticking.",
+    "Add the nori just before serving to keep it crisp."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

@@ -1,0 +1,32 @@
+{
+  "slug": "caffe-orzo",
+  "name": "Caffè d'Orzo (Barley Coffee)",
+  "description": "A warm Italian-style drink brewed from roasted barley, served plain or with milk and sugar.",
+  "prepTime": "5 mins",
+  "cookTime": "10 mins",
+  "difficulty": "Easy",
+  "servings": 2,
+  "ingredients": [
+    "30 g roasted, ground barley (about ⅓ cup)",
+    "500 ml water (2 cups)",
+    "2 tsp sugar, or to taste (optional)",
+    "60 ml milk (¼ cup), warmed, optional"
+  ],
+  "instructions": [
+    "Bring the water to a boil in a small saucepan.",
+    "Stir in the roasted ground barley and reduce the heat to low.",
+    "Simmer gently for 5 minutes, stirring once or twice.",
+    "Remove from the heat and let the grounds settle for 2 minutes.",
+    "Strain through a fine-mesh sieve into cups, or pour carefully to leave the grounds behind.",
+    "Sweeten to taste and add warm milk if desired; serve hot."
+  ],
+  "tips": [
+    "Use finely ground roasted barley for a fuller, more coffee-like flavor.",
+    "For a stronger drink, steep the grounds for a few extra minutes before straining.",
+    "Pour slowly so settled grounds stay at the bottom of the saucepan."
+  ],
+  "cuisineName": "Italian Cuisine",
+  "categoryName": "Drinks",
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
+}

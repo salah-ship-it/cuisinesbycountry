@@ -1,38 +1,39 @@
 {
   "slug": "tofu-breakfast-bowl",
   "name": "Tofu Breakfast Bowl",
-  "description": "Silken tofu served cold with katsuobushi, grated ginger, and a drizzle of soy sauce for a light morning meal.",
-  "prepTime": "5 mins",
-  "cookTime": "0 mins",
+  "description": "A Japanese-inspired breakfast bowl of warm rice, savory tofu, edamame, and crisp vegetables topped with sesame and nori.",
+  "prepTime": "15 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
-  "servings": 1,
+  "servings": 2,
   "ingredients": [
-    "500g large prawns",
-    "400g ramen noodles",
-    "2 tsp grated fresh ginger",
-    "1/2 tsp wasabi paste",
-    "2 tbsp neutral vegetable oil",
-    "2 shiitake mushrooms, chopped",
-    "a handful of fresh shiso leaves, chopped",
-    "mirin, for serving",
-    "2 cups dashi stock",
-    "1/2 tsp cracked black pepper"
+    "300 g (1½ cups) short-grain rice",
+    "300 g (10½ oz) firm tofu, patted dry and cubed",
+    "150 g (1 cup) shelled edamame",
+    "1 tbsp sesame oil",
+    "1 tbsp halal-certified tamari",
+    "1 tsp sugar",
+    "1 small cucumber, thinly sliced",
+    "2 scallions, thinly sliced",
+    "1 sheet nori, finely sliced",
+    "1 tbsp toasted sesame seeds"
   ],
   "instructions": [
-    "Gather and prep the panko breadcrumbs and sushi-grade tuna, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and shiitake mushrooms, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the sushi-grade tuna, season with white sesame seeds, and cook until just done, about 0 mins.",
-    "Warm the panko breadcrumbs alongside, turning once, until heated through and lightly toasted.",
-    "Plate the panko breadcrumbs and spoon the cooked mixture over the top.",
-    "Drizzle with bonito flakes and finish with a sprinkle of chives."
+    "Rinse the rice until the water runs mostly clear, then cook according to the package directions.",
+    "Bring a small pan of water to a boil, add the edamame, and cook until tender, about 4 minutes; drain.",
+    "Stir together the tamari and sugar in a small bowl.",
+    "Heat the sesame oil in a nonstick skillet over medium heat. Add the tofu and cook, turning occasionally, until golden on several sides, about 8 minutes.",
+    "Pour the tamari mixture over the tofu and toss gently until the tofu is coated and the sauce has mostly reduced.",
+    "Divide the rice between two bowls. Arrange the tofu, edamame, and cucumber on top.",
+    "Finish with scallions, nori, and sesame seeds, then serve warm."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Prep the panko breadcrumbs and sushi-grade tuna the night before to make busy mornings much easier.",
-    "A squeeze of citrus or a sprinkle of chives just before serving brightens up the whole plate."
+    "For crispier tofu, press it between clean towels for 10 minutes before cubing.",
+    "Rinse the rice well for a fluffier, less sticky result.",
+    "Add the nori just before serving so it stays crisp."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

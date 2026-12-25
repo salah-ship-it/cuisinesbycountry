@@ -1,0 +1,35 @@
+{
+  "slug": "te-freddo-pesca",
+  "name": "Tè Freddo alla Pesca (Peach Iced Tea)",
+  "description": "A refreshing Italian-style iced tea with ripe peaches, black tea, lemon, and a touch of sweetness.",
+  "prepTime": "10 mins",
+  "cookTime": "15 mins",
+  "difficulty": "Easy",
+  "servings": 4,
+  "ingredients": [
+    "1 litre (4 cups plus 3 tbsp) water, divided",
+    "3 ripe peaches (about 450 g / 1 lb), pitted and sliced",
+    "80 g (⅓ cup plus 1 tbsp) sugar",
+    "4 black tea bags",
+    "30 ml (2 tbsp) fresh lemon juice",
+    "500 g (about 4 cups) ice cubes",
+    "Fresh mint leaves, for serving (optional)"
+  ],
+  "instructions": [
+    "Combine the sliced peaches, sugar, and 250 ml (1 cup) water in a saucepan.",
+    "Bring to a gentle simmer and cook for 10–12 minutes, stirring occasionally, until the peaches soften and release their juice.",
+    "Remove the pan from the heat, add the tea bags and remaining 750 ml (3 cups plus 3 tbsp) water, and steep for 4–5 minutes.",
+    "Remove the tea bags and stir in the lemon juice. Let the mixture cool, then refrigerate until thoroughly chilled.",
+    "Strain out the peach pieces if desired, or leave them in for a fruitier drink.",
+    "Serve over ice, garnished with mint if desired."
+  ],
+  "tips": [
+    "Taste the tea once chilled and adjust the lemon or sweetness to suit your peaches.",
+    "For a stronger peach flavor, mash a few softened peach slices into the tea before chilling.",
+    "Chill the tea before serving so the ice does not dilute it too quickly."
+  ],
+  "cuisineName": "Italian Cuisine",
+  "categoryName": "Drinks",
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
+}

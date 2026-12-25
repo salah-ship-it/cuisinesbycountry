@@ -1,0 +1,39 @@
+{
+  "slug": "gai-ping",
+  "name": "Gai Ping (Thai Grilled Chicken Skewers)",
+  "description": "Tender halal chicken thighs are marinated with garlic, coriander root, pepper, and Thai seasonings, then grilled on skewers until lightly charred.",
+  "prepTime": "20 mins",
+  "cookTime": "15 mins",
+  "difficulty": "Easy",
+  "servings": 4,
+  "ingredients": [
+    "700 g halal chicken thighs, boneless and skinless, cut into strips (1½ lb)",
+    "4 garlic cloves",
+    "3 coriander roots, rinsed and chopped, or 15 g coriander stems (½ oz)",
+    "1 tsp white peppercorns",
+    "2 tbsp halal-certified fish sauce",
+    "1 tbsp halal-certified soy sauce",
+    "1 tbsp halal-certified oyster sauce",
+    "1 tbsp palm sugar or light brown sugar",
+    "80 ml coconut milk (⅓ cup)",
+    "8 bamboo skewers, soaked in water for 30 minutes"
+  ],
+  "instructions": [
+    "Pound the garlic, coriander roots, and white peppercorns into a coarse paste using a mortar and pestle, or finely chop and mix them.",
+    "Stir the paste together with the fish sauce, soy sauce, oyster sauce, sugar, and coconut milk.",
+    "Add the chicken and toss to coat. Cover and refrigerate for at least 2 hours, or overnight.",
+    "Thread the chicken strips lengthwise onto the soaked skewers, leaving a little space between pieces.",
+    "Preheat a grill or grill pan to medium heat and lightly oil the cooking surface.",
+    "Grill the skewers for 12–15 minutes, turning often, until browned and cooked through to an internal temperature of 74°C (165°F).",
+    "Rest for 3 minutes before serving."
+  ],
+  "tips": [
+    "Cut the chicken into evenly sized strips so the skewers cook at the same rate.",
+    "Keep the heat at medium and turn the skewers frequently to brown them without scorching the marinade.",
+    "Serve with sticky rice and a fresh cucumber salad."
+  ],
+  "cuisineName": "Thai Cuisine",
+  "categoryName": "Street Food",
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
+}

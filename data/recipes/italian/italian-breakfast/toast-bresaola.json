@@ -1,0 +1,35 @@
+{
+  "slug": "toast-bresaola",
+  "name": "Toast con Bresaola e Formaggio",
+  "description": "Crisp golden bread filled with halal beef bresaola and melted mozzarella.",
+  "prepTime": "10 mins",
+  "cookTime": "8 mins",
+  "difficulty": "Easy",
+  "servings": 2,
+  "ingredients": [
+    "4 slices sandwich bread (about 120 g / 4 oz)",
+    "100 g (3.5 oz) halal beef bresaola",
+    "120 g (4 oz) mozzarella, drained and thinly sliced",
+    "20 g (1½ tbsp) butter, softened",
+    "1 tsp extra-virgin olive oil",
+    "Freshly ground black pepper, to taste"
+  ],
+  "instructions": [
+    "Pat the mozzarella dry and slice it thinly.",
+    "Lay the bread slices out and divide the bresaola and mozzarella between two slices.",
+    "Season lightly with black pepper, then top with the remaining bread slices.",
+    "Spread softened butter over the outside of each sandwich.",
+    "Warm the olive oil in a skillet over medium-low heat.",
+    "Cook the sandwiches for 3–4 minutes per side, pressing gently, until the bread is golden and the mozzarella has melted.",
+    "Cut in half and serve warm."
+  ],
+  "tips": [
+    "Drain and dry the mozzarella well so the bread stays crisp.",
+    "Keep the heat moderate to brown the bread without overcooking the filling.",
+    "Use thin slices of bresaola so the sandwich is easy to bite through."
+  ],
+  "cuisineName": "Italian Cuisine",
+  "categoryName": "Breakfast",
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
+}

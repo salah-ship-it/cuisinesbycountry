@@ -1,37 +1,39 @@
 {
   "slug": "brioche-col-tuppo",
   "name": "Brioche col Tuppo",
-  "description": "A fluffy Sicilian brioche with its characteristic top-knot, best split open and filled with granita.",
+  "description": "Soft, lightly sweet Sicilian brioche buns with a small rounded piece of dough on top.",
   "prepTime": "30 mins",
-  "cookTime": "25 mins",
-  "difficulty": "Hard",
+  "cookTime": "20 mins",
+  "difficulty": "Medium",
   "servings": 8,
   "ingredients": [
-    "500g guanciale",
-    "300g arborio rice",
-    "2 tbsp sliced leeks",
-    "a pinch of red pepper flakes",
-    "3 tbsp extra-virgin olive oil",
-    "a generous handful of San Marzano tomatoes",
-    "a handful of fresh sage, chopped",
-    "a drizzle of balsamic vinegar",
-    "400ml dry white wine"
+    "500 g (4 cups) bread flour",
+    "100 g (½ cup) granulated sugar",
+    "7 g (2¼ tsp) instant yeast",
+    "200 ml (¾ cup plus 1 tbsp) lukewarm whole milk",
+    "2 large eggs",
+    "100 g (7 tbsp) unsalted butter, softened",
+    "7 g (1¼ tsp) fine salt",
+    "1 tsp finely grated lemon zest",
+    "1 egg, beaten with 1 tbsp milk, for brushing"
   ],
   "instructions": [
-    "Gather and prep the ladyfingers and ground pork, measuring everything out so it is ready to go.",
-    "Heat unsalted butter in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and carrots, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the ground pork, season with dried oregano, and cook until just done, about 25 mins.",
-    "Warm the ladyfingers alongside, turning once, until heated through and lightly toasted.",
-    "Plate the ladyfingers and spoon the cooked mixture over the top.",
-    "Drizzle with Parmesan cheese and finish with a sprinkle of sage."
+    "Combine the flour, sugar, yeast, lukewarm milk, eggs, and lemon zest in a large bowl. Mix until a rough dough forms.",
+    "Add the softened butter a little at a time, kneading until it is incorporated. Add the salt and knead for 8–10 minutes, until the dough is smooth and elastic.",
+    "Cover the bowl and let the dough rise in a warm place until doubled in size, about 1½–2 hours.",
+    "Turn the dough onto a lightly floured surface and divide it into 8 equal portions. Pinch off a small piece from each portion for the topknot.",
+    "Shape the larger pieces into smooth balls and place them on a lined baking tray. Make a deep indentation in the center of each, shape the small pieces into balls, and set one into each indentation.",
+    "Cover loosely and let rise until puffy, about 45–60 minutes. Meanwhile, heat the oven to 180°C (350°F).",
+    "Brush the buns gently with the egg-and-milk mixture, taking care not to press down the topknots.",
+    "Bake for 18–22 minutes, until golden. Cool on a rack before serving."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Prep the ladyfingers and ground pork the night before to make busy mornings much easier.",
-    "Keep the heat moderate so the ground pork cooks through gently without drying out or turning rubbery."
+    "If the dough feels sticky while kneading, lightly oil your hands rather than adding much extra flour.",
+    "For neat topknots, press a deep enough indentation into each bun so the small dough ball stays in place as it rises.",
+    "Serve warm, or split and fill with gelato for a classic treat."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

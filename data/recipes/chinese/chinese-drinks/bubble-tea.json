@@ -1,41 +1,33 @@
 {
   "slug": "bubble-tea",
   "name": "Bubble Tea",
-  "description": "Taiwanese milk tea shaken over ice with chewy tapioca pearls, sipped through a fat straw—a global phenomenon.",
+  "description": "A chilled drink of strong black tea, milk, and chewy tapioca pearls sweetened with brown sugar.",
   "prepTime": "10 mins",
-  "cookTime": "30 mins",
+  "cookTime": "25 mins",
   "difficulty": "Easy",
   "servings": 2,
   "ingredients": [
-    "400g chicken thighs",
-    "300g glutinous rice",
-    "2 tsp grated fresh ginger",
-    "2 tsp doubanjiang (chili bean paste)",
-    "2 tbsp neutral vegetable oil",
-    "a generous handful of bean sprouts",
-    "a handful of fresh scallion greens, chopped",
-    "Shaoxing wine, to taste",
-    "1 cup pork stock",
-    "2 tsp chili oil",
-    "1 cup scallions, sliced",
-    "a drizzle of oyster sauce"
+    "80 g (about ½ cup) dried tapioca pearls",
+    "500 ml (2 cups) water, plus extra for cooking the pearls",
+    "2 black tea bags or 2 teaspoons loose black tea",
+    "300 ml (1¼ cups) milk",
+    "40 g (3 tablespoons) brown sugar",
+    "2 cups ice"
   ],
   "instructions": [
-    "Combine the jasmine rice and chicken stock in a saucepan, blender, or pitcher, stirring well.",
-    "Add the star anise and black vinegar, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 30 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with toasted sesame oil, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with cilantro just before serving.",
-    "Pour into your favorite glass or cup and enjoy."
+    "Bring 500 ml water to a boil, steep the tea for 4–5 minutes, then remove the tea bags or strain the leaves. Chill the tea.",
+    "Cook the tapioca pearls in a separate pot of boiling water according to the package directions, stirring occasionally.",
+    "Drain the cooked pearls and stir them with the brown sugar while warm.",
+    "Divide the pearls and any syrup between two glasses, then add ice.",
+    "Pour the chilled tea and milk into the glasses and stir before serving."
   ],
   "tips": [
-    "Serve in a chilled glass for the most refreshing result on a hot day.",
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil.",
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours."
+    "Cook tapioca pearls shortly before serving for the best chewy texture.",
+    "Adjust the brown sugar to taste, or add a little more milk for a creamier drink.",
+    "Use wide straws so the tapioca pearls are easy to sip."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

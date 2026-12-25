@@ -1,36 +1,37 @@
 {
   "slug": "oeuf-cocotte",
   "name": "Œuf Cocotte",
-  "description": "An egg baked in a ramekin with a spoon of cream and herbs until the white just sets around a still-runny yolk.",
-  "prepTime": "5 mins",
-  "cookTime": "12 mins",
+  "description": "Eggs are gently baked in buttered ramekins with cream, then finished with fresh chives.",
+  "prepTime": "10 mins",
+  "cookTime": "15 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "1 kg sea bass fillets",
-    "300g puff pastry",
-    "2 tbsp sliced shallots",
-    "2 tsp grated nutmeg",
-    "2 tbsp extra-virgin olive oil",
-    "1 cup pearl onions, sliced",
-    "a handful of fresh chervil, chopped",
-    "a drizzle of cognac",
-    "2 cups beef stock"
+    "4 large eggs",
+    "120 ml (½ cup) heavy cream",
+    "15 g (1 tbsp) unsalted butter, softened",
+    "1 tbsp finely chopped fresh chives",
+    "½ tsp fine salt",
+    "¼ tsp freshly ground black pepper",
+    "A pinch of ground nutmeg",
+    "4 slices crusty bread, for serving"
   ],
   "instructions": [
-    "Gather and prep the puff pastry and sea bass fillets, measuring everything out so it is ready to go.",
-    "Heat extra-virgin olive oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced leeks and ripe tomatoes, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the sea bass fillets, season with cracked black peppercorns, and cook until just done, about 12 mins.",
-    "Warm the puff pastry alongside, turning once, until heated through and lightly toasted.",
-    "Plate the puff pastry and spoon the cooked mixture over the top."
+    "Heat the oven to 180°C (350°F).",
+    "Grease four small ovenproof ramekins with the softened butter.",
+    "Pour 1 tablespoon of cream into each ramekin, then crack an egg into each one.",
+    "Spoon the remaining cream around the eggs and season with salt, pepper, and nutmeg.",
+    "Set the ramekins in a baking dish and pour in hot water until it reaches halfway up their sides.",
+    "Bake for 12–15 minutes, until the whites are just set and the yolks remain soft.",
+    "Carefully remove the ramekins from the water bath, sprinkle with chives, and serve with crusty bread."
   ],
   "tips": [
-    "Keep the heat moderate so the sea bass fillets cooks through gently without drying out or turning rubbery.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Prep the puff pastry and sea bass fillets the night before to make busy mornings much easier."
+    "Use room-temperature eggs for more even cooking.",
+    "Begin checking at 12 minutes; ramekin size and oven temperature affect the cooking time.",
+    "For easy removal, place a folded tea towel beneath the ramekins in the baking dish."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

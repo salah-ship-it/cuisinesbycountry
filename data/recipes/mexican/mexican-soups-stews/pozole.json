@@ -1,36 +1,43 @@
 {
   "slug": "pozole",
-  "name": "Pozole Rojo",
-  "description": "A festive Guerreran soup of pork and hominy in a deep red guajillo and ancho chili broth, topped with cabbage and radish.",
-  "prepTime": "30 mins",
-  "cookTime": "2 hrs",
+  "name": "Pozole Rojo de Pollo",
+  "description": "A hearty Mexican soup of tender halal chicken, hominy, and dried chile broth, served with crisp, fresh toppings.",
+  "prepTime": "25 mins",
+  "cookTime": "1 hr 15 mins",
   "difficulty": "Medium",
-  "servings": 8,
+  "servings": 6,
   "ingredients": [
-    "1 kg chicken thighs",
-    "1 cup pinto beans",
-    "1 tbsp finely chopped white onion",
-    "1 1/2 tsp smoked paprika",
-    "1/4 cup neutral vegetable oil",
-    "1 cup ripe tomatoes, sliced",
-    "a handful of fresh epazote, chopped",
-    "a drizzle of salsa verde",
-    "400ml orange juice",
-    "1/2 tsp chili powder"
+    "1.2 kg halal chicken thighs (2½ lb), bone-in",
+    "1.4 kg cooked white hominy, drained (about 3 cans, 15 oz each)",
+    "2 dried guajillo chiles, stemmed and seeded",
+    "2 dried ancho chiles, stemmed and seeded",
+    "1 medium white onion, halved",
+    "4 garlic cloves, peeled",
+    "2 tsp dried Mexican oregano",
+    "½ tsp ground cumin",
+    "2 bay leaves",
+    "2.5 L chicken broth (10½ cups), plus more as needed",
+    "2 tsp fine salt, or to taste",
+    "200 g thinly sliced green cabbage (7 oz)",
+    "150 g thinly sliced radishes (5 oz)",
+    "2 limes, cut into wedges"
   ],
   "instructions": [
-    "Heat olive oil in a large pot over medium heat and cook the minced garlic and finely chopped white onion gently until soft and fragrant.",
-    "Stir in the dried oregano and smoked paprika, toasting briefly until the kitchen fills with their aroma.",
-    "Add the pork shoulder and avocado, stirring well to coat everything in the spiced base.",
-    "Pour in the orange juice, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the pork shoulder is tender, about 2 hrs.",
-    "Stir in the bolillo rolls and continue simmering for a few minutes more, until heated through."
+    "Place the guajillo and ancho chiles in a bowl and cover with boiling water. Soak for 15 minutes, until softened.",
+    "Put the chicken, onion halves, garlic, bay leaves, salt, and broth in a large pot. Bring to a gentle boil, then lower the heat and simmer for 35–45 minutes, until the chicken is cooked through and tender.",
+    "Transfer the softened chiles to a blender with 250 ml (1 cup) of their soaking water. Add the oregano and cumin, then blend until smooth. Strain the chile mixture into a bowl.",
+    "Remove the chicken from the pot. Discard the onion and bay leaves. When the chicken is cool enough to handle, remove the bones and shred the meat.",
+    "Stir the strained chile mixture and drained hominy into the broth. Simmer for 20 minutes, stirring occasionally.",
+    "Return the shredded chicken to the pot and simmer for 5 minutes. Taste and adjust the salt, adding a little broth if the soup is thicker than you like.",
+    "Ladle into bowls and serve with cabbage, radishes, and lime wedges."
   ],
   "tips": [
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth."
+    "For a milder broth, use one guajillo chile and one ancho chile.",
+    "Blend the chiles thoroughly and strain the sauce for a smoother broth.",
+    "Keep toppings separate until serving so they stay fresh and crisp."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

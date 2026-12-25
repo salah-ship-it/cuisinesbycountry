@@ -1,40 +1,36 @@
 {
   "slug": "tigelle",
   "name": "Tigelle",
-  "description": "Small round Emilian bread discs cooked in a tigelliera and split open to fill with cured meats and cheese.",
+  "description": "Soft, round Italian breads with a lightly crisp exterior, traditionally served warm and split for filling.",
   "prepTime": "25 mins",
   "cookTime": "20 mins",
   "difficulty": "Medium",
   "servings": 8,
   "ingredients": [
-    "600g Italian sausage",
-    "2 cups fresh lasagna sheets",
-    "a handful of sliced shallots",
-    "1/2 tsp dried oregano",
-    "3 tbsp unsalted butter",
-    "1 cup zucchini, sliced",
-    "a handful of fresh sage, chopped",
-    "a drizzle of balsamic vinegar",
-    "2 cups chicken stock",
-    "1/2 tsp cracked black pepper",
-    "1 cup eggplant, sliced",
-    "a generous spoonful of pine nuts"
+    "500 g all-purpose flour (about 4 cups)",
+    "200 ml lukewarm milk (about ¾ cup plus 1 tbsp)",
+    "100 ml lukewarm water (about ⅖ cup)",
+    "40 ml extra-virgin olive oil (about 2 tbsp plus 2 tsp)",
+    "7 g instant yeast (about 2¼ tsp)",
+    "8 g fine salt (about 1½ tsp)",
+    "5 g sugar (about 1 tsp)"
   ],
   "instructions": [
-    "Prepare the spaghetti base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the sea bass fillets, carrots, sliced leeks, and cracked black pepper, mixing well so everything is evenly seasoned.",
-    "Heat extra-virgin olive oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the spaghetti until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the sea bass fillets mixture until cooked through and lightly charred at the edges, about 20 mins.",
-    "Assemble by layering the spaghetti with the filling, a spoonful of pine nuts, and a scattering of basil.",
-    "Add a final touch of extra-virgin olive oil for extra flavor and texture.",
-    "Serve immediately while hot, with extra pine nuts on the side for dipping or drizzling."
+    "Combine the flour, yeast, and sugar in a large bowl. Add the milk, water, and olive oil, and mix until a rough dough forms.",
+    "Add the salt and knead for 8–10 minutes, until the dough is smooth and elastic.",
+    "Cover the bowl and let the dough rise in a warm place for about 1½ hours, until doubled in size.",
+    "Roll the dough out on a lightly floured surface to about 1 cm thick. Cut into rounds about 8 cm across, rerolling scraps as needed.",
+    "Cover the rounds and let them rest for 20 minutes. Meanwhile, heat a tigelle iron or a heavy skillet over medium-low heat.",
+    "Cook the rounds in batches for about 3–4 minutes per side, turning as needed, until puffed and golden with cooked centers.",
+    "Serve warm, split open and filled as desired."
   ],
   "tips": [
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Keep the extra-virgin olive oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "Keep the pan at medium-low heat so the breads cook through without browning too quickly.",
+    "If the dough feels sticky while shaping, dust the surface and cutter lightly with flour.",
+    "For even cooking, make the rounds a similar thickness and avoid crowding the pan."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

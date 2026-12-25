@@ -1,36 +1,40 @@
 {
   "slug": "jok",
   "name": "Jok",
-  "description": "Thai rice porridge simmered until thick and smooth, topped with minced pork, ginger strips, and a poached egg.",
-  "prepTime": "5 mins",
-  "cookTime": "30 mins",
+  "description": "Jok is a creamy Thai rice porridge topped with seasoned chicken, fresh ginger, scallions, cilantro, and a soft-cooked egg.",
+  "prepTime": "15 mins",
+  "cookTime": "1 hr",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "1 kg white fish fillets",
-    "2 cups jasmine rice",
-    "2 tsp torn kaffir lime leaves",
-    "1/2 tsp dried shrimp",
-    "3 tbsp neutral vegetable oil",
-    "a generous handful of bean sprouts",
-    "a handful of fresh mint, chopped",
-    "fish sauce, for serving",
-    "1 cup coconut milk",
-    "1 tsp white pepper"
+    "200 g jasmine rice (1 cup)",
+    "1.5 litres chicken stock (6 cups), made with halal-certified ingredients",
+    "250 g halal ground chicken (9 oz)",
+    "1 tbsp halal-certified soy sauce",
+    "1 tsp fish sauce",
+    "1 tsp ground white pepper, divided",
+    "4 eggs",
+    "2 tbsp finely julienned fresh ginger",
+    "3 scallions, thinly sliced",
+    "2 tbsp chopped fresh cilantro",
+    "Salt, to taste"
   ],
   "instructions": [
-    "Gather and prep the rice noodles and firm tofu, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced shallots and Thai eggplant, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the firm tofu, season with ground turmeric, and cook until just done, about 30 mins.",
-    "Warm the rice noodles alongside, turning once, until heated through and lightly toasted.",
-    "Plate the rice noodles and spoon the cooked mixture over the top."
+    "Rinse the rice until the water is mostly clear, then drain.",
+    "Combine the rice and chicken stock in a large pot. Bring to a boil, then reduce the heat and simmer gently, stirring often, for 45–55 minutes until the rice breaks down into a thick, creamy porridge.",
+    "Mix the ground chicken with the soy sauce, fish sauce, and half the white pepper.",
+    "Roll the chicken mixture into small meatballs. Add them to the simmering porridge and cook for 8–10 minutes, until fully cooked.",
+    "Taste the porridge and season with salt as needed. Add a little hot water if it is thicker than you like.",
+    "Cook the eggs to your preferred doneness, then divide the porridge among four bowls and top each with an egg.",
+    "Garnish with ginger, scallions, cilantro, and the remaining white pepper."
   ],
   "tips": [
-    "Keep the heat moderate so the firm tofu cooks through gently without drying out or turning rubbery.",
-    "Prep the rice noodles and firm tofu the night before to make busy mornings much easier."
+    "Stir regularly as the porridge thickens so the rice does not stick to the bottom of the pot.",
+    "For an especially smooth texture, briefly pulse the rinsed rice in a blender before cooking.",
+    "Add the ginger and scallions just before serving to keep their fresh flavor."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

@@ -1,38 +1,42 @@
 {
   "slug": "bombolone-alla-crema",
   "name": "Bombolone alla Crema",
-  "description": "Pillowy sugar-coated fried doughnuts stuffed with silky pastry cream, a classic Italian bar breakfast.",
-  "prepTime": "20 mins",
-  "cookTime": "20 mins",
+  "description": "Soft, golden Italian doughnuts filled with silky vanilla pastry cream and finished with a coating of sugar.",
+  "prepTime": "35 mins",
+  "cookTime": "1 hr 15 mins",
   "difficulty": "Medium",
-  "servings": 8,
+  "servings": 10,
   "ingredients": [
-    "500g ground beef",
-    "400g arborio rice",
-    "a handful of sliced leeks",
-    "a pinch of red pepper flakes",
-    "1/4 cup extra-virgin olive oil",
-    "200g San Marzano tomatoes",
-    "a handful of fresh basil, chopped",
-    "a generous spoonful of mascarpone",
-    "2 cups vegetable stock",
-    "1 tsp cracked black pepper",
-    "1 cup celery stalks, sliced"
+    "500 g (4 cups) all-purpose flour",
+    "7 g (2¼ tsp) instant yeast",
+    "80 g (⅓ cup) granulated sugar, plus extra for coating",
+    "180 ml (¾ cup) lukewarm whole milk",
+    "2 large eggs",
+    "80 g (⅓ cup) unsalted butter, softened",
+    "1 tsp fine salt",
+    "1.5 litres (6 cups) neutral vegetable oil, for frying",
+    "500 ml (2 cups) whole milk, for the pastry cream",
+    "4 large egg yolks",
+    "100 g (½ cup) granulated sugar, for the pastry cream",
+    "40 g (⅓ cup) cornstarch, 1 vanilla bean, split and scraped"
   ],
   "instructions": [
-    "Gather and prep the ciabatta bread and Italian sausage, measuring everything out so it is ready to go.",
-    "Heat unsalted butter in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and zucchini, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the Italian sausage, season with cracked black pepper, and cook until just done, about 20 mins.",
-    "Warm the ciabatta bread alongside, turning once, until heated through and lightly toasted.",
-    "Plate the ciabatta bread and spoon the cooked mixture over the top.",
-    "Drizzle with extra-virgin olive oil and finish with a sprinkle of basil."
+    "Whisk the flour, yeast, and sugar in a large bowl. Add the lukewarm milk and eggs, then mix until a rough dough forms.",
+    "Knead for 5 minutes, then work in the softened butter and salt. Knead for another 8–10 minutes, until smooth and elastic.",
+    "Place the dough in a lightly greased bowl, cover, and let rise in a warm spot until doubled, about 1–1½ hours.",
+    "Meanwhile, warm 500 ml milk with the vanilla bean and seeds until steaming. In a bowl, whisk the yolks, pastry-cream sugar, and cornstarch until smooth. Gradually whisk in some warm milk, then return the mixture to the pan.",
+    "Cook the cream over medium-low heat, whisking constantly, until thick and bubbling. Transfer to a bowl, cover the surface directly, and chill until cold.",
+    "Roll the risen dough to about 1.5 cm (⅝ inch) thick. Cut out 10 rounds, place them on parchment-lined trays, cover, and proof until puffy, about 30–45 minutes.",
+    "Heat the vegetable oil to 170°C (340°F). Fry the dough rounds in batches for about 2 minutes per side, until deeply golden and cooked through. Drain briefly, then coat in sugar while warm.",
+    "Transfer the chilled pastry cream to a piping bag. Make a small opening in the side of each bombolone and pipe in the cream."
   ],
   "tips": [
-    "A squeeze of citrus or a sprinkle of basil just before serving brightens up the whole plate.",
-    "Keep the heat moderate so the Italian sausage cooks through gently without drying out or turning rubbery."
+    "Keep the frying oil close to 170°C (340°F) so the doughnuts cook through without browning too quickly.",
+    "Let the pastry cream chill completely before filling for a neat, stable result.",
+    "Fry a small piece of dough first to check the oil temperature and cooking time."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

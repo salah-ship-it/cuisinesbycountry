@@ -1,34 +1,34 @@
 {
   "slug": "grilled-salmon-breakfast",
   "name": "Grilled Salmon",
-  "description": "Salted salmon fillet grilled until the skin crisps, the cornerstone of a traditional Japanese breakfast set.",
-  "prepTime": "5 mins",
-  "cookTime": "10 mins",
+  "description": "Japanese-style salt-grilled salmon served with steamed rice and freshly grated daikon.",
+  "prepTime": "30 mins",
+  "cookTime": "25 mins",
   "difficulty": "Easy",
   "servings": 2,
   "ingredients": [
-    "1 kg fresh salmon fillets",
-    "1 cup ramen noodles",
-    "a handful of sliced scallion whites",
-    "1 tsp white sesame seeds",
-    "3 tbsp neutral vegetable oil",
-    "1 cup scallions, sliced",
-    "a handful of fresh mitsuba, chopped",
-    "bonito flakes, to taste"
+    "2 salmon fillets, about 150 g (5 oz) each",
+    "3 g fine salt (about ½ tsp)",
+    "5 ml neutral oil (1 tsp), for the grill pan",
+    "150 g Japanese short-grain rice (¾ cup)",
+    "225 ml water (1 cup), for cooking the rice",
+    "100 g daikon radish, peeled"
   ],
   "instructions": [
-    "Gather and prep the short-grain rice and pork loin, measuring everything out so it is ready to go.",
-    "Heat toasted sesame oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and bean sprouts, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the pork loin, season with wasabi paste, and cook until just done, about 10 mins.",
-    "Warm the short-grain rice alongside, turning once, until heated through and lightly toasted.",
-    "Plate the short-grain rice and spoon the cooked mixture over the top."
+    "Rinse the rice under cool water until the water runs mostly clear, then drain.",
+    "Put the rice and measured water in a saucepan. Bring to a boil, cover, reduce the heat to low, and cook for 15 minutes. Remove from the heat and let stand, covered, for 10 minutes.",
+    "Pat the salmon dry and sprinkle the salt evenly over both sides. Rest for 20 minutes, then gently pat away any moisture that forms.",
+    "Heat a lightly oiled grill pan or skillet over medium heat. Cook the salmon skin-side down, if skin-on, for 5–7 minutes until crisp.",
+    "Turn the salmon and cook for 3–5 minutes more, until opaque and just cooked through.",
+    "Grate the daikon and gently squeeze out excess liquid. Serve the salmon with the steamed rice and grated daikon."
   ],
   "tips": [
-    "A squeeze of citrus or a sprinkle of chives just before serving brightens up the whole plate.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast."
+    "Drying the salmon well helps it brown instead of steam.",
+    "Cook time varies with the thickness of the fillets; check the thickest part for doneness.",
+    "For easier cleanup, line a grill tray with foil and lightly oil it before cooking."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

@@ -1,36 +1,34 @@
 {
   "slug": "watercress-soup",
   "name": "Watercress Soup",
-  "description": "A Cantonese restorative of watercress slow-simmered with pork and dried figs to draw out a slightly bitter sweetness.",
-  "prepTime": "10 mins",
-  "cookTime": "1 hr 30 mins",
+  "description": "A comforting Chinese soup of tender watercress, halal chicken, carrots, ginger, and sweet red dates simmered in a light broth.",
+  "prepTime": "15 mins",
+  "cookTime": "1 hr 15 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "400g large prawns",
-    "2 cups steamed buns",
-    "1 tbsp grated fresh ginger",
-    "2 tsp white pepper",
-    "1/4 cup neutral vegetable oil",
-    "1 cup bamboo shoots, sliced",
-    "a handful of fresh scallion greens, chopped",
-    "toasted sesame oil, to taste",
-    "400ml pork stock"
+    "1.2 kg halal chicken thighs, bone-in",
+    "300 g fresh watercress, washed and trimmed",
+    "2 medium carrots (about 250 g), peeled and cut into chunks",
+    "4 dried red dates (jujubes), pitted",
+    "30 g fresh ginger, sliced",
+    "2.5 litres water",
+    "1 tsp fine salt, or to taste"
   ],
   "instructions": [
-    "Heat toasted sesame oil in a large pot over medium heat and cook the minced garlic and sliced scallion whites gently until soft and fragrant.",
-    "Stir in the chili oil and white pepper, toasting briefly until the kitchen fills with their aroma.",
-    "Add the firm tofu and scallions, stirring well to coat everything in the spiced base.",
-    "Pour in the water, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the firm tofu is tender, about 1 hr 30 mins.",
-    "Stir in the steamed buns and continue simmering for a few minutes more, until heated through.",
-    "Finish with the oyster sauce and adjust the seasoning to taste."
+    "Place the chicken thighs in a large pot and cover with water. Bring to a boil, simmer for 3 minutes, then drain and rinse the chicken and pot.",
+    "Return the chicken to the clean pot with 2.5 litres fresh water, the ginger, red dates, and carrots.",
+    "Bring to a gentle boil, then lower the heat and simmer partially covered for 45 minutes, skimming the surface as needed.",
+    "Add the watercress and simmer for 15–20 minutes, until tender.",
+    "Season with salt to taste. Serve hot, with the chicken and vegetables in the bowls."
   ],
   "tips": [
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth.",
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later."
+    "Keep the soup at a gentle simmer for a clearer, cleaner-tasting broth.",
+    "Trim thick watercress stems and add them a few minutes before the leaves.",
+    "Refrigerate leftovers promptly and reheat gently until steaming hot."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

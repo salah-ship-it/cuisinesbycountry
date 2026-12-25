@@ -1,40 +1,37 @@
 {
   "slug": "mango-sticky-rice",
   "name": "Mango Sticky Rice",
-  "description": "Sweet glutinous rice soaked in salted coconut cream served with slices of ripe yellow Nahm Dok Mai mango.",
-  "prepTime": "10 mins",
-  "cookTime": "30 mins",
+  "description": "Sweet coconut-seasoned glutinous rice is served with ripe mango and a drizzle of creamy coconut sauce.",
+  "prepTime": "20 mins",
+  "cookTime": "25 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "600g firm tofu",
-    "400g glutinous rice",
-    "2 tbsp minced garlic",
-    "a pinch of red curry paste",
-    "1/4 cup neutral vegetable oil",
-    "200g Thai eggplant",
-    "a handful of fresh cilantro, chopped",
-    "lime wedges, for serving",
-    "1 cup tamarind water",
-    "1 tsp dried shrimp",
-    "1 cup cherry tomatoes, sliced"
+    "300 g Thai glutinous rice (1½ cups)",
+    "400 ml coconut milk (1¾ cups)",
+    "80 g sugar (⅓ cup)",
+    "½ tsp fine salt",
+    "2 ripe mangoes, peeled and sliced",
+    "1 tsp rice flour",
+    "2 tbsp water",
+    "1 tbsp toasted mung beans or sesame seeds, for garnish"
   ],
   "instructions": [
-    "Prepare the rice noodles base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the pork shoulder, snake beans, sliced galangal, and white pepper, mixing well so everything is evenly seasoned.",
-    "Heat coconut oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the rice noodles until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the pork shoulder mixture until cooked through and lightly charred at the edges, about 30 mins.",
-    "Assemble by layering the rice noodles with the filling, a spoonful of fish sauce, and a scattering of Thai basil.",
-    "Add a final touch of tamarind paste for extra flavor and texture.",
-    "Serve immediately while hot, with extra fish sauce on the side for dipping or drizzling."
+    "Rinse the glutinous rice several times, until the water runs mostly clear. Cover with plenty of cold water and soak for at least 4 hours or overnight.",
+    "Drain the rice and steam it in a lined steamer basket over simmering water for 20–25 minutes, until tender and translucent.",
+    "While the rice steams, warm 300 ml of the coconut milk with the sugar and ¼ teaspoon of the salt, stirring until dissolved. Do not let it boil.",
+    "Transfer the hot rice to a bowl. Pour the sweetened coconut milk over it, fold gently, cover, and let it absorb for 20 minutes.",
+    "For the sauce, whisk the remaining 100 ml coconut milk with the remaining salt, rice flour, and water in a small saucepan.",
+    "Warm the sauce over low heat, stirring constantly, until slightly thickened; remove from the heat.",
+    "Serve the sticky rice with sliced mango, spoon the coconut sauce over the rice, and finish with toasted mung beans or sesame seeds."
   ],
   "tips": [
-    "Keep the coconut oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Double the fish sauce so you have plenty for dipping — it tends to disappear fast.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling."
+    "Soaking helps the rice cook evenly; if short on time, soak it in warm water for at least 1 hour.",
+    "Use fully ripe, fragrant mangoes for the best flavor and texture.",
+    "Keep the rice covered while it absorbs the coconut mixture so it stays moist."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

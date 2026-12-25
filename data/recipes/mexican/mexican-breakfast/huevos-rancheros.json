@@ -1,39 +1,39 @@
 {
   "slug": "huevos-rancheros",
   "name": "Huevos Rancheros",
-  "description": "Fried eggs served on warm corn tortillas blanketed with a chunky tomato-chili ranch sauce.",
-  "prepTime": "10 mins",
-  "cookTime": "15 mins",
+  "description": "Crisp corn tortillas topped with fried eggs and a warm, mildly spicy tomato ranchero sauce.",
+  "prepTime": "15 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
   "servings": 2,
   "ingredients": [
-    "700g cured chorizo",
-    "400g white rice",
-    "a handful of rehydrated dried chilies",
-    "1/2 tsp ground cinnamon",
-    "1/4 cup neutral vegetable oil",
-    "2 red bell peppers, chopped",
-    "a handful of fresh cilantro, chopped",
-    "pickled red onions, to taste",
-    "1 cup chicken stock",
-    "1/2 tsp smoked paprika",
-    "a generous handful of avocado",
-    "a generous spoonful of lime wedges"
+    "4 corn tortillas (about 120 g total)",
+    "4 large eggs",
+    "500 g ripe tomatoes, chopped (about 3½ cups)",
+    "½ medium white onion, finely chopped (about 75 g)",
+    "1 jalapeño, seeded and finely chopped",
+    "2 garlic cloves, minced",
+    "3 tbsp vegetable oil (45 ml), divided",
+    "½ tsp ground cumin",
+    "½ tsp salt, or to taste",
+    "2 tbsp chopped fresh cilantro (about 5 g)"
   ],
   "instructions": [
-    "Gather and prep the bolillo rolls and chicken thighs, measuring everything out so it is ready to go.",
-    "Heat olive oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and white onions, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the chicken thighs, season with ground cinnamon, and cook until just done, about 15 mins.",
-    "Warm the bolillo rolls alongside, turning once, until heated through and lightly toasted.",
-    "Plate the bolillo rolls and spoon the cooked mixture over the top."
+    "Heat 1 tablespoon of the oil in a skillet over medium heat. Add the onion and jalapeño and cook for 4 minutes, stirring occasionally.",
+    "Add the garlic and cumin and stir for 30 seconds. Add the tomatoes and salt, then simmer for 10–12 minutes, stirring now and then, until the tomatoes soften and the sauce thickens.",
+    "Taste the sauce and adjust the salt. Keep it warm over low heat.",
+    "In a separate skillet, heat 1 tablespoon of oil over medium heat. Cook the tortillas one at a time for about 30 seconds per side, until warm and lightly crisp. Add more oil as needed, then set the tortillas on serving plates.",
+    "Add the remaining oil to the skillet. Fry the eggs in batches until the whites are set and the yolks are cooked to your liking.",
+    "Place two eggs on each tortilla and spoon the warm ranchero sauce over the top.",
+    "Finish with chopped cilantro and serve immediately."
   ],
   "tips": [
-    "Keep the heat moderate so the chicken thighs cooks through gently without drying out or turning rubbery.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "A squeeze of citrus or a sprinkle of epazote just before serving brightens up the whole plate."
+    "For a smoother sauce, briefly blend it after simmering, then return it to the skillet to keep warm.",
+    "Keep the tortillas warm under a clean kitchen towel while frying the eggs.",
+    "For a milder sauce, use half the jalapeño or leave it out."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

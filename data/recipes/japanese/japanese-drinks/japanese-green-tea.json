@@ -1,35 +1,34 @@
 {
   "slug": "japanese-green-tea",
   "name": "Japanese Green Tea",
-  "description": "Loose-leaf sencha or gyokuro steeped at precise temperatures to bring out a grassy, umami-rich sweetness.",
+  "description": "A refreshing Japanese-style iced sencha with a clean, gently grassy flavor.",
   "prepTime": "5 mins",
   "cookTime": "0 mins",
   "difficulty": "Easy",
   "servings": 2,
   "ingredients": [
-    "400g chicken thighs",
-    "2 cups ramen noodles",
-    "2 tsp minced garlic",
-    "a pinch of wasabi paste",
-    "3 tbsp neutral vegetable oil",
-    "200g daikon radish",
-    "a handful of fresh mitsuba, chopped",
-    "bonito flakes, for serving",
-    "500ml water"
+    "8 g sencha green tea leaves",
+    "500 ml cool filtered water",
+    "200 g ice cubes, plus extra to serve",
+    "2 tsp honey, optional",
+    "2 thin lemon slices, optional",
+    "4 small mint leaves, optional"
   ],
   "instructions": [
-    "Combine the short-grain rice and water in a saucepan, blender, or pitcher, stirring well.",
-    "Add the shichimi togarashi and mirin, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 0 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with sake, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot."
+    "Add the sencha leaves and cool water to a covered jug.",
+    "Refrigerate for 3 to 4 hours, until the tea is fragrant and lightly colored.",
+    "Strain the tea into a clean jug and discard the leaves.",
+    "Stir in honey if desired, until dissolved.",
+    "Divide the ice between two glasses and pour the tea over it.",
+    "Garnish with lemon and mint, if desired, and serve immediately."
   ],
   "tips": [
-    "Adjust the sweetness gradually, tasting as you go — you can always add more sake, but you cannot take it away.",
-    "Serve in a chilled glass for the most refreshing result on a hot day."
+    "Taste the tea after 3 hours; steeping it longer can make the flavor stronger.",
+    "Use cool, filtered water for a smoother, less bitter brew.",
+    "For a plain traditional-style serving, omit the optional honey, lemon, and mint."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

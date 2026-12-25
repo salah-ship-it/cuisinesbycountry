@@ -1,36 +1,43 @@
 {
   "slug": "rfissa",
   "name": "Rfissa",
-  "description": "A celebratory dish of shredded msemen flatbreads bathed in rich chicken and lentil fenugreek broth.",
-  "prepTime": "30 mins",
+  "description": "Tender halal chicken, lentils, and fragrant fenugreek-spiced broth are served over torn msemen flatbread.",
+  "prepTime": "25 mins",
   "cookTime": "1 hr 30 mins",
-  "difficulty": "Hard",
+  "difficulty": "Medium",
   "servings": 6,
   "ingredients": [
-    "400g merguez sausage",
-    "400g flatbread",
-    "2 tbsp sliced shallots",
-    "1 1/2 tsp saffron threads",
-    "3 tbsp smen (preserved butter)",
-    "2 carrots, chopped",
-    "a handful of fresh cilantro, chopped",
-    "honey, to taste",
-    "400ml vegetable stock"
+    "1.5 kg halal chicken thighs and drumsticks",
+    "6 msemen flatbreads, about 900 g, homemade or store-bought",
+    "200 g dried green or brown lentils, rinsed",
+    "2 large onions, thinly sliced",
+    "2 tbsp fenugreek seeds",
+    "3 tbsp olive oil",
+    "30 g butter",
+    "1 tsp ground ginger",
+    "1 tsp ground turmeric",
+    "1 tsp ras el hanout",
+    "A pinch of saffron threads",
+    "1.5 litres chicken stock or water",
+    "1 tsp salt, plus more to taste",
+    "½ tsp black pepper"
   ],
   "instructions": [
-    "Pat the ground beef dry, season generously with salt, pepper, and ground ginger, and let it sit for a few minutes to absorb the flavors.",
-    "Heat olive oil in a wide pan or heavy pot over medium-high heat and sear the ground beef until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the minced garlic and grated fresh ginger over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the ground cinnamon and carrots, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the ground beef to the pan, pour in the vegetable stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the ground beef is tender and cooked through, roughly 1 hr 30 mins."
+    "Soak the fenugreek seeds in warm water for 20 minutes, then drain. Meanwhile, cut the msemen into bite-sized strips and set aside.",
+    "Heat the olive oil and butter in a large pot over medium heat. Add the onions and cook for 6–8 minutes, until softened.",
+    "Stir in the ginger, turmeric, ras el hanout, saffron, salt, and pepper. Add the chicken and turn to coat it in the spices.",
+    "Add the lentils, drained fenugreek, and stock or water. Bring to a boil, then cover and simmer gently for 60–75 minutes, until the chicken is tender and the lentils are cooked.",
+    "Taste the broth and adjust the seasoning. If it is very thin, simmer uncovered for a few minutes; keep enough broth to moisten the flatbread.",
+    "Warm the msemen strips in a steamer or covered pan until soft and hot.",
+    "Arrange the msemen on a large serving platter. Spoon over some broth, then top with the chicken, lentils, and onions. Serve with the remaining broth on the side."
   ],
   "tips": [
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "A squeeze of lemon or a final scattering of parsley just before serving brightens up all the deep, slow-cooked flavors.",
-    "For deeper flavor, marinate the ground beef for at least an hour — or overnight — before cooking."
+    "For a deeper fenugreek flavor, soak the seeds longer and drain them well before adding them to the pot.",
+    "Keep the msemen warm and add broth gradually so the flatbread is moist without becoming soggy.",
+    "If using frozen msemen, thaw it first, then warm it before tearing."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

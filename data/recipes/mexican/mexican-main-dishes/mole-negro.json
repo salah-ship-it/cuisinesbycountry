@@ -1,37 +1,44 @@
 {
   "slug": "mole-negro",
   "name": "Mole Negro",
-  "description": "An Oaxacan masterpiece of over thirty ingredients—dried chilies, chocolate, charred bread, and spices—over turkey.",
-  "prepTime": "60 mins",
-  "cookTime": "3 hrs",
+  "description": "Tender halal chicken is served with a deeply flavored, dark sauce of toasted chiles, spices, nuts, fruit, and chocolate.",
+  "prepTime": "30 mins",
+  "cookTime": "1 hr 30 mins",
   "difficulty": "Hard",
-  "servings": 8,
+  "servings": 6,
   "ingredients": [
-    "500g black beans",
-    "1 cup pinto beans",
-    "a handful of minced garlic",
-    "1/2 tsp chili powder",
-    "1/4 cup lard",
-    "1 cup white onions, sliced",
-    "a handful of fresh epazote, chopped",
-    "Mexican crema, to taste"
+    "1.2 kg (2.6 lb) halal chicken thighs",
+    "250 g (about 9 oz) dried chiles, ideally a mix of ancho, pasilla, mulato, and chilhuacle negro, stemmed and seeded",
+    "300 g (10.5 oz) ripe tomatoes and 150 g (5 oz) tomatillos",
+    "1 medium onion (about 150 g), roughly chopped, and 5 garlic cloves, peeled",
+    "60 g (½ cup) sesame seeds",
+    "50 g (½ cup) almonds and 40 g (⅓ cup) peanuts",
+    "40 g (¼ cup) raisins",
+    "1 small ripe plantain (about 180 g), peeled and sliced",
+    "1 corn tortilla, torn into pieces",
+    "1 tsp ground cinnamon, ½ tsp ground cloves, 1 tsp black peppercorns, and ½ tsp cumin seeds",
+    "40 g (1.4 oz) unsweetened Mexican chocolate, chopped",
+    "1.5 litres (6 cups) chicken stock, preferably homemade",
+    "3 tbsp (45 ml) neutral cooking oil",
+    "Salt, to taste"
   ],
   "instructions": [
-    "Pat the chicken thighs dry, season generously with salt, pepper, and ground cumin, and let it sit for a few minutes to absorb the flavors.",
-    "Heat neutral vegetable oil in a wide pan or heavy pot over medium-high heat and sear the chicken thighs until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the rehydrated dried chilies and finely chopped white onion over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the chili powder and avocado, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the chicken thighs to the pan, pour in the water, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the chicken thighs is tender and cooked through, roughly 3 hrs.",
-    "Stir in the lime wedges, taste, and adjust the seasoning with salt and pepper as needed.",
-    "Scatter over the cilantro and serve hot alongside masa dough."
+    "Simmer the chicken in 1.2 litres of stock with a pinch of salt until cooked through, about 25–30 minutes. Transfer the chicken to a plate and reserve the stock.",
+    "Toast the chiles in a dry pan over medium-low heat for a few seconds per side, just until fragrant. Transfer them to a bowl, cover with hot water, and soak for 20 minutes.",
+    "In the same pan, toast the sesame seeds, almonds, peanuts, and spices separately until fragrant. Set aside. Add a little oil and cook the plantain and tortilla until golden.",
+    "Char the tomatoes, tomatillos, onion, and garlic in the pan, turning as needed, until softened and darkened in spots.",
+    "Drain the chiles. Blend them with the toasted seeds, nuts, spices, plantain, tortilla, raisins, charred vegetables, and 750 ml (3 cups) reserved stock until very smooth, working in batches if needed.",
+    "Heat the remaining oil in a large heavy pot. Carefully pour in the blended sauce and cook, stirring often, for 10 minutes.",
+    "Stir in the chocolate and 500 ml (2 cups) reserved stock. Simmer gently for 35–45 minutes, stirring frequently; add more stock if the sauce becomes too thick.",
+    "Add the cooked chicken and simmer for 10 minutes to warm through and coat it in the sauce. Season with salt and serve."
   ],
   "tips": [
-    "For deeper flavor, marinate the chicken thighs for at least an hour — or overnight — before cooking.",
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "A squeeze of lemon or a final scattering of cilantro just before serving brightens up all the deep, slow-cooked flavors."
+    "Keep the chiles moving as they toast; scorching can make the sauce bitter.",
+    "For an especially smooth sauce, blend thoroughly and pass it through a fine sieve before simmering.",
+    "The sauce thickens as it rests, so loosen leftovers with a splash of stock when reheating."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

@@ -1,34 +1,41 @@
 {
   "slug": "lion-head-meatballs",
-  "name": "Lion's Head Meatballs",
-  "description": "Large braised pork meatballs from Yangzhou slow-cooked with Napa cabbage in a light soy broth.",
-  "prepTime": "20 mins",
+  "name": "Lion's Head Meatballs (Beef)",
+  "description": "Tender, generously sized halal beef meatballs are gently braised with napa cabbage in a savory ginger-soy broth.",
+  "prepTime": "25 mins",
   "cookTime": "1 hr",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "400g large prawns",
-    "2 cups glutinous rice",
-    "2 tbsp grated fresh ginger",
-    "1 1/2 tsp star anise",
-    "1/4 cup toasted sesame oil",
-    "200g bean sprouts",
-    "a handful of fresh chives, chopped",
-    "a drizzle of oyster sauce"
+    "700 g (1½ lb) ground halal beef",
+    "1 large egg",
+    "30 g (¼ cup) cornstarch, divided",
+    "30 ml (2 tbsp) light soy sauce",
+    "15 ml (1 tbsp) sesame oil",
+    "20 g (about 2 tbsp) finely minced fresh ginger, divided",
+    "3 scallions, finely chopped",
+    "½ tsp ground white pepper",
+    "750 ml (3 cups) halal beef stock",
+    "1 small napa cabbage, cut into large pieces",
+    "1 tsp sugar",
+    "2 tbsp neutral cooking oil"
   ],
   "instructions": [
-    "Pat the chicken thighs dry, season generously with salt, pepper, and doubanjiang (chili bean paste), and let it sit for a few minutes to absorb the flavors.",
-    "Heat neutral vegetable oil in a wide pan or heavy pot over medium-high heat and sear the chicken thighs until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the crushed Sichuan peppercorns and minced garlic over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the five-spice powder and shiitake mushrooms, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the chicken thighs to the pan, pour in the pork stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the chicken thighs is tender and cooked through, roughly 1 hr."
+    "In a large bowl, combine the ground beef, egg, soy sauce, sesame oil, half the ginger, scallions, white pepper, and 1 tablespoon of the cornstarch.",
+    "Mix gently until just combined, then shape into 4 large, firm meatballs.",
+    "Heat the cooking oil in a heavy pot over medium heat. Brown the meatballs on all sides, working in batches if needed, then transfer to a plate.",
+    "Add the remaining ginger to the pot and stir briefly. Pour in the beef stock and add the sugar, scraping up any browned bits.",
+    "Return the meatballs to the pot. Cover and simmer gently for 40 minutes, turning the meatballs once.",
+    "Stir the remaining cornstarch with 2 tablespoons of cold water until smooth. Add the napa cabbage to the pot and simmer uncovered for 10 minutes, until tender.",
+    "Stir in the cornstarch mixture and cook gently until the broth thickens lightly and the meatballs are cooked through."
   ],
   "tips": [
-    "For deeper flavor, marinate the chicken thighs for at least an hour — or overnight — before cooking.",
-    "A squeeze of lemon or a final scattering of cilantro just before serving brightens up all the deep, slow-cooked flavors."
+    "Mix the beef only until combined; overmixing can make the meatballs dense.",
+    "Keep the broth at a gentle simmer so the large meatballs hold their shape.",
+    "For even browning, leave the meatballs undisturbed for a few minutes before turning."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

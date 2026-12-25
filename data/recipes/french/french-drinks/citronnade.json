@@ -1,0 +1,34 @@
+{
+  "slug": "citronnade",
+  "name": "Citronnade Maison",
+  "description": "A refreshing French-style lemon drink made with fresh lemon juice, water, and sugar.",
+  "prepTime": "15 mins",
+  "cookTime": "0 mins",
+  "difficulty": "Easy",
+  "servings": 4,
+  "ingredients": [
+    "4 lemons",
+    "80 g granulated sugar (about ⅓ cup)",
+    "750 ml cold water (3 cups)",
+    "250 ml water (1 cup)",
+    "A handful of fresh mint leaves",
+    "Ice cubes, for serving"
+  ],
+  "instructions": [
+    "Juice the lemons and strain out the seeds.",
+    "Stir the sugar into 250 ml water until it dissolves.",
+    "Combine the lemon juice, sweetened water, and cold water in a pitcher.",
+    "Taste and adjust with more water or sugar to suit your preference.",
+    "Add the mint leaves and chill for at least 30 minutes.",
+    "Serve over ice."
+  ],
+  "tips": [
+    "Roll the lemons on the counter before juicing to help release more juice.",
+    "For a brighter mint flavor, gently clap the leaves between your hands before adding them.",
+    "Keep the drink chilled and stir before serving."
+  ],
+  "cuisineName": "French Cuisine",
+  "categoryName": "Drinks",
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
+}

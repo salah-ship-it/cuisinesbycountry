@@ -1,0 +1,36 @@
+{
+  "slug": "lotus-root-beef-soup",
+  "name": "Lotus Root and Beef Soup",
+  "description": "A gently simmered Chinese soup of tender halal beef, lotus root, peanuts, ginger, and red dates.",
+  "prepTime": "20 mins",
+  "cookTime": "2 hrs",
+  "difficulty": "Easy",
+  "servings": 4,
+  "ingredients": [
+    "700 g halal beef brisket, cut into large chunks (1½ lb)",
+    "600 g lotus root, peeled and sliced into 1 cm rounds (about 1⅓ lb)",
+    "100 g raw peanuts, rinsed (¾ cup)",
+    "6 dried red dates, pitted",
+    "25 g fresh ginger, sliced (about 1 oz)",
+    "2.5 litres water (10½ cups)",
+    "1 teaspoon fine salt, or to taste",
+    "2 spring onions, thinly sliced"
+  ],
+  "instructions": [
+    "Place the beef in a pot and cover with cold water. Bring to a boil, simmer for 3 minutes, then drain and rinse the beef and pot.",
+    "Return the beef to the clean pot with the water, ginger, peanuts, and red dates.",
+    "Bring to a boil, then reduce the heat to low. Cover partially and simmer gently for 1 hour.",
+    "Add the lotus root and continue simmering for 50–60 minutes, until the beef is tender and the lotus root is cooked through.",
+    "Season with salt to taste and remove the ginger slices if desired.",
+    "Ladle into bowls and garnish with spring onions."
+  ],
+  "tips": [
+    "Choose firm lotus root and slice it evenly so the pieces cook at the same rate.",
+    "Keep the soup at a gentle simmer for a clear broth and tender beef.",
+    "If the soup reduces too much, add a little hot water while it simmers."
+  ],
+  "cuisineName": "Chinese Cuisine",
+  "categoryName": "Soups & Stews",
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
+}

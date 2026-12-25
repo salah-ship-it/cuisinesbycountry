@@ -1,36 +1,39 @@
 {
   "slug": "ba-bao-fan",
   "name": "Ba Bao Fan",
-  "description": "Eight-treasure glutinous rice pudding packed with red dates, lotus seeds, and preserved fruit, steamed in a bowl.",
+  "description": "Sweet glutinous rice is layered with red bean paste, dried fruit, and nuts, then steamed and turned out for serving.",
   "prepTime": "30 mins",
-  "cookTime": "45 mins",
+  "cookTime": "1 hr 15 mins",
   "difficulty": "Medium",
-  "servings": 8,
+  "servings": 6,
   "ingredients": [
-    "1 kg ground pork",
-    "300g steamed buns",
-    "2 tbsp crushed Sichuan peppercorns",
-    "a pinch of star anise",
-    "2 tbsp toasted sesame oil",
-    "a generous handful of bean sprouts",
-    "a handful of fresh chives, chopped",
-    "a generous spoonful of black vinegar"
+    "300 g (1½ cups) glutinous rice",
+    "100 g (⅓ cup) sweetened red bean paste",
+    "30 g (¼ cup) lotus seeds, soaked and drained",
+    "30 g (¼ cup) raisins",
+    "30 g (¼ cup) dried cranberries",
+    "30 g (¼ cup) chopped walnuts",
+    "30 g (¼ cup) red dates, pitted and sliced",
+    "40 g (3 tbsp) granulated sugar",
+    "15 ml (1 tbsp) neutral oil, plus extra for greasing",
+    "A pinch of salt"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with neutral vegetable oil.",
-    "In a large bowl, whisk together the jasmine rice and five-spice powder until evenly combined.",
-    "In a separate bowl, blend the soy sauce with the pork stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 45 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with scallion greens or a dusting of toasted sesame oil."
+    "Rinse the rice until the water runs mostly clear. Cover with plenty of water and soak for at least 4 hours, then drain well.",
+    "Steam the rice in a heatproof dish over simmering water for 25–30 minutes, until tender. Stir in the sugar, salt, and oil.",
+    "Lightly oil a 1-litre heatproof bowl. Arrange some lotus seeds, raisins, cranberries, walnuts, and date slices over the bottom and sides.",
+    "Spoon about half the rice into the bowl and press it gently into an even layer.",
+    "Spread the red bean paste over the rice, leaving a small border around the edge. Cover with the remaining rice and press gently to seal.",
+    "Cover the bowl and steam over simmering water for 40–45 minutes. Check the water level during steaming and top it up as needed.",
+    "Rest for 5 minutes, loosen the edges with a thin spatula, then invert onto a serving plate."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "Bring your soy sauce to room temperature before mixing for a smoother, more even texture."
+    "Soaking the rice well helps it steam evenly and become pleasantly sticky.",
+    "Arrange the fruit and nuts carefully in the bowl; they will form the decoration when the dessert is inverted.",
+    "For easy unmolding, grease the bowl thoroughly and let the finished dessert rest briefly before turning it out."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

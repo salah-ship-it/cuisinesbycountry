@@ -1,37 +1,36 @@
 {
   "slug": "tsukemono",
   "name": "Tsukemono",
-  "description": "An array of Japanese pickled vegetables—cucumber, daikon, and plum—that cleanse the palate at breakfast.",
-  "prepTime": "10 mins",
+  "description": "A crisp Japanese-style pickle of cucumber, daikon, and cabbage seasoned with salt, kombu, ginger, and chili.",
+  "prepTime": "20 mins",
   "cookTime": "0 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "700g pork loin",
-    "300g ramen noodles",
-    "a handful of grated fresh ginger",
-    "1 1/2 tsp wasabi paste",
-    "3 tbsp toasted sesame oil",
-    "200g napa cabbage",
-    "a handful of fresh mitsuba, chopped",
-    "soy sauce, to taste",
-    "400ml dashi stock",
-    "2 tsp shichimi togarashi"
+    "200 g cucumber (about 1 medium)",
+    "300 g daikon radish, peeled",
+    "200 g napa cabbage",
+    "14 g fine salt (about 2¼ tsp)",
+    "5 g dried kombu, cut into small pieces",
+    "10 g fresh ginger, thinly sliced",
+    "1 small dried red chili, seeds removed and finely sliced"
   ],
   "instructions": [
-    "Gather and prep the short-grain rice and large prawns, measuring everything out so it is ready to go.",
-    "Heat toasted sesame oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the grated fresh ginger and bean sprouts, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the large prawns, season with wasabi paste, and cook until just done, about 0 mins.",
-    "Warm the short-grain rice alongside, turning once, until heated through and lightly toasted.",
-    "Plate the short-grain rice and spoon the cooked mixture over the top."
+    "Wash the cucumber and cabbage. Cut the cucumber and daikon into thin slices, and chop the cabbage into bite-size pieces.",
+    "Place the vegetables in a large bowl and sprinkle evenly with the salt.",
+    "Add the kombu, ginger, and chili. Massage the mixture for 2–3 minutes, until the vegetables begin to release liquid.",
+    "Transfer everything, including the liquid, to a clean food-safe container or sturdy resealable bag.",
+    "Press the vegetables down and weigh them with a small plate or another clean weight so they stay submerged in their liquid.",
+    "Refrigerate for 6–12 hours, turning the mixture once if convenient.",
+    "Taste a piece; briefly rinse and drain the vegetables if they are saltier than you like. Serve chilled."
   ],
   "tips": [
-    "A squeeze of citrus or a sprinkle of shiso leaves just before serving brightens up the whole plate.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Keep the heat moderate so the large prawns cooks through gently without drying out or turning rubbery."
+    "Slice the vegetables evenly so they pickle at the same rate.",
+    "Keep the vegetables pressed beneath their liquid while they chill for an even, crisp pickle.",
+    "Store leftovers covered in the refrigerator and enjoy within 3 days."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

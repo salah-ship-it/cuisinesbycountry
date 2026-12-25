@@ -1,36 +1,41 @@
 {
   "slug": "briouats",
   "name": "Briouats",
-  "description": "Crispy triangular filo pastry parcels filled with spiced minced meat or almonds and honey.",
+  "description": "Crisp Moroccan pastry triangles filled with spiced halal beef, onion, and fresh herbs.",
   "prepTime": "30 mins",
   "cookTime": "25 mins",
   "difficulty": "Medium",
-  "servings": 6,
+  "servings": 4,
   "ingredients": [
-    "600g white fish fillets",
-    "2 cups flatbread",
-    "2 tbsp finely chopped red onion",
+    "300 g halal ground beef (about 10½ oz)",
+    "1 small onion, finely chopped (about 100 g)",
+    "2 tbsp chopped fresh parsley",
+    "2 tbsp chopped fresh cilantro",
     "1 tsp ground cumin",
-    "3 tbsp butter",
-    "200g ripe tomatoes",
-    "a handful of fresh mint, chopped",
-    "honey, for serving"
+    "1 tsp paprika",
+    "¼ tsp ground cinnamon",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 egg, beaten",
+    "8 large warqa or phyllo sheets",
+    "500 ml neutral oil, for frying (about 2 cups)"
   ],
   "instructions": [
-    "Prepare the flatbread base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the merguez sausage, red bell peppers, sliced shallots, and saffron threads, mixing well so everything is evenly seasoned.",
-    "Heat butter in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the flatbread until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the merguez sausage mixture until cooked through and lightly charred at the edges, about 25 mins.",
-    "Assemble by layering the flatbread with the filling, a spoonful of pitted dates, and a scattering of cilantro.",
-    "Add a final touch of honey for extra flavor and texture.",
-    "Serve immediately while hot, with extra pitted dates on the side for dipping or drizzling."
+    "Cook the ground beef and onion in a pan over medium heat, stirring and breaking up the meat, until the beef is cooked through and the onion is soft.",
+    "Stir in the parsley, cilantro, cumin, paprika, cinnamon, salt, and pepper. Cook for 1 minute, then transfer the filling to a plate and let it cool.",
+    "Cut each pastry sheet into long strips about 7 cm (2¾ in) wide. Keep the strips covered with a clean towel while you work.",
+    "Place a spoonful of cooled filling near the end of a strip. Fold one corner over the filling to form a triangle, then continue folding the triangle along the strip.",
+    "Brush the final edge with beaten egg and press it closed. Repeat with the remaining pastry and filling.",
+    "Heat the oil in a deep pan to about 175°C (350°F). Fry the briouats in batches, turning once, until crisp and golden, about 3–4 minutes per batch.",
+    "Drain on a rack or paper towels and serve warm."
   ],
   "tips": [
-    "Keep the butter hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Double the pitted dates so you have plenty for dipping — it tends to disappear fast."
+    "Let the filling cool before wrapping so the pastry stays crisp and is easier to handle.",
+    "Keep unused pastry covered to prevent it from drying out.",
+    "Avoid crowding the pan; frying in small batches helps the briouats brown evenly."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

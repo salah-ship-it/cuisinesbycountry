@@ -1,37 +1,42 @@
 {
   "slug": "phat-kaphrao",
   "name": "Phat Kaphrao",
-  "description": "Thailand's beloved basil stir-fry of minced pork or chicken with bird's eye chilies, holy basil, and oyster sauce.",
-  "prepTime": "10 mins",
-  "cookTime": "10 mins",
+  "description": "A spicy Thai stir-fry of minced chicken with holy basil, served with jasmine rice and a crisp fried egg.",
+  "prepTime": "15 mins",
+  "cookTime": "15 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "600g pork shoulder",
-    "300g jasmine rice",
-    "2 tbsp minced garlic",
-    "1 1/2 tsp palm sugar",
-    "3 tbsp coconut oil",
-    "a generous handful of bean sprouts",
-    "a handful of fresh cilantro, chopped",
-    "lime wedges, to taste"
+    "600 g halal chicken thighs, finely minced (1⅓ lb)",
+    "4 garlic cloves, finely chopped",
+    "3–6 Thai bird’s-eye chilies, finely chopped",
+    "2 tbsp neutral oil",
+    "2 tbsp halal-certified light soy sauce",
+    "1 tbsp fish sauce",
+    "1 tbsp halal-certified oyster sauce",
+    "1 tsp sugar",
+    "40 g holy basil leaves (about 2 packed cups)",
+    "300 g jasmine rice, rinsed (1½ cups)",
+    "4 eggs",
+    "1 tbsp neutral oil, for frying the eggs"
   ],
   "instructions": [
-    "Pat the beef sirloin dry, season generously with salt, pepper, and ground turmeric, and let it sit for a few minutes to absorb the flavors.",
-    "Heat neutral vegetable oil in a wide pan or heavy pot over medium-high heat and sear the beef sirloin until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the minced garlic and sliced lemongrass over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the dried shrimp and Thai bird's eye chilies, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the beef sirloin to the pan, pour in the chicken stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the beef sirloin is tender and cooked through, roughly 10 mins.",
-    "Stir in the roasted peanuts, taste, and adjust the seasoning with salt and pepper as needed.",
-    "Scatter over the cilantro and serve hot alongside rice noodles."
+    "Cook the jasmine rice according to the package directions and keep warm.",
+    "Stir together the soy sauce, fish sauce, oyster sauce, and sugar in a small bowl.",
+    "Heat 2 tablespoons oil in a wok or large skillet over high heat. Add the garlic and chilies and stir-fry briefly until fragrant.",
+    "Add the minced chicken and stir-fry, breaking it up, until cooked through.",
+    "Pour in the sauce mixture and stir-fry until the chicken is evenly coated and the sauce has mostly reduced.",
+    "Turn off the heat, add the holy basil, and toss until just wilted.",
+    "In a separate skillet, heat the remaining oil and fry the eggs until the whites are crisp and the yolks are cooked to your liking.",
+    "Serve the stir-fry over jasmine rice, topped with a fried egg."
   ],
   "tips": [
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "A squeeze of lemon or a final scattering of cilantro just before serving brightens up all the deep, slow-cooked flavors.",
-    "Avoid crowding the pan when searing the beef sirloin; work in batches so it browns instead of steaming."
+    "Use holy basil for its distinctive peppery flavor; sweet basil will give a different result.",
+    "Adjust the number of chilies to suit your heat preference.",
+    "Prepare the sauce and chop the aromatics before heating the wok, since the stir-fry cooks quickly."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

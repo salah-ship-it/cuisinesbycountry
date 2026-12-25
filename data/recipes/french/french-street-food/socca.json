@@ -1,36 +1,35 @@
 {
   "slug": "socca",
   "name": "Socca",
-  "description": "A crispy Niçoise chickpea-flour pancake blistered under a wood fire, broken into rough pieces and seasoned with pepper.",
-  "prepTime": "10 mins",
-  "cookTime": "10 mins",
+  "description": "A thin, crisp-edged chickpea flatbread seasoned with olive oil, salt, pepper, and rosemary.",
+  "prepTime": "40 mins",
+  "cookTime": "8 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "500g pork lardons",
-    "300g puff pastry",
-    "2 tsp minced garlic",
-    "1 1/2 tsp herbes de Provence",
-    "3 tbsp unsalted butter",
-    "2 ripe tomatoes, chopped",
-    "a handful of fresh chives, chopped",
-    "a drizzle of Dijon mustard"
+    "250 g chickpea flour (about 2 cups)",
+    "600 ml water (2½ cups)",
+    "3 tbsp olive oil, divided",
+    "1 tsp fine salt",
+    "½ tsp freshly ground black pepper",
+    "1 tsp chopped fresh rosemary (optional)"
   ],
   "instructions": [
-    "Prepare the arborio rice base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the pork lardons, carrots, minced garlic, and bay leaves, mixing well so everything is evenly seasoned.",
-    "Heat extra-virgin olive oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the arborio rice until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the pork lardons mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the arborio rice with the filling, a spoonful of crème fraîche, and a scattering of chervil.",
-    "Add a final touch of unsalted butter for extra flavor and texture.",
-    "Serve immediately while hot, with extra crème fraîche on the side for dipping or drizzling."
+    "Whisk the chickpea flour, water, 1 tablespoon of olive oil, and salt until smooth.",
+    "Let the batter rest for 30 minutes, then skim off any foam and stir in the pepper and rosemary, if using.",
+    "Heat the oven to 250°C (480°F), or its highest setting. Place a 30 cm (12-inch) oven-safe skillet inside to heat.",
+    "Carefully remove the hot skillet and coat it with the remaining olive oil.",
+    "Pour in enough batter to cover the base in a thin layer; cook in batches if needed.",
+    "Bake for 6–8 minutes, until the surface is browned in spots and the edges are crisp.",
+    "Slice into pieces and serve hot."
   ],
   "tips": [
-    "Double the crème fraîche so you have plenty for dipping — it tends to disappear fast.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling."
+    "A well-heated cast-iron skillet helps create a crisp base.",
+    "Keep the batter layer thin so the socca cooks through quickly.",
+    "For extra browning, briefly place the skillet under the broiler at the end."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

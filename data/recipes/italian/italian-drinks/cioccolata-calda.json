@@ -1,0 +1,35 @@
+{
+  "slug": "cioccolata-calda",
+  "name": "Cioccolata Calda (Italian Hot Chocolate)",
+  "description": "A rich, velvety Italian hot chocolate thickened with dark chocolate and a little cornstarch.",
+  "prepTime": "5 mins",
+  "cookTime": "10 mins",
+  "difficulty": "Easy",
+  "servings": 4,
+  "ingredients": [
+    "1 litre whole milk (4 cups)",
+    "150 g plain dark chocolate, finely chopped (5 oz)",
+    "30 g unsweetened cocoa powder (⅓ cup)",
+    "50 g granulated sugar (¼ cup)",
+    "20 g cornstarch (2½ tbsp)",
+    "60 ml cold milk (¼ cup)",
+    "1 pinch fine salt"
+  ],
+  "instructions": [
+    "Whisk the cocoa powder, sugar, cornstarch, and salt together in a small bowl.",
+    "Whisk in the 60 ml cold milk until the mixture is smooth and lump-free.",
+    "Warm the remaining milk in a saucepan over medium heat until steaming, but not boiling.",
+    "Whisk in the cocoa mixture and cook gently, stirring constantly, until the milk thickens slightly.",
+    "Add the chopped chocolate and stir until fully melted and the drink is smooth and glossy.",
+    "Pour into mugs and serve hot."
+  ],
+  "tips": [
+    "For an especially smooth drink, sift the cocoa powder before mixing.",
+    "Keep the heat gentle and stir continuously so the chocolate does not catch on the bottom of the pan.",
+    "For a thicker consistency, simmer briefly; for a lighter drink, whisk in a splash of warm milk."
+  ],
+  "cuisineName": "Italian Cuisine",
+  "categoryName": "Drinks",
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
+}

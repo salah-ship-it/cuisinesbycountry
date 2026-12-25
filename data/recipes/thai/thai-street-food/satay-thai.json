@@ -1,38 +1,43 @@
 {
   "slug": "satay-thai",
   "name": "Satay",
-  "description": "Skewers of turmeric-marinated pork or chicken grilled over charcoal and served with peanut sauce and ajad.",
-  "prepTime": "20 mins",
+  "description": "Tender Thai-style halal chicken skewers are marinated with coconut milk and warm spices, then grilled and served with a rich peanut dipping sauce.",
+  "prepTime": "25 mins",
   "cookTime": "15 mins",
-  "difficulty": "Easy",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "400g large prawns",
-    "300g rice vermicelli",
-    "1 tbsp sliced shallots",
-    "1 1/2 tsp palm sugar",
-    "2 tbsp neutral vegetable oil",
-    "1 cup bean sprouts, sliced",
-    "a handful of fresh Thai basil, chopped",
-    "a drizzle of coconut cream",
-    "2 cups water",
-    "1 tsp red curry paste"
+    "600 g halal chicken thighs, cut into thin strips",
+    "12 bamboo skewers, soaked in water for 30 minutes",
+    "200 ml coconut milk, divided",
+    "2 tbsp fish sauce, divided",
+    "1 tbsp palm sugar or brown sugar",
+    "1 tsp ground turmeric",
+    "1 tsp ground coriander",
+    "½ tsp ground cumin",
+    "100 g roasted peanuts, finely ground",
+    "1 tbsp Thai red curry paste with halal certification",
+    "1 tbsp tamarind paste",
+    "1 tbsp brown sugar, for the sauce",
+    "120 ml water",
+    "1 lime, cut into wedges"
   ],
   "instructions": [
-    "Prepare the jasmine rice base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the chicken thighs, bean sprouts, sliced galangal, and ground turmeric, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the jasmine rice until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the chicken thighs mixture until cooked through and lightly charred at the edges, about 15 mins.",
-    "Assemble by layering the jasmine rice with the filling, a spoonful of coconut cream, and a scattering of cilantro.",
-    "Add a final touch of tamarind paste for extra flavor and texture.",
-    "Serve immediately while hot, with extra coconut cream on the side for dipping or drizzling."
+    "In a bowl, mix half the coconut milk with 1 tablespoon fish sauce, palm sugar, turmeric, coriander, and cumin.",
+    "Add the chicken and toss to coat. Cover and refrigerate for at least 30 minutes.",
+    "Thread the chicken strips onto the soaked skewers.",
+    "For the sauce, combine the ground peanuts, curry paste, tamarind paste, remaining fish sauce, brown sugar, water, and remaining coconut milk in a small saucepan.",
+    "Warm the sauce over low heat, stirring until smooth and slightly thickened. Add a splash of water if needed.",
+    "Grill the skewers over medium-high heat, turning frequently, until browned and cooked through, about 8–10 minutes.",
+    "Serve the skewers hot with the peanut sauce and lime wedges."
   ],
   "tips": [
-    "Double the coconut cream so you have plenty for dipping — it tends to disappear fast.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Cut the chicken into evenly sized strips so it cooks at the same rate.",
+    "Keep the grill lightly oiled to help prevent the chicken from sticking.",
+    "Make the peanut sauce ahead and loosen it with a little warm water before serving if it thickens."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

@@ -1,39 +1,38 @@
 {
   "slug": "egg-tart",
   "name": "Egg Tart",
-  "description": "A flaky pastry shell holding a smooth, barely-set egg custard—a Cantonese bakery staple brought from Portuguese pastéis.",
-  "prepTime": "20 mins",
-  "cookTime": "20 mins",
+  "description": "A crisp, buttery pastry shell filled with smooth baked egg custard.",
+  "prepTime": "1 hr 30 mins",
+  "cookTime": "25 mins",
   "difficulty": "Medium",
   "servings": 12,
   "ingredients": [
-    "600g beef sirloin",
-    "400g steamed buns",
-    "2 tsp grated fresh ginger",
-    "1/2 tsp doubanjiang (chili bean paste)",
-    "2 tbsp toasted sesame oil",
-    "2 bamboo shoots, chopped",
-    "a handful of fresh scallion greens, chopped",
-    "black vinegar, to taste",
-    "1 cup pork stock",
-    "1/2 tsp chili oil",
-    "a generous handful of carrots",
-    "a drizzle of oyster sauce"
+    "250 g all-purpose flour (2 cups)",
+    "200 g cold unsalted butter, divided (14 tbsp)",
+    "120 ml cold water (½ cup)",
+    "¼ tsp fine salt",
+    "3 large eggs",
+    "100 g granulated sugar (½ cup)",
+    "150 ml hot water (⅔ cup)",
+    "100 ml whole milk (⅓ cup plus 1 tbsp)",
+    "⅛ tsp vanilla powder"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with toasted sesame oil.",
-    "In a large bowl, whisk together the steamed buns and doubanjiang (chili bean paste) until evenly combined.",
-    "In a separate bowl, blend the oyster sauce with the pork stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 20 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with chives or a dusting of black vinegar."
+    "Mix the flour and salt in a bowl. Rub in 50 g of the butter until the mixture resembles coarse crumbs, then stir in the cold water until a dough forms. Shape into a square, wrap, and chill for 20 minutes.",
+    "Place the remaining 150 g butter between two sheets of baking paper and gently roll into a square about 1 cm thick. Chill until firm but still pliable.",
+    "Roll the dough into a rectangle large enough to enclose the butter. Place the butter in the middle, fold the dough over it to seal, and roll into a long rectangle. Fold into thirds, wrap, and chill for 20 minutes. Repeat the rolling, folding, and chilling twice more.",
+    "Heat the oven to 200°C (400°F). Lightly grease a 12-cup muffin tin. Roll the chilled pastry to about 3 mm thick, cut out 12 circles, and press them into the tin cups.",
+    "Dissolve the sugar in the hot water and let it cool. Whisk the eggs, milk, and vanilla powder until combined, then slowly whisk in the cooled sugar syrup. Strain the custard through a fine sieve.",
+    "Pour the custard into the pastry shells, filling each about three-quarters full. Bake for 20–25 minutes, until the pastry is golden and the custard is just set with a slight wobble in the center.",
+    "Cool in the tin for 10 minutes, then carefully transfer the tarts to a rack."
   ],
   "tips": [
-    "Bring your oyster sauce to room temperature before mixing for a smoother, more even texture.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack."
+    "Keep the pastry and butter cool while rolling; if either becomes soft, chill it before continuing.",
+    "Straining the custard helps create a smooth, even filling.",
+    "Avoid overbaking the custard, as it will continue to firm up slightly as it cools."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

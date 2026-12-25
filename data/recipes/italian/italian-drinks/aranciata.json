@@ -1,39 +1,34 @@
 {
   "slug": "aranciata",
   "name": "Aranciata",
-  "description": "A sparkling Italian blood orange soda with a bittersweet citrus flavor, popular from Sicilian orange groves.",
-  "prepTime": "5 mins",
+  "description": "A refreshing Italian-style orange drink made with fresh orange juice, a little lemon, and sparkling water.",
+  "prepTime": "15 mins",
   "cookTime": "0 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "400g pancetta",
-    "400g pizza dough",
-    "2 tbsp sliced shallots",
-    "a pinch of grated nutmeg",
-    "2 tbsp extra-virgin olive oil",
-    "a generous handful of yellow onions",
-    "a handful of fresh basil, chopped",
-    "lemon zest, to taste",
-    "500ml whole milk",
-    "1 tsp dried oregano",
-    "2 carrots, chopped",
-    "a generous spoonful of mascarpone"
+    "500 ml fresh orange juice (2 cups), from about 5–6 oranges",
+    "60 g granulated sugar (¼ cup)",
+    "30 ml fresh lemon juice (2 tbsp)",
+    "120 ml warm water (½ cup)",
+    "750 ml chilled sparkling water (3 cups)",
+    "Ice, for serving",
+    "Orange slices, for serving (optional)"
   ],
   "instructions": [
-    "Combine the ladyfingers and whole milk in a saucepan, blender, or pitcher, stirring well.",
-    "Add the cracked black pepper and mascarpone, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 0 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with lemon zest, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot."
+    "Stir the sugar into the warm water until fully dissolved, then let the syrup cool.",
+    "Combine the orange juice, lemon juice, and cooled syrup in a pitcher.",
+    "Chill the juice mixture until cold, about 30 minutes.",
+    "Just before serving, gently stir in the chilled sparkling water.",
+    "Pour over ice and garnish with orange slices, if desired."
   ],
   "tips": [
-    "Adjust the sweetness gradually, tasting as you go — you can always add more lemon zest, but you cannot take it away.",
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours.",
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil."
+    "Taste the juice mixture before adding the sparkling water and adjust the syrup to suit the sweetness of your oranges.",
+    "Add the sparkling water just before serving to keep the drink fizzy.",
+    "For a smoother drink, strain the orange juice before mixing."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

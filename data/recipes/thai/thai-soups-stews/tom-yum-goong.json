@@ -1,35 +1,40 @@
 {
   "slug": "tom-yum-goong",
   "name": "Tom Yum Goong",
-  "description": "A bracing hot-and-sour prawn soup of lemongrass, galangal, kaffir lime, and bird's eye chilies in clear broth.",
-  "prepTime": "15 mins",
+  "description": "A bright, hot-and-sour Thai soup with shrimp, aromatic herbs, mushrooms, lime, and fish sauce.",
+  "prepTime": "20 mins",
   "cookTime": "15 mins",
-  "difficulty": "Easy",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "600g large prawns",
-    "1 cup roti dough",
-    "2 tbsp sliced lemongrass",
-    "1/2 tsp red curry paste",
-    "2 tbsp neutral vegetable oil",
-    "200g Thai eggplant",
-    "a handful of fresh mint, chopped",
-    "a generous spoonful of tamarind paste"
+    "1 liter (4 cups) halal chicken stock or seafood stock",
+    "400 g (14 oz) large raw shrimp, peeled and deveined",
+    "2 stalks lemongrass, cut into 5 cm (2 in) pieces and lightly bruised",
+    "5 cm (2 in) fresh galangal, thinly sliced",
+    "5 kaffir lime leaves, torn",
+    "2–4 Thai bird’s-eye chilies, lightly crushed",
+    "200 g (7 oz) straw mushrooms or button mushrooms, halved",
+    "3 tbsp halal-certified fish sauce",
+    "3 tbsp fresh lime juice, plus more to taste",
+    "1 tsp sugar",
+    "2 tbsp chopped fresh cilantro",
+    "1 small tomato, cut into wedges"
   ],
   "instructions": [
-    "Heat coconut oil in a large pot over medium heat and cook the sliced shallots and sliced galangal gently until soft and fragrant.",
-    "Stir in the red curry paste and palm sugar, toasting briefly until the kitchen fills with their aroma.",
-    "Add the pork shoulder and bean sprouts, stirring well to coat everything in the spiced base.",
-    "Pour in the water, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the pork shoulder is tender, about 15 mins.",
-    "Stir in the jasmine rice and continue simmering for a few minutes more, until heated through.",
-    "Finish with the lime wedges and adjust the seasoning to taste."
+    "Bring the stock to a simmer in a saucepan over medium heat.",
+    "Add the lemongrass, galangal, lime leaves, and chilies. Simmer gently for 5 minutes to infuse the stock.",
+    "Add the mushrooms and tomato, then simmer for 3 minutes.",
+    "Add the shrimp and cook gently until pink and just opaque, about 2–3 minutes.",
+    "Turn off the heat. Stir in the fish sauce, lime juice, and sugar; taste and adjust the lime and fish sauce as needed.",
+    "Ladle into bowls and finish with chopped cilantro."
   ],
   "tips": [
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving."
+    "Bruise the lemongrass and chilies lightly to release their aromas without making the soup overly spicy.",
+    "Add lime juice after turning off the heat to keep its fresh, sharp flavor.",
+    "For easier serving, leave the lemongrass, galangal, and lime leaves in large pieces so they can be set aside while eating."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

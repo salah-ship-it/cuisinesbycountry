@@ -1,35 +1,38 @@
 {
   "slug": "crostata-di-marmellata",
   "name": "Crostata di Marmellata",
-  "description": "A rustic Italian lattice jam tart made with crumbly pasta frolla and filled with thick apricot or cherry jam.",
-  "prepTime": "20 mins",
+  "description": "A buttery Italian tart with a tender shortcrust pastry base, fruit jam filling, and a golden lattice top.",
+  "prepTime": "25 mins",
   "cookTime": "35 mins",
   "difficulty": "Easy",
   "servings": 8,
   "ingredients": [
-    "400g Italian sausage",
-    "2 cups spaghetti",
-    "2 tsp sliced leeks",
-    "1 1/2 tsp fennel seeds",
-    "3 tbsp unsalted butter",
-    "a generous handful of yellow onions",
-    "a handful of fresh basil, chopped",
-    "mascarpone, for serving",
-    "2 cups dry white wine"
+    "300 g (2 1/2 cups) plain flour",
+    "150 g (2/3 cup) unsalted butter, cold and cubed",
+    "120 g (1/2 cup plus 1 tablespoon) granulated sugar",
+    "1 large egg",
+    "1 large egg yolk",
+    "1 teaspoon finely grated lemon zest",
+    "1/2 teaspoon baking powder",
+    "1/4 teaspoon salt",
+    "300 g (about 1 cup) fruit jam, such as apricot or strawberry"
   ],
   "instructions": [
-    "Gather and prep the pizza dough and ground beef, measuring everything out so it is ready to go.",
-    "Heat extra-virgin olive oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and zucchini, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the ground beef, season with dried oregano, and cook until just done, about 35 mins.",
-    "Warm the pizza dough alongside, turning once, until heated through and lightly toasted.",
-    "Plate the pizza dough and spoon the cooked mixture over the top."
+    "Combine the flour, sugar, baking powder, and salt in a bowl. Rub in the cold butter until the mixture resembles coarse crumbs.",
+    "Add the egg, egg yolk, and lemon zest. Mix just until the dough comes together; avoid overworking it.",
+    "Shape the dough into a disk, wrap it, and chill for 30 minutes.",
+    "Heat the oven to 180°C (350°F). Set aside about one third of the dough for the lattice. Roll out the rest and line a 24 cm (9-inch) tart pan, trimming the edges.",
+    "Spread the jam evenly over the pastry base.",
+    "Roll out the reserved dough and cut it into strips. Arrange the strips in a lattice over the jam, pressing their ends lightly onto the pastry edge.",
+    "Bake for 30–35 minutes, until the pastry is golden. Cool in the pan before slicing."
   ],
   "tips": [
-    "A squeeze of citrus or a sprinkle of rosemary just before serving brightens up the whole plate.",
-    "Keep the heat moderate so the ground beef cooks through gently without drying out or turning rubbery."
+    "If the dough softens while shaping, chill it briefly so it is easier to handle.",
+    "Stir thick jam briefly before spreading it for a smoother, even layer.",
+    "Let the tart cool completely so the filling settles and slices neatly."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

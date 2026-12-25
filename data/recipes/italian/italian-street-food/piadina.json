@@ -1,38 +1,35 @@
 {
   "slug": "piadina",
   "name": "Piadina Romagnola",
-  "description": "A thin flatbread from Romagna cooked on a griddle and filled with prosciutto, soft cheese, and arugula.",
-  "prepTime": "15 mins",
-  "cookTime": "10 mins",
+  "description": "A soft, thin Italian flatbread cooked on a hot griddle and served plain or filled with your choice of savory ingredients.",
+  "prepTime": "20 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
-  "servings": 4,
+  "servings": 6,
   "ingredients": [
-    "500g chicken thighs",
-    "300g pizza dough",
-    "a handful of minced garlic",
-    "2 tsp cracked black pepper",
-    "3 tbsp unsalted butter",
-    "200g celery stalks",
-    "a handful of fresh sage, chopped",
-    "Parmesan cheese, for serving",
-    "1 cup vegetable stock"
+    "500 g all-purpose flour (about 4 cups)",
+    "80 ml extra-virgin olive oil (⅓ cup)",
+    "150 ml warm water (⅔ cup)",
+    "100 ml whole milk (scant ½ cup)",
+    "8 g fine salt (1¼ tsp)",
+    "½ tsp baking soda"
   ],
   "instructions": [
-    "Prepare the fresh lasagna sheets base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the fresh mozzarella, carrots, sliced leeks, and grated nutmeg, mixing well so everything is evenly seasoned.",
-    "Heat extra-virgin olive oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the fresh lasagna sheets until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the fresh mozzarella mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the fresh lasagna sheets with the filling, a spoonful of balsamic vinegar, and a scattering of basil.",
-    "Add a final touch of pine nuts for extra flavor and texture.",
-    "Serve immediately while hot, with extra balsamic vinegar on the side for dipping or drizzling."
+    "Combine the flour, salt, and baking soda in a large bowl.",
+    "Pour in the olive oil, warm water, and milk. Mix until a rough dough forms.",
+    "Knead on a lightly floured surface for 8–10 minutes, until smooth and elastic.",
+    "Cover the dough and let it rest at room temperature for 30 minutes.",
+    "Divide the dough into 6 equal pieces and roll each into a thin round, about 2–3 mm thick.",
+    "Heat a dry, heavy skillet or griddle over medium-high heat. Cook each round for 1–2 minutes per side, turning when bubbles form and brown spots appear.",
+    "Keep the cooked piadine wrapped in a clean kitchen towel until ready to serve."
   ],
   "tips": [
-    "Keep the extra-virgin olive oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Double the balsamic vinegar so you have plenty for dipping — it tends to disappear fast.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling."
+    "If the dough feels dry, add water a teaspoon at a time; if sticky, dust with a little flour.",
+    "Roll the rounds evenly so they cook at the same rate.",
+    "Serve warm, folded around your preferred fillings."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

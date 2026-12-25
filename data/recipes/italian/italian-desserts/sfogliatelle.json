@@ -1,36 +1,43 @@
 {
   "slug": "sfogliatelle",
   "name": "Sfogliatelle",
-  "description": "Neapolitan shell-shaped pastries with hundreds of flaky layers filled with ricotta, semolina, and candied citrus.",
-  "prepTime": "60 mins",
-  "cookTime": "25 mins",
+  "description": "Crisp, layered pastry shells filled with a sweet ricotta and semolina mixture scented with citrus and cinnamon.",
+  "prepTime": "1 hr 30 mins",
+  "cookTime": "30 mins",
   "difficulty": "Hard",
   "servings": 12,
   "ingredients": [
-    "700g ground beef",
-    "1 cup fresh lasagna sheets",
-    "1 tbsp sliced shallots",
-    "2 tsp dried oregano",
-    "3 tbsp extra-virgin olive oil",
-    "200g yellow onions",
-    "a handful of fresh sage, chopped",
-    "a drizzle of pine nuts",
-    "400ml chicken stock"
+    "500 g (4 cups) all-purpose flour",
+    "220 ml (scant 1 cup) water",
+    "15 g (1 tbsp) honey",
+    "8 g (1½ tsp) fine salt",
+    "250 g (1 cup plus 2 tbsp) unsalted butter, softened",
+    "300 ml (1¼ cups) water, for the filling",
+    "100 g (⅔ cup) semolina",
+    "350 g (1½ cups) ricotta, drained",
+    "150 g (¾ cup) granulated sugar",
+    "1 large egg",
+    "40 g (¼ cup) finely chopped candied orange peel",
+    "½ tsp ground cinnamon",
+    "½ tsp vanilla powder"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with extra-virgin olive oil.",
-    "In a large bowl, whisk together the ciabatta bread and dried oregano until evenly combined.",
-    "In a separate bowl, blend the extra-virgin olive oil with the dry white wine until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 25 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with sage or a dusting of pine nuts."
+    "Mix the flour, 220 ml water, honey, and salt until a firm dough forms. Knead for 8–10 minutes until smooth, wrap, and rest at room temperature for 30 minutes.",
+    "Bring the filling water to a boil. Whisk in the semolina and cook, stirring, until thick, about 3 minutes. Spread it on a plate to cool completely.",
+    "Beat the ricotta and sugar until smooth. Mix in the cooled semolina, egg, orange peel, cinnamon, and vanilla powder. Cover and chill while shaping the pastry.",
+    "Divide the dough into four pieces. Roll each piece through a pasta machine, starting at the widest setting and reducing gradually, until very thin and translucent.",
+    "Brush each sheet generously with softened butter. Roll the first sheet tightly into a cylinder, then wrap the remaining sheets around it, joining them end to end to make one long, layered roll. Wrap and chill for at least 1 hour.",
+    "Heat the oven to 200°C (400°F). Cut the chilled roll into 12 slices, about 2 cm (¾ inch) thick. Use your thumbs to gently press and stretch each slice from the center outward, forming a cone-shaped shell.",
+    "Spoon the filling into each shell and press the edges together to seal. Arrange on a parchment-lined baking sheet and brush the tops lightly with any remaining butter.",
+    "Bake for 25–30 minutes, until deeply golden and crisp. Cool briefly before serving."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "Bring your extra-virgin olive oil to room temperature before mixing for a smoother, more even texture."
+    "Drain the ricotta well so the filling stays thick and the shells hold their shape.",
+    "Keep the dough sheets covered while working so they do not dry out.",
+    "Chill the rolled dough thoroughly; cold, firm slices are easier to shape into distinct layers."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

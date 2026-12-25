@@ -1,36 +1,44 @@
 {
   "slug": "sheng-jian-bao",
   "name": "Sheng Jian Bao",
-  "description": "Pan-fried pork and soup buns from Shanghai with a crispy bottom, juicy filling, and a sesame-sprinkled top.",
-  "prepTime": "40 mins",
-  "cookTime": "15 mins",
+  "description": "Pan-fried Chinese buns with a crisp, golden base and a juicy halal beef and scallion filling.",
+  "prepTime": "1 hr",
+  "cookTime": "20 mins",
   "difficulty": "Hard",
   "servings": 4,
   "ingredients": [
-    "1 kg pork belly",
-    "300g glutinous rice",
-    "1 tbsp grated fresh ginger",
-    "1 1/2 tsp chili oil",
-    "1/4 cup neutral vegetable oil",
-    "200g napa cabbage",
-    "a handful of fresh scallion greens, chopped",
-    "Shaoxing wine, for serving",
-    "500ml pork stock"
+    "300 g (2½ cups) all-purpose flour",
+    "4 g (1¼ tsp) instant yeast",
+    "10 g (2½ tsp) sugar",
+    "3 g (½ tsp) salt",
+    "170 ml (⅔ cup plus 1 tbsp) warm water",
+    "300 g (10½ oz) halal ground beef",
+    "3 scallions, finely chopped",
+    "15 g (1 tbsp) finely grated fresh ginger",
+    "20 ml (4 tsp) soy sauce",
+    "5 ml (1 tsp) sesame oil",
+    "¼ tsp ground white pepper",
+    "250 ml (1 cup) halal chicken stock",
+    "2 g (¾ tsp) agar-agar powder",
+    "30 ml (2 tbsp) neutral cooking oil"
   ],
   "instructions": [
-    "Prepare the glutinous rice base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the pork belly, bok choy, crushed Sichuan peppercorns, and chili oil, mixing well so everything is evenly seasoned.",
-    "Heat toasted sesame oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the glutinous rice until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the pork belly mixture until cooked through and lightly charred at the edges, about 15 mins.",
-    "Assemble by layering the glutinous rice with the filling, a spoonful of toasted sesame seeds, and a scattering of cilantro.",
-    "Add a final touch of Shaoxing wine for extra flavor and texture."
+    "Bring the chicken stock and agar-agar to a boil, whisking until fully dissolved. Simmer for 1 minute, pour into a shallow dish, and refrigerate until firm. Cut into small cubes.",
+    "Mix the flour, yeast, sugar, and salt. Add the warm water and knead for 8–10 minutes until smooth. Cover and let rise in a warm place until doubled, about 45 minutes.",
+    "Combine the ground beef, scallions, ginger, soy sauce, sesame oil, and white pepper. Gently fold in the chilled stock cubes.",
+    "Divide the dough into 12 equal pieces. Roll each into a small circle, keeping the center slightly thicker than the edges.",
+    "Place a portion of filling in the center of each circle. Pleat and pinch the edges firmly closed, then set each bun seam-side down.",
+    "Heat the oil in a wide, lidded skillet over medium heat. Arrange the buns with a little space between them and cook until their bases are golden, about 3–4 minutes.",
+    "Carefully pour in about 120 ml (½ cup) water and cover immediately. Steam over medium-low heat until the water has evaporated and the buns are cooked through, about 8–10 minutes.",
+    "Uncover and cook for another 1–2 minutes to crisp the bases. Let the buns rest briefly before serving."
   ],
   "tips": [
-    "Double the toasted sesame seeds so you have plenty for dipping — it tends to disappear fast.",
-    "Keep the toasted sesame oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "Seal each bun thoroughly so the filling stays inside as it cooks.",
+    "Keep the stock cubes chilled until just before mixing them into the filling.",
+    "Use a skillet with a well-fitting lid to steam the buns evenly."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

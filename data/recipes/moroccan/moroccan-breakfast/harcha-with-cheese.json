@@ -1,40 +1,37 @@
 {
   "slug": "harcha-with-cheese",
   "name": "Harcha with Cream Cheese",
-  "description": "Golden semolina griddle cakes split open and filled with creamy cheese and a drizzle of honey.",
-  "prepTime": "10 mins",
-  "cookTime": "15 mins",
+  "description": "Golden Moroccan semolina griddle cakes served warm with creamy cheese.",
+  "prepTime": "20 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "700g lamb shanks",
-    "1 cup crusty bread",
-    "2 tsp sliced shallots",
-    "1 1/2 tsp ras el hanout",
-    "1/4 cup smen (preserved butter)",
-    "1 cup red onions, sliced",
-    "a handful of fresh parsley, chopped",
-    "a generous spoonful of pitted dates",
-    "500ml vegetable stock",
-    "2 tsp saffron threads",
-    "1 cup butternut squash, sliced",
-    "a generous spoonful of orange blossom water"
+    "300 g fine semolina (about 1¾ cups), plus extra for shaping",
+    "1 tsp baking powder",
+    "½ tsp salt",
+    "1 tbsp sugar",
+    "60 g unsalted butter, melted (about 4 tbsp)",
+    "120 ml milk (½ cup), plus a little extra if needed",
+    "1 tbsp neutral cooking oil, for the pan",
+    "150 g cream cheese, softened"
   ],
   "instructions": [
-    "Gather and prep the vermicelli noodles and merguez sausage, measuring everything out so it is ready to go.",
-    "Heat smen (preserved butter) in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the finely chopped red onion and potatoes, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the merguez sausage, season with ground turmeric, and cook until just done, about 15 mins.",
-    "Warm the vermicelli noodles alongside, turning once, until heated through and lightly toasted.",
-    "Plate the vermicelli noodles and spoon the cooked mixture over the top.",
-    "Drizzle with preserved lemon and finish with a sprinkle of cilantro."
+    "Mix the semolina, baking powder, salt, and sugar in a large bowl.",
+    "Pour in the melted butter and rub it into the semolina with your fingertips until evenly moistened.",
+    "Add the milk and mix gently until a soft, slightly crumbly dough forms. Let it rest for 10 minutes.",
+    "Dust a work surface with semolina and pat the dough into a round about 1.5 cm thick. Cut into 8 wedges or use a round cutter.",
+    "Warm a heavy skillet over low to medium-low heat and lightly brush it with oil.",
+    "Cook the harcha in batches for about 5 minutes per side, turning carefully, until golden and cooked through.",
+    "Serve warm with softened cream cheese."
   ],
   "tips": [
-    "Keep the heat moderate so the merguez sausage cooks through gently without drying out or turning rubbery.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Prep the vermicelli noodles and merguez sausage the night before to make busy mornings much easier."
+    "Keep the heat moderate so the cakes cook through before their surfaces become too dark.",
+    "If the dough feels dry after resting, mix in milk a teaspoon at a time.",
+    "Turn the cakes gently with a wide spatula to help them hold their shape."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

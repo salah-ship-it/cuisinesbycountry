@@ -1,39 +1,41 @@
 {
   "slug": "torta",
   "name": "Torta Ahogada",
-  "description": "A birote bread roll stuffed with carnitas and drowned in a fiery tomato and arbol chili sauce from Guadalajara.",
-  "prepTime": "15 mins",
-  "cookTime": "15 mins",
+  "description": "A crusty roll filled with slow-cooked halal beef and beans, drenched in a tangy tomato and chile sauce.",
+  "prepTime": "25 mins",
+  "cookTime": "2 hrs 30 mins",
   "difficulty": "Medium",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "400g pork shoulder",
-    "2 cups corn tortillas",
-    "2 tsp finely chopped white onion",
-    "a pinch of chili powder",
-    "3 tbsp neutral vegetable oil",
-    "2 jalapeños, chopped",
-    "a handful of fresh cilantro, chopped",
-    "a drizzle of crumbled cotija cheese",
-    "2 cups water",
-    "1 tsp ground cumin",
-    "200g ripe tomatoes"
+    "800 g halal beef chuck, cut into large pieces",
+    "1.5 L water",
+    "1 small white onion, halved, plus 1 onion thinly sliced for serving",
+    "3 garlic cloves, peeled",
+    "2 bay leaves",
+    "1 tsp salt, plus more to taste",
+    "500 g ripe tomatoes",
+    "6 dried árbol chiles, stems removed",
+    "240 ml beef cooking broth, reserved from the beef",
+    "2 tbsp apple cider vinegar",
+    "1 tsp dried oregano",
+    "1 can (400 g) refried pinto beans",
+    "4 crusty Mexican birote rolls or sturdy crusty rolls"
   ],
   "instructions": [
-    "Prepare the white rice base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the cured chorizo, red bell peppers, finely chopped white onion, and dried oregano, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the white rice until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the cured chorizo mixture until cooked through and lightly charred at the edges, about 15 mins.",
-    "Assemble by layering the white rice with the filling, a spoonful of pickled red onions, and a scattering of oregano.",
-    "Add a final touch of toasted pumpkin seeds for extra flavor and texture.",
-    "Serve immediately while hot, with extra pickled red onions on the side for dipping or drizzling."
+    "Put the beef, water, halved onion, garlic, bay leaves, and salt in a pot. Bring to a boil, skim the surface, then cover and simmer gently until the beef is very tender, about 2 to 2½ hours.",
+    "Transfer the beef to a plate and shred it with two forks. Reserve 240 ml of the cooking broth.",
+    "Toast the árbol chiles briefly in a dry pan over low heat, turning often, until fragrant. Cover them with hot water and soak for 15 minutes.",
+    "Simmer the tomatoes in a little water until softened, about 10 minutes. Drain the chiles and blend them with the tomatoes, reserved broth, vinegar, oregano, and salt until smooth. Strain the sauce into a saucepan and simmer for 10 minutes.",
+    "Warm the refried beans until spreadable. Split the rolls lengthwise without cutting all the way through, and lightly toast the cut sides.",
+    "Spread beans inside each roll and fill with shredded beef. Spoon the chile sauce generously over the sandwiches, then top with sliced onion and serve extra sauce on the side."
   ],
   "tips": [
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "For a crisp exterior that holds up to the sauce, use sturdy crusty rolls and toast their cut sides just before filling.",
+    "Adjust the sauce heat by using fewer chiles, or add another chile for a hotter result.",
+    "Make the beef and sauce ahead, then reheat them gently before assembling the sandwiches."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

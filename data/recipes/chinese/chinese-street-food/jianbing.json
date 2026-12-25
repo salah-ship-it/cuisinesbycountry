@@ -1,36 +1,41 @@
 {
   "slug": "jianbing",
   "name": "Jianbing",
-  "description": "Beijing's iconic breakfast crepe of mung bean batter spread thin on a griddle with egg, crispy wonton, and hoisin.",
-  "prepTime": "10 mins",
-  "cookTime": "5 mins",
+  "description": "A savory Chinese street-style crepe made with mung bean and wheat flours, egg, fresh herbs, sweet bean sauce, and a crisp wrapper.",
+  "prepTime": "15 mins",
+  "cookTime": "20 mins",
   "difficulty": "Medium",
-  "servings": 1,
+  "servings": 4,
   "ingredients": [
-    "400g large prawns",
-    "300g egg noodles",
-    "a handful of minced garlic",
-    "2 tsp chili oil",
-    "3 tbsp toasted sesame oil",
-    "200g napa cabbage",
-    "a handful of fresh scallion greens, chopped",
-    "a generous spoonful of soy sauce"
+    "100 g mung bean flour (about ¾ cup)",
+    "60 g all-purpose wheat flour (½ cup)",
+    "300 ml water (1¼ cups)",
+    "4 large eggs",
+    "4 thin wonton wrappers, made with halal-suitable ingredients",
+    "2 tbsp neutral cooking oil, divided",
+    "4 tbsp sweet bean sauce, made with halal-suitable ingredients",
+    "2 tsp chili oil, or to taste",
+    "4 scallions, finely sliced",
+    "15 g fresh cilantro leaves, chopped (about ½ cup)",
+    "2 tsp toasted sesame seeds"
   ],
   "instructions": [
-    "Prepare the glutinous rice base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the ground pork, bok choy, sliced scallion whites, and chili oil, mixing well so everything is evenly seasoned.",
-    "Heat toasted sesame oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the glutinous rice until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the ground pork mixture until cooked through and lightly charred at the edges, about 5 mins.",
-    "Assemble by layering the glutinous rice with the filling, a spoonful of soy sauce, and a scattering of chives.",
-    "Add a final touch of oyster sauce for extra flavor and texture.",
-    "Serve immediately while hot, with extra soy sauce on the side for dipping or drizzling."
+    "Whisk the mung bean flour, wheat flour, and water until smooth. Rest the batter for 10 minutes.",
+    "Heat 1 tablespoon of oil in a skillet over medium heat. Fry the wonton wrappers one at a time until crisp and lightly golden, then set aside.",
+    "Wipe the skillet clean and lightly oil it. Pour in one quarter of the batter, swirling the skillet to make a thin, even crepe.",
+    "Cook until the surface looks mostly set and the underside is lightly browned, about 2 minutes.",
+    "Crack an egg onto the crepe and spread it gently over the surface. Sprinkle with scallion, cilantro, and sesame seeds.",
+    "When the egg is nearly set, carefully flip the crepe and cook for about 30 seconds.",
+    "Spread 1 tablespoon of sweet bean sauce and a little chili oil over the cooked side. Place a crisp wrapper in the center.",
+    "Fold the sides of the crepe over the wrapper, fold it in half, and serve hot. Repeat with the remaining batter and toppings."
   ],
   "tips": [
-    "Double the soy sauce so you have plenty for dipping — it tends to disappear fast.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling."
+    "Whisk the batter again before each pour, as the mung bean flour can settle.",
+    "Keep the crepes thin by swirling the batter immediately after pouring.",
+    "For extra crunch, break the crisp wrapper into pieces before folding it into the crepe."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

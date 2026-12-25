@@ -1,35 +1,41 @@
 {
   "slug": "zeppole",
   "name": "Zeppole di San Giuseppe",
-  "description": "Light choux pastry fritters deep-fried or baked and topped with custard cream and a glossy amarena cherry.",
-  "prepTime": "30 mins",
-  "cookTime": "25 mins",
+  "description": "Crisp choux pastry rings are filled with vanilla pastry cream and topped with glossy sour cherries.",
+  "prepTime": "35 mins",
+  "cookTime": "35 mins",
   "difficulty": "Medium",
-  "servings": 10,
+  "servings": 8,
   "ingredients": [
-    "600g Italian sausage",
-    "1 cup pizza dough",
-    "2 tbsp sliced leeks",
-    "2 tsp cracked black pepper",
-    "2 tbsp unsalted butter",
-    "200g San Marzano tomatoes",
-    "a handful of fresh rosemary, chopped",
-    "extra-virgin olive oil, to taste"
+    "500 ml whole milk (2 cups)",
+    "1 vanilla bean, split and scraped",
+    "4 large egg yolks",
+    "100 g granulated sugar (½ cup)",
+    "40 g cornstarch (⅓ cup)",
+    "250 ml water (1 cup)",
+    "100 g unsalted butter (7 tbsp)",
+    "150 g plain flour (1¼ cups)",
+    "4 large eggs, at room temperature",
+    "¼ tsp fine salt",
+    "1 litre neutral frying oil (4 cups)",
+    "8 sour cherries in syrup, drained"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with unsalted butter.",
-    "In a large bowl, whisk together the spaghetti and cracked black pepper until evenly combined.",
-    "In a separate bowl, blend the balsamic vinegar with the dry white wine until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 25 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Warm the milk with the vanilla bean and seeds in a saucepan until steaming. Remove from the heat and let it infuse for 10 minutes; discard the bean.",
+    "Whisk the yolks, sugar, and cornstarch in a bowl until smooth. Gradually whisk in the warm milk, return the mixture to the saucepan, and cook over medium heat, stirring constantly, until thick and bubbling. Transfer to a bowl, cover the surface, and chill until cold.",
+    "Bring the water, butter, and salt to a boil in a saucepan. Add the flour all at once and stir vigorously until the dough forms a ball and pulls away from the pan, about 2 minutes.",
+    "Transfer the dough to a bowl and let it cool for 5 minutes. Beat in the eggs one at a time, mixing well after each addition, until the dough is smooth, glossy, and holds its shape.",
+    "Heat the frying oil in a deep, heavy pot to 170°C (340°F). Spoon the dough into a piping bag fitted with a large star tip and pipe eight double rings onto small squares of parchment.",
+    "Lower the rings, parchment side up, into the oil in batches. Remove the paper with tongs once it releases, and fry the zeppole until puffed and deep golden, turning once, about 5–6 minutes per batch. Drain on a rack.",
+    "Let the zeppole cool slightly. Pipe chilled pastry cream into the center of each, then top each with a sour cherry."
   ],
   "tips": [
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack."
+    "Add the eggs gradually; the finished dough should be pipeable but firm enough to keep ridged rings.",
+    "Keep the oil near 170°C (340°F) so the pastry cooks through without browning too quickly.",
+    "For neat piping, chill the pastry cream until fully set and use a star tip for the filling."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

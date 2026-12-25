@@ -1,39 +1,37 @@
 {
   "slug": "pizza-al-taglio",
   "name": "Pizza al Taglio",
-  "description": "Roman-style rectangular pizza baked in sheet pans with a thick, airy crust and endless topping combinations.",
-  "prepTime": "20 mins",
-  "cookTime": "25 mins",
+  "description": "A crisp-edged, airy Italian tray pizza topped with tomato, mozzarella, and basil.",
+  "prepTime": "25 mins",
+  "cookTime": "20 mins",
   "difficulty": "Medium",
-  "servings": 8,
+  "servings": 6,
   "ingredients": [
-    "400g ground beef",
-    "1 cup spaghetti",
-    "a handful of minced garlic",
-    "2 tsp grated nutmeg",
-    "1/4 cup extra-virgin olive oil",
-    "200g celery stalks",
-    "a handful of fresh basil, chopped",
-    "a generous spoonful of pine nuts",
-    "500ml vegetable stock",
-    "1 1/2 tsp fennel seeds",
-    "1 cup yellow onions, sliced"
+    "500 g bread flour (about 4 cups)",
+    "400 ml lukewarm water (about 1⅔ cups)",
+    "3 g instant yeast (1 tsp)",
+    "12 g fine salt (2 tsp)",
+    "25 ml extra-virgin olive oil (about 1 tbsp plus 2 tsp), plus more for the tray",
+    "200 g passata (about ¾ cup)",
+    "250 g mozzarella made with microbial rennet, drained and torn into pieces (about 9 oz)",
+    "A few fresh basil leaves"
   ],
   "instructions": [
-    "Prepare the ciabatta bread base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the guanciale, San Marzano tomatoes, sliced shallots, and cracked black pepper, mixing well so everything is evenly seasoned.",
-    "Heat extra-virgin olive oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the ciabatta bread until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the guanciale mixture until cooked through and lightly charred at the edges, about 25 mins.",
-    "Assemble by layering the ciabatta bread with the filling, a spoonful of balsamic vinegar, and a scattering of parsley.",
-    "Add a final touch of mascarpone for extra flavor and texture.",
-    "Serve immediately while hot, with extra balsamic vinegar on the side for dipping or drizzling."
+    "Mix the flour, yeast, and water in a large bowl until no dry flour remains. Cover and rest for 20 minutes.",
+    "Add the salt and olive oil. Knead until incorporated; the dough will be soft and sticky.",
+    "Cover and let rise at room temperature until doubled, about 2–3 hours.",
+    "Generously oil a rimmed baking tray. Ease the dough onto it and gently stretch it toward the edges. Rest for 15 minutes, then stretch again if needed.",
+    "Heat the oven to 240°C (465°F). Spread the passata over the dough, leaving a narrow border.",
+    "Bake for 12 minutes, then scatter the mozzarella over the top and bake for another 8–10 minutes, until the crust is golden and the cheese is melted.",
+    "Finish with basil, rest for a few minutes, and cut into squares."
   ],
   "tips": [
-    "Double the balsamic vinegar so you have plenty for dipping — it tends to disappear fast.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling."
+    "Handle the dough gently while stretching to keep its airy texture.",
+    "Drain the mozzarella well so the topping stays fresh rather than watery.",
+    "For an extra-crisp base, preheat the tray in the oven before adding the oiled dough."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

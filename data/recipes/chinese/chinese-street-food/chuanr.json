@@ -1,40 +1,37 @@
 {
   "slug": "chuanr",
   "name": "Chuanr",
-  "description": "Cumin and chili-dusted lamb skewers grilled over charcoal, the definitive street snack of Beijing night markets.",
-  "prepTime": "15 mins",
+  "description": "Tender cubes of spiced halal lamb are grilled on skewers with cumin, chili, and a lightly charred edge.",
+  "prepTime": "25 mins",
   "cookTime": "10 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "1 kg beef sirloin",
-    "300g glutinous rice",
-    "1 tbsp minced garlic",
-    "2 tsp star anise",
-    "2 tbsp neutral vegetable oil",
-    "1 cup bean sprouts, sliced",
-    "a handful of fresh scallion greens, chopped",
-    "black vinegar, to taste",
-    "1 cup pork stock",
-    "1/2 tsp white pepper",
-    "1 cup scallions, sliced",
-    "toasted sesame seeds, to taste"
+    "700 g halal lamb shoulder, cut into 2.5 cm cubes (1½ lb)",
+    "1 medium onion, cut into chunks",
+    "2 tbsp neutral oil (30 ml)",
+    "2 tbsp ground cumin (15 g)",
+    "1 tsp ground chili (2 g), or to taste",
+    "1 tsp fine salt (6 g)",
+    "1 tsp ground Sichuan pepper (2 g), optional",
+    "1 tbsp sesame seeds (9 g), optional",
+    "8 metal or soaked wooden skewers"
   ],
   "instructions": [
-    "Prepare the wonton wrappers base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the beef sirloin, scallions, minced garlic, and doubanjiang (chili bean paste), mixing well so everything is evenly seasoned.",
-    "Heat toasted sesame oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the wonton wrappers until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the beef sirloin mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the wonton wrappers with the filling, a spoonful of toasted sesame oil, and a scattering of cilantro.",
-    "Add a final touch of Shaoxing wine for extra flavor and texture."
+    "If using wooden skewers, soak them in water for at least 30 minutes.",
+    "Mix the oil, cumin, chili, salt, and Sichuan pepper in a bowl.",
+    "Add the lamb and toss until evenly coated. Rest for 20 minutes at room temperature.",
+    "Thread the lamb onto skewers, alternating with onion chunks.",
+    "Grill over high heat, turning often, for 8–10 minutes, until browned and cooked through.",
+    "Sprinkle with sesame seeds, if using, and serve hot."
   ],
   "tips": [
-    "Double the toasted sesame oil so you have plenty for dipping — it tends to disappear fast.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Cut the lamb into evenly sized cubes so it cooks at a similar rate.",
+    "Leave a little space between pieces on each skewer to help the edges char.",
+    "Adjust the chili to taste and serve extra cumin and chili at the table."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

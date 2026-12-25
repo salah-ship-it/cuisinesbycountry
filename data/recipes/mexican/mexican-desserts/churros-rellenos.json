@@ -1,39 +1,40 @@
 {
   "slug": "churros-rellenos",
   "name": "Churros Rellenos",
-  "description": "Hollow fried churros piped full of cajeta, Nutella, or pastry cream for an indulgent Mexican street dessert.",
-  "prepTime": "15 mins",
-  "cookTime": "20 mins",
+  "description": "Crisp ridged churros are rolled in cinnamon sugar and filled with a thick, homemade milk caramel.",
+  "prepTime": "20 mins",
+  "cookTime": "1 hr 15 mins",
   "difficulty": "Medium",
   "servings": 6,
   "ingredients": [
-    "400g ground beef",
-    "1 cup white rice",
-    "2 tbsp minced garlic",
-    "1/2 tsp dried oregano",
-    "2 tbsp olive oil",
-    "1 cup red bell peppers, sliced",
-    "a handful of fresh cilantro, chopped",
-    "Mexican crema, to taste",
-    "2 cups beef stock",
-    "1 tsp ground cinnamon",
-    "1 cup avocado, sliced"
+    "1 L (4 cups) whole milk",
+    "200 g (1 cup) granulated sugar",
+    "¼ tsp baking soda",
+    "¼ tsp vanilla powder",
+    "250 ml (1 cup) water",
+    "60 g (4 tbsp) unsalted butter",
+    "150 g (1¼ cups) all-purpose flour",
+    "¼ tsp fine salt",
+    "1 L (4 cups) vegetable oil, for frying",
+    "100 g (½ cup) granulated sugar, for coating",
+    "1 tsp ground cinnamon"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with lard.",
-    "In a large bowl, whisk together the bolillo rolls and chili powder until evenly combined.",
-    "In a separate bowl, blend the toasted pumpkin seeds with the orange juice until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 20 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with cilantro or a dusting of Mexican crema."
+    "Combine the milk, 200 g sugar, and baking soda in a heavy saucepan. Bring to a gentle simmer over medium heat, stirring until the sugar dissolves.",
+    "Lower the heat and simmer uncovered, stirring often and more frequently as it thickens, until the milk caramel is deep golden and thick enough to hold its shape, about 45–60 minutes. Stir in the vanilla powder, transfer to a bowl, and cool completely.",
+    "Bring the water, butter, and salt to a boil in a saucepan. Remove from the heat, add the flour all at once, and stir vigorously until a smooth dough forms and pulls away from the sides.",
+    "Let the dough cool for 5 minutes, then spoon it into a sturdy piping bag fitted with a large star tip.",
+    "Heat the vegetable oil in a deep, heavy pot to 175°C (350°F). Pipe 10–12 cm (4–5 inch) lengths of dough into the oil, cutting each with kitchen scissors. Fry in batches for 3–4 minutes, turning until evenly golden and crisp.",
+    "Drain the churros on a rack or paper towels. Mix the remaining 100 g sugar with the cinnamon and roll the warm churros in the mixture.",
+    "Spoon the cooled milk caramel into a piping bag fitted with a narrow filling tip. Make a small opening in each churro end and pipe in the filling."
   ],
   "tips": [
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "Bring your toasted pumpkin seeds to room temperature before mixing for a smoother, more even texture.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight."
+    "Keep the caramel at a gentle simmer and stir frequently near the end so it thickens without scorching.",
+    "Fry in small batches to keep the oil temperature steady and help the churros cook evenly.",
+    "If the caramel becomes too firm to pipe after cooling, stir in a teaspoon of warm milk at a time until smooth."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

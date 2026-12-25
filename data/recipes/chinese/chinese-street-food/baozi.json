@@ -1,37 +1,39 @@
 {
   "slug": "baozi",
   "name": "Baozi",
-  "description": "Fluffy steamed buns filled with char siu pork, minced pork, or red bean paste, sold hot from bamboo steamers.",
-  "prepTime": "30 mins",
+  "description": "Soft, steamed Chinese buns filled with seasoned halal chicken, napa cabbage, ginger, and scallions.",
+  "prepTime": "1 hr 30 mins",
   "cookTime": "15 mins",
   "difficulty": "Medium",
-  "servings": 8,
+  "servings": 4,
   "ingredients": [
-    "500g firm tofu",
-    "2 cups wonton wrappers",
-    "a handful of minced garlic",
-    "2 tsp chili oil",
-    "2 tbsp neutral vegetable oil",
-    "1 cup napa cabbage, sliced",
-    "a handful of fresh scallion greens, chopped",
-    "Shaoxing wine, for serving"
+    "500 g (4 cups) all-purpose flour",
+    "7 g (2¼ tsp) instant yeast",
+    "15 g (1 tbsp) sugar",
+    "300 ml (1¼ cups) warm water",
+    "400 g halal ground chicken",
+    "150 g finely chopped napa cabbage",
+    "3 scallions, finely sliced",
+    "15 g (1 tbsp) grated fresh ginger",
+    "30 ml (2 tbsp) soy sauce",
+    "10 ml (2 tsp) toasted sesame oil"
   ],
   "instructions": [
-    "Prepare the jasmine rice base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the chicken thighs, bamboo shoots, minced garlic, and five-spice powder, mixing well so everything is evenly seasoned.",
-    "Heat toasted sesame oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the jasmine rice until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the chicken thighs mixture until cooked through and lightly charred at the edges, about 15 mins.",
-    "Assemble by layering the jasmine rice with the filling, a spoonful of toasted sesame oil, and a scattering of cilantro.",
-    "Add a final touch of oyster sauce for extra flavor and texture.",
-    "Serve immediately while hot, with extra toasted sesame oil on the side for dipping or drizzling."
+    "Combine the flour, yeast, and sugar in a large bowl. Gradually add the warm water, mixing until a dough forms.",
+    "Knead the dough on a lightly floured surface for 8–10 minutes, until smooth and elastic. Cover and let rise in a warm place until doubled, about 1 hour.",
+    "Meanwhile, combine the ground chicken, cabbage, scallions, ginger, soy sauce, and sesame oil in a bowl.",
+    "Punch down the dough and divide it into 12 equal pieces. Roll each piece into a ball, then flatten into a circle about 10 cm (4 inches) wide, leaving the center slightly thicker than the edges.",
+    "Place a heaping spoonful of filling in the center of each circle. Pleat and pinch the edges together to seal, then set each bun seam-side up on a small square of baking paper.",
+    "Arrange the buns in a steamer, leaving space between them. Cover and let rise for 15 minutes.",
+    "Steam over simmering water for 15 minutes, or until the dough is fluffy and the chicken is cooked through. Turn off the heat and let the buns rest, covered, for 3 minutes before serving."
   ],
   "tips": [
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Double the toasted sesame oil so you have plenty for dipping — it tends to disappear fast."
+    "Keep the dough covered while shaping so it does not dry out.",
+    "Leave room between buns in the steamer; they expand as they cook.",
+    "If the cabbage is very wet, squeeze out excess moisture before mixing the filling."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

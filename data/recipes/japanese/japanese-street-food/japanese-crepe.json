@@ -1,38 +1,40 @@
 {
   "slug": "japanese-crepe",
   "name": "Japanese Harajuku Crepe",
-  "description": "A thin, freshly made crepe rolled into a cone and stuffed with whipped cream, fresh strawberries, and custard.",
-  "prepTime": "10 mins",
-  "cookTime": "5 mins",
-  "difficulty": "Easy",
-  "servings": 2,
+  "description": "A thin, soft crepe filled with whipped vanilla cream, fresh fruit, and chocolate sauce, then folded into a cone.",
+  "prepTime": "35 mins",
+  "cookTime": "15 mins",
+  "difficulty": "Medium",
+  "servings": 4,
   "ingredients": [
-    "500g chicken thighs",
-    "400g ramen noodles",
-    "1 tbsp grated fresh ginger",
-    "1 1/2 tsp white sesame seeds",
-    "1/4 cup toasted sesame oil",
-    "200g napa cabbage",
-    "a handful of fresh chives, chopped",
-    "a generous spoonful of mirin",
-    "1 cup water"
+    "125 g (1 cup) plain flour",
+    "2 large eggs",
+    "300 ml (1¼ cups) milk",
+    "25 g (2 tbsp) caster sugar",
+    "25 g (2 tbsp) unsalted butter, melted, plus extra for the pan",
+    "1 g (⅛ tsp) salt",
+    "200 ml (¾ cup plus 1 tbsp) cold whipping cream",
+    "15 g (2 tbsp) icing sugar",
+    "¼ tsp vanilla powder",
+    "150 g strawberries, hulled and sliced",
+    "1 medium banana, sliced",
+    "60 g (2 oz) chocolate sauce"
   ],
   "instructions": [
-    "Prepare the short-grain rice base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the chicken thighs, shiitake mushrooms, minced garlic, and wasabi paste, mixing well so everything is evenly seasoned.",
-    "Heat toasted sesame oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the short-grain rice until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the chicken thighs mixture until cooked through and lightly charred at the edges, about 5 mins.",
-    "Assemble by layering the short-grain rice with the filling, a spoonful of sake, and a scattering of mitsuba.",
-    "Add a final touch of pickled ginger for extra flavor and texture.",
-    "Serve immediately while hot, with extra sake on the side for dipping or drizzling."
+    "Whisk the flour, eggs, milk, caster sugar, melted butter, and salt until smooth. Rest the batter for 30 minutes.",
+    "Whip the cold cream with the icing sugar and vanilla powder until it holds soft peaks. Keep chilled.",
+    "Lightly butter a nonstick pan and warm it over medium heat. Pour in about 60 ml (¼ cup) batter, tilting the pan to make a thin, even crepe.",
+    "Cook for about 1 minute, until the edges lift and the underside is lightly golden. Flip and cook the other side for 20–30 seconds. Repeat with the remaining batter.",
+    "Let the crepes cool slightly. Spread whipped cream down the center of each crepe and add strawberries and banana.",
+    "Drizzle with chocolate sauce, fold the crepe into a cone, and serve promptly."
   ],
   "tips": [
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Double the sake so you have plenty for dipping — it tends to disappear fast."
+    "If the batter seems too thick to spread thinly, whisk in milk a tablespoon at a time.",
+    "Use a lightly greased pan and let it return to an even temperature between crepes.",
+    "Prepare the fruit just before assembling to keep it fresh and juicy."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

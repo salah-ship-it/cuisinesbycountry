@@ -1,0 +1,33 @@
+{
+  "slug": "winter-melon-tea",
+  "name": "Winter Melon Tea",
+  "description": "A sweet, refreshing Chinese drink made from winter melon simmered with sugar and served chilled.",
+  "prepTime": "20 mins",
+  "cookTime": "1 hr 15 mins",
+  "difficulty": "Easy",
+  "servings": 6,
+  "ingredients": [
+    "1.5 kg winter melon, peeled, seeds removed, and diced (3.3 lb)",
+    "300 g dark brown sugar (1½ cups, packed)",
+    "150 g rock sugar (¾ cup)",
+    "1.5 litres water for simmering (6¼ cups)",
+    "750 ml cold water, for diluting (3 cups)",
+    "2 cups ice cubes, for serving"
+  ],
+  "instructions": [
+    "Put the diced winter melon in a large pot and mix with the brown sugar and rock sugar. Let stand for 20 minutes so the melon releases some liquid.",
+    "Add the simmering water and bring the pot to a gentle boil over medium heat.",
+    "Reduce the heat, cover partially, and simmer for 60–75 minutes, stirring occasionally, until the melon is very soft and the liquid is deeply fragrant.",
+    "Let the mixture cool slightly, then strain it through a fine-mesh sieve, pressing gently on the melon to extract the liquid.",
+    "Cool the strained concentrate, then stir in the cold water.",
+    "Serve over ice and adjust the dilution to taste."
+  ],
+  "tips": [
+    "For a stronger drink, use less dilution water or add more concentrate when serving.",
+    "Refrigerate leftover concentrate in a covered container and dilute it just before serving."
+  ],
+  "cuisineName": "Chinese Cuisine",
+  "categoryName": "Drinks",
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
+}

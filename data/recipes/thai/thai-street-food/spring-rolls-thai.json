@@ -1,37 +1,40 @@
 {
   "slug": "spring-rolls-thai",
   "name": "Poh Pia Thot",
-  "description": "Crispy deep-fried Thai spring rolls stuffed with glass noodles, carrots, and pork, dipped in sweet chili sauce.",
-  "prepTime": "25 mins",
-  "cookTime": "15 mins",
+  "description": "Crisp Thai spring rolls filled with halal chicken, glass noodles, cabbage, carrot, and mushrooms, served with sweet chili sauce.",
+  "prepTime": "30 mins",
+  "cookTime": "20 mins",
   "difficulty": "Medium",
-  "servings": 6,
+  "servings": 4,
   "ingredients": [
-    "700g firm tofu",
-    "1 cup jasmine rice",
-    "2 tsp sliced lemongrass",
-    "1 1/2 tsp palm sugar",
-    "2 tbsp coconut oil",
-    "200g Thai eggplant",
-    "a handful of fresh Thai basil, chopped",
-    "roasted peanuts, for serving",
-    "1 cup water",
-    "1 tsp dried shrimp"
+    "100 g dried glass noodles (about 3.5 oz)",
+    "200 g halal ground chicken (about 7 oz)",
+    "150 g finely shredded cabbage (about 1½ cups)",
+    "1 medium carrot, grated",
+    "100 g shiitake mushrooms, finely chopped (about 1 cup)",
+    "2 garlic cloves, finely chopped",
+    "2 tbsp soy sauce",
+    "1 tbsp halal-certified mushroom stir-fry sauce",
+    "12 spring roll wrappers, thawed if frozen",
+    "2 tbsp flour mixed with 2 tbsp water, for sealing",
+    "750 ml neutral oil, for frying (about 3 cups)",
+    "120 ml sweet chili sauce, to serve (½ cup)"
   ],
   "instructions": [
-    "Prepare the roti dough base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the chicken thighs, Thai bird's eye chilies, minced garlic, and white pepper, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the roti dough until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the chicken thighs mixture until cooked through and lightly charred at the edges, about 15 mins.",
-    "Assemble by layering the roti dough with the filling, a spoonful of fish sauce, and a scattering of mint."
+    "Soak the glass noodles in warm water until softened, then drain well and cut into short lengths.",
+    "Heat 1 tablespoon of the frying oil in a pan over medium heat. Add the garlic and chicken; cook, breaking up the chicken, until cooked through.",
+    "Add the mushrooms, cabbage, and carrot. Cook for 3–4 minutes, then stir in the noodles, soy sauce, and mushroom stir-fry sauce. Let the filling cool completely.",
+    "Place a wrapper on a clean surface with one corner facing you. Add a small portion of filling near the corner, fold it over, tuck in the sides, and roll snugly. Seal the final edge with the flour paste.",
+    "Heat the remaining oil in a deep pan to 170°C (340°F). Fry the rolls in batches for 4–5 minutes, turning occasionally, until crisp and golden.",
+    "Drain on a rack or paper towels and serve warm with sweet chili sauce."
   ],
   "tips": [
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Double the fish sauce so you have plenty for dipping — it tends to disappear fast.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Drain the noodles and cool the filling well so the wrappers stay crisp and easy to roll.",
+    "Keep unused wrappers covered with a barely damp clean towel while you assemble the rolls.",
+    "Fry in small batches to help the oil temperature stay steady."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

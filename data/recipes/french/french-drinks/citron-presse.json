@@ -1,0 +1,31 @@
+{
+  "slug": "citron-presse",
+  "name": "Citron Pressé",
+  "description": "A refreshing French lemon drink served with sugar and cold water to mix to taste.",
+  "prepTime": "15 mins",
+  "cookTime": "0 mins",
+  "difficulty": "Easy",
+  "servings": 4,
+  "ingredients": [
+    "4 medium lemons",
+    "80 g granulated sugar (about ⅓ cup)",
+    "750 ml cold water (3 cups)",
+    "Ice cubes, for serving"
+  ],
+  "instructions": [
+    "Wash the lemons and cut them in half.",
+    "Squeeze the lemons into a small pitcher, removing any seeds.",
+    "Stir the sugar into the lemon juice until it dissolves.",
+    "Divide the lemon mixture among 4 glasses.",
+    "Add cold water and ice to each glass, adjusting the amount of water and sugar to taste."
+  ],
+  "tips": [
+    "Roll each lemon firmly on the counter before cutting to help release more juice.",
+    "For a smoother drink, strain the lemon juice before mixing.",
+    "Chill the water in advance for a crisp, refreshing drink."
+  ],
+  "cuisineName": "French Cuisine",
+  "categoryName": "Drinks",
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
+}

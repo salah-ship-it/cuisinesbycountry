@@ -1,39 +1,41 @@
 {
   "slug": "thai-crepe",
   "name": "Kanom Bueng",
-  "description": "Crispy Thai crepes spread with sweet coconut or savory foythong cream and folded into half-moons to eat.",
-  "prepTime": "15 mins",
-  "cookTime": "10 mins",
+  "description": "Crisp Thai rice-flour crepes are topped with airy meringue and sweet egg threads or a savory coconut-and-shrimp mixture.",
+  "prepTime": "25 mins",
+  "cookTime": "30 mins",
   "difficulty": "Medium",
-  "servings": 6,
+  "servings": 4,
   "ingredients": [
-    "600g beef sirloin",
-    "300g rice vermicelli",
-    "2 tsp torn kaffir lime leaves",
-    "1 1/2 tsp ground turmeric",
-    "2 tbsp neutral vegetable oil",
-    "a generous handful of Thai eggplant",
-    "a handful of fresh Thai basil, chopped",
-    "a drizzle of coconut cream",
-    "400ml coconut milk",
-    "1 1/2 tsp white pepper",
-    "200g Thai bird's eye chilies",
-    "a drizzle of tamarind paste"
+    "150 g (1 cup) rice flour",
+    "50 g (⅓ cup) mung bean flour",
+    "240 ml (1 cup) coconut milk",
+    "120 ml (½ cup) water",
+    "2 egg whites",
+    "100 g (½ cup) sugar, divided",
+    "¼ tsp salt",
+    "40 g (⅓ cup) dried shrimp, finely chopped",
+    "50 g (½ cup) finely grated fresh coconut",
+    "2 tbsp chopped cilantro",
+    "¼ tsp ground white pepper",
+    "100 g foi thong (sweet egg-yolk threads)",
+    "1 tsp neutral oil, for the pan"
   ],
   "instructions": [
-    "Prepare the rice noodles base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the pork shoulder, snake beans, torn kaffir lime leaves, and white pepper, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the rice noodles until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the pork shoulder mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the rice noodles with the filling, a spoonful of fish sauce, and a scattering of cilantro."
+    "Whisk the rice flour, mung bean flour, coconut milk, water, 2 tablespoons of the sugar, and salt until smooth. Let the batter rest for 15 minutes.",
+    "For a savory topping, toast the dried shrimp in a dry pan over medium heat for 2–3 minutes. Stir in the grated coconut, cilantro, and white pepper; set aside.",
+    "Beat the egg whites until foamy. Gradually add the remaining sugar and continue beating until stiff, glossy peaks form.",
+    "Warm a nonstick skillet over low-medium heat and lightly wipe it with oil. Add about 1½ tablespoons of batter and spread it into a thin round.",
+    "Cook until the surface looks dry and the underside is lightly golden, about 2 minutes. Spread a little meringue over half the crepe and add either a small spoonful of shrimp topping or some foi thong.",
+    "Fold the crepe in half and cook briefly until crisp. Transfer to a rack and repeat with the remaining batter and toppings."
   ],
   "tips": [
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Keep the neutral vegetable oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "Keep the crepes thin and cook them over moderate heat so they turn crisp without scorching.",
+    "Beat the meringue in a clean, dry bowl for the best volume.",
+    "Let finished crepes cool on a rack rather than stacking them, which helps preserve their crispness."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

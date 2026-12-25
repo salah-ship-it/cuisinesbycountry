@@ -1,39 +1,44 @@
 {
   "slug": "cannoli",
   "name": "Cannoli Siciliani",
-  "description": "Crispy fried pastry tubes filled with sweet sheep's milk ricotta, chocolate chips, and candied orange peel.",
-  "prepTime": "30 mins",
-  "cookTime": "20 mins",
-  "difficulty": "Hard",
+  "description": "Crisp, lightly spiced pastry shells are filled with sweet sheep’s milk ricotta and finished with chocolate and candied orange peel.",
+  "prepTime": "40 mins",
+  "cookTime": "25 mins",
+  "difficulty": "Medium",
   "servings": 12,
   "ingredients": [
-    "500g Italian sausage",
-    "1 cup fresh lasagna sheets",
-    "a handful of minced garlic",
-    "1 1/2 tsp grated nutmeg",
-    "3 tbsp unsalted butter",
-    "2 baby spinach, chopped",
-    "a handful of fresh parsley, chopped",
-    "a generous spoonful of Parmesan cheese",
-    "1 cup vegetable stock",
-    "2 tsp dried oregano",
-    "a generous handful of yellow onions",
-    "a generous spoonful of balsamic vinegar"
+    "250 g (2 cups) all-purpose flour",
+    "25 g (2 tbsp) granulated sugar",
+    "1 tsp unsweetened cocoa powder",
+    "¼ tsp ground cinnamon",
+    "¼ tsp fine salt",
+    "40 g (3 tbsp) vegetable shortening, chilled",
+    "1 large egg, divided",
+    "1 tbsp white vinegar",
+    "60–90 ml (¼–⅓ cup) cold water",
+    "Neutral frying oil, enough for deep-frying",
+    "500 g (about 2 cups) well-drained sheep’s milk ricotta",
+    "150 g (¾ cup) powdered sugar",
+    "½ tsp vanilla powder",
+    "50 g (⅓ cup) mini dark chocolate chips",
+    "30 g (2 tbsp) finely chopped candied orange peel"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with unsalted butter.",
-    "In a large bowl, whisk together the spaghetti and cracked black pepper until evenly combined.",
-    "In a separate bowl, blend the extra-virgin olive oil with the whole milk until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 20 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "For the filling, stir the drained ricotta and powdered sugar together until smooth. Mix in the vanilla powder, chocolate chips, and candied orange peel. Cover and refrigerate while preparing the shells.",
+    "Combine the flour, granulated sugar, cocoa, cinnamon, and salt in a bowl. Rub in the chilled shortening until the mixture resembles coarse crumbs.",
+    "Whisk half the egg with the vinegar and 60 ml of cold water. Add to the flour mixture and knead until a firm, smooth dough forms, adding a little more water if needed.",
+    "Cover the dough and let it rest for 30 minutes. Roll it very thin, about 1–2 mm, then cut out twelve 10–12 cm circles. Re-roll scraps as needed.",
+    "Wrap each circle loosely around a cannoli tube, overlapping the edges. Brush the overlap with the remaining beaten egg and press to seal.",
+    "Heat the frying oil to 175°C (350°F). Fry the shells in batches until crisp and deep golden, about 1–2 minutes per batch. Drain on a rack and let cool before carefully removing the tubes.",
+    "Once the shells are completely cool, pipe the chilled filling into both ends of each shell. Serve soon after filling."
   ],
   "tips": [
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "Bring your extra-virgin olive oil to room temperature before mixing for a smoother, more even texture.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight."
+    "Drain the ricotta in a fine sieve lined with cloth in the refrigerator until thick; excess moisture can soften the shells.",
+    "Roll the dough very thin for crisp shells, and keep unused dough covered so it does not dry out.",
+    "For the crispest result, fill the shells shortly before serving."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

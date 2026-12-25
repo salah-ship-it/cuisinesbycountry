@@ -1,37 +1,44 @@
 {
   "slug": "shoyu-ramen",
   "name": "Shoyu Ramen",
-  "description": "A clear, amber soy-seasoned chicken broth served with ramen noodles, bamboo shoots, and tender chashu.",
-  "prepTime": "20 mins",
+  "description": "A savory bowl of soy-seasoned chicken broth with ramen noodles, tender chicken, and classic toppings.",
+  "prepTime": "25 mins",
   "cookTime": "1 hr 30 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "500g firm tofu",
-    "2 cups panko breadcrumbs",
-    "2 tsp minced garlic",
-    "1 1/2 tsp wasabi paste",
-    "1/4 cup toasted sesame oil",
-    "2 carrots, chopped",
-    "a handful of fresh mitsuba, chopped",
-    "mirin, to taste",
-    "400ml chicken stock",
-    "1 tsp shichimi togarashi"
+    "1 kg halal chicken bones or carcass",
+    "2.5 L water",
+    "10 g kombu",
+    "15 g dried shiitake mushrooms",
+    "30 g fresh ginger, sliced",
+    "4 garlic cloves, lightly crushed",
+    "4 scallions, roughly chopped, plus 2 finely sliced for serving",
+    "500 g halal chicken thighs, boneless and skinless",
+    "120 ml soy sauce",
+    "1 tbsp sugar and 1 tbsp rice vinegar",
+    "400 g ramen noodles",
+    "4 eggs",
+    "4 sheets nori",
+    "1 tbsp sesame oil"
   ],
   "instructions": [
-    "Heat toasted sesame oil in a large pot over medium heat and cook the minced garlic and grated fresh ginger gently until soft and fragrant.",
-    "Stir in the cracked black pepper and shichimi togarashi, toasting briefly until the kitchen fills with their aroma.",
-    "Add the pork loin and bean sprouts, stirring well to coat everything in the spiced base.",
-    "Pour in the dashi stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the pork loin is tender, about 1 hr 30 mins.",
-    "Stir in the ramen noodles and continue simmering for a few minutes more, until heated through."
+    "Put the chicken bones, water, kombu, dried shiitake, ginger, garlic, and roughly chopped scallions in a large pot. Bring just to a simmer, skimming any foam from the surface.",
+    "Remove the kombu after 30 minutes. Continue simmering the broth gently for about 1 hour, then strain and return the broth to the pot.",
+    "Stir together the soy sauce, sugar, and rice vinegar to make the seasoning. Set aside.",
+    "Add the chicken thighs to the strained broth and simmer gently for 20–25 minutes, until cooked through. Remove, rest briefly, and slice.",
+    "Boil the eggs for 7 minutes, then cool in cold water, peel, and halve.",
+    "Cook the ramen noodles according to their package directions. Drain well.",
+    "Divide the soy seasoning and sesame oil among four bowls. Ladle in the hot broth and stir to combine.",
+    "Add noodles and sliced chicken to each bowl. Top with egg, nori, and sliced scallions."
   ],
   "tips": [
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving.",
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later.",
-    "Taste and adjust the seasoning right at the end — the dashi stock reduces as it simmers, concentrating the flavor."
+    "Keep the broth at a gentle simmer for a clearer, cleaner-tasting soup.",
+    "Taste the seasoned broth before serving and adjust the amount of soy seasoning to your preference.",
+    "Cook the noodles just before serving so they stay springy in the hot broth."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

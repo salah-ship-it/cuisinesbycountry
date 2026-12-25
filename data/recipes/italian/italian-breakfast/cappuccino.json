@@ -1,38 +1,38 @@
 {
   "slug": "cappuccino",
   "name": "Cappuccino with Brioche",
-  "description": "Velvety steamed milk and espresso in classic proportions, paired with a warm buttery Sicilian brioche col tuppo.",
-  "prepTime": "5 mins",
-  "cookTime": "5 mins",
-  "difficulty": "Easy",
-  "servings": 1,
+  "description": "Soft, buttery brioche rolls are served warm with espresso topped with steamed, foamed milk.",
+  "prepTime": "30 mins",
+  "cookTime": "18 mins",
+  "difficulty": "Medium",
+  "servings": 4,
   "ingredients": [
-    "700g ground pork",
-    "1 cup fresh lasagna sheets",
-    "1 tbsp sliced leeks",
-    "1 tsp fennel seeds",
-    "2 tbsp extra-virgin olive oil",
-    "a generous handful of carrots",
-    "a handful of fresh sage, chopped",
-    "Parmesan cheese, for serving",
-    "400ml chicken stock",
-    "1/2 tsp dried oregano",
-    "a generous handful of zucchini"
+    "300 g bread flour (2½ cups)",
+    "7 g instant yeast (2¼ tsp)",
+    "80 ml lukewarm whole milk (⅓ cup)",
+    "40 g sugar (3 tbsp)",
+    "2 large eggs, plus 1 egg for glazing",
+    "75 g unsalted butter, softened (⅓ cup)",
+    "5 g fine salt (¾ tsp)",
+    "60 g espresso coffee beans (about 8 tbsp ground)",
+    "600 ml whole milk for cappuccinos (2½ cups)"
   ],
   "instructions": [
-    "Gather and prep the arborio rice and Italian sausage, measuring everything out so it is ready to go.",
-    "Heat extra-virgin olive oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced leeks and zucchini, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the Italian sausage, season with fennel seeds, and cook until just done, about 5 mins.",
-    "Warm the arborio rice alongside, turning once, until heated through and lightly toasted.",
-    "Plate the arborio rice and spoon the cooked mixture over the top.",
-    "Drizzle with mascarpone and finish with a sprinkle of parsley."
+    "Combine the flour, yeast, sugar, lukewarm milk and 2 eggs in a bowl. Mix until a rough dough forms, then add the salt.",
+    "Knead for 5 minutes, then gradually work in the softened butter. Knead for another 8–10 minutes, until smooth and elastic.",
+    "Cover and let the dough rise in a warm place until doubled in size, about 1–1½ hours.",
+    "Divide the dough into 8 equal pieces and shape into rolls. Place on a lined baking tray, cover and let rise until puffy, about 30–45 minutes.",
+    "Heat the oven to 180°C (350°F). Beat the remaining egg with a teaspoon of water and brush over the rolls. Bake for 16–18 minutes, until golden, then cool slightly.",
+    "Brew 4 shots of espresso. Heat the milk until steaming and froth it until smooth and foamy.",
+    "Pour the espresso into 4 cups and top each with foamed milk. Serve with the warm brioche rolls."
   ],
   "tips": [
-    "Prep the arborio rice and Italian sausage the night before to make busy mornings much easier.",
-    "A squeeze of citrus or a sprinkle of parsley just before serving brightens up the whole plate."
+    "Add the butter gradually so it incorporates evenly into the dough.",
+    "If the dough feels sticky while shaping, lightly flour your hands rather than adding much extra flour.",
+    "For a glossy finish, brush the rolls with egg wash just before baking."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

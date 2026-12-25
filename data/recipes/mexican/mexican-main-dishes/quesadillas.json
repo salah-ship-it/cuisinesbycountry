@@ -1,39 +1,38 @@
 {
   "slug": "quesadillas",
   "name": "Quesadillas with Huitlacoche",
-  "description": "Crispy griddle-pressed flour tortillas filled with corn truffle, Oaxacan cheese, and epazote herb.",
-  "prepTime": "10 mins",
-  "cookTime": "10 mins",
+  "description": "Corn tortillas are filled with savory huitlacoche, epazote, and melty cheese, then toasted until crisp.",
+  "prepTime": "15 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "600g white fish fillets",
-    "2 cups pinto beans",
-    "2 tbsp rehydrated dried chilies",
-    "2 tsp ground cumin",
-    "1/4 cup lard",
-    "1 cup tomatillos, sliced",
-    "a handful of fresh cilantro, chopped",
-    "pickled red onions, to taste",
-    "1 cup water",
-    "1/2 tsp chili powder",
-    "200g white onions"
+    "15 ml (1 tbsp) vegetable oil",
+    "100 g (about 1 small) white onion, finely chopped",
+    "2 garlic cloves, minced",
+    "1 small serrano chile, finely chopped (optional)",
+    "300 g (10.5 oz) huitlacoche, fresh or drained if canned",
+    "10 g (about ¼ cup) fresh epazote leaves, chopped",
+    "Salt, to taste",
+    "8 small corn tortillas",
+    "200 g (7 oz) shredded Oaxaca cheese made with microbial or halal-certified rennet"
   ],
   "instructions": [
-    "Pat the cured chorizo dry, season generously with salt, pepper, and dried oregano, and let it sit for a few minutes to absorb the flavors.",
-    "Heat olive oil in a wide pan or heavy pot over medium-high heat and sear the cured chorizo until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the finely chopped white onion and rehydrated dried chilies over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the smoked paprika and white onions, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the cured chorizo to the pan, pour in the chicken stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the cured chorizo is tender and cooked through, roughly 10 mins.",
-    "Stir in the Mexican crema, taste, and adjust the seasoning with salt and pepper as needed.",
-    "Scatter over the epazote and serve hot alongside bolillo rolls."
+    "Heat the oil in a skillet over medium heat. Add the onion and cook for 4–5 minutes, until softened.",
+    "Stir in the garlic and serrano chile, if using, and cook for 30 seconds.",
+    "Add the huitlacoche and cook for 6–8 minutes, stirring occasionally, until tender and most of its liquid has evaporated.",
+    "Stir in the epazote and salt to taste, then remove the filling from the heat.",
+    "Divide the cheese and huitlacoche filling among the tortillas, spreading them over one half of each tortilla. Fold the tortillas over.",
+    "Toast the quesadillas in a dry skillet over medium heat for 2–3 minutes per side, until the tortillas are lightly browned and the cheese has melted.",
+    "Serve hot."
   ],
   "tips": [
-    "For deeper flavor, marinate the cured chorizo for at least an hour — or overnight — before cooking.",
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat."
+    "If the filling releases a lot of liquid, cook it a little longer before filling the tortillas so they stay crisp.",
+    "Keep cooked quesadillas warm in a low oven while you toast the remaining ones.",
+    "Use fresh epazote when available; add it near the end of cooking to preserve its aroma."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

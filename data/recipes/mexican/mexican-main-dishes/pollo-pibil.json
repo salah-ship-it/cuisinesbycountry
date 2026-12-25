@@ -1,0 +1,38 @@
+{
+  "slug": "pollo-pibil",
+  "name": "Pollo Pibil",
+  "description": "Halal chicken thighs are marinated in achiote, citrus, garlic, and warm spices, then slowly baked in banana leaves until tender.",
+  "prepTime": "20 mins",
+  "cookTime": "1 hr 30 mins",
+  "difficulty": "Medium",
+  "servings": 6,
+  "ingredients": [
+    "1.5 kg halal chicken thighs, bone-in or boneless",
+    "100 g achiote paste",
+    "120 ml fresh orange juice (½ cup)",
+    "60 ml fresh lime juice (¼ cup)",
+    "30 ml rice vinegar (2 tbsp)",
+    "4 garlic cloves, peeled",
+    "1 tsp ground cumin",
+    "1 tsp dried oregano",
+    "¼ tsp ground cloves",
+    "1 tsp fine salt",
+    "2 large banana leaves, thawed if frozen"
+  ],
+  "instructions": [
+    "Heat the oven to 160°C (320°F).",
+    "Blend the achiote paste, orange juice, lime juice, rice vinegar, garlic, cumin, oregano, cloves, and salt until smooth.",
+    "Place the chicken in a bowl and coat thoroughly with the marinade. Cover and refrigerate for at least 1 hour, or up to overnight.",
+    "Briefly warm the banana leaves in a dry pan or over a low flame until pliable. Line a baking dish with the leaves, leaving enough overhang to fold over the chicken.",
+    "Set the marinated chicken and all its marinade in the lined dish. Fold the leaves over the chicken and cover the dish tightly with foil.",
+    "Bake for 1 hour 30 minutes, until the chicken is very tender and cooked through. Rest for 10 minutes, then serve with the cooking juices."
+  ],
+  "tips": [
+    "If banana leaves are unavailable, cover the baking dish tightly with foil.",
+    "For a brighter citrus flavor, add a little extra lime juice to the cooking juices just before serving."
+  ],
+  "cuisineName": "Mexican Cuisine",
+  "categoryName": "Main Dishes",
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
+}

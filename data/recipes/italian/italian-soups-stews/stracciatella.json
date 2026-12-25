@@ -1,36 +1,37 @@
 {
   "slug": "stracciatella",
   "name": "Stracciatella",
-  "description": "A Roman egg-drop soup of clear chicken broth with beaten eggs, Parmigiano, and fresh nutmeg swirled in.",
-  "prepTime": "5 mins",
-  "cookTime": "10 mins",
+  "description": "A comforting Italian soup of egg, semolina, and hard cheese ribbons stirred into hot broth.",
+  "prepTime": "10 mins",
+  "cookTime": "15 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "400g fresh mozzarella",
-    "300g arborio rice",
-    "2 tsp sliced leeks",
-    "1 1/2 tsp cracked black pepper",
-    "2 tbsp unsalted butter",
-    "a generous handful of San Marzano tomatoes",
-    "a handful of fresh basil, chopped",
-    "pine nuts, to taste",
-    "400ml dry white wine"
+    "1 litre halal chicken stock (4¼ cups)",
+    "4 large eggs",
+    "50 g finely grated hard cheese made with microbial rennet (½ cup)",
+    "30 g fine semolina (¼ cup)",
+    "2 tbsp chopped fresh parsley",
+    "¼ tsp freshly grated nutmeg",
+    "¼ tsp fine salt, or to taste",
+    "⅛ tsp ground black pepper",
+    "1 tsp finely grated lemon zest"
   ],
   "instructions": [
-    "Heat unsalted butter in a large pot over medium heat and cook the sliced shallots and sliced leeks gently until soft and fragrant.",
-    "Stir in the grated nutmeg and red pepper flakes, toasting briefly until the kitchen fills with their aroma.",
-    "Add the Italian sausage and celery stalks, stirring well to coat everything in the spiced base.",
-    "Pour in the dry white wine, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the Italian sausage is tender, about 10 mins.",
-    "Stir in the pizza dough and continue simmering for a few minutes more, until heated through."
+    "Bring the chicken stock to a gentle simmer in a medium saucepan.",
+    "In a bowl, whisk together the eggs, grated cheese, semolina, parsley, nutmeg, salt, pepper, and lemon zest.",
+    "Stir the simmering stock in a steady circle to create a gentle whirlpool.",
+    "Pour the egg mixture into the stock in a thin stream while stirring gently.",
+    "Cook at a gentle simmer for 2 to 3 minutes, stirring occasionally, until the egg forms soft ribbons and is cooked through.",
+    "Taste and adjust the seasoning, then ladle into warm bowls and serve."
   ],
   "tips": [
-    "Taste and adjust the seasoning right at the end — the dry white wine reduces as it simmers, concentrating the flavor.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth.",
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later."
+    "Keep the stock at a gentle simmer rather than a boil for tender egg ribbons.",
+    "Grate the cheese finely so it blends smoothly into the egg mixture.",
+    "For a thicker soup, let it simmer for an extra minute after adding the egg mixture."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

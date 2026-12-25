@@ -1,37 +1,41 @@
 {
   "slug": "xiaolongbao",
   "name": "Xiaolongbao",
-  "description": "Shanghai soup dumplings pleated around pork and gelatinized broth that liquefies into a scalding mouthful when steamed.",
-  "prepTime": "60 mins",
+  "description": "Delicate steamed soup dumplings filled with seasoned halal beef and savory broth.",
+  "prepTime": "1 hr 30 mins",
   "cookTime": "10 mins",
   "difficulty": "Hard",
   "servings": 4,
   "ingredients": [
-    "500g whole duck",
-    "300g steamed buns",
-    "2 tbsp grated fresh ginger",
-    "1 tsp five-spice powder",
-    "1/4 cup neutral vegetable oil",
-    "1 cup carrots, sliced",
-    "a handful of fresh scallion greens, chopped",
-    "soy sauce, to taste",
-    "1 cup chicken stock",
-    "1/2 tsp doubanjiang (chili bean paste)"
+    "250 g (2 cups) all-purpose flour, plus extra for dusting",
+    "130 ml (½ cup plus 1 tbsp) warm water",
+    "½ tsp salt",
+    "300 ml (1¼ cups) halal chicken stock",
+    "2 g (¾ tsp) agar-agar powder",
+    "250 g (9 oz) halal ground beef",
+    "1 tbsp finely grated fresh ginger",
+    "2 scallions, finely sliced",
+    "1½ tbsp light soy sauce",
+    "1 tsp sesame oil",
+    "½ tsp sugar",
+    "Rice vinegar, for serving"
   ],
   "instructions": [
-    "Prepare the glutinous rice base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the firm tofu, shiitake mushrooms, sliced scallion whites, and white pepper, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the glutinous rice until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the firm tofu mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the glutinous rice with the filling, a spoonful of black vinegar, and a scattering of scallion greens.",
-    "Add a final touch of toasted sesame seeds for extra flavor and texture."
+    "Bring the chicken stock to a simmer. Whisk in the agar-agar and simmer for 2 minutes, stirring. Pour into a shallow dish, cool, then refrigerate until firmly set.",
+    "Mix the flour and salt in a bowl. Gradually add the warm water, stirring until a dough forms. Knead for 8 minutes until smooth, cover, and rest for 30 minutes.",
+    "Finely dice the set stock jelly. Combine it with the ground beef, ginger, scallions, soy sauce, sesame oil, and sugar. Keep the filling chilled.",
+    "Divide the dough into 24 equal pieces. Roll each piece into a thin round about 8 cm (3 in) wide, keeping the edges thinner than the center.",
+    "Place about 1 tablespoon of filling in the center of each wrapper. Pleat the edge around the filling and pinch the top closed.",
+    "Arrange the dumplings in a lined steamer, leaving space between them. Steam over boiling water for 8–10 minutes, until the wrappers are cooked through.",
+    "Serve hot with rice vinegar, taking care as the broth inside will be very hot."
   ],
   "tips": [
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Keep the neutral vegetable oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "Keep the unused dough and shaped dumplings covered so they do not dry out.",
+    "Chop the set stock jelly finely and work quickly so it stays firm while filling the dumplings.",
+    "Use parchment with small holes or cabbage leaves to line the steamer and help prevent sticking."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

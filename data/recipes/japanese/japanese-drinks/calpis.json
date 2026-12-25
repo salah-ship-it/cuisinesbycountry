@@ -1,40 +1,34 @@
 {
   "slug": "calpis",
   "name": "Calpis",
-  "description": "A lightly fermented milky soft drink with a subtle lactic tartness, diluted with water or soda and served chilled.",
-  "prepTime": "2 mins",
+  "description": "A sweet, tangy Japanese-style fermented milk drink served diluted and chilled.",
+  "prepTime": "10 mins",
   "cookTime": "0 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "700g large prawns",
-    "1 cup ramen noodles",
-    "1 tbsp minced garlic",
-    "1 tsp white sesame seeds",
-    "2 tbsp neutral vegetable oil",
-    "1 cup scallions, sliced",
-    "a handful of fresh shiso leaves, chopped",
-    "toasted sesame oil, for serving",
-    "2 cups chicken stock",
-    "a pinch of wasabi paste",
-    "200g napa cabbage",
-    "sake, to taste"
+    "250 g plain yogurt with live cultures (1 cup)",
+    "100 g granulated sugar (½ cup)",
+    "30 ml fresh lemon juice (2 tbsp)",
+    "250 ml cold whole milk (1 cup)",
+    "500 ml cold water (2 cups), for diluting",
+    "Ice, to serve"
   ],
   "instructions": [
-    "Combine the panko breadcrumbs and chicken stock in a saucepan, blender, or pitcher, stirring well.",
-    "Add the wasabi paste and soy sauce, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 0 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with bonito flakes, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with mitsuba just before serving.",
-    "Pour into your favorite glass or cup and enjoy."
+    "Whisk the yogurt and sugar in a bowl until the sugar begins to dissolve.",
+    "Stir in the lemon juice and milk until smooth.",
+    "Cover and chill the mixture for at least 1 hour.",
+    "To serve, pour one part of the chilled mixture into each glass.",
+    "Add about two parts cold water and stir well.",
+    "Serve over ice and adjust the dilution to taste."
   ],
   "tips": [
-    "Adjust the sweetness gradually, tasting as you go — you can always add more bonito flakes, but you cannot take it away.",
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil."
+    "Use plain yogurt with live cultures for the characteristic tang.",
+    "Keep the undiluted mixture covered in the refrigerator and use within 3 days.",
+    "For a smoother drink, whisk or blend the mixture briefly before serving."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

@@ -1,36 +1,36 @@
 {
   "slug": "mango-pudding",
   "name": "Mango Pudding",
-  "description": "Set Hong Kong-style mango jelly served chilled with evaporated milk and fresh mango slices on top.",
-  "prepTime": "10 mins",
+  "description": "A smooth, creamy Chinese-style dessert made with ripe mango, milk, cream, and agar-agar.",
+  "prepTime": "20 mins",
   "cookTime": "5 mins",
   "difficulty": "Easy",
   "servings": 6,
   "ingredients": [
-    "700g firm tofu",
-    "2 cups egg noodles",
-    "2 tsp grated fresh ginger",
-    "1 tsp chili oil",
-    "2 tbsp neutral vegetable oil",
-    "a generous handful of napa cabbage",
-    "a handful of fresh scallion greens, chopped",
-    "oyster sauce, to taste",
-    "500ml pork stock"
+    "400 g ripe mango flesh, plus extra diced mango for serving (about 2 cups)",
+    "200 ml evaporated milk (about ¾ cup)",
+    "100 ml heavy cream (about ⅓ cup plus 1 tbsp)",
+    "100 ml water (about ⅓ cup plus 1 tbsp)",
+    "70 g granulated sugar (about ⅓ cup)",
+    "4 g agar-agar powder (about 1½ tsp; check package strength)",
+    "1 tbsp fresh lime juice"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with toasted sesame oil.",
-    "In a large bowl, whisk together the egg noodles and chili oil until evenly combined.",
-    "In a separate bowl, blend the black vinegar with the pork stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 5 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Blend the mango flesh and lime juice until completely smooth.",
+    "In a small saucepan, whisk the agar-agar powder into the water and let it stand for 2 minutes.",
+    "Bring the mixture to a boil over medium heat, whisking continuously, and boil for 1 minute to fully dissolve the agar.",
+    "Stir in the sugar until dissolved, then remove the saucepan from the heat.",
+    "Whisk in the evaporated milk and cream, then gradually whisk in the mango purée until smooth.",
+    "Pour into six serving cups or lightly rinsed moulds and leave to cool until no longer warm.",
+    "Refrigerate for at least 2 hours until set, then serve chilled with diced mango."
   ],
   "tips": [
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "Bring your black vinegar to room temperature before mixing for a smoother, more even texture.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Use fully ripe, fragrant mangoes for the sweetest flavor and smoothest purée.",
+    "Agar sets quickly as it cools, so whisk in the mango purée and portion the mixture promptly.",
+    "For a silkier texture, strain the mango purée before mixing it into the dairy."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

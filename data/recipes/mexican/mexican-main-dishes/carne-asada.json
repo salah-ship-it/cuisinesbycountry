@@ -1,38 +1,38 @@
 {
   "slug": "carne-asada",
   "name": "Carne Asada",
-  "description": "Skirt steak marinated in citrus, garlic, and spices, grilled over high heat and sliced thin for tacos or burritos.",
-  "prepTime": "15 mins",
+  "description": "Thinly sliced grilled halal beef is marinated with citrus, garlic, cilantro, and spices for a bright, savory main dish.",
+  "prepTime": "20 mins",
   "cookTime": "10 mins",
-  "difficulty": "Easy",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "700g white fish fillets",
-    "400g bolillo rolls",
-    "1 tbsp rehydrated dried chilies",
-    "1 1/2 tsp ground cumin",
-    "1/4 cup lard",
-    "200g ripe tomatoes",
-    "a handful of fresh epazote, chopped",
-    "Mexican crema, to taste",
-    "400ml chicken stock",
-    "1/2 tsp smoked paprika"
+    "900 g (2 lb) halal beef skirt steak or flank steak",
+    "60 ml (¼ cup) fresh lime juice",
+    "60 ml (¼ cup) fresh orange juice",
+    "30 ml (2 tbsp) olive oil",
+    "4 garlic cloves, finely chopped",
+    "30 g (1 cup) chopped fresh cilantro",
+    "1 jalapeño, finely chopped",
+    "1 tsp ground cumin",
+    "1 tsp kosher salt",
+    "½ tsp ground black pepper"
   ],
   "instructions": [
-    "Pat the pork shoulder dry, season generously with salt, pepper, and smoked paprika, and let it sit for a few minutes to absorb the flavors.",
-    "Heat olive oil in a wide pan or heavy pot over medium-high heat and sear the pork shoulder until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the rehydrated dried chilies and minced garlic over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the ground cinnamon and avocado, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the pork shoulder to the pan, pour in the beef stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the pork shoulder is tender and cooked through, roughly 10 mins.",
-    "Stir in the toasted pumpkin seeds, taste, and adjust the seasoning with salt and pepper as needed.",
-    "Scatter over the oregano and serve hot alongside corn tortillas."
+    "Whisk together the lime juice, orange juice, olive oil, garlic, cilantro, jalapeño, cumin, salt, and pepper in a bowl.",
+    "Place the steak in a shallow dish or sealable food-safe bag and pour the marinade over it, turning to coat.",
+    "Cover and refrigerate for 1 to 4 hours. Remove the steak from the refrigerator about 20 minutes before cooking.",
+    "Heat a grill or grill pan over high heat until very hot, then lightly oil the cooking surface.",
+    "Lift the steak from the marinade and let excess drip off. Grill for 3 to 5 minutes per side, depending on thickness, until browned and cooked to your preferred doneness.",
+    "Rest the steak for 5 to 10 minutes, then slice thinly against the grain and serve."
   ],
   "tips": [
-    "Avoid crowding the pan when searing the pork shoulder; work in batches so it browns instead of steaming.",
-    "For deeper flavor, marinate the pork shoulder for at least an hour — or overnight — before cooking."
+    "Avoid marinating much longer than 4 hours, as the citrus can make the steak’s texture soft.",
+    "Slice against the grain for tender pieces.",
+    "For the best sear, pat the steak lightly dry before it goes on the grill."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

@@ -1,38 +1,35 @@
 {
   "slug": "kai-jeow",
   "name": "Kai Jeow",
-  "description": "A Thai-style deep-fried omelette that puffs and crisps at the edges, seasoned with fish sauce and eaten over rice.",
-  "prepTime": "5 mins",
+  "description": "A Thai-style omelet fried until puffed and golden, seasoned with fish sauce and served with jasmine rice.",
+  "prepTime": "10 mins",
   "cookTime": "5 mins",
   "difficulty": "Easy",
-  "servings": 1,
+  "servings": 2,
   "ingredients": [
-    "600g beef sirloin",
-    "2 cups roti dough",
-    "1 tbsp torn kaffir lime leaves",
-    "1/2 tsp red curry paste",
-    "1/4 cup neutral vegetable oil",
-    "a generous handful of Thai eggplant",
-    "a handful of fresh cilantro, chopped",
-    "a drizzle of tamarind paste",
-    "2 cups tamarind water",
-    "1/2 tsp ground turmeric",
-    "200g baby corn"
+    "4 large eggs",
+    "2 tsp fish sauce",
+    "1 tbsp water",
+    "2 tbsp thinly sliced scallions",
+    "1/8 tsp ground white pepper",
+    "120 ml neutral oil (½ cup), for frying",
+    "300 g cooked jasmine rice (about 1½ cups), to serve"
   ],
   "instructions": [
-    "Gather and prep the glutinous rice and pork shoulder, measuring everything out so it is ready to go.",
-    "Heat coconut oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced shallots and baby corn, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the pork shoulder, season with ground turmeric, and cook until just done, about 5 mins.",
-    "Warm the glutinous rice alongside, turning once, until heated through and lightly toasted.",
-    "Plate the glutinous rice and spoon the cooked mixture over the top."
+    "In a bowl, beat the eggs with the fish sauce, water, scallions, and white pepper until evenly combined and slightly frothy.",
+    "Heat the oil in a small wok or deep skillet over medium-high heat until shimmering.",
+    "Carefully pour in the egg mixture. It should puff and sizzle as it hits the oil.",
+    "Fry for 1–2 minutes, until the underside is golden and the edges are crisp.",
+    "Turn the omelet and fry for another 30–60 seconds, until cooked through.",
+    "Lift out with a slotted spatula and drain briefly, then serve hot with jasmine rice."
   ],
   "tips": [
-    "Keep the heat moderate so the pork shoulder cooks through gently without drying out or turning rubbery.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "A squeeze of citrus or a sprinkle of cilantro just before serving brightens up the whole plate."
+    "Use a small, deep pan so the omelet fries up thick and puffy.",
+    "Make sure the oil is hot before adding the eggs for crisp, lacy edges.",
+    "Beat the eggs just before cooking so they stay airy."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

@@ -1,36 +1,38 @@
 {
   "slug": "eight-treasure-congee",
   "name": "Eight Treasure Congee",
-  "description": "A festive Laba rice porridge of eight grains, legumes, and dried fruits simmered into a nourishing winter bowl.",
-  "prepTime": "15 mins",
-  "cookTime": "1 hr",
-  "difficulty": "Easy",
+  "description": "A gently sweet Chinese rice porridge simmered with beans, nuts, lotus seeds, and dried fruit.",
+  "prepTime": "8 hrs 20 mins",
+  "cookTime": "1 hr 30 mins",
+  "difficulty": "Medium",
   "servings": 6,
   "ingredients": [
-    "600g whole duck",
-    "300g wonton wrappers",
-    "2 tsp minced garlic",
-    "1 1/2 tsp five-spice powder",
-    "1/4 cup toasted sesame oil",
-    "1 cup napa cabbage, sliced",
-    "a handful of fresh chives, chopped",
-    "a drizzle of soy sauce",
-    "500ml pork stock"
+    "100 g (½ cup) white rice",
+    "50 g (¼ cup) glutinous rice",
+    "40 g (¼ cup) dried red beans",
+    "40 g (¼ cup) dried mung beans",
+    "30 g (about 3 tbsp) dried lotus seeds",
+    "40 g (¼ cup) raw peanuts",
+    "30 g (¼ cup) dried longan",
+    "6 dried red dates, pitted and halved",
+    "2.5 litres (10½ cups) water, plus more as needed",
+    "40 g (about 3 tbsp) rock sugar, or to taste"
   ],
   "instructions": [
-    "Heat toasted sesame oil in a large pot over medium heat and cook the crushed Sichuan peppercorns and minced garlic gently until soft and fragrant.",
-    "Stir in the five-spice powder and white pepper, toasting briefly until the kitchen fills with their aroma.",
-    "Add the whole duck and napa cabbage, stirring well to coat everything in the spiced base.",
-    "Pour in the chicken stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the whole duck is tender, about 1 hr.",
-    "Stir in the egg noodles and continue simmering for a few minutes more, until heated through."
+    "Rinse the red beans, mung beans, lotus seeds, peanuts, white rice, and glutinous rice separately.",
+    "Soak the red beans, mung beans, lotus seeds, and peanuts in plenty of water for at least 8 hours or overnight. Drain.",
+    "Add the soaked beans, lotus seeds, and peanuts to a large pot with 2.5 litres of fresh water. Bring to a boil, then reduce the heat and simmer for 30 minutes.",
+    "Add both kinds of rice and the red dates. Simmer gently, stirring occasionally, for about 45 minutes.",
+    "Stir in the dried longan and continue simmering for 10 to 15 minutes, until the grains and beans are tender and the congee is thick.",
+    "Stir in the rock sugar until dissolved. Add a little hot water if the congee is thicker than you like, then serve warm."
   ],
   "tips": [
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving.",
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth."
+    "Soaking the beans, lotus seeds, and peanuts helps them cook evenly and become tender.",
+    "Stir regularly as the rice thickens to keep it from sticking to the bottom of the pot.",
+    "The congee thickens as it cools; loosen leftovers with hot water while reheating."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

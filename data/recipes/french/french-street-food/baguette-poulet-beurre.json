@@ -1,0 +1,35 @@
+{
+  "slug": "baguette-poulet-beurre",
+  "name": "Baguette Poulet-Beurre (Chicken and Butter Baguette)",
+  "description": "A crisp French baguette filled with tender seasoned chicken and softened butter.",
+  "prepTime": "15 mins",
+  "cookTime": "15 mins",
+  "difficulty": "Easy",
+  "servings": 2,
+  "ingredients": [
+    "1 small baguette (about 250 g / 9 oz)",
+    "250 g halal chicken breast (9 oz)",
+    "30 g unsalted butter, softened (2 tbsp)",
+    "1 tbsp olive oil",
+    "½ tsp fine salt",
+    "¼ tsp black pepper",
+    "1 tsp chopped fresh parsley"
+  ],
+  "instructions": [
+    "Pat the chicken dry and season it with the salt and pepper.",
+    "Heat the olive oil in a skillet over medium heat. Cook the chicken for 6–8 minutes per side, until browned and fully cooked through.",
+    "Transfer the chicken to a plate and let it rest for 5 minutes, then slice it thinly.",
+    "Split the baguette lengthwise, keeping one edge attached if you like, and spread the softened butter over the cut sides.",
+    "Arrange the chicken slices along the bottom half and sprinkle with parsley.",
+    "Close the baguette, cut it into two portions, and serve while the bread is crisp."
+  ],
+  "tips": [
+    "Let the chicken rest before slicing so it stays tender.",
+    "Bring the butter to room temperature for easy, even spreading.",
+    "Warm the baguette briefly in the oven if you want an extra-crisp crust."
+  ],
+  "cuisineName": "French Cuisine",
+  "categoryName": "Street Food",
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
+}

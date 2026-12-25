@@ -1,39 +1,38 @@
 {
   "slug": "beghrir",
   "name": "Beghrir",
-  "description": "Light and spongy thousand-hole pancakes made from semolina, best served warm with honey butter.",
-  "prepTime": "10 mins",
+  "description": "Soft Moroccan semolina pancakes with a porous surface, traditionally served with warm honey and butter.",
+  "prepTime": "35 mins",
   "cookTime": "20 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "600g merguez sausage",
-    "1 cup couscous",
-    "a handful of finely chopped red onion",
-    "1/2 tsp ground turmeric",
-    "2 tbsp smen (preserved butter)",
-    "a generous handful of butternut squash",
-    "a handful of fresh parsley, chopped",
-    "honey, to taste",
-    "2 cups water",
-    "1 1/2 tsp ground ginger"
+    "250 g fine semolina (about 1¼ cups)",
+    "100 g all-purpose flour (about ¾ cup)",
+    "600 ml warm water (2½ cups)",
+    "7 g instant yeast (2¼ tsp)",
+    "10 g baking powder (2 tsp)",
+    "10 g sugar (2 tsp)",
+    "5 g salt (about ¾ tsp)",
+    "60 g butter (4 tbsp)",
+    "80 g honey (¼ cup)"
   ],
   "instructions": [
-    "Gather and prep the couscous and white fish fillets, measuring everything out so it is ready to go.",
-    "Heat butter in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the grated fresh ginger and red bell peppers, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the white fish fillets, season with ras el hanout, and cook until just done, about 20 mins.",
-    "Warm the couscous alongside, turning once, until heated through and lightly toasted.",
-    "Plate the couscous and spoon the cooked mixture over the top.",
-    "Drizzle with preserved lemon and finish with a sprinkle of cilantro.",
-    "Serve immediately while everything is warm."
+    "Add the semolina, flour, warm water, yeast, sugar, and salt to a blender. Blend until smooth, about 1 minute.",
+    "Pour the batter into a bowl, cover, and let it rest in a warm place for 20 minutes.",
+    "Whisk the baking powder into the batter until evenly combined.",
+    "Heat a nonstick skillet over medium heat. Do not grease it.",
+    "Pour a small ladleful of batter into the center of the skillet and let it spread into a round pancake.",
+    "Cook without flipping until bubbles cover the surface and it looks set, about 2–3 minutes. Transfer to a plate and repeat with the remaining batter.",
+    "Melt the butter and honey together, then drizzle over the beghrir and serve warm."
   ],
   "tips": [
-    "Prep the couscous and white fish fillets the night before to make busy mornings much easier.",
-    "A squeeze of citrus or a sprinkle of cilantro just before serving brightens up the whole plate.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast."
+    "Keep the skillet at medium heat so the pancakes develop bubbles without browning too quickly.",
+    "If bubbles do not form, whisk the batter briefly and check that the skillet is warm before cooking the next pancake.",
+    "Avoid stacking the pancakes while hot, since they can stick together."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

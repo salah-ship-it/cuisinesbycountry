@@ -1,40 +1,36 @@
 {
   "slug": "almond-jelly",
   "name": "Almond Jelly",
-  "description": "A delicate almond-flavored milk jelly cut into cubes and served chilled in syrup with lychee and mandarin segments.",
-  "prepTime": "10 mins",
-  "cookTime": "5 mins",
+  "description": "A gently sweet, softly set almond-flavored jelly served chilled with fresh fruit.",
+  "prepTime": "15 mins",
+  "cookTime": "10 mins",
   "difficulty": "Easy",
-  "servings": 6,
+  "servings": 4,
   "ingredients": [
-    "400g large prawns",
-    "400g wonton wrappers",
-    "1 tbsp crushed Sichuan peppercorns",
-    "1/2 tsp white pepper",
-    "2 tbsp toasted sesame oil",
-    "a generous handful of bamboo shoots",
-    "a handful of fresh scallion greens, chopped",
-    "toasted sesame seeds, for serving",
-    "1 cup pork stock",
-    "1 1/2 tsp five-spice powder",
-    "200g bean sprouts",
-    "oyster sauce, to taste"
+    "50 g (½ cup) finely ground blanched almonds",
+    "500 ml (2 cups) whole milk",
+    "250 ml (1 cup) water",
+    "60 g (¼ cup) granulated sugar",
+    "6 g (2 tsp) agar-agar powder",
+    "150 g (1 cup) fresh fruit, such as mandarin segments or berries"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with toasted sesame oil.",
-    "In a large bowl, whisk together the steamed buns and star anise until evenly combined.",
-    "In a separate bowl, blend the black vinegar with the pork stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 5 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with chives or a dusting of soy sauce.",
-    "Slice or portion into servings and serve."
+    "Whisk the ground almonds into the milk and let stand for 10 minutes.",
+    "Strain the almond milk through a fine sieve or clean cloth into a saucepan, pressing gently to extract the liquid.",
+    "In a separate saucepan, whisk the agar-agar powder into the water and bring to a boil.",
+    "Boil for 2 minutes, stirring constantly, until the agar-agar is fully dissolved.",
+    "Stir the sugar into the hot agar mixture until dissolved, then slowly whisk in the almond milk.",
+    "Warm gently for 2 minutes, stirring; do not let the mixture boil again.",
+    "Pour into a shallow dish or individual cups and cool until set, then refrigerate for at least 2 hours.",
+    "Cut into cubes or serve in cups with fresh fruit."
   ],
   "tips": [
-    "Bring your black vinegar to room temperature before mixing for a smoother, more even texture.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack."
+    "Whisk the agar-agar thoroughly into cold water before heating to help prevent lumps.",
+    "For a smoother jelly, strain the almond milk twice.",
+    "Chill the serving dish before pouring in the mixture for quicker setting."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

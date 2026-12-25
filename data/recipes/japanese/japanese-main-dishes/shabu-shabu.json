@@ -1,37 +1,41 @@
 {
   "slug": "shabu-shabu",
   "name": "Shabu-Shabu",
-  "description": "Thinly sliced wagyu beef and vegetables swished briefly through a simmering kombu broth at the table.",
+  "description": "Thinly sliced halal beef and vegetables are briefly cooked in a light kombu broth and served with a tangy citrus-soy dipping sauce.",
   "prepTime": "20 mins",
-  "cookTime": "20 mins",
+  "cookTime": "25 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "600g sushi-grade tuna",
-    "400g panko breadcrumbs",
-    "1 tbsp grated fresh ginger",
-    "2 tsp wasabi paste",
-    "2 tbsp neutral vegetable oil",
-    "1 cup napa cabbage, sliced",
-    "a handful of fresh chives, chopped",
-    "a generous spoonful of mirin",
-    "2 cups water",
-    "1 tsp cracked black pepper",
-    "2 shiitake mushrooms, chopped"
+    "1.5 L (6¼ cups) water",
+    "10 g (about 4 in) dried kombu",
+    "600 g (1⅓ lb) thinly sliced halal beef",
+    "250 g (9 oz) napa cabbage, cut into bite-size pieces",
+    "200 g (7 oz) shiitake mushrooms, stems trimmed",
+    "150 g (5 oz) enoki mushrooms, ends trimmed",
+    "1 leek, sliced",
+    "200 g (7 oz) firm tofu, cubed",
+    "200 g (7 oz) fresh udon noodles",
+    "60 ml (¼ cup) soy sauce",
+    "45 ml (3 tbsp) lemon or yuzu juice",
+    "15 ml (1 tbsp) rice vinegar",
+    "5 g (1 tsp) sugar"
   ],
   "instructions": [
-    "Pat the fresh salmon fillets dry, season generously with salt, pepper, and shichimi togarashi, and let it sit for a few minutes to absorb the flavors.",
-    "Heat neutral vegetable oil in a wide pan or heavy pot over medium-high heat and sear the fresh salmon fillets until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the sliced scallion whites and grated fresh ginger over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the white sesame seeds and napa cabbage, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the fresh salmon fillets to the pan, pour in the water, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the fresh salmon fillets is tender and cooked through, roughly 20 mins."
+    "Add the water and kombu to a pot and leave to steep for 20 minutes.",
+    "Set the pot over medium heat and remove the kombu just before the water comes to a boil.",
+    "Stir together the soy sauce, citrus juice, rice vinegar, and sugar in a small bowl to make the dipping sauce.",
+    "Arrange the beef, cabbage, mushrooms, leek, tofu, and udon on a platter.",
+    "Bring the broth to a gentle simmer at the table or on the stove. Add some vegetables and tofu, cooking until tender.",
+    "Swish beef slices through the simmering broth until just cooked, then dip into the sauce. Cook the remaining ingredients in batches, adding udon near the end."
   ],
   "tips": [
-    "Leftovers taste even better the next day once the spices have had time to mingle — reheat gently over low heat.",
-    "For deeper flavor, marinate the fresh salmon fillets for at least an hour — or overnight — before cooking."
+    "Keep the broth at a gentle simmer so the beef stays tender.",
+    "Separate enoki into small clusters and slice the shiitake caps for quick, even cooking.",
+    "Add a splash of water to the broth if it becomes too concentrated during the meal."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

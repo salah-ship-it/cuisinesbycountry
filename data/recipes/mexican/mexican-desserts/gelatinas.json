@@ -1,39 +1,39 @@
 {
   "slug": "gelatinas",
   "name": "Gelatinas de Mosaico",
-  "description": "Colorful mosaic gelatin dessert of layered fruit-flavored cubes suspended in a creamy milk jelly.",
-  "prepTime": "30 mins",
-  "cookTime": "10 mins",
+  "description": "Colorful cubes of fruit-set agar are suspended in a creamy vanilla milk base for a chilled Mexican dessert.",
+  "prepTime": "25 mins",
+  "cookTime": "15 mins",
   "difficulty": "Medium",
   "servings": 8,
   "ingredients": [
-    "1 kg white fish fillets",
-    "1 cup masa dough",
-    "a handful of rehydrated dried chilies",
-    "1 1/2 tsp ground cumin",
-    "2 tbsp lard",
-    "a generous handful of ripe tomatoes",
-    "a handful of fresh cilantro, chopped",
-    "toasted pumpkin seeds, to taste",
-    "500ml orange juice",
-    "1 1/2 tsp smoked paprika",
-    "2 tomatillos, chopped"
+    "250 ml (1 cup) purple grape juice",
+    "250 ml (1 cup) mango juice",
+    "250 ml (1 cup) strawberry juice",
+    "150 g (¾ cup) granulated sugar, divided",
+    "6 g agar-agar powder, divided for the fruit juices",
+    "600 ml (2½ cups) whole milk",
+    "350 ml (1½ cups) evaporated milk",
+    "200 ml (¾ cup) sweetened condensed milk",
+    "8 g agar-agar powder for the milk base",
+    "½ vanilla bean, split and scraped"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with neutral vegetable oil.",
-    "In a large bowl, whisk together the bolillo rolls and smoked paprika until evenly combined.",
-    "In a separate bowl, blend the lime wedges with the orange juice until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 10 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with oregano or a dusting of crumbled cotija cheese.",
-    "Slice or portion into servings and serve."
+    "Lightly oil three small shallow containers. Set them aside for the fruit jellies.",
+    "For each color, combine 250 ml juice, 50 g sugar, and 2 g agar-agar powder in a small saucepan. Whisk well, bring to a boil, and simmer for 2 minutes, stirring.",
+    "Pour each juice mixture into its own container. Let cool, then refrigerate until completely firm, about 1 hour. Cut the set jellies into small cubes.",
+    "In a saucepan, whisk together the whole milk, evaporated milk, condensed milk, 8 g agar-agar powder, and vanilla seeds. Add the scraped vanilla bean as well.",
+    "Bring the milk mixture to a boil over medium heat, whisking frequently. Simmer for 2 minutes, then remove the vanilla bean and let the mixture cool for 10 minutes, stirring occasionally.",
+    "Scatter the colored jelly cubes in a large serving dish or individual cups. Pour the warm milk mixture over them.",
+    "Refrigerate until fully set, at least 3 hours. Serve chilled."
   ],
   "tips": [
-    "Bring your lime wedges to room temperature before mixing for a smoother, more even texture.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight."
+    "Whisk agar into the cold liquid before heating to help prevent lumps.",
+    "Let the milk mixture cool briefly before pouring so the fruit cubes keep their shape.",
+    "For neat portions, use a lightly oiled dish and cut the dessert with a sharp knife dipped in warm water."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

@@ -1,35 +1,39 @@
 {
   "slug": "char-siu",
-  "name": "Char Siu",
-  "description": "Cantonese BBQ pork shoulder marinated in hoisin, soy, and honey, roasted until caramelized and red at the edges.",
-  "prepTime": "15 mins",
-  "cookTime": "40 mins",
-  "difficulty": "Easy",
+  "name": "Chicken Char Siu",
+  "description": "Tender halal chicken thighs are marinated in a sweet, savory sauce with hoisin, garlic, and Chinese five-spice, then roasted until glossy and caramelized.",
+  "prepTime": "20 mins",
+  "cookTime": "35 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "700g whole duck",
-    "400g steamed buns",
-    "1 tbsp crushed Sichuan peppercorns",
-    "1/2 tsp five-spice powder",
-    "2 tbsp toasted sesame oil",
-    "200g scallions",
-    "a handful of fresh scallion greens, chopped",
-    "a generous spoonful of toasted sesame seeds",
-    "400ml water"
+    "900 g halal chicken thighs, boneless and skinless (2 lb)",
+    "60 ml hoisin sauce (¼ cup), halal-certified",
+    "45 ml light soy sauce (3 tbsp)",
+    "45 ml honey (3 tbsp)",
+    "25 g brown sugar (2 tbsp)",
+    "15 ml rice vinegar (1 tbsp)",
+    "10 ml toasted sesame oil (2 tsp)",
+    "3 garlic cloves, finely grated",
+    "1 tsp Chinese five-spice powder",
+    "¼ tsp ground white pepper",
+    "½ tsp red yeast rice powder, optional, for color"
   ],
   "instructions": [
-    "Pat the beef sirloin dry, season generously with salt, pepper, and star anise, and let it sit for a few minutes to absorb the flavors.",
-    "Heat neutral vegetable oil in a wide pan or heavy pot over medium-high heat and sear the beef sirloin until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the grated fresh ginger and crushed Sichuan peppercorns over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the five-spice powder and shiitake mushrooms, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the beef sirloin to the pan, pour in the chicken stock, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the beef sirloin is tender and cooked through, roughly 40 mins."
+    "Whisk together the hoisin, soy sauce, honey, brown sugar, rice vinegar, sesame oil, garlic, five-spice, white pepper, and red yeast rice powder, if using.",
+    "Set aside 2 tablespoons of the marinade in a covered container for glazing. Add the chicken to the remaining marinade and turn to coat. Cover and refrigerate for at least 4 hours or overnight.",
+    "Heat the oven to 220°C (425°F). Line a roasting pan with foil and set a wire rack over it.",
+    "Arrange the chicken on the rack, letting excess marinade drip back into the bowl. Roast for 20 minutes.",
+    "Brush the chicken with the reserved marinade and turn the pieces. Roast for another 10–15 minutes, until deeply glazed and cooked through.",
+    "Rest the chicken for 5 minutes, then slice and serve."
   ],
   "tips": [
-    "A squeeze of lemon or a final scattering of chives just before serving brightens up all the deep, slow-cooked flavors.",
-    "For deeper flavor, marinate the beef sirloin for at least an hour — or overnight — before cooking."
+    "For even cooking, choose thighs of similar thickness or gently flatten thicker pieces.",
+    "Keep the reserved glazing marinade separate from the raw chicken marinade.",
+    "For extra caramelization, broil for 1–2 minutes at the end, watching closely."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

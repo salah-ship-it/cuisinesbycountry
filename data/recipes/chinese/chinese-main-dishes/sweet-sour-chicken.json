@@ -1,0 +1,43 @@
+{
+  "slug": "sweet-sour-chicken",
+  "name": "Sweet and Sour Chicken",
+  "description": "Crispy halal chicken, pineapple, and vegetables are coated in a glossy, tangy-sweet sauce.",
+  "prepTime": "20 mins",
+  "cookTime": "25 mins",
+  "difficulty": "Medium",
+  "servings": 4,
+  "ingredients": [
+    "600 g (1⅓ lb) halal chicken thighs, cut into bite-size pieces",
+    "1 large egg",
+    "75 g (¾ cup) cornstarch, divided",
+    "½ tsp salt",
+    "½ tsp white pepper",
+    "500 ml (2 cups) neutral oil, for frying",
+    "1 red bell pepper, cut into chunks",
+    "1 green bell pepper, cut into chunks",
+    "1 small onion, cut into chunks",
+    "150 g (1 cup) pineapple chunks, fresh or canned and drained",
+    "120 ml (½ cup) pineapple juice",
+    "60 ml (¼ cup) rice vinegar",
+    "60 g (¼ cup) sugar",
+    "60 g (¼ cup) tomato ketchup"
+  ],
+  "instructions": [
+    "Whisk the egg in a bowl. Add the chicken, salt, and white pepper, and toss to coat.",
+    "Stir 50 g (½ cup) cornstarch into the chicken until each piece is lightly coated.",
+    "Heat the oil in a deep, heavy pan to 175°C (350°F). Fry the chicken in batches for 5–7 minutes, turning as needed, until crisp and cooked through. Drain on a rack or paper towels.",
+    "In a small bowl, whisk the remaining 25 g (¼ cup) cornstarch with 2 tablespoons of the pineapple juice until smooth.",
+    "Add the remaining pineapple juice, rice vinegar, sugar, and ketchup to a large pan. Bring to a simmer, stirring until the sugar dissolves.",
+    "Stir in the cornstarch mixture and cook until the sauce thickens and turns glossy. Add the peppers, onion, and pineapple, and cook for 3–4 minutes until just tender.",
+    "Add the fried chicken and toss to coat. Serve immediately."
+  ],
+  "tips": [
+    "Fry the chicken in small batches so the oil stays hot and the coating turns crisp.",
+    "For extra-crisp chicken, fry it once until pale golden, let it rest briefly, then fry again until deeply golden.",
+    "Adjust the sauce to taste with a little more vinegar for tang or sugar for sweetness."
+  ],
+  "cuisineName": "Chinese Cuisine",
+  "categoryName": "Main Dishes",
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
+}

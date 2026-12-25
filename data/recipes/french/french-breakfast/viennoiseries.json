@@ -1,39 +1,38 @@
 {
   "slug": "viennoiseries",
   "name": "Viennoiseries",
-  "description": "A morning basket of fresh croissants, pains au chocolat, and pains aux raisins from the local boulangerie.",
-  "prepTime": "5 mins",
-  "cookTime": "0 mins",
-  "difficulty": "Easy",
-  "servings": 4,
+  "description": "Flaky, golden French-style croissants made with a yeasted dough folded around butter.",
+  "prepTime": "8 hrs",
+  "cookTime": "20 mins",
+  "difficulty": "Hard",
+  "servings": 8,
   "ingredients": [
-    "500g duck legs",
-    "1 cup baguette",
-    "2 tbsp sliced shallots",
-    "1/2 tsp grated nutmeg",
-    "2 tbsp extra-virgin olive oil",
-    "a generous handful of pearl onions",
-    "a handful of fresh chervil, chopped",
-    "a generous spoonful of Dijon mustard",
-    "2 cups dry red wine",
-    "1 tsp herbes de Provence",
-    "2 celery stalks, chopped",
-    "a generous spoonful of unsalted butter"
+    "500 g all-purpose flour (about 4 cups)",
+    "60 g sugar (1/4 cup)",
+    "10 g fine salt (about 1 3/4 tsp)",
+    "7 g instant yeast (2 1/4 tsp)",
+    "250 ml lukewarm milk (1 cup)",
+    "40 g unsalted butter, softened (3 tbsp)",
+    "250 g unsalted butter, cold, for laminating (about 1 cup plus 2 tbsp)",
+    "1 large egg, beaten, for glazing"
   ],
   "instructions": [
-    "Gather and prep the arborio rice and sea bass fillets, measuring everything out so it is ready to go.",
-    "Heat unsalted butter in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and ripe tomatoes, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the sea bass fillets, season with herbes de Provence, and cook until just done, about 0 mins.",
-    "Warm the arborio rice alongside, turning once, until heated through and lightly toasted.",
-    "Plate the arborio rice and spoon the cooked mixture over the top."
+    "Mix the flour, sugar, salt, and yeast in a large bowl. Add the milk and softened butter, then knead until a smooth dough forms, about 8 minutes.",
+    "Shape the dough into a rectangle, wrap, and refrigerate for 1 hour.",
+    "Place the cold laminating butter between sheets of baking paper and pound or roll it into a 15 cm (6 in) square. Keep it cool but pliable.",
+    "Roll the dough into a 30 cm (12 in) square. Set the butter diagonally in the center, fold the dough corners over it, and seal the edges.",
+    "Roll the dough into a long rectangle. Fold it in thirds like a letter, wrap, and chill for 30 minutes. Repeat the rolling, folding, and chilling two more times.",
+    "Roll the dough into a rectangle about 5 mm (1/4 in) thick. Cut into 8 long triangles, make a small slit at the base of each, and roll each triangle toward its point.",
+    "Arrange the croissants point-side down on a lined baking tray. Cover loosely and let rise in a cool place until noticeably puffy, about 2 hours.",
+    "Heat the oven to 200°C (400°F). Brush the croissants gently with beaten egg and bake for 18–20 minutes, until deeply golden. Cool briefly before serving."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Keep the heat moderate so the sea bass fillets cooks through gently without drying out or turning rubbery.",
-    "Prep the arborio rice and sea bass fillets the night before to make busy mornings much easier."
+    "Keep the dough and butter cool during folding; chill them whenever the butter starts to soften.",
+    "Roll with even pressure and brush away excess flour before each fold.",
+    "For a glossy finish, apply the egg glaze carefully so it does not run onto the cut edges."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

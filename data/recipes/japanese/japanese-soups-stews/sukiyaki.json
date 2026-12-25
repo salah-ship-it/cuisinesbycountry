@@ -1,38 +1,40 @@
 {
   "slug": "sukiyaki",
   "name": "Sukiyaki",
-  "description": "Thinly sliced beef and tofu simmered in a sweet soy and mirin broth, dipped in raw beaten egg before eating.",
+  "description": "Thinly sliced halal beef simmers with tofu, mushrooms, vegetables, and noodles in a sweet-savory Japanese-style broth.",
   "prepTime": "20 mins",
   "cookTime": "25 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "700g sushi-grade tuna",
-    "2 cups soba noodles",
-    "1 tbsp grated fresh ginger",
-    "1 1/2 tsp white sesame seeds",
-    "1/4 cup neutral vegetable oil",
-    "2 shiitake mushrooms, chopped",
-    "a handful of fresh shiso leaves, chopped",
-    "toasted sesame oil, for serving",
-    "1 cup dashi stock"
+    "500 g (1 lb 2 oz) thinly sliced halal beef",
+    "200 g (7 oz) firm tofu, cut into cubes",
+    "200 g (7 oz) shirataki noodles, rinsed and drained",
+    "200 g (7 oz) napa cabbage, cut into bite-sized pieces",
+    "1 large leek or Japanese negi, sliced diagonally",
+    "150 g (5 oz) shiitake mushrooms, stems trimmed",
+    "150 g (5 oz) enoki mushrooms, trimmed",
+    "120 ml (½ cup) low-sodium soy sauce",
+    "240 ml (1 cup) beef stock",
+    "60 g (¼ cup) sugar",
+    "1 tbsp rice vinegar"
   ],
   "instructions": [
-    "Heat toasted sesame oil in a large pot over medium heat and cook the sliced scallion whites and minced garlic gently until soft and fragrant.",
-    "Stir in the white sesame seeds and shichimi togarashi, toasting briefly until the kitchen fills with their aroma.",
-    "Add the large prawns and scallions, stirring well to coat everything in the spiced base.",
-    "Pour in the chicken stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the large prawns is tender, about 25 mins.",
-    "Stir in the soba noodles and continue simmering for a few minutes more, until heated through.",
-    "Finish with the toasted sesame oil and adjust the seasoning to taste.",
-    "Ladle into bowls, scatter over the mitsuba, and serve piping hot."
+    "Stir together the soy sauce, beef stock, sugar, and rice vinegar until the sugar dissolves.",
+    "Arrange the tofu, noodles, cabbage, leek, and mushrooms on a platter for easy access.",
+    "Heat a wide, heavy pot over medium heat and add a small splash of the prepared sauce.",
+    "Add a portion of the beef in a single layer and cook briefly, turning once, until just browned.",
+    "Add the remaining sauce and arrange the tofu, noodles, and vegetables around the beef.",
+    "Simmer gently, turning the ingredients occasionally, until the vegetables are tender and the beef is cooked through, about 10 to 15 minutes.",
+    "Serve hot from the pot, replenishing it with more beef and vegetables as you eat."
   ],
   "tips": [
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving."
+    "Partially freeze the beef for 20 to 30 minutes to make it easier to slice thinly if needed.",
+    "Keep the broth at a gentle simmer so the beef stays tender.",
+    "Add vegetables in batches according to how quickly they cook, keeping firmer pieces in the broth longer."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

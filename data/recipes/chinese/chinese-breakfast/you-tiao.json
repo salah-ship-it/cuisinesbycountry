@@ -1,37 +1,38 @@
 {
   "slug": "you-tiao",
   "name": "You Tiao",
-  "description": "Deep-fried leavened dough sticks puffed and slightly hollow, dipped in warm soy milk or wrapped in rice roll.",
-  "prepTime": "20 mins",
-  "cookTime": "15 mins",
+  "description": "Light, airy Chinese breakfast dough sticks are stretched, pressed together, and deep-fried until crisp and golden.",
+  "prepTime": "2 hrs 20 mins",
+  "cookTime": "20 mins",
   "difficulty": "Medium",
-  "servings": 6,
+  "servings": 4,
   "ingredients": [
-    "600g pork belly",
-    "400g jasmine rice",
-    "2 tbsp crushed Sichuan peppercorns",
-    "a pinch of chili oil",
-    "2 tbsp toasted sesame oil",
-    "200g bok choy",
-    "a handful of fresh chives, chopped",
-    "Shaoxing wine, for serving",
-    "500ml chicken stock"
+    "300 g all-purpose flour (2½ cups)",
+    "180 ml warm water (¾ cup)",
+    "3 g instant yeast (1 tsp)",
+    "4 g baking powder (1 tsp)",
+    "8 g sugar (2 tsp)",
+    "5 g fine salt (¾ tsp)",
+    "15 ml neutral oil (1 tbsp), plus a little for coating the dough",
+    "1 litre neutral oil (about 4 cups), for frying"
   ],
   "instructions": [
-    "Gather and prep the glutinous rice and large prawns, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced scallion whites and napa cabbage, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the large prawns, season with chili oil, and cook until just done, about 15 mins.",
-    "Warm the glutinous rice alongside, turning once, until heated through and lightly toasted.",
-    "Plate the glutinous rice and spoon the cooked mixture over the top.",
-    "Drizzle with Shaoxing wine and finish with a sprinkle of cilantro."
+    "Whisk the flour, yeast, baking powder, sugar, and salt together in a large bowl.",
+    "Add the warm water and 15 ml oil. Mix until a rough dough forms, then knead for 8–10 minutes until smooth and elastic.",
+    "Lightly oil the dough, cover the bowl, and let it rise in a warm place until doubled, about 1½–2 hours.",
+    "Turn the dough onto a lightly oiled surface and gently shape it into a rectangle about 1 cm thick. Cover and rest for 15 minutes.",
+    "Cut the dough into strips about 2 cm wide. Place pairs of strips on top of each other and press down the center lengthwise with a lightly oiled chopstick.",
+    "Heat the frying oil in a deep, heavy pot to 180°C (350°F). Gently stretch each dough stick to about 20 cm long.",
+    "Fry one or two at a time, turning with chopsticks, until puffed and evenly golden, about 2–3 minutes per batch.",
+    "Drain on a wire rack or paper towels and serve warm."
   ],
   "tips": [
-    "Keep the heat moderate so the large prawns cooks through gently without drying out or turning rubbery.",
-    "A squeeze of citrus or a sprinkle of cilantro just before serving brightens up the whole plate.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast."
+    "Keep the work surface and your hands lightly oiled so the soft dough is easy to handle.",
+    "Maintain the oil near 180°C so the sticks puff up without browning too quickly.",
+    "Fry in small batches to keep the oil temperature steady."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

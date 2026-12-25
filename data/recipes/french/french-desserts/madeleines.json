@@ -1,39 +1,38 @@
 {
   "slug": "madeleines",
   "name": "Madeleines",
-  "description": "Shell-shaped financier cakes with a characteristic hump, baked golden and flavored with lemon zest and browned butter.",
-  "prepTime": "15 mins",
-  "cookTime": "12 mins",
-  "difficulty": "Easy",
+  "description": "Light French shell-shaped cakes with buttery flavor and a hint of lemon.",
+  "prepTime": "1 hr 20 mins",
+  "cookTime": "10 mins",
+  "difficulty": "Medium",
   "servings": 12,
   "ingredients": [
-    "1 kg pork lardons",
-    "1 cup egg noodles",
-    "1 tbsp minced garlic",
-    "1 1/2 tsp fresh thyme",
-    "1/4 cup extra-virgin olive oil",
-    "a generous handful of leeks",
-    "a handful of fresh tarragon, chopped",
-    "a generous spoonful of Gruyère cheese",
-    "1 cup whole milk",
-    "1 1/2 tsp bay leaves"
+    "115 g unsalted butter (8 tbsp), plus extra for the pan",
+    "100 g granulated sugar (½ cup)",
+    "2 large eggs, at room temperature",
+    "125 g all-purpose flour (1 cup), plus extra for the pan",
+    "1 tsp baking powder",
+    "¼ tsp fine salt",
+    "1 tsp finely grated lemon zest",
+    "½ vanilla bean, seeds scraped"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with unsalted butter.",
-    "In a large bowl, whisk together the brioche and fresh thyme until evenly combined.",
-    "In a separate bowl, blend the unsalted butter with the whole milk until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 12 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with tarragon or a dusting of crème fraîche.",
-    "Slice or portion into servings and serve."
+    "Melt the butter and set it aside to cool until just warm. Butter and flour a madeleine pan, then tap out the excess.",
+    "Whisk the eggs and sugar until pale, thick, and slightly increased in volume.",
+    "Whisk in the lemon zest and vanilla bean seeds.",
+    "Sift together the flour, baking powder, and salt. Gently fold them into the egg mixture just until combined.",
+    "Fold in the melted butter in a slow stream until the batter is smooth.",
+    "Cover and chill the batter for at least 1 hour.",
+    "Heat the oven to 190°C (375°F). Spoon the cold batter into the prepared pan, filling each shell about three-quarters full.",
+    "Bake for 8–10 minutes, until the edges are golden and the centers spring back when lightly pressed. Unmold and cool on a rack."
   ],
   "tips": [
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "Bring your unsalted butter to room temperature before mixing for a smoother, more even texture.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack."
+    "Chilling the batter helps the madeleines bake with their characteristic raised centers.",
+    "Avoid overmixing after adding the flour to keep the cakes tender.",
+    "Bake in batches if needed, keeping the remaining batter chilled between batches."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

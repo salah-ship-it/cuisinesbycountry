@@ -1,0 +1,42 @@
+{
+  "slug": "panino-arrosto-manzo",
+  "name": "Panino con Arrosto di Manzo (Roast Beef Panino)",
+  "description": "Tender slices of herb-roasted beef are layered with peppery arugula, provolone, and parsley-caper sauce in a crusty Italian roll.",
+  "prepTime": "25 mins",
+  "cookTime": "1 hr 15 mins",
+  "difficulty": "Medium",
+  "servings": 4,
+  "ingredients": [
+    "900 g halal beef top round roast (2 lb)",
+    "2 tbsp olive oil (30 ml)",
+    "2 garlic cloves, finely chopped",
+    "1 tbsp chopped fresh rosemary",
+    "1 tsp fine salt",
+    "½ tsp black pepper",
+    "25 g flat-leaf parsley leaves (1 packed cup)",
+    "1 tbsp capers, rinsed",
+    "2 anchovy fillets",
+    "3 tbsp olive oil for the sauce (45 ml)",
+    "1 tbsp lemon juice (15 ml)",
+    "4 crusty Italian rolls, such as ciabatta",
+    "80 g halal-certified provolone, sliced (about 3 oz)",
+    "40 g arugula (about 1½ cups)"
+  ],
+  "instructions": [
+    "Heat the oven to 190°C (375°F). Pat the beef dry and rub it with 2 tablespoons olive oil, garlic, rosemary, salt, and pepper.",
+    "Place the beef in a roasting pan and roast until the center reaches 60°C (140°F) for medium, about 55–70 minutes; timing varies with the roast’s shape.",
+    "Transfer the beef to a board, tent loosely, and rest for 15 minutes. Slice thinly across the grain.",
+    "For the sauce, finely chop the parsley, capers, and anchovies. Stir together with 3 tablespoons olive oil and the lemon juice.",
+    "Split the rolls and lightly toast them if desired. Spread a little parsley-caper sauce on each roll.",
+    "Layer the rolls with sliced beef, provolone, and arugula. Add more sauce to taste, close the sandwiches, and serve."
+  ],
+  "tips": [
+    "Use a meat thermometer and take the roast out at your preferred doneness; the temperature will rise slightly as it rests.",
+    "For especially thin slices, chill the rested roast briefly before slicing.",
+    "Warm the sliced beef gently with a spoonful of pan juices before assembling, if you prefer a warm sandwich."
+  ],
+  "cuisineName": "Italian Cuisine",
+  "categoryName": "Street Food",
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
+}

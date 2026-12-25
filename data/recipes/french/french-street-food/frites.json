@@ -1,37 +1,34 @@
 {
   "slug": "frites",
   "name": "Frites",
-  "description": "Double-fried Belgian-style thin chips sold in paper cones from street stands, served with mayonnaise.",
-  "prepTime": "10 mins",
-  "cookTime": "20 mins",
-  "difficulty": "Easy",
+  "description": "Crisp, golden French-style fries with fluffy centers, served hot with a light sprinkle of salt.",
+  "prepTime": "30 mins",
+  "cookTime": "25 mins",
+  "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "500g beef chuck",
-    "1 cup egg noodles",
-    "2 tsp sliced leeks",
-    "1 1/2 tsp fresh thyme",
-    "1/4 cup unsalted butter",
-    "1 cup carrots, sliced",
-    "a handful of fresh tarragon, chopped",
-    "crème fraîche, to taste"
+    "1 kg floury potatoes, such as Russets",
+    "1.5 litres sunflower oil, or enough for deep-frying",
+    "2 litres cold water",
+    "1 cup ice cubes",
+    "1 tsp fine salt",
+    "½ tsp flaky salt"
   ],
   "instructions": [
-    "Prepare the egg noodles base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the pork lardons, carrots, sliced shallots, and grated nutmeg, mixing well so everything is evenly seasoned.",
-    "Heat unsalted butter in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the egg noodles until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the pork lardons mixture until cooked through and lightly charred at the edges, about 20 mins.",
-    "Assemble by layering the egg noodles with the filling, a spoonful of lemon zest, and a scattering of parsley.",
-    "Add a final touch of Dijon mustard for extra flavor and texture.",
-    "Serve immediately while hot, with extra lemon zest on the side for dipping or drizzling."
+    "Peel the potatoes if desired, then cut them into even sticks about 1 cm thick.",
+    "Place the sticks in a bowl with the cold water and ice; soak for 20 minutes.",
+    "Drain and dry the potatoes thoroughly with a clean towel.",
+    "Heat the oil in a deep, heavy pot to 150°C (300°F). Fry the potatoes in batches for 5–6 minutes, until softened but not browned. Remove and drain.",
+    "Raise the oil temperature to 185°C (365°F). Fry the potatoes in batches for 2–3 minutes, until golden and crisp.",
+    "Drain well, then season immediately with the fine and flaky salt. Serve hot."
   ],
   "tips": [
-    "Double the lemon zest so you have plenty for dipping — it tends to disappear fast.",
-    "Keep the unsalted butter hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Dry the potatoes thoroughly before frying to reduce splattering and help them crisp.",
+    "Use a thermometer and fry in small batches so the oil stays at the right temperature.",
+    "Keep the first-fried batches on a rack while you finish the rest; avoid covering them so they do not steam."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

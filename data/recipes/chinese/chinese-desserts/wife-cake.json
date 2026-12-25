@@ -1,38 +1,44 @@
 {
   "slug": "wife-cake",
   "name": "Wife Cake",
-  "description": "A Cantonese flaky pastry with a translucent winter melon and almond paste center, thin-shelled and subtly sweet.",
-  "prepTime": "30 mins",
-  "cookTime": "20 mins",
+  "description": "A flaky Chinese pastry filled with sweet winter melon, toasted glutinous rice flour, and sesame.",
+  "prepTime": "45 mins",
+  "cookTime": "25 mins",
   "difficulty": "Hard",
-  "servings": 8,
+  "servings": 10,
   "ingredients": [
-    "700g whole duck",
-    "400g wonton wrappers",
-    "1 tbsp grated fresh ginger",
-    "1 tsp white pepper",
-    "3 tbsp neutral vegetable oil",
-    "1 cup carrots, sliced",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of oyster sauce",
-    "2 cups chicken stock",
-    "2 tsp doubanjiang (chili bean paste)",
-    "2 bamboo shoots, chopped",
-    "toasted sesame seeds, for serving"
+    "250 g candied winter melon, finely chopped",
+    "50 g glutinous rice flour",
+    "30 g granulated sugar",
+    "15 g white sesame seeds",
+    "15 g desiccated coconut",
+    "30 ml water",
+    "200 g plain flour",
+    "60 g unsalted butter, softened",
+    "25 g granulated sugar",
+    "90 ml water",
+    "120 g plain flour",
+    "60 ml neutral vegetable oil",
+    "1 egg, beaten, for brushing"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with neutral vegetable oil.",
-    "In a large bowl, whisk together the jasmine rice and star anise until evenly combined.",
-    "In a separate bowl, blend the Shaoxing wine with the pork stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 20 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Toast the glutinous rice flour in a dry pan over low heat for 3–4 minutes, stirring often, until lightly fragrant. Cool completely.",
+    "Combine the winter melon, toasted flour, sugar, sesame seeds, coconut, and 30 ml water. Mix into a cohesive filling and divide into 10 portions.",
+    "For the water dough, mix 200 g flour with the butter and 25 g sugar. Add 90 ml water gradually and knead until smooth. Cover and rest for 30 minutes.",
+    "For the oil dough, mix 120 g flour with the vegetable oil until a soft dough forms. Cover and rest for 20 minutes.",
+    "Divide each dough into 10 equal portions. Wrap one portion of oil dough inside each portion of water dough and seal.",
+    "Roll each piece into an oval, roll it up from a short end, then turn it a quarter turn and repeat. Rest the rolls, covered, for 15 minutes.",
+    "Flatten each roll, place a portion of filling in the center, and wrap the dough around it. Seal and shape into a round disc about 1 cm thick.",
+    "Place the pastries seam-side down on a lined baking tray. Brush with beaten egg and make two shallow slits on top of each pastry.",
+    "Bake at 190°C (375°F) for 20–25 minutes, until golden. Cool on a rack before serving."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "Bring your Shaoxing wine to room temperature before mixing for a smoother, more even texture."
+    "Keep both doughs covered while shaping so they do not dry out.",
+    "Chop the winter melon finely and keep the filling firm enough to shape; add water a teaspoon at a time if it feels crumbly.",
+    "Let the pastries cool before serving so the flaky layers set."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

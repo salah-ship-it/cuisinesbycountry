@@ -1,36 +1,38 @@
 {
   "slug": "sellou",
   "name": "Sellou",
-  "description": "A dense, nutty no-bake Moroccan sweet made from toasted flour, sesame seeds, almonds, and honey.",
-  "prepTime": "30 mins",
-  "cookTime": "20 mins",
+  "description": "A rich Moroccan dessert of toasted flour, sesame, almonds, and warm spices bound with butter and honey.",
+  "prepTime": "25 mins",
+  "cookTime": "35 mins",
   "difficulty": "Medium",
-  "servings": 20,
+  "servings": 10,
   "ingredients": [
-    "700g merguez sausage",
-    "300g crusty bread",
-    "1 tbsp finely chopped red onion",
-    "1 tsp saffron threads",
-    "1/4 cup olive oil",
-    "2 red onions, chopped",
-    "a handful of fresh cilantro, chopped",
-    "preserved lemon, to taste"
+    "500 g (4 cups) all-purpose flour",
+    "200 g (1⅓ cups) blanched almonds",
+    "150 g (1 cup) sesame seeds",
+    "150 g (¾ cup) powdered sugar",
+    "1 tbsp anise seeds, finely ground",
+    "1 tsp ground cinnamon",
+    "¼ tsp salt",
+    "180 g (¾ cup) unsalted butter, melted",
+    "120 g (⅓ cup) honey, warmed"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with butter.",
-    "In a large bowl, whisk together the flatbread and ground cinnamon until evenly combined.",
-    "In a separate bowl, blend the toasted almonds with the chicken stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 20 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with cilantro or a dusting of dried apricots."
+    "Spread the flour on a large baking sheet and toast at 160°C (320°F), stirring every 8–10 minutes, until evenly golden and fragrant, about 25–30 minutes. Let it cool.",
+    "Toast the sesame seeds in a dry pan over medium-low heat, stirring often, until fragrant and lightly golden. Set aside to cool.",
+    "Toast the almonds in a dry pan until golden, then cool completely and grind them finely.",
+    "Sift the cooled flour into a large bowl to remove any lumps.",
+    "Stir the ground almonds, sesame seeds, powdered sugar, anise, cinnamon, and salt into the flour.",
+    "Pour in the melted butter and warmed honey a little at a time, mixing until the sellou is evenly moistened and holds together when pressed.",
+    "Taste and adjust the sweetness or spices if desired, then pack into a serving dish or airtight container."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "Bring your toasted almonds to room temperature before mixing for a smoother, more even texture."
+    "Toast the flour slowly and stir frequently so it colors evenly without scorching.",
+    "Grind the almonds finely, but avoid processing them so long that they turn into a paste.",
+    "Store sellou in an airtight container at room temperature and press it firmly into the dish before serving."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

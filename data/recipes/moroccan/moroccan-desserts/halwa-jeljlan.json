@@ -1,39 +1,35 @@
 {
   "slug": "halwa-jeljlan",
   "name": "Halwa Dial Jeljlan",
-  "description": "A Moroccan sesame and honey confection pressed into bite-sized balls and rolled in sesame seeds.",
-  "prepTime": "15 mins",
-  "cookTime": "10 mins",
-  "difficulty": "Easy",
-  "servings": 24,
+  "description": "A crisp Moroccan sesame sweet made with toasted sesame seeds and a golden honey-sugar syrup.",
+  "prepTime": "10 mins",
+  "cookTime": "15 mins",
+  "difficulty": "Medium",
+  "servings": 12,
   "ingredients": [
-    "1 kg merguez sausage",
-    "2 cups flatbread",
-    "2 tsp finely chopped red onion",
-    "2 tsp ras el hanout",
-    "2 tbsp smen (preserved butter)",
-    "1 cup zucchini, sliced",
-    "a handful of fresh parsley, chopped",
-    "a generous spoonful of orange blossom water",
-    "2 cups water",
-    "a pinch of saffron threads",
-    "1 cup red onions, sliced"
+    "250 g sesame seeds (about 1½ cups)",
+    "200 g granulated sugar (1 cup)",
+    "120 g honey (about ⅓ cup)",
+    "30 g unsalted butter (2 tbsp), plus extra for greasing",
+    "1 tsp lemon juice",
+    "⅛ tsp fine salt"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with smen (preserved butter).",
-    "In a large bowl, whisk together the couscous and harissa paste until evenly combined.",
-    "In a separate bowl, blend the pitted dates with the chicken stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 10 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with cilantro or a dusting of dried apricots.",
-    "Slice or portion into servings and serve."
+    "Butter a baking tray or line it with baking paper and set it beside the stove.",
+    "Toast the sesame seeds in a dry pan over medium-low heat, stirring often, until fragrant and lightly golden. Transfer to a bowl.",
+    "Add the sugar, honey, lemon juice, and salt to a heavy saucepan. Heat gently, stirring until the sugar dissolves.",
+    "Bring the syrup to a boil and cook without stirring until it reaches 150°C (300°F) on a candy thermometer.",
+    "Remove the pan from the heat and carefully stir in the butter, then the toasted sesame seeds until evenly coated.",
+    "Immediately spread the mixture on the prepared tray, pressing it into an even layer with a lightly buttered spatula.",
+    "Let it cool until firm but still slightly warm, then cut into pieces. Cool completely before serving."
   ],
   "tips": [
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Keep the sesame seeds moving as they toast; they can burn quickly.",
+    "A candy thermometer helps the syrup reach the crisp-setting stage accurately.",
+    "Cut the sweet while it is still slightly warm, as it becomes brittle once fully cool."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

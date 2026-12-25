@@ -1,38 +1,40 @@
 {
   "slug": "tostadas-con-frijoles",
   "name": "Tostadas con Frijoles",
-  "description": "Crispy corn tostadas piled with warm refried beans, sliced avocado, and a drizzle of salsa for a quick breakfast.",
-  "prepTime": "10 mins",
-  "cookTime": "5 mins",
+  "description": "Crisp corn tortillas topped with creamy refried beans, fresh garnishes, salsa, and crumbled cheese.",
+  "prepTime": "15 mins",
+  "cookTime": "25 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "400g cured chorizo",
-    "400g pinto beans",
-    "1 tbsp rehydrated dried chilies",
-    "1 tsp dried oregano",
-    "3 tbsp olive oil",
-    "200g tomatillos",
-    "a handful of fresh oregano, chopped",
-    "a generous spoonful of Mexican crema",
-    "500ml orange juice",
-    "2 tsp ground cinnamon"
+    "8 corn tortillas",
+    "2 tablespoons vegetable oil, divided",
+    "1 small white onion, finely chopped (about 100 g)",
+    "2 garlic cloves, minced",
+    "3 cups cooked pinto beans with a little cooking liquid (about 500 g)",
+    "½ teaspoon ground cumin",
+    "½ teaspoon salt, or to taste",
+    "1 cup shredded lettuce (about 50 g)",
+    "1 medium tomato, diced",
+    "½ cup crumbled queso fresco (about 60 g)",
+    "½ cup salsa (about 120 g)",
+    "1 ripe avocado, sliced"
   ],
   "instructions": [
-    "Gather and prep the masa dough and cured chorizo, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the rehydrated dried chilies and avocado, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the cured chorizo, season with chili powder, and cook until just done, about 5 mins.",
-    "Warm the masa dough alongside, turning once, until heated through and lightly toasted.",
-    "Plate the masa dough and spoon the cooked mixture over the top.",
-    "Drizzle with pickled red onions and finish with a sprinkle of epazote."
+    "Heat 1 tablespoon of oil in a skillet over medium heat. Cook the onion for 4–5 minutes until softened, then stir in the garlic and cumin for 30 seconds.",
+    "Add the beans and salt. Mash until mostly smooth, adding a little bean liquid as needed, and cook for 5–7 minutes until thick and creamy.",
+    "For crisp tortillas, heat the remaining oil in a skillet and fry each tortilla briefly on both sides until crisp. Drain on paper towels.",
+    "Spread a generous layer of warm beans over each crisp tortilla.",
+    "Top with lettuce, tomato, queso fresco, salsa, and avocado.",
+    "Serve right away while the tortillas are crisp."
   ],
   "tips": [
-    "A squeeze of citrus or a sprinkle of epazote just before serving brightens up the whole plate.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Prep the masa dough and cured chorizo the night before to make busy mornings much easier."
+    "Keep the bean mixture thick so it stays on the tostadas without making them soggy.",
+    "For a lighter option, bake the tortillas at 200°C (400°F) until crisp, turning once.",
+    "Prepare the toppings before crisping the tortillas so you can assemble and serve them promptly."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

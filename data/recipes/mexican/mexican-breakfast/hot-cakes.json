@@ -1,41 +1,39 @@
 {
   "slug": "hot-cakes",
   "name": "Hot Cakes Mexicanos",
-  "description": "Fluffy Mexican-style pancakes served with cajeta syrup, fresh fruit, and a sprinkle of cinnamon sugar.",
+  "description": "Fluffy Mexican-style griddle cakes served warm with butter, honey, or fresh fruit.",
   "prepTime": "10 mins",
-  "cookTime": "15 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "1 kg pork shoulder",
-    "2 cups bolillo rolls",
-    "a handful of finely chopped white onion",
-    "1/2 tsp ground cumin",
-    "2 tbsp olive oil",
-    "2 jalapeños, chopped",
-    "a handful of fresh epazote, chopped",
-    "toasted pumpkin seeds, to taste",
-    "2 cups water",
-    "1 tsp chili powder",
-    "200g white onions",
-    "a drizzle of lime wedges"
+    "250 g all-purpose flour (2 cups)",
+    "30 g granulated sugar (2 tbsp)",
+    "10 g baking powder (2 tsp)",
+    "2 g fine salt (1/3 tsp)",
+    "1 large egg",
+    "300 ml whole milk (1 1/4 cups)",
+    "45 g unsalted butter, melted (3 tbsp)",
+    "1/4 tsp vanilla powder",
+    "10 ml neutral vegetable oil, for the griddle (2 tsp)",
+    "Butter, honey, or fresh fruit, for serving"
   ],
   "instructions": [
-    "Gather and prep the white rice and pork shoulder, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the rehydrated dried chilies and jalapeños, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the pork shoulder, season with dried oregano, and cook until just done, about 15 mins.",
-    "Warm the white rice alongside, turning once, until heated through and lightly toasted.",
-    "Plate the white rice and spoon the cooked mixture over the top.",
-    "Drizzle with pickled red onions and finish with a sprinkle of cilantro.",
-    "Serve immediately while everything is warm."
+    "Whisk the flour, sugar, baking powder, and salt together in a large bowl.",
+    "In another bowl, whisk the egg with the milk, melted butter, and vanilla powder.",
+    "Pour the wet mixture into the dry ingredients and stir just until combined; a few small lumps are fine. Rest the batter for 5 minutes.",
+    "Warm a lightly oiled skillet or griddle over medium-low heat.",
+    "Pour about 60 ml (1/4 cup) of batter per cake onto the griddle. Cook until bubbles form on top and the edges look set, about 2 to 3 minutes.",
+    "Flip and cook until golden and cooked through, about 1 to 2 minutes more. Repeat with the remaining batter, lightly oiling the griddle as needed.",
+    "Serve warm with butter, honey, or fresh fruit."
   ],
   "tips": [
-    "Keep the heat moderate so the pork shoulder cooks through gently without drying out or turning rubbery.",
-    "A squeeze of citrus or a sprinkle of cilantro just before serving brightens up the whole plate.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast."
+    "Keep the heat at medium-low so the centers cook before the outsides brown too much.",
+    "Avoid overmixing the batter to keep the cakes tender.",
+    "For evenly sized cakes, use a measuring cup to portion the batter."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

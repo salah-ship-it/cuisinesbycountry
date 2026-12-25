@@ -1,35 +1,40 @@
 {
   "slug": "mille-feuille",
   "name": "Mille-Feuille",
-  "description": "Crispy puff pastry layers alternating with vanilla pastry cream and topped with fondant icing piped in a feather pattern.",
-  "prepTime": "45 mins",
-  "cookTime": "25 mins",
+  "description": "Crisp layers of puff pastry are filled with vanilla pastry cream and topped with a classic marbled icing.",
+  "prepTime": "40 mins",
+  "cookTime": "30 mins",
   "difficulty": "Hard",
   "servings": 8,
   "ingredients": [
-    "1 kg pork lardons",
-    "1 cup baguette",
-    "2 tbsp sliced leeks",
-    "2 tsp cracked black peppercorns",
-    "3 tbsp extra-virgin olive oil",
-    "200g leeks",
-    "a handful of fresh parsley, chopped",
-    "crème fraîche, to taste"
+    "500 g all-butter puff pastry, thawed if frozen (about 1.1 lb)",
+    "600 ml whole milk (2½ cups)",
+    "1 vanilla bean, split lengthwise",
+    "120 g granulated sugar (½ cup plus 2 tbsp)",
+    "6 large egg yolks",
+    "50 g cornstarch (⅓ cup)",
+    "40 g unsalted butter (3 tbsp)",
+    "200 g icing sugar (1⅔ cups)",
+    "2 tsp water, plus more as needed",
+    "1 tsp cocoa powder"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with unsalted butter.",
-    "In a large bowl, whisk together the arborio rice and fresh thyme until evenly combined.",
-    "In a separate bowl, blend the cognac with the chicken stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 25 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with parsley or a dusting of crème fraîche."
+    "Heat the oven to 200°C (400°F). Line two baking sheets with parchment paper.",
+    "Roll the puff pastry into a rectangle about 3 mm (⅛ inch) thick. Cut into three equal rectangles, prick them all over with a fork, and place them on the prepared sheets. Cover each with another sheet of parchment and a second baking sheet to keep the pastry flat.",
+    "Bake for 20–25 minutes, switching the sheets halfway through, until the pastry is deeply golden and crisp. Cool completely.",
+    "Meanwhile, warm the milk with the vanilla bean and its scraped seeds until steaming. Remove from the heat and let infuse for 10 minutes, then remove the bean.",
+    "Whisk the sugar, egg yolks, and cornstarch in a bowl until smooth. Gradually whisk in the warm milk, then return the mixture to the saucepan. Cook over medium heat, whisking constantly, until thick and bubbling; cook for 1 minute more.",
+    "Take the pan off the heat and whisk in the butter. Transfer the pastry cream to a shallow dish, cover its surface directly, and chill until cold.",
+    "Whisk the icing sugar with 2 teaspoons of water, adding tiny amounts of water as needed, until thick but spreadable. Spread over one pastry rectangle. Mix the cocoa with a few drops of water and pipe thin lines across the icing; drag a toothpick through the lines to create a feathered pattern.",
+    "Place one plain pastry rectangle on a serving plate. Spread half the chilled pastry cream over it, top with the second plain rectangle, and spread on the remaining cream. Finish with the iced rectangle and chill for 30 minutes before slicing with a serrated knife."
   ],
   "tips": [
-    "Bring your cognac to room temperature before mixing for a smoother, more even texture.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack."
+    "Bake the pastry until evenly golden so the layers stay crisp beneath the filling.",
+    "For neater portions, use a serrated knife and cut with a gentle sawing motion.",
+    "Assemble close to serving time for the crispest pastry."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

@@ -1,38 +1,45 @@
 {
   "slug": "paris-brest",
   "name": "Paris-Brest",
-  "description": "A ring of choux pastry split and filled with hazelnut praline mousseline cream, dusted with icing sugar.",
-  "prepTime": "40 mins",
-  "cookTime": "35 mins",
+  "description": "A crisp ring of choux pastry filled with rich praline mousseline cream and topped with toasted almonds.",
+  "prepTime": "45 mins",
+  "cookTime": "45 mins",
   "difficulty": "Hard",
   "servings": 8,
   "ingredients": [
-    "500g fresh mussels",
-    "1 cup baguette",
-    "1 tbsp sliced leeks",
-    "a pinch of cracked black peppercorns",
-    "1/4 cup unsalted butter",
-    "2 carrots, chopped",
-    "a handful of fresh parsley, chopped",
-    "a generous spoonful of crème fraîche",
-    "1 cup chicken stock",
-    "1 tsp herbes de Provence"
+    "250 ml water (1 cup)",
+    "100 g unsalted butter (7 tbsp)",
+    "1 tsp sugar",
+    "¼ tsp fine salt",
+    "150 g plain flour (1¼ cups)",
+    "4 large eggs, room temperature",
+    "40 g flaked almonds (⅓ cup)",
+    "500 ml whole milk (2 cups)",
+    "1 vanilla bean, split and scraped",
+    "4 egg yolks",
+    "100 g sugar (½ cup)",
+    "40 g cornflour (⅓ cup)",
+    "200 g unsalted butter, softened (14 tbsp)",
+    "150 g praline paste (⅔ cup)",
+    "20 g icing sugar (2 tbsp)"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with extra-virgin olive oil.",
-    "In a large bowl, whisk together the puff pastry and fresh thyme until evenly combined.",
-    "In a separate bowl, blend the Gruyère cheese with the dry red wine until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 35 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with chives or a dusting of cognac.",
-    "Slice or portion into servings and serve."
+    "Heat the oven to 200°C (400°F). Line a baking sheet with parchment and draw a 20 cm (8-inch) circle on it, then turn the parchment over.",
+    "For the choux, bring the water, 100 g butter, sugar, and salt to a boil in a saucepan. Remove from the heat, add the flour all at once, and stir until a smooth dough forms.",
+    "Return the pan to low heat and stir for 1–2 minutes, until the dough dries slightly and pulls away from the sides. Transfer to a bowl and cool for 5 minutes.",
+    "Beat in the eggs one at a time, mixing well after each addition, until the dough is glossy and holds a soft peak. Pipe a thick ring just inside the circle, then pipe a second ring beside it and a third ring on top. Sprinkle with flaked almonds.",
+    "Bake for 15 minutes, then reduce the oven to 180°C (350°F) and bake for 25–30 minutes more, until deeply golden and crisp. Cool completely on a rack.",
+    "For the cream, heat the milk and vanilla bean and seeds until steaming. In a bowl, whisk the egg yolks, 100 g sugar, and cornflour. Gradually whisk in the hot milk, return everything to the pan, and cook while whisking until thick and bubbling.",
+    "Transfer the custard to a bowl, cover its surface, and cool completely. Beat the softened butter until creamy, then gradually beat in the custard and praline paste until smooth and fluffy.",
+    "Slice the cooled pastry ring horizontally. Pipe the praline cream over the bottom half, replace the top, and dust with icing sugar."
   ],
   "tips": [
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack."
+    "Make sure the custard and butter are at similar room temperature before combining to help the cream stay smooth.",
+    "Bake the pastry until thoroughly crisp; a ring that is still soft inside may collapse as it cools.",
+    "For neat piping, chill the finished cream briefly until it is firm enough to hold its shape."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

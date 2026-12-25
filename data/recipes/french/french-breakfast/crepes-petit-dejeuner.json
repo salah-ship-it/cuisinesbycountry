@@ -1,40 +1,37 @@
 {
   "slug": "crepes-petit-dejeuner",
   "name": "Crêpes au Sucre",
-  "description": "Light morning crêpes sprinkled with caster sugar and a squeeze of fresh lemon, folded into quarters to eat.",
-  "prepTime": "10 mins",
-  "cookTime": "15 mins",
+  "description": "Thin, tender French crêpes served simply with a dusting of sugar.",
+  "prepTime": "30 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "400g pork lardons",
-    "400g puff pastry",
-    "2 tsp sliced shallots",
-    "a pinch of bay leaves",
-    "2 tbsp extra-virgin olive oil",
-    "1 cup shallots, sliced",
-    "a handful of fresh chervil, chopped",
-    "a drizzle of Dijon mustard",
-    "2 cups dry white wine",
-    "1 tsp fresh thyme",
-    "1 cup leeks, sliced"
+    "125 g (1 cup) all-purpose flour",
+    "2 large eggs",
+    "300 ml (1¼ cups) whole milk",
+    "25 g (2 tbsp) unsalted butter, melted, plus extra for the pan",
+    "1 tbsp granulated sugar",
+    "¼ tsp fine salt",
+    "½ vanilla bean, seeds scraped (optional)",
+    "2–3 tbsp granulated sugar, for serving"
   ],
   "instructions": [
-    "Gather and prep the baguette and sea bass fillets, measuring everything out so it is ready to go.",
-    "Heat extra-virgin olive oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the sliced leeks and pearl onions, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the sea bass fillets, season with fresh thyme, and cook until just done, about 15 mins.",
-    "Warm the baguette alongside, turning once, until heated through and lightly toasted.",
-    "Plate the baguette and spoon the cooked mixture over the top.",
-    "Drizzle with cognac and finish with a sprinkle of parsley.",
-    "Serve immediately while everything is warm."
+    "Whisk the flour, 1 tbsp sugar, and salt in a mixing bowl.",
+    "In a separate bowl, whisk the eggs with the milk and vanilla seeds, if using.",
+    "Gradually whisk the milk mixture into the flour until smooth, then whisk in the melted butter.",
+    "Let the batter rest for 20 minutes at room temperature.",
+    "Warm a lightly buttered nonstick skillet over medium heat. Pour in a small ladleful of batter and tilt the pan to coat it in a thin layer.",
+    "Cook for about 1 minute, until the edges lift and the underside is lightly golden. Flip and cook the other side for 30–45 seconds.",
+    "Repeat with the remaining batter, lightly buttering the pan as needed. Fold or roll the crêpes and sprinkle with sugar to serve."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Prep the baguette and sea bass fillets the night before to make busy mornings much easier.",
-    "Keep the heat moderate so the sea bass fillets cooks through gently without drying out or turning rubbery."
+    "If the batter has small lumps, pass it through a fine sieve before resting.",
+    "Adjust the heat as you cook so the crêpes turn golden without browning too quickly.",
+    "Stack cooked crêpes under a clean towel to keep them warm and pliable."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }

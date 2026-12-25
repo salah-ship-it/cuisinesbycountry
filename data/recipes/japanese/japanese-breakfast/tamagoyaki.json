@@ -1,34 +1,35 @@
 {
   "slug": "tamagoyaki",
   "name": "Tamagoyaki",
-  "description": "A rolled Japanese omelette seasoned with dashi, mirin, and soy, cooked layer by layer into a sweet, custardy log.",
-  "prepTime": "5 mins",
+  "description": "A tender Japanese rolled omelet seasoned with dashi, soy sauce, and a touch of sugar.",
+  "prepTime": "10 mins",
   "cookTime": "10 mins",
   "difficulty": "Medium",
   "servings": 2,
   "ingredients": [
-    "600g sushi-grade tuna",
-    "1 cup ramen noodles",
-    "2 tsp minced garlic",
-    "1 1/2 tsp cracked black pepper",
-    "2 tbsp toasted sesame oil",
-    "200g carrots",
-    "a handful of fresh chives, chopped",
-    "a drizzle of soy sauce"
+    "4 large eggs",
+    "30 ml (2 tbsp) dashi stock",
+    "10 g (2 tsp) sugar",
+    "5 ml (1 tsp) soy sauce",
+    "1 g (⅛ tsp) salt",
+    "10 ml (2 tsp) neutral oil"
   ],
   "instructions": [
-    "Gather and prep the ramen noodles and firm tofu, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the grated fresh ginger and shiitake mushrooms, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the firm tofu, season with wasabi paste, and cook until just done, about 10 mins.",
-    "Warm the ramen noodles alongside, turning once, until heated through and lightly toasted.",
-    "Plate the ramen noodles and spoon the cooked mixture over the top."
+    "Whisk the eggs gently in a bowl until combined, taking care not to make them frothy.",
+    "Whisk in the dashi stock, sugar, soy sauce, and salt until the sugar dissolves.",
+    "Warm a tamagoyaki pan or small nonstick skillet over medium-low heat. Lightly coat it with oil.",
+    "Pour in a thin layer of egg mixture and tilt the pan so it covers the base. When the top is nearly set, roll the egg toward one side of the pan.",
+    "Oil the exposed pan lightly, move the roll to the far side, and pour in another thin layer. Lift the roll so some uncooked egg flows underneath it.",
+    "When the new layer is nearly set, roll it around the existing egg. Repeat with the remaining mixture, oiling the pan as needed.",
+    "Cook the finished roll briefly, turning it to brown lightly on all sides. Transfer to a plate, rest for a minute, then slice."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Prep the ramen noodles and firm tofu the night before to make busy mornings much easier."
+    "Keep the heat at medium-low so the layers set evenly without browning too quickly.",
+    "Use a paper towel to spread a thin, even film of oil between layers.",
+    "For neat slices, let the roll rest briefly before cutting with a sharp knife."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

@@ -1,36 +1,34 @@
 {
   "slug": "sucuklu-yumurta",
   "name": "Sucuklu Yumurta",
-  "description": "Spiced Turkish sausage slices pan-fried until the fat renders, then eggs cracked in to cook in the spiced fat.",
+  "description": "A Turkish breakfast of gently fried halal beef sucuk with eggs cooked in its spiced oils.",
   "prepTime": "5 mins",
   "cookTime": "10 mins",
   "difficulty": "Easy",
   "servings": 2,
   "ingredients": [
-    "1 kg ground lamb",
-    "1 cup pide bread",
-    "2 tsp finely chopped red onion",
-    "2 tsp Aleppo pepper",
-    "1/4 cup unsalted butter",
-    "a generous handful of red onions",
-    "a handful of fresh mint, chopped",
-    "plain yogurt, for serving"
+    "150 g halal beef sucuk, sliced into rounds",
+    "4 large eggs",
+    "1 tsp olive oil, only if needed",
+    "A pinch of fine salt",
+    "A pinch of freshly ground black pepper",
+    "1 tbsp chopped fresh parsley, optional"
   ],
   "instructions": [
-    "Gather and prep the rice pilaf and lamb shoulder, measuring everything out so it is ready to go.",
-    "Heat unsalted butter in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and cucumber, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the lamb shoulder, season with ground cumin, and cook until just done, about 10 mins.",
-    "Warm the rice pilaf alongside, turning once, until heated through and lightly toasted.",
-    "Plate the rice pilaf and spoon the cooked mixture over the top.",
-    "Drizzle with lemon wedges and finish with a sprinkle of parsley.",
-    "Serve immediately while everything is warm."
+    "Slice the sucuk into rounds about 5 mm thick.",
+    "Warm a frying pan over medium-low heat. Add the olive oil only if the sucuk is lean.",
+    "Arrange the sucuk in the pan and fry for 1–2 minutes per side, until lightly browned and its spiced fat renders.",
+    "Move the slices around the pan to make spaces, then crack the eggs into the gaps.",
+    "Cook gently until the whites are set and the yolks are cooked to your liking; cover the pan briefly if you prefer firmer whites.",
+    "Season lightly with salt and pepper, scatter over parsley if using, and serve hot with bread."
   ],
   "tips": [
-    "Prep the rice pilaf and lamb shoulder the night before to make busy mornings much easier.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast."
+    "Keep the heat moderate so the sucuk browns without burning and the eggs cook gently.",
+    "Sucuk is already well seasoned, so taste before adding salt.",
+    "Use a wide pan to leave room for the eggs to cook evenly."
   ],
   "cuisineName": "Turkish Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇹🇷"
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
 }

@@ -1,34 +1,37 @@
 {
   "slug": "tamales-de-elote",
   "name": "Tamales de Elote",
-  "description": "Sweet fresh corn tamales steamed in their own husks with a moist, tender masa that needs no filling.",
+  "description": "Soft, lightly sweet tamales made with fresh corn, masa harina, and butter, steamed in corn husks.",
   "prepTime": "30 mins",
   "cookTime": "1 hr",
   "difficulty": "Medium",
-  "servings": 12,
+  "servings": 8,
   "ingredients": [
-    "400g chicken thighs",
-    "400g white rice",
-    "2 tsp finely chopped white onion",
-    "1/2 tsp chili powder",
-    "2 tbsp lard",
-    "2 ripe tomatoes, chopped",
-    "a handful of fresh epazote, chopped",
-    "salsa verde, for serving"
+    "8 large dried corn husks",
+    "6 ears fresh sweet corn, kernels cut from the cobs (about 700 g kernels)",
+    "115 g unsalted butter, softened (½ cup)",
+    "50 g granulated sugar (¼ cup)",
+    "120 g masa harina (1 cup)",
+    "5 g baking powder (1 tsp)",
+    "3 g fine salt (½ tsp)",
+    "60 ml milk (¼ cup), as needed"
   ],
   "instructions": [
-    "Gather and prep the white rice and pork shoulder, measuring everything out so it is ready to go.",
-    "Heat lard in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and jalapeños, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the pork shoulder, season with ground cumin, and cook until just done, about 1 hr.",
-    "Warm the white rice alongside, turning once, until heated through and lightly toasted.",
-    "Plate the white rice and spoon the cooked mixture over the top."
+    "Cover the corn husks with warm water and soak for 30 minutes, until pliable. Drain and pat dry.",
+    "Blend the corn kernels into a coarse, thick mixture; leave some texture rather than making a smooth purée.",
+    "In a bowl, beat the butter and sugar until fluffy. Mix in the blended corn.",
+    "Stir together the masa harina, baking powder, and salt. Fold the dry mixture into the corn mixture. Add milk a little at a time if needed; the batter should be thick and scoopable.",
+    "Spread about 80 ml (⅓ cup) of batter down the center of each husk, leaving room at the edges. Fold the sides over the filling, then fold up the narrow end.",
+    "Stand the tamales folded-side down in a steamer basket over simmering water. Cover and steam for 50–60 minutes, checking that the pot does not run dry.",
+    "Let the tamales rest for 5 minutes. They are ready when the batter is set and pulls away from the husk easily."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Prep the white rice and pork shoulder the night before to make busy mornings much easier."
+    "If fresh corn is especially juicy, reduce or omit the milk so the batter stays thick.",
+    "Keep the soaked husks covered with a damp towel while assembling the tamales so they remain flexible.",
+    "Allow space for steam to circulate in the steamer, and keep the water at a steady simmer."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

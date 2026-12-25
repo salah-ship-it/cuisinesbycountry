@@ -1,0 +1,34 @@
+{
+  "slug": "ihlamur",
+  "name": "Ihlamur (Linden Tea)",
+  "description": "A gently floral Turkish herbal tea made by steeping dried linden blossoms in hot water and serving with honey and lemon.",
+  "prepTime": "5 mins",
+  "cookTime": "10 mins",
+  "difficulty": "Easy",
+  "servings": 4,
+  "ingredients": [
+    "1.2 litres water (5 cups)",
+    "15 g dried linden blossoms and leaves (about ½ cup, loosely packed)",
+    "2 tbsp honey, or to taste",
+    "1 lemon, thinly sliced",
+    "1 cinnamon stick",
+    "2 whole cloves"
+  ],
+  "instructions": [
+    "Bring the water to a boil in a kettle or saucepan.",
+    "Put the dried linden, cinnamon stick, and cloves in a heatproof teapot.",
+    "Pour the hot water over the herbs and spices.",
+    "Cover and steep for 8–10 minutes.",
+    "Strain into cups and sweeten with honey to taste.",
+    "Serve with lemon slices."
+  ],
+  "tips": [
+    "Avoid boiling the linden directly; steeping helps preserve its delicate floral flavor.",
+    "For a lighter tea, steep for about 6 minutes; steep longer for a more pronounced flavor.",
+    "Add honey once the tea has cooled slightly so it dissolves easily without masking the floral notes."
+  ],
+  "cuisineName": "Turkish Cuisine",
+  "categoryName": "Drinks",
+  "countryFlag": "🇹🇷",
+  "updatedAt": "2026-12-25"
+}

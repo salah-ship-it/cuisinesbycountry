@@ -1,0 +1,35 @@
+{
+  "slug": "ume-juice",
+  "name": "Ume Juice (Japanese Plum Drink)",
+  "description": "A sweet-tart Japanese drink made by steeping green ume plums with rock sugar and diluting the resulting syrup with water.",
+  "prepTime": "25 mins",
+  "cookTime": "0 mins",
+  "difficulty": "Easy",
+  "servings": 8,
+  "ingredients": [
+    "1 kg (2.2 lb) firm green ume plums",
+    "1 kg (2.2 lb) rock sugar",
+    "1 litre (4 cups) filtered water, for rinsing and soaking",
+    "1.2 litres (5 cups) chilled filtered water, for diluting",
+    "2 cups ice cubes",
+    "500 ml (2 cups) chilled sparkling water, optional"
+  ],
+  "instructions": [
+    "Rinse the ume gently, then soak them in fresh water for 2 to 3 hours to reduce bitterness.",
+    "Drain the plums and dry them completely with a clean towel. Remove each stem with a toothpick.",
+    "Wash a large glass jar with hot water and let it dry fully.",
+    "Layer the ume and rock sugar in the jar, finishing with a layer of sugar. Seal the jar.",
+    "Keep the jar refrigerated for 7 to 14 days, turning it gently once a day so the sugar dissolves evenly.",
+    "When the syrup is ready, strain it into a clean bottle and refrigerate.",
+    "To serve, mix about 60 ml (¼ cup) syrup with 150 ml (⅔ cup) chilled water, then pour over ice. Use sparkling water instead if desired."
+  ],
+  "tips": [
+    "Make sure the plums and jar are completely dry before steeping to help the syrup keep well.",
+    "Adjust the syrup-to-water ratio to taste; the syrup is concentrated and can be diluted more.",
+    "Refrigerate the finished syrup and use a clean, dry spoon when serving."
+  ],
+  "cuisineName": "Japanese Cuisine",
+  "categoryName": "Drinks",
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
+}

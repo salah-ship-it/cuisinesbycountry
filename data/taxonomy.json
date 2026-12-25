@@ -50,19 +50,19 @@
             {
               "slug": "bastilla",
               "name": "Bastilla",
-              "description": "A flaky warqa pastry pie filled with spiced pigeon or chicken, toasted almonds, eggs, and cinnamon sugar.",
-              "prepTime": "45 mins",
-              "cookTime": "45 mins",
+              "description": "A crisp Moroccan pastry filled with spiced chicken, soft onions and eggs, and sweet cinnamon almonds.",
+              "prepTime": "35 mins",
+              "cookTime": "1 hr 20 mins",
               "difficulty": "Hard",
-              "servings": 8
+              "servings": 6
             },
             {
               "slug": "merguez-with-couscous",
               "name": "Merguez with Couscous",
-              "description": "Spicy North African lamb and beef sausages served alongside buttery steamed couscous.",
-              "prepTime": "10 mins",
-              "cookTime": "25 mins",
-              "difficulty": "Easy",
+              "description": "Spiced halal lamb sausages are served over fluffy couscous with tender vegetables and a fragrant broth.",
+              "prepTime": "20 mins",
+              "cookTime": "35 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
@@ -86,10 +86,10 @@
             {
               "slug": "rfissa",
               "name": "Rfissa",
-              "description": "A celebratory dish of shredded msemen flatbreads bathed in rich chicken and lentil fenugreek broth.",
-              "prepTime": "30 mins",
+              "description": "Tender halal chicken, lentils, and fragrant fenugreek-spiced broth are served over torn msemen flatbread.",
+              "prepTime": "25 mins",
               "cookTime": "1 hr 30 mins",
-              "difficulty": "Hard",
+              "difficulty": "Medium",
               "servings": 6
             },
             {
@@ -110,9 +110,9 @@
             {
               "slug": "harira",
               "name": "Harira",
-              "description": "Morocco's beloved tomato, lentil, and chickpea soup spiced with ginger and cinnamon, traditionally served to break the Ramadan fast.",
+              "description": "A hearty Moroccan soup of tomatoes, lentils, chickpeas, herbs, warming spices, and tender lamb.",
               "prepTime": "20 mins",
-              "cookTime": "1 hr",
+              "cookTime": "1 hr 15 mins",
               "difficulty": "Medium",
               "servings": 6
             },
@@ -137,11 +137,11 @@
             {
               "slug": "moroccan-lentil-soup",
               "name": "Moroccan Lentil Soup",
-              "description": "A hearty red lentil soup seasoned with ras el hanout, turmeric, and a squeeze of lemon.",
-              "prepTime": "10 mins",
-              "cookTime": "35 mins",
+              "description": "A warmly spiced soup of lentils, tomatoes, celery, and fresh herbs simmered until tender.",
+              "prepTime": "15 mins",
+              "cookTime": "50 mins",
               "difficulty": "Easy",
-              "servings": 4
+              "servings": 6
             },
             {
               "slug": "white-bean-soup",
@@ -164,9 +164,9 @@
             {
               "slug": "lamb-chickpea-stew",
               "name": "Lamb and Chickpea Stew",
-              "description": "Braised lamb shoulder simmered with chickpeas, tomatoes, and a blend of warming Moroccan spices.",
+              "description": "Tender halal lamb and chickpeas simmer with tomatoes, warming spices, and fresh herbs for a hearty Moroccan-style stew.",
               "prepTime": "20 mins",
-              "cookTime": "1 hr 30 mins",
+              "cookTime": "1 hr 45 mins",
               "difficulty": "Medium",
               "servings": 6
             },
@@ -233,11 +233,11 @@
             {
               "slug": "merguez-sandwich",
               "name": "Merguez Sandwich",
-              "description": "Sizzling spicy merguez sausages tucked into a crusty roll with harissa, tomatoes, and fresh herbs.",
-              "prepTime": "5 mins",
-              "cookTime": "10 mins",
+              "description": "Spicy halal lamb and beef merguez are grilled and served in crusty bread with harissa, roasted peppers, and onion.",
+              "prepTime": "15 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "harcha",
@@ -260,11 +260,11 @@
             {
               "slug": "briouats",
               "name": "Briouats",
-              "description": "Crispy triangular filo pastry parcels filled with spiced minced meat or almonds and honey.",
+              "description": "Crisp Moroccan pastry triangles filled with spiced halal beef, onion, and fresh herbs.",
               "prepTime": "30 mins",
               "cookTime": "25 mins",
               "difficulty": "Medium",
-              "servings": 6
+              "servings": 4
             },
             {
               "slug": "bocadillo",
@@ -278,19 +278,19 @@
             {
               "slug": "meloui",
               "name": "Meloui",
-              "description": "Spiral-rolled Moroccan flatbreads with a flaky, chewy crumb, enjoyed as a snack or with mint tea.",
-              "prepTime": "25 mins",
-              "cookTime": "20 mins",
+              "description": "Meloui is a flaky Moroccan griddled flatbread made by folding and coiling a soft semolina dough.",
+              "prepTime": "30 mins",
+              "cookTime": "25 mins",
               "difficulty": "Medium",
               "servings": 6
             },
             {
               "slug": "kaab-el-ghazal",
               "name": "Kaab el Ghazal",
-              "description": "Delicate crescent-shaped gazelle horn pastries filled with almond paste and orange blossom water.",
+              "description": "Delicate crescent-shaped Moroccan pastries filled with fragrant almond paste and finished with a light dusting of sugar.",
               "prepTime": "45 mins",
-              "cookTime": "15 mins",
-              "difficulty": "Hard",
+              "cookTime": "20 mins",
+              "difficulty": "Medium",
               "servings": 20
             }
           ]
@@ -311,11 +311,11 @@
             {
               "slug": "sellou",
               "name": "Sellou",
-              "description": "A dense, nutty no-bake Moroccan sweet made from toasted flour, sesame seeds, almonds, and honey.",
-              "prepTime": "30 mins",
-              "cookTime": "20 mins",
+              "description": "A rich Moroccan dessert of toasted flour, sesame, almonds, and warm spices bound with butter and honey.",
+              "prepTime": "25 mins",
+              "cookTime": "35 mins",
               "difficulty": "Medium",
-              "servings": 20
+              "servings": 10
             },
             {
               "slug": "gazelle-horns",
@@ -329,11 +329,11 @@
             {
               "slug": "halwa-jeljlan",
               "name": "Halwa Dial Jeljlan",
-              "description": "A Moroccan sesame and honey confection pressed into bite-sized balls and rolled in sesame seeds.",
-              "prepTime": "15 mins",
-              "cookTime": "10 mins",
-              "difficulty": "Easy",
-              "servings": 24
+              "description": "A crisp Moroccan sesame sweet made with toasted sesame seeds and a golden honey-sugar syrup.",
+              "prepTime": "10 mins",
+              "cookTime": "15 mins",
+              "difficulty": "Medium",
+              "servings": 12
             },
             {
               "slug": "orange-cinnamon-salad",
@@ -398,8 +398,8 @@
             {
               "slug": "beghrir",
               "name": "Beghrir",
-              "description": "Light and spongy thousand-hole pancakes made from semolina, best served warm with honey butter.",
-              "prepTime": "10 mins",
+              "description": "Soft Moroccan semolina pancakes with a porous surface, traditionally served with warm honey and butter.",
+              "prepTime": "35 mins",
               "cookTime": "20 mins",
               "difficulty": "Easy",
               "servings": 4
@@ -416,7 +416,7 @@
             {
               "slug": "amlou-with-bread",
               "name": "Amlou with Bread",
-              "description": "A thick spreadable dip of roasted almonds, argan oil, and honey served alongside warm Moroccan bread.",
+              "description": "A rich Moroccan almond spread made with argan oil and honey, served with fresh bread for breakfast.",
               "prepTime": "15 mins",
               "cookTime": "10 mins",
               "difficulty": "Easy",
@@ -434,9 +434,9 @@
             {
               "slug": "harcha-with-cheese",
               "name": "Harcha with Cream Cheese",
-              "description": "Golden semolina griddle cakes split open and filled with creamy cheese and a drizzle of honey.",
-              "prepTime": "10 mins",
-              "cookTime": "15 mins",
+              "description": "Golden Moroccan semolina griddle cakes served warm with creamy cheese.",
+              "prepTime": "20 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
               "servings": 4
             },
@@ -479,9 +479,9 @@
             {
               "slug": "bissara-breakfast-bowl",
               "name": "Bissara Breakfast Bowl",
-              "description": "A warm bowl of blended fava bean soup topped with cumin, paprika, and a generous pour of olive oil.",
+              "description": "A smooth Moroccan fava bean soup served warm with olive oil, cumin, and crusty bread.",
               "prepTime": "10 mins",
-              "cookTime": "1 hr 30 mins",
+              "cookTime": "1 hr 15 mins",
               "difficulty": "Easy",
               "servings": 4
             }
@@ -494,8 +494,8 @@
             {
               "slug": "moroccan-mint-tea",
               "name": "Moroccan Mint Tea",
-              "description": "Ceremonial gunpowder green tea steeped with fresh spearmint and poured high for a characteristic frothy crown.",
-              "prepTime": "5 mins",
+              "description": "A fragrant, sweet green tea infused with fresh spearmint.",
+              "prepTime": "10 mins",
               "cookTime": "10 mins",
               "difficulty": "Easy",
               "servings": 4
@@ -521,11 +521,11 @@
             {
               "slug": "rosewater-lemonade",
               "name": "Rosewater Lemonade",
-              "description": "Fresh-squeezed lemon juice sweetened with sugar syrup and delicately scented with rosewater and mint.",
-              "prepTime": "10 mins",
+              "description": "A bright, refreshing lemonade scented with delicate rosewater and balanced with just the right amount of sweetness.",
+              "prepTime": "15 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
-              "servings": 4
+              "servings": 6
             },
             {
               "slug": "bissap",
@@ -598,9 +598,9 @@
           "recipes": [
             {
               "slug": "spaghetti-carbonara",
-              "name": "Spaghetti Carbonara",
-              "description": "A Roman classic of spaghetti tossed with guanciale, egg yolks, Pecorino Romano, and black pepper into a silky sauce.",
-              "prepTime": "10 mins",
+              "name": "Spaghetti Carbonara with Beef Bacon",
+              "description": "Spaghetti tossed with eggs, Pecorino Romano, black pepper, and crisp halal smoked beef strips.",
+              "prepTime": "15 mins",
               "cookTime": "20 mins",
               "difficulty": "Medium",
               "servings": 4
@@ -608,17 +608,17 @@
             {
               "slug": "lasagna-bolognese",
               "name": "Lasagna Bolognese",
-              "description": "Layers of fresh pasta sheets alternating with slow-cooked meat ragù and béchamel sauce, baked until bubbling.",
-              "prepTime": "45 mins",
-              "cookTime": "1 hr 30 mins",
-              "difficulty": "Hard",
+              "description": "Layers of tender pasta, slow-simmered halal beef ragù, creamy béchamel, and grated Parmigiano-Reggiano baked until golden.",
+              "prepTime": "35 mins",
+              "cookTime": "2 hrs 15 mins",
+              "difficulty": "Medium",
               "servings": 8
             },
             {
               "slug": "risotto-milanese",
               "name": "Risotto Milanese",
-              "description": "Creamy Arborio rice slowly stirred with beef bone marrow, white wine, and a generous pinch of saffron.",
-              "prepTime": "10 mins",
+              "description": "A creamy Italian rice dish infused with saffron and finished with butter and aged cheese.",
+              "prepTime": "15 mins",
               "cookTime": "30 mins",
               "difficulty": "Medium",
               "servings": 4
@@ -626,26 +626,26 @@
             {
               "slug": "osso-buco",
               "name": "Osso Buco",
-              "description": "Braised veal shanks slow-cooked in white wine and gremolata until the meat is fall-off-the-bone tender.",
+              "description": "Tender braised veal shanks cook slowly with vegetables, tomatoes, and broth, then finish with a bright parsley and lemon gremolata.",
               "prepTime": "20 mins",
-              "cookTime": "2 hrs",
-              "difficulty": "Hard",
+              "cookTime": "2 hrs 15 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "chicken-parmigiana",
               "name": "Chicken Parmigiana",
-              "description": "Breaded chicken breast fried golden then baked with tomato sauce and melted mozzarella in the Italian-American tradition.",
+              "description": "Crispy breaded chicken is topped with tomato sauce, melted mozzarella, and savory Parmesan.",
               "prepTime": "25 mins",
-              "cookTime": "30 mins",
+              "cookTime": "35 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "saltimbocca",
               "name": "Saltimbocca alla Romana",
-              "description": "Thin veal cutlets wrapped in prosciutto and sage, pan-fried in butter and finished with a white wine glaze.",
-              "prepTime": "10 mins",
+              "description": "Tender veal cutlets are topped with sage and halal-certified beef bresaola, lightly browned, then served with a buttery pan sauce.",
+              "prepTime": "20 mins",
               "cookTime": "15 mins",
               "difficulty": "Medium",
               "servings": 4
@@ -653,35 +653,35 @@
             {
               "slug": "bistecca-fiorentina",
               "name": "Bistecca Fiorentina",
-              "description": "A massive T-bone from Chianina cattle seasoned with salt only and cooked rare over blazing Tuscan oak coals.",
+              "description": "A thick, bone-in halal beef steak grilled over high heat and finished simply with salt, pepper, and olive oil.",
               "prepTime": "10 mins",
-              "cookTime": "15 mins",
+              "cookTime": "12 mins",
               "difficulty": "Medium",
               "servings": 2
             },
             {
               "slug": "penne-arrabbiata",
               "name": "Penne all'Arrabbiata",
-              "description": "Penne pasta in a fiery tomato sauce with garlic and dried chili peppers, garnished with fresh parsley.",
-              "prepTime": "5 mins",
-              "cookTime": "20 mins",
+              "description": "Penne tossed in a fiery tomato sauce with garlic, chili, and olive oil.",
+              "prepTime": "10 mins",
+              "cookTime": "25 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "branzino-al-forno",
               "name": "Branzino al Forno",
-              "description": "Whole sea bass baked with lemon, capers, white wine, and cherry tomatoes for a classic Italian coastal dish.",
-              "prepTime": "15 mins",
-              "cookTime": "25 mins",
+              "description": "Whole branzino baked with lemon, garlic, herbs, and olive oil until tender and fragrant.",
+              "prepTime": "20 mins",
+              "cookTime": "35 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "cacio-e-pepe",
               "name": "Cacio e Pepe",
-              "description": "A deceptively simple Roman pasta of tonnarelli tossed with Pecorino Romano and a bold crack of black pepper.",
-              "prepTime": "5 mins",
+              "description": "A simple Roman-style pasta coated in a creamy sauce of sharp Pecorino Romano and freshly cracked black pepper.",
+              "prepTime": "10 mins",
               "cookTime": "15 mins",
               "difficulty": "Medium",
               "servings": 4
@@ -695,7 +695,7 @@
             {
               "slug": "minestrone",
               "name": "Minestrone",
-              "description": "A hearty vegetable soup with seasonal produce, cannellini beans, and pasta in a rich tomato broth.",
+              "description": "A hearty Italian vegetable soup with beans, pasta, tomatoes, and leafy greens.",
               "prepTime": "20 mins",
               "cookTime": "45 mins",
               "difficulty": "Easy",
@@ -704,35 +704,35 @@
             {
               "slug": "ribollita",
               "name": "Ribollita",
-              "description": "A thick Tuscan peasant soup of twice-boiled cannellini beans, cavolo nero, and stale bread for body.",
+              "description": "A hearty Tuscan soup of cannellini beans, vegetables, and crusty bread simmered together until thick and comforting.",
               "prepTime": "20 mins",
-              "cookTime": "1 hr",
-              "difficulty": "Easy",
+              "cookTime": "1 hr 15 mins",
+              "difficulty": "Medium",
               "servings": 6
             },
             {
               "slug": "pasta-e-fagioli",
               "name": "Pasta e Fagioli",
-              "description": "A creamy, rustic Italian soup of borlotti beans and short pasta in a thick seasoned broth.",
-              "prepTime": "15 mins",
-              "cookTime": "50 mins",
+              "description": "A hearty Italian soup of tender beans, small pasta, vegetables, and herbs in a savory tomato broth.",
+              "prepTime": "20 mins",
+              "cookTime": "45 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "acquacotta",
               "name": "Acquacotta",
-              "description": "A Tuscan 'cooked water' soup of onions, celery, and tomatoes ladled over toasted bread with a poached egg.",
-              "prepTime": "15 mins",
-              "cookTime": "40 mins",
+              "description": "A rustic Tuscan soup of tomatoes, onions, celery, leafy greens, eggs, and toasted bread.",
+              "prepTime": "20 mins",
+              "cookTime": "50 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "zuppa-di-pesce",
               "name": "Zuppa di Pesce",
-              "description": "A luxurious Italian fish stew with a medley of seafood simmered in a white wine and saffron broth.",
-              "prepTime": "20 mins",
+              "description": "A hearty Italian seafood soup with fish, shellfish, tomatoes, garlic, and herbs in a savory broth.",
+              "prepTime": "25 mins",
               "cookTime": "35 mins",
               "difficulty": "Medium",
               "servings": 4
@@ -740,47 +740,47 @@
             {
               "slug": "italian-lentil-soup",
               "name": "Italian Lentil Soup",
-              "description": "Umbrian green lentils slowly simmered with pancetta, rosemary, and a Parmesan rind for depth.",
-              "prepTime": "10 mins",
-              "cookTime": "45 mins",
+              "description": "A hearty Italian-style soup of tender lentils simmered with vegetables, tomato, herbs, and olive oil.",
+              "prepTime": "15 mins",
+              "cookTime": "50 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "stracciatella",
               "name": "Stracciatella",
-              "description": "A Roman egg-drop soup of clear chicken broth with beaten eggs, Parmigiano, and fresh nutmeg swirled in.",
-              "prepTime": "5 mins",
-              "cookTime": "10 mins",
+              "description": "A comforting Italian soup of egg, semolina, and hard cheese ribbons stirred into hot broth.",
+              "prepTime": "10 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "zuppa-di-ceci",
               "name": "Zuppa di Ceci",
-              "description": "A warming Sicilian chickpea soup with garlic, rosemary, and a finishing drizzle of fruity olive oil.",
-              "prepTime": "10 mins",
-              "cookTime": "40 mins",
+              "description": "A rustic Italian chickpea soup simmered with vegetables, garlic, rosemary, and olive oil.",
+              "prepTime": "15 mins",
+              "cookTime": "1 hr 30 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "cacciucco",
               "name": "Cacciucco",
-              "description": "A spicy Livornese seafood stew where five types of fish and shellfish cook down in tomatoes and red wine.",
+              "description": "A hearty Tuscan seafood stew with tomato, garlic, herbs, and toasted bread.",
               "prepTime": "25 mins",
-              "cookTime": "1 hr",
-              "difficulty": "Hard",
-              "servings": 6
+              "cookTime": "1 hr 10 mins",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "busecca",
               "name": "Busecca",
-              "description": "A Milanese tripe stew slow-cooked with beans, tomatoes, and vegetables in a deeply savory broth.",
-              "prepTime": "20 mins",
-              "cookTime": "2 hrs",
-              "difficulty": "Hard",
-              "servings": 4
+              "description": "A hearty Lombard-style soup of tender beef tripe, borlotti beans, and vegetables in a savory tomato broth.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr 30 mins",
+              "difficulty": "Medium",
+              "servings": 6
             }
           ]
         },
@@ -791,62 +791,62 @@
             {
               "slug": "arancini",
               "name": "Arancini",
-              "description": "Golden fried Sicilian rice balls stuffed with ragù, mozzarella, and peas in a crispy breadcrumb shell.",
-              "prepTime": "30 mins",
-              "cookTime": "25 mins",
+              "description": "Crisp, golden Sicilian rice balls filled with mozzarella and peas.",
+              "prepTime": "35 mins",
+              "cookTime": "35 mins",
               "difficulty": "Medium",
-              "servings": 12
+              "servings": 4
             },
             {
               "slug": "suppli",
               "name": "Supplì",
-              "description": "Roman fried rice croquettes filled with gooey mozzarella and tomato sauce, crispier than their Sicilian cousin.",
-              "prepTime": "20 mins",
-              "cookTime": "20 mins",
+              "description": "Crisp Roman-style rice croquettes filled with tomato, halal beef, and melting mozzarella.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr 15 mins",
               "difficulty": "Medium",
-              "servings": 10
+              "servings": 4
             },
             {
               "slug": "pizza-al-taglio",
               "name": "Pizza al Taglio",
-              "description": "Roman-style rectangular pizza baked in sheet pans with a thick, airy crust and endless topping combinations.",
-              "prepTime": "20 mins",
-              "cookTime": "25 mins",
+              "description": "A crisp-edged, airy Italian tray pizza topped with tomato, mozzarella, and basil.",
+              "prepTime": "25 mins",
+              "cookTime": "20 mins",
               "difficulty": "Medium",
-              "servings": 8
+              "servings": 6
             },
             {
               "slug": "piadina",
               "name": "Piadina Romagnola",
-              "description": "A thin flatbread from Romagna cooked on a griddle and filled with prosciutto, soft cheese, and arugula.",
-              "prepTime": "15 mins",
-              "cookTime": "10 mins",
+              "description": "A soft, thin Italian flatbread cooked on a hot griddle and served plain or filled with your choice of savory ingredients.",
+              "prepTime": "20 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
-              "servings": 4
+              "servings": 6
             },
             {
               "slug": "focaccia",
               "name": "Focaccia Genovese",
-              "description": "Pillowy olive oil flatbread dimpled by hand and sprinkled with coarse sea salt and fresh rosemary.",
-              "prepTime": "20 mins",
-              "cookTime": "25 mins",
-              "difficulty": "Easy",
+              "description": "A soft, olive-oil-rich Ligurian flatbread topped with crisp salt and characteristic dimples.",
+              "prepTime": "2 hrs 30 mins",
+              "cookTime": "20 mins",
+              "difficulty": "Medium",
               "servings": 8
             },
             {
-              "slug": "porchetta-sandwich",
-              "name": "Porchetta Sandwich",
-              "description": "Thinly sliced herb-roasted pork belly and loin stuffed into a crusty roll drizzled with cooking juices.",
-              "prepTime": "5 mins",
-              "cookTime": "0 mins",
-              "difficulty": "Easy",
-              "servings": 2
+              "slug": "panino-arrosto-manzo",
+              "name": "Panino con Arrosto di Manzo (Roast Beef Panino)",
+              "description": "Tender slices of herb-roasted beef are layered with peppery arugula, provolone, and parsley-caper sauce in a crusty Italian roll.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr 15 mins",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "calzone",
               "name": "Calzone",
-              "description": "A folded pizza pocket stuffed with ricotta, salami, and mozzarella, baked or fried until golden and puffed.",
-              "prepTime": "20 mins",
+              "description": "A golden folded Italian dough pocket filled with creamy ricotta, mozzarella, tomato, and fresh basil.",
+              "prepTime": "25 mins",
               "cookTime": "20 mins",
               "difficulty": "Medium",
               "servings": 4
@@ -854,7 +854,7 @@
             {
               "slug": "tigelle",
               "name": "Tigelle",
-              "description": "Small round Emilian bread discs cooked in a tigelliera and split open to fill with cured meats and cheese.",
+              "description": "Soft, round Italian breads with a lightly crisp exterior, traditionally served warm and split for filling.",
               "prepTime": "25 mins",
               "cookTime": "20 mins",
               "difficulty": "Medium",
@@ -863,20 +863,20 @@
             {
               "slug": "tramezzino",
               "name": "Tramezzino",
-              "description": "Triangular crustless white bread sandwiches layered with tuna, egg, or vegetables in classic Italian bar style.",
-              "prepTime": "10 mins",
-              "cookTime": "0 mins",
+              "description": "Soft, crustless white bread filled with creamy tuna, egg, tomato and crisp lettuce makes this Italian street-food sandwich.",
+              "prepTime": "15 mins",
+              "cookTime": "10 mins",
               "difficulty": "Easy",
-              "servings": 4
+              "servings": 2
             },
             {
               "slug": "bombolone",
               "name": "Bombolone",
-              "description": "Fluffy Italian filled doughnuts piped full of vanilla custard cream and rolled in granulated sugar.",
-              "prepTime": "20 mins",
-              "cookTime": "20 mins",
+              "description": "Soft, sugar-coated Italian doughnuts filled with smooth vanilla pastry cream.",
+              "prepTime": "40 mins",
+              "cookTime": "25 mins",
               "difficulty": "Medium",
-              "servings": 10
+              "servings": 8
             }
           ]
         },
@@ -887,19 +887,19 @@
             {
               "slug": "tiramisu",
               "name": "Tiramisù",
-              "description": "Classic Italian dessert of espresso-soaked ladyfingers layered with mascarpone cream and dusted with cocoa powder.",
-              "prepTime": "30 mins",
-              "cookTime": "0 mins",
+              "description": "Layers of coffee-dipped savoiardi and creamy mascarpone are finished with a dusting of cocoa.",
+              "prepTime": "25 mins",
+              "cookTime": "10 mins",
               "difficulty": "Medium",
               "servings": 8
             },
             {
               "slug": "cannoli",
               "name": "Cannoli Siciliani",
-              "description": "Crispy fried pastry tubes filled with sweet sheep's milk ricotta, chocolate chips, and candied orange peel.",
-              "prepTime": "30 mins",
-              "cookTime": "20 mins",
-              "difficulty": "Hard",
+              "description": "Crisp, lightly spiced pastry shells are filled with sweet sheep’s milk ricotta and finished with chocolate and candied orange peel.",
+              "prepTime": "40 mins",
+              "cookTime": "25 mins",
+              "difficulty": "Medium",
               "servings": 12
             },
             {
@@ -914,63 +914,63 @@
             {
               "slug": "sfogliatelle",
               "name": "Sfogliatelle",
-              "description": "Neapolitan shell-shaped pastries with hundreds of flaky layers filled with ricotta, semolina, and candied citrus.",
-              "prepTime": "60 mins",
-              "cookTime": "25 mins",
+              "description": "Crisp, layered pastry shells filled with a sweet ricotta and semolina mixture scented with citrus and cinnamon.",
+              "prepTime": "1 hr 30 mins",
+              "cookTime": "30 mins",
               "difficulty": "Hard",
               "servings": 12
             },
             {
               "slug": "zeppole",
               "name": "Zeppole di San Giuseppe",
-              "description": "Light choux pastry fritters deep-fried or baked and topped with custard cream and a glossy amarena cherry.",
-              "prepTime": "30 mins",
-              "cookTime": "25 mins",
+              "description": "Crisp choux pastry rings are filled with vanilla pastry cream and topped with glossy sour cherries.",
+              "prepTime": "35 mins",
+              "cookTime": "35 mins",
               "difficulty": "Medium",
-              "servings": 10
+              "servings": 8
             },
             {
               "slug": "cantucci-biscotti",
               "name": "Cantucci Biscotti",
-              "description": "Twice-baked crunchy almond biscuits from Prato, traditionally dunked in Vin Santo dessert wine.",
+              "description": "Crunchy twice-baked almond biscuits with a lightly sweet, citrus-scented dough.",
               "prepTime": "20 mins",
-              "cookTime": "35 mins",
-              "difficulty": "Easy",
+              "cookTime": "50 mins",
+              "difficulty": "Medium",
               "servings": 24
             },
             {
               "slug": "torta-della-nonna",
               "name": "Torta della Nonna",
-              "description": "Grandmother's tart of tender shortcrust pastry filled with lemon pastry cream and topped with pine nuts.",
-              "prepTime": "30 mins",
-              "cookTime": "35 mins",
+              "description": "A crisp, buttery pastry tart filled with smooth vanilla-lemon custard and topped with pine nuts and powdered sugar.",
+              "prepTime": "35 mins",
+              "cookTime": "50 mins",
               "difficulty": "Medium",
               "servings": 8
             },
             {
               "slug": "cassata",
               "name": "Cassata Siciliana",
-              "description": "A festive Sicilian sponge cake soaked in liqueur and filled with sweetened ricotta, marzipan, and candied fruits.",
-              "prepTime": "60 mins",
-              "cookTime": "30 mins",
+              "description": "A layered sponge cake filled with sweetened sheep’s-milk ricotta, candied fruit, and chocolate, then covered with almond paste and sugar icing.",
+              "prepTime": "45 mins",
+              "cookTime": "25 mins",
               "difficulty": "Hard",
-              "servings": 12
+              "servings": 10
             },
             {
               "slug": "affogato",
               "name": "Affogato al Caffè",
-              "description": "A scoop of vanilla gelato 'drowned' in a shot of hot espresso, the perfect intersection of dessert and coffee.",
+              "description": "Creamy vanilla gelato is topped with freshly brewed hot espresso for a simple Italian dessert.",
               "prepTime": "5 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 2
             },
             {
               "slug": "budino-di-riso",
               "name": "Budino di Riso",
-              "description": "Individual Florentine rice pudding cakes baked in shortcrust pastry shells with lemon zest and vanilla.",
-              "prepTime": "20 mins",
-              "cookTime": "35 mins",
+              "description": "Tender shortcrust pastry cups filled with creamy rice pudding scented with lemon and vanilla.",
+              "prepTime": "35 mins",
+              "cookTime": "1 hr 10 mins",
               "difficulty": "Medium",
               "servings": 8
             }
@@ -992,11 +992,11 @@
             {
               "slug": "cappuccino",
               "name": "Cappuccino with Brioche",
-              "description": "Velvety steamed milk and espresso in classic proportions, paired with a warm buttery Sicilian brioche col tuppo.",
-              "prepTime": "5 mins",
-              "cookTime": "5 mins",
-              "difficulty": "Easy",
-              "servings": 1
+              "description": "Soft, buttery brioche rolls are served warm with espresso topped with steamed, foamed milk.",
+              "prepTime": "30 mins",
+              "cookTime": "18 mins",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "fette-biscottate",
@@ -1010,26 +1010,26 @@
             {
               "slug": "brioche-col-tuppo",
               "name": "Brioche col Tuppo",
-              "description": "A fluffy Sicilian brioche with its characteristic top-knot, best split open and filled with granita.",
+              "description": "Soft, lightly sweet Sicilian brioche buns with a small rounded piece of dough on top.",
               "prepTime": "30 mins",
-              "cookTime": "25 mins",
-              "difficulty": "Hard",
+              "cookTime": "20 mins",
+              "difficulty": "Medium",
               "servings": 8
             },
             {
               "slug": "ciambella",
               "name": "Ciambella",
-              "description": "A classic Italian ring cake flavored with lemon zest and vanilla, simple and light for the morning table.",
+              "description": "A soft, ring-shaped Italian breakfast cake flavored with lemon and vanilla.",
               "prepTime": "20 mins",
-              "cookTime": "35 mins",
+              "cookTime": "40 mins",
               "difficulty": "Easy",
-              "servings": 8
+              "servings": 10
             },
             {
               "slug": "crostata-di-marmellata",
               "name": "Crostata di Marmellata",
-              "description": "A rustic Italian lattice jam tart made with crumbly pasta frolla and filled with thick apricot or cherry jam.",
-              "prepTime": "20 mins",
+              "description": "A buttery Italian tart with a tender shortcrust pastry base, fruit jam filling, and a golden lattice top.",
+              "prepTime": "25 mins",
               "cookTime": "35 mins",
               "difficulty": "Easy",
               "servings": 8
@@ -1037,26 +1037,26 @@
             {
               "slug": "bombolone-alla-crema",
               "name": "Bombolone alla Crema",
-              "description": "Pillowy sugar-coated fried doughnuts stuffed with silky pastry cream, a classic Italian bar breakfast.",
-              "prepTime": "20 mins",
-              "cookTime": "20 mins",
+              "description": "Soft, golden Italian doughnuts filled with silky vanilla pastry cream and finished with a coating of sugar.",
+              "prepTime": "35 mins",
+              "cookTime": "1 hr 15 mins",
               "difficulty": "Medium",
-              "servings": 8
+              "servings": 10
             },
             {
-              "slug": "toast-al-prosciutto",
-              "name": "Toast al Prosciutto e Formaggio",
-              "description": "A golden toasted sandwich of prosciutto cotto and melted cheese, a quick and satisfying Italian bar breakfast.",
-              "prepTime": "5 mins",
-              "cookTime": "5 mins",
+              "slug": "toast-bresaola",
+              "name": "Toast con Bresaola e Formaggio",
+              "description": "Crisp golden bread filled with halal beef bresaola and melted mozzarella.",
+              "prepTime": "10 mins",
+              "cookTime": "8 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 2
             },
             {
               "slug": "yogurt-con-miele",
               "name": "Yogurt con Miele e Noci",
-              "description": "Creamy Italian yogurt topped with chestnut honey, toasted walnuts, and seasonal fresh fruit.",
-              "prepTime": "5 mins",
+              "description": "Creamy yogurt topped with golden honey, crunchy walnuts, and a delicate touch of cinnamon and citrus.",
+              "prepTime": "10 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 2
@@ -1064,8 +1064,8 @@
             {
               "slug": "macedonia-di-frutta",
               "name": "Macedonia di Frutta",
-              "description": "A refreshing medley of seasonal fresh fruits macerated in lemon juice and a little sugar.",
-              "prepTime": "15 mins",
+              "description": "A refreshing Italian-style fruit salad tossed with lemon juice and a little sugar.",
+              "prepTime": "20 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 4
@@ -1086,46 +1086,46 @@
               "servings": 1
             },
             {
-              "slug": "limoncello",
-              "name": "Limoncello",
-              "description": "A vibrant lemon liqueur from the Amalfi Coast made by steeping lemon zests in pure spirit with sugar syrup.",
-              "prepTime": "20 mins",
-              "cookTime": "0 mins",
+              "slug": "granita-limone",
+              "name": "Granita al Limone",
+              "description": "A bright, icy Italian lemon treat made with fresh lemon juice, sugar, and water.",
+              "prepTime": "15 mins",
+              "cookTime": "5 mins",
               "difficulty": "Easy",
-              "servings": 20
+              "servings": 4
             },
             {
-              "slug": "aperol-spritz",
-              "name": "Aperol Spritz",
-              "description": "Italy's iconic aperitivo of Aperol, Prosecco, and a splash of soda water, served over ice with an orange slice.",
-              "prepTime": "5 mins",
-              "cookTime": "0 mins",
-              "difficulty": "Easy",
-              "servings": 1
-            },
-            {
-              "slug": "bellini",
-              "name": "Bellini",
-              "description": "A Venetian cocktail of white peach purée and Prosecco, invented at Harry's Bar and beloved worldwide.",
-              "prepTime": "5 mins",
+              "slug": "spremuta-arancia",
+              "name": "Spremuta d'Arancia (Fresh Orange Juice)",
+              "description": "Freshly squeezed oranges make a bright, naturally sweet Italian-style juice.",
+              "prepTime": "10 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 2
             },
             {
-              "slug": "negroni",
-              "name": "Negroni",
-              "description": "A bittersweet Florentine cocktail of equal parts gin, Campari, and sweet vermouth, stirred over ice.",
-              "prepTime": "5 mins",
-              "cookTime": "0 mins",
+              "slug": "te-freddo-pesca",
+              "name": "Tè Freddo alla Pesca (Peach Iced Tea)",
+              "description": "A refreshing Italian-style iced tea with ripe peaches, black tea, lemon, and a touch of sweetness.",
+              "prepTime": "10 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 4
             },
             {
-              "slug": "prosecco",
-              "name": "Prosecco",
-              "description": "Light, refreshing Italian sparkling wine from Veneto made with Glera grapes, ideal as an aperitivo.",
-              "prepTime": "2 mins",
+              "slug": "caffe-orzo",
+              "name": "Caffè d'Orzo (Barley Coffee)",
+              "description": "A warm Italian-style drink brewed from roasted barley, served plain or with milk and sugar.",
+              "prepTime": "5 mins",
+              "cookTime": "10 mins",
+              "difficulty": "Easy",
+              "servings": 2
+            },
+            {
+              "slug": "spremuta-melograno",
+              "name": "Spremuta di Melograno (Fresh Pomegranate Juice)",
+              "description": "Freshly pressed pomegranate juice with optional lemon and honey for a bright, lightly sweet drink.",
+              "prepTime": "20 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 4
@@ -1133,38 +1133,38 @@
             {
               "slug": "aranciata",
               "name": "Aranciata",
-              "description": "A sparkling Italian blood orange soda with a bittersweet citrus flavor, popular from Sicilian orange groves.",
-              "prepTime": "5 mins",
+              "description": "A refreshing Italian-style orange drink made with fresh orange juice, a little lemon, and sparkling water.",
+              "prepTime": "15 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "caffe-macchiato",
               "name": "Caffè Macchiato",
-              "description": "An espresso shot 'stained' with a small dollop of warm foamed milk, a staple of Italian morning bars.",
-              "prepTime": "3 mins",
-              "cookTime": "0 mins",
+              "description": "A shot of espresso marked with a small spoonful of warm, foamed milk.",
+              "prepTime": "5 mins",
+              "cookTime": "2 mins",
               "difficulty": "Easy",
               "servings": 1
             },
             {
-              "slug": "grappa",
-              "name": "Grappa",
-              "description": "A potent Italian pomace brandy distilled from grape skins and seeds, traditionally sipped after a meal.",
+              "slug": "cioccolata-calda",
+              "name": "Cioccolata Calda (Italian Hot Chocolate)",
+              "description": "A rich, velvety Italian hot chocolate thickened with dark chocolate and a little cornstarch.",
               "prepTime": "5 mins",
-              "cookTime": "0 mins",
+              "cookTime": "10 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "chinotto",
               "name": "Chinotto",
-              "description": "A dark, bittersweet Italian soft drink made from chinotto citrus fruit, popular as a non-alcoholic aperitivo.",
-              "prepTime": "3 mins",
-              "cookTime": "0 mins",
-              "difficulty": "Easy",
-              "servings": 2
+              "description": "A bittersweet Italian citrus soda made with chinotto fruit syrup and sparkling water.",
+              "prepTime": "20 mins",
+              "cookTime": "15 mins",
+              "difficulty": "Medium",
+              "servings": 6
             }
           ]
         }
@@ -1191,28 +1191,28 @@
               "servings": 4
             },
             {
-              "slug": "tonkatsu",
-              "name": "Tonkatsu",
-              "description": "Thick pork loin cutlets breaded in panko and deep-fried until golden, served with shredded cabbage and tonkatsu sauce.",
-              "prepTime": "15 mins",
+              "slug": "chicken-katsu",
+              "name": "Chicken Katsu",
+              "description": "Crisp, golden chicken cutlets coated in panko and served with a tangy-sweet Japanese-style dipping sauce.",
+              "prepTime": "20 mins",
               "cookTime": "15 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "beef-teriyaki",
               "name": "Beef Teriyaki",
-              "description": "Tender slices of beef glazed in a sweet soy and mirin teriyaki sauce and grilled to a caramelised finish.",
-              "prepTime": "10 mins",
+              "description": "Tender slices of halal beef are seared and coated in a glossy, sweet-and-savory soy glaze.",
+              "prepTime": "15 mins",
               "cookTime": "15 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "yakitori",
               "name": "Yakitori",
-              "description": "Bite-sized pieces of chicken and vegetables threaded on bamboo skewers and grilled over charcoal with tare glaze.",
-              "prepTime": "20 mins",
+              "description": "Tender halal chicken thigh and scallion pieces are grilled on skewers and brushed with a sweet, savory soy glaze.",
+              "prepTime": "25 mins",
               "cookTime": "15 mins",
               "difficulty": "Easy",
               "servings": 4
@@ -1220,25 +1220,25 @@
             {
               "slug": "tempura",
               "name": "Tempura",
-              "description": "Lightly battered and flash-fried prawns and seasonal vegetables served with a delicate dipping broth.",
-              "prepTime": "15 mins",
-              "cookTime": "15 mins",
+              "description": "Crisp, lightly battered shrimp and seasonal vegetables served with a savory dipping sauce.",
+              "prepTime": "25 mins",
+              "cookTime": "20 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "chicken-karaage",
               "name": "Chicken Karaage",
-              "description": "Japanese fried chicken marinated in soy, ginger, and sake, double-fried for an irresistibly crispy crust.",
-              "prepTime": "20 mins",
-              "cookTime": "15 mins",
+              "description": "Juicy pieces of ginger-garlic-marinated halal chicken are coated in potato starch and fried until crisp and golden.",
+              "prepTime": "40 mins",
+              "cookTime": "20 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "gyoza",
               "name": "Gyoza",
-              "description": "Pan-fried Japanese dumplings filled with pork and cabbage, crispy on the bottom and steamed to tender on top.",
+              "description": "Japanese-style pan-fried dumplings filled with seasoned halal chicken, cabbage, ginger, and garlic.",
               "prepTime": "30 mins",
               "cookTime": "15 mins",
               "difficulty": "Medium",
@@ -1247,8 +1247,8 @@
             {
               "slug": "okonomiyaki",
               "name": "Okonomiyaki",
-              "description": "A savory Japanese pancake of shredded cabbage, batter, and your choice of fillings topped with mayo and bonito flakes.",
-              "prepTime": "15 mins",
+              "description": "A savory Japanese cabbage pancake with shrimp, topped with a tangy homemade sauce, mayonnaise, dried bonito flakes, and aonori.",
+              "prepTime": "20 mins",
               "cookTime": "20 mins",
               "difficulty": "Medium",
               "servings": 2
@@ -1256,18 +1256,18 @@
             {
               "slug": "shabu-shabu",
               "name": "Shabu-Shabu",
-              "description": "Thinly sliced wagyu beef and vegetables swished briefly through a simmering kombu broth at the table.",
+              "description": "Thinly sliced halal beef and vegetables are briefly cooked in a light kombu broth and served with a tangy citrus-soy dipping sauce.",
               "prepTime": "20 mins",
-              "cookTime": "20 mins",
+              "cookTime": "25 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "unagi-donburi",
               "name": "Unagi Donburi",
-              "description": "Grilled eel lacquered in a rich sweet soy glaze served over a bowl of fluffy steamed rice.",
-              "prepTime": "10 mins",
-              "cookTime": "20 mins",
+              "description": "Grilled freshwater eel glazed with a sweet-savory soy sauce and served over steamed rice.",
+              "prepTime": "15 mins",
+              "cookTime": "30 mins",
               "difficulty": "Medium",
               "servings": 2
             }
@@ -1287,19 +1287,19 @@
               "servings": 4
             },
             {
-              "slug": "tonkotsu-ramen",
-              "name": "Tonkotsu Ramen",
-              "description": "Rich, milky pork bone broth ladled over springy noodles topped with chashu pork, soft-boiled egg, and nori.",
-              "prepTime": "30 mins",
-              "cookTime": "4 hrs",
-              "difficulty": "Hard",
+              "slug": "tori-paitan-ramen",
+              "name": "Tori Paitan Ramen (Creamy Chicken Ramen)",
+              "description": "A rich, cloudy chicken broth served with ramen noodles, tender chicken, and classic Japanese-style toppings.",
+              "prepTime": "25 mins",
+              "cookTime": "3 hrs",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "shoyu-ramen",
               "name": "Shoyu Ramen",
-              "description": "A clear, amber soy-seasoned chicken broth served with ramen noodles, bamboo shoots, and tender chashu.",
-              "prepTime": "20 mins",
+              "description": "A savory bowl of soy-seasoned chicken broth with ramen noodles, tender chicken, and classic toppings.",
+              "prepTime": "25 mins",
               "cookTime": "1 hr 30 mins",
               "difficulty": "Medium",
               "servings": 4
@@ -1307,27 +1307,27 @@
             {
               "slug": "udon-soup",
               "name": "Udon Noodle Soup",
-              "description": "Thick, chewy wheat udon noodles in a golden dashi, soy, and mirin broth topped with tempura or fish cake.",
-              "prepTime": "10 mins",
-              "cookTime": "20 mins",
+              "description": "Thick udon noodles are served in a savory kombu and bonito broth with scallions and fish cake.",
+              "prepTime": "15 mins",
+              "cookTime": "25 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "soba-soup",
               "name": "Soba Noodle Soup",
-              "description": "Earthy buckwheat soba noodles served hot in a subtly smoky tsuyu broth with nori and a sprinkle of wasabi.",
-              "prepTime": "10 mins",
-              "cookTime": "15 mins",
-              "difficulty": "Easy",
+              "description": "Buckwheat soba noodles are served in a savory kombu and bonito broth with scallions and shiitake mushrooms.",
+              "prepTime": "15 mins",
+              "cookTime": "25 mins",
+              "difficulty": "Medium",
               "servings": 2
             },
             {
               "slug": "chawanmushi",
               "name": "Chawanmushi",
-              "description": "Silky steamed egg custard infused with dashi and concealing morsels of shrimp, chicken, and ginkgo nuts.",
-              "prepTime": "15 mins",
-              "cookTime": "20 mins",
+              "description": "A delicate Japanese steamed egg custard with halal chicken, shrimp, shiitake mushrooms, and savory dashi.",
+              "prepTime": "20 mins",
+              "cookTime": "25 mins",
               "difficulty": "Medium",
               "servings": 4
             },
@@ -1341,27 +1341,27 @@
               "servings": 6
             },
             {
-              "slug": "tonjiru",
-              "name": "Tonjiru",
-              "description": "A hearty miso soup loaded with pork belly, root vegetables, and burdock for a deeply warming Japanese meal.",
-              "prepTime": "15 mins",
-              "cookTime": "25 mins",
-              "difficulty": "Easy",
+              "slug": "torijiru",
+              "name": "Torijiru (Chicken Miso Soup)",
+              "description": "A hearty Japanese soup of halal chicken, root vegetables, and miso in a savory kombu and bonito broth.",
+              "prepTime": "20 mins",
+              "cookTime": "35 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "ozoni",
               "name": "Ozoni",
-              "description": "A celebratory New Year soup of clear or miso broth with mochi rice cakes, vegetables, and seasonal garnishes.",
-              "prepTime": "15 mins",
-              "cookTime": "20 mins",
-              "difficulty": "Easy",
+              "description": "A comforting Japanese soup of toasted mochi, halal chicken, and vegetables in a clear kombu and bonito broth.",
+              "prepTime": "20 mins",
+              "cookTime": "35 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "sukiyaki",
               "name": "Sukiyaki",
-              "description": "Thinly sliced beef and tofu simmered in a sweet soy and mirin broth, dipped in raw beaten egg before eating.",
+              "description": "Thinly sliced halal beef simmers with tofu, mushrooms, vegetables, and noodles in a sweet-savory Japanese-style broth.",
               "prepTime": "20 mins",
               "cookTime": "25 mins",
               "difficulty": "Medium",
@@ -1394,29 +1394,29 @@
             {
               "slug": "yakisoba",
               "name": "Yakisoba",
-              "description": "Stir-fried buckwheat noodles tossed with pork, cabbage, and a tangy Worcester-based sauce, topped with pickled ginger.",
-              "prepTime": "10 mins",
-              "cookTime": "10 mins",
+              "description": "Stir-fried wheat noodles with halal chicken, crisp vegetables, and a savory-sweet sauce.",
+              "prepTime": "20 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 3
             },
             {
               "slug": "onigiri",
               "name": "Onigiri",
-              "description": "Triangular or round seasoned rice balls wrapped in nori and filled with tuna mayo, salmon, or pickled plum.",
-              "prepTime": "15 mins",
-              "cookTime": "0 mins",
+              "description": "Japanese rice balls filled with lightly salted salmon and wrapped in crisp nori.",
+              "prepTime": "20 mins",
+              "cookTime": "25 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "japanese-crepe",
               "name": "Japanese Harajuku Crepe",
-              "description": "A thin, freshly made crepe rolled into a cone and stuffed with whipped cream, fresh strawberries, and custard.",
-              "prepTime": "10 mins",
-              "cookTime": "5 mins",
-              "difficulty": "Easy",
-              "servings": 2
+              "description": "A thin, soft crepe filled with whipped vanilla cream, fresh fruit, and chocolate sauce, then folded into a cone.",
+              "prepTime": "35 mins",
+              "cookTime": "15 mins",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "ikayaki",
@@ -1430,26 +1430,26 @@
             {
               "slug": "dango",
               "name": "Mitarashi Dango",
-              "description": "Chewy mochi rice dumplings on a skewer glazed with a sweet soy mitarashi sauce and lightly torched.",
-              "prepTime": "20 mins",
-              "cookTime": "10 mins",
+              "description": "Chewy rice dumplings are skewered, lightly toasted, and coated in a glossy sweet soy glaze.",
+              "prepTime": "25 mins",
+              "cookTime": "15 mins",
               "difficulty": "Medium",
-              "servings": 6
+              "servings": 4
             },
             {
               "slug": "senbei",
               "name": "Senbei",
-              "description": "Traditional Japanese rice crackers baked and brushed with soy sauce, sesame, or nori for a savory crunch.",
-              "prepTime": "10 mins",
-              "cookTime": "20 mins",
+              "description": "Crisp Japanese rice crackers lightly seasoned with soy sauce and sesame.",
+              "prepTime": "25 mins",
+              "cookTime": "45 mins",
               "difficulty": "Medium",
-              "servings": 10
+              "servings": 12
             },
             {
               "slug": "melon-pan",
               "name": "Melon Pan",
-              "description": "Fluffy soft-centered Japanese sweet bread encased in a thin, crisp cookie crust with a distinctive grid pattern.",
-              "prepTime": "30 mins",
+              "description": "Soft, lightly sweet Japanese buns are wrapped in a crisp cookie layer and scored in a melon-like pattern.",
+              "prepTime": "1 hr 45 mins",
               "cookTime": "15 mins",
               "difficulty": "Medium",
               "servings": 8
@@ -1457,11 +1457,11 @@
             {
               "slug": "karaage-sandwich",
               "name": "Karaage Sandwich",
-              "description": "Crispy Japanese fried chicken nestled in a pillowy milk bread bun with shredded cabbage and Japanese mayo.",
-              "prepTime": "20 mins",
-              "cookTime": "15 mins",
+              "description": "Crispy ginger-and-garlic marinated halal chicken thighs are tucked into soft rolls with shredded cabbage and creamy mayonnaise.",
+              "prepTime": "25 mins",
+              "cookTime": "20 mins",
               "difficulty": "Medium",
-              "servings": 2
+              "servings": 4
             }
           ]
         },
@@ -1472,17 +1472,17 @@
             {
               "slug": "mochi",
               "name": "Mochi Ice Cream",
-              "description": "Soft, pounded glutinous rice dough wrapped around a ball of ice cream in flavors like matcha, strawberry, and red bean.",
-              "prepTime": "20 mins",
-              "cookTime": "10 mins",
+              "description": "Soft, chewy rice-dough wrappers surround creamy vanilla ice cream for a chilled Japanese-inspired dessert.",
+              "prepTime": "30 mins",
+              "cookTime": "2 mins",
               "difficulty": "Medium",
               "servings": 8
             },
             {
               "slug": "dorayaki",
               "name": "Dorayaki",
-              "description": "Two fluffy honey pancakes sandwiched together with a generous filling of sweet azuki red bean paste.",
-              "prepTime": "15 mins",
+              "description": "Soft, lightly sweet Japanese pancakes sandwich a smooth red bean paste filling.",
+              "prepTime": "20 mins",
               "cookTime": "20 mins",
               "difficulty": "Easy",
               "servings": 6
@@ -1508,7 +1508,7 @@
             {
               "slug": "anmitsu",
               "name": "Anmitsu",
-              "description": "A classic Japanese dessert bowl of agar jelly cubes, red bean paste, mochi, and fruit drizzled with kuromitsu syrup.",
+              "description": "A Japanese dessert of chilled agar cubes served with sweet red bean paste, fruit, peas, and dark brown sugar syrup.",
               "prepTime": "20 mins",
               "cookTime": "10 mins",
               "difficulty": "Easy",
@@ -1517,27 +1517,27 @@
             {
               "slug": "kakigori",
               "name": "Kakigori",
-              "description": "Finely shaved ice mounded in a bowl and drenched with flavored syrups like matcha, strawberry, or condensed milk.",
-              "prepTime": "10 mins",
-              "cookTime": "0 mins",
+              "description": "Finely shaved ice is topped with matcha syrup, sweet strawberries, sweetened azuki beans, and condensed milk.",
+              "prepTime": "20 mins",
+              "cookTime": "5 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "japanese-cheesecake",
               "name": "Japanese Cotton Cheesecake",
-              "description": "An impossibly light, soufflé-textured cheesecake that jiggles like a cloud with a delicate cream cheese flavor.",
-              "prepTime": "30 mins",
-              "cookTime": "1 hr",
-              "difficulty": "Hard",
+              "description": "A light, softly textured cheesecake with a delicate sweetness and gentle tang.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr 15 mins",
+              "difficulty": "Medium",
               "servings": 8
             },
             {
               "slug": "castella",
               "name": "Castella",
-              "description": "A moist, honey-flavored sponge cake with Portuguese origins perfected over centuries in Nagasaki, Japan.",
-              "prepTime": "20 mins",
-              "cookTime": "50 mins",
+              "description": "A soft, fine-crumbed Japanese sponge cake sweetened with honey.",
+              "prepTime": "25 mins",
+              "cookTime": "55 mins",
               "difficulty": "Medium",
               "servings": 8
             },
@@ -1568,8 +1568,8 @@
             {
               "slug": "tamagoyaki",
               "name": "Tamagoyaki",
-              "description": "A rolled Japanese omelette seasoned with dashi, mirin, and soy, cooked layer by layer into a sweet, custardy log.",
-              "prepTime": "5 mins",
+              "description": "A tender Japanese rolled omelet seasoned with dashi, soy sauce, and a touch of sugar.",
+              "prepTime": "10 mins",
               "cookTime": "10 mins",
               "difficulty": "Medium",
               "servings": 2
@@ -1577,20 +1577,20 @@
             {
               "slug": "natto-gohan",
               "name": "Natto Gohan",
-              "description": "Sticky fermented soybeans mixed with mustard and soy sauce served over steamed rice for a pungent, nourishing start.",
+              "description": "Warm Japanese rice topped with savory fermented soybeans and simple traditional garnishes.",
               "prepTime": "5 mins",
-              "cookTime": "0 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 2
             },
             {
               "slug": "tamago-kake-gohan",
               "name": "Tamago Kake Gohan",
-              "description": "Hot steamed rice topped with a raw egg and a dash of soy sauce stirred together for Japan's simplest comfort breakfast.",
-              "prepTime": "2 mins",
-              "cookTime": "0 mins",
+              "description": "Warm Japanese short-grain rice is topped with a pasteurized egg, soy sauce, and simple savory garnishes.",
+              "prepTime": "5 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 2
             },
             {
               "slug": "ochazuke",
@@ -1604,18 +1604,18 @@
             {
               "slug": "okayu",
               "name": "Okayu",
-              "description": "Gentle Japanese rice porridge simmered until silky soft, topped with pickled plum, sesame, and spring onion.",
-              "prepTime": "5 mins",
-              "cookTime": "30 mins",
+              "description": "A gentle Japanese rice porridge simmered until soft and creamy, served with simple savory toppings.",
+              "prepTime": "10 mins",
+              "cookTime": "50 mins",
               "difficulty": "Easy",
               "servings": 2
             },
             {
               "slug": "grilled-salmon-breakfast",
               "name": "Grilled Salmon",
-              "description": "Salted salmon fillet grilled until the skin crisps, the cornerstone of a traditional Japanese breakfast set.",
-              "prepTime": "5 mins",
-              "cookTime": "10 mins",
+              "description": "Japanese-style salt-grilled salmon served with steamed rice and freshly grated daikon.",
+              "prepTime": "30 mins",
+              "cookTime": "25 mins",
               "difficulty": "Easy",
               "servings": 2
             },
@@ -1631,8 +1631,8 @@
             {
               "slug": "tsukemono",
               "name": "Tsukemono",
-              "description": "An array of Japanese pickled vegetables—cucumber, daikon, and plum—that cleanse the palate at breakfast.",
-              "prepTime": "10 mins",
+              "description": "A crisp Japanese-style pickle of cucumber, daikon, and cabbage seasoned with salt, kombu, ginger, and chili.",
+              "prepTime": "20 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 4
@@ -1640,18 +1640,18 @@
             {
               "slug": "tofu-breakfast-bowl",
               "name": "Tofu Breakfast Bowl",
-              "description": "Silken tofu served cold with katsuobushi, grated ginger, and a drizzle of soy sauce for a light morning meal.",
-              "prepTime": "5 mins",
-              "cookTime": "0 mins",
+              "description": "A Japanese-inspired breakfast bowl of warm rice, savory tofu, edamame, and crisp vegetables topped with sesame and nori.",
+              "prepTime": "15 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 2
             },
             {
               "slug": "japanese-rice-set",
               "name": "Japanese Rice Set",
-              "description": "The classic ichiju-sansai breakfast of steamed rice, miso soup, grilled fish, pickles, and simmered vegetables.",
+              "description": "A Japanese-style breakfast of steamed rice served with grilled salmon, rolled omelet, and tofu-and-seaweed soup.",
               "prepTime": "20 mins",
-              "cookTime": "20 mins",
+              "cookTime": "35 mins",
               "difficulty": "Medium",
               "servings": 2
             }
@@ -1671,18 +1671,18 @@
               "servings": 1
             },
             {
-              "slug": "sake",
-              "name": "Sake",
-              "description": "Japanese fermented rice wine with a clean, nuanced flavor enjoyed warm or chilled depending on the grade.",
-              "prepTime": "5 mins",
-              "cookTime": "5 mins",
+              "slug": "yuzu-cha",
+              "name": "Yuzu-cha (Yuzu Honey Tea)",
+              "description": "A bright, fragrant yuzu preserve sweetened with honey and stirred into hot water for a warming citrus drink.",
+              "prepTime": "25 mins",
+              "cookTime": "0 mins",
               "difficulty": "Easy",
-              "servings": 4
+              "servings": 8
             },
             {
               "slug": "japanese-green-tea",
               "name": "Japanese Green Tea",
-              "description": "Loose-leaf sencha or gyokuro steeped at precise temperatures to bring out a grassy, umami-rich sweetness.",
+              "description": "A refreshing Japanese-style iced sencha with a clean, gently grassy flavor.",
               "prepTime": "5 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
@@ -1691,25 +1691,25 @@
             {
               "slug": "ramune",
               "name": "Ramune",
-              "description": "A beloved Japanese marble-bottle soda with a sweet, fizzy flavor in original or lychee and melon varieties.",
-              "prepTime": "2 mins",
-              "cookTime": "0 mins",
+              "description": "A bright, fizzy Japanese-style lemon-lime soda with a lightly sweet citrus syrup.",
+              "prepTime": "10 mins",
+              "cookTime": "5 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 4
             },
             {
               "slug": "amazake",
-              "name": "Amazake",
-              "description": "A sweet, low-alcohol or alcohol-free fermented rice drink with a warm, creamy consistency served at festivals.",
-              "prepTime": "5 mins",
-              "cookTime": "10 mins",
+              "name": "Amazake (Non-Alcoholic Rice Koji Drink)",
+              "description": "A gently sweet Japanese drink made by fermenting cooked rice with rice koji.",
+              "prepTime": "15 mins",
+              "cookTime": "8 hrs",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "mugicha",
               "name": "Mugicha",
-              "description": "A refreshing roasted barley tea served cold in summer with a pleasantly bitter, toasty aroma.",
+              "description": "Mugicha is a refreshing Japanese drink made by steeping roasted barley in water and serving it chilled or warm.",
               "prepTime": "5 mins",
               "cookTime": "10 mins",
               "difficulty": "Easy",
@@ -1718,38 +1718,38 @@
             {
               "slug": "calpis",
               "name": "Calpis",
-              "description": "A lightly fermented milky soft drink with a subtle lactic tartness, diluted with water or soda and served chilled.",
-              "prepTime": "2 mins",
-              "cookTime": "0 mins",
-              "difficulty": "Easy",
-              "servings": 2
-            },
-            {
-              "slug": "umeshu",
-              "name": "Umeshu",
-              "description": "Japanese plum wine made from unripe ume steeped in shochu and sugar, sweet, tart, and deeply fragrant.",
+              "description": "A sweet, tangy Japanese-style fermented milk drink served diluted and chilled.",
               "prepTime": "10 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
+              "slug": "ume-juice",
+              "name": "Ume Juice (Japanese Plum Drink)",
+              "description": "A sweet-tart Japanese drink made by steeping green ume plums with rock sugar and diluting the resulting syrup with water.",
+              "prepTime": "25 mins",
+              "cookTime": "0 mins",
+              "difficulty": "Easy",
+              "servings": 8
+            },
+            {
               "slug": "hojicha",
               "name": "Hojicha",
-              "description": "Roasted green tea with a warm, caramel-like fragrance and low caffeine, perfect as a calming evening drink.",
-              "prepTime": "5 mins",
-              "cookTime": "0 mins",
+              "description": "A gently roasted Japanese green tea brewed with hot water and served plain or with optional milk and sweetness.",
+              "prepTime": "2 mins",
+              "cookTime": "5 mins",
               "difficulty": "Easy",
               "servings": 2
             },
             {
               "slug": "hokkaido-milk",
               "name": "Hokkaido Milk",
-              "description": "Creamy, rich whole milk from Hokkaido dairy farms, revered across Japan for its exceptional sweetness and body.",
-              "prepTime": "2 mins",
-              "cookTime": "0 mins",
+              "description": "A rich, lightly sweetened milk drink made with whole milk, cream, and milk powder.",
+              "prepTime": "5 mins",
+              "cookTime": "5 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 4
             }
           ]
         }
@@ -2353,48 +2353,48 @@
           "recipes": [
             {
               "slug": "tacos-al-pastor",
-              "name": "Tacos al Pastor",
-              "description": "Pork marinated in dried chilies and achiote, shaved from a vertical spit onto corn tortillas with pineapple and onion.",
-              "prepTime": "30 mins",
-              "cookTime": "20 mins",
-              "difficulty": "Hard",
-              "servings": 6
+              "name": "Chicken Tacos al Pastor",
+              "description": "Juicy, chile-marinated halal chicken thighs are cooked with caramelized pineapple and served in warm tortillas with fresh toppings.",
+              "prepTime": "25 mins",
+              "cookTime": "25 mins",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "mole-negro",
               "name": "Mole Negro",
-              "description": "An Oaxacan masterpiece of over thirty ingredients—dried chilies, chocolate, charred bread, and spices—over turkey.",
-              "prepTime": "60 mins",
-              "cookTime": "3 hrs",
+              "description": "Tender halal chicken is served with a deeply flavored, dark sauce of toasted chiles, spices, nuts, fruit, and chocolate.",
+              "prepTime": "30 mins",
+              "cookTime": "1 hr 30 mins",
               "difficulty": "Hard",
-              "servings": 8
+              "servings": 6
             },
             {
               "slug": "enchiladas",
               "name": "Enchiladas Verdes",
-              "description": "Corn tortillas rolled around chicken, bathed in a bright tomatillo salsa verde and crowned with crema and cheese.",
+              "description": "Corn tortillas filled with tender halal chicken, coated in tangy tomatillo salsa, and finished with crema, queso fresco, and fresh onion.",
               "prepTime": "20 mins",
-              "cookTime": "25 mins",
+              "cookTime": "45 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "chiles-en-nogada",
               "name": "Chiles en Nogada",
-              "description": "Roasted poblano peppers stuffed with a sweet-savory picadillo, draped in walnut cream sauce and pomegranate seeds.",
-              "prepTime": "45 mins",
-              "cookTime": "30 mins",
+              "description": "Roasted poblano chiles are filled with a fragrant beef and fruit picadillo, covered in creamy walnut sauce, and finished with pomegranate and parsley.",
+              "prepTime": "35 mins",
+              "cookTime": "1 hr",
               "difficulty": "Hard",
               "servings": 6
             },
             {
-              "slug": "carnitas",
-              "name": "Carnitas",
-              "description": "Pork shoulder slow-braised in lard until tender, then crisped and pulled for tacos or served with fresh tortillas.",
-              "prepTime": "15 mins",
-              "cookTime": "3 hrs",
+              "slug": "barbacoa-de-borrego",
+              "name": "Barbacoa de Borrego (Slow-Cooked Lamb)",
+              "description": "Halal lamb is slow-cooked with a fragrant chile and spice marinade until tender enough to shred.",
+              "prepTime": "30 mins",
+              "cookTime": "4 hrs",
               "difficulty": "Medium",
-              "servings": 8
+              "servings": 6
             },
             {
               "slug": "tamales",
@@ -2408,38 +2408,38 @@
             {
               "slug": "fish-tacos",
               "name": "Fish Tacos Baja-Style",
-              "description": "Beer-battered white fish in warm corn tortillas topped with cabbage slaw, crema, and a squeeze of lime.",
-              "prepTime": "15 mins",
-              "cookTime": "15 mins",
+              "description": "Crisp battered white fish is tucked into warm corn tortillas with shredded cabbage, lime crema, and fresh salsa.",
+              "prepTime": "25 mins",
+              "cookTime": "20 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "quesadillas",
               "name": "Quesadillas with Huitlacoche",
-              "description": "Crispy griddle-pressed flour tortillas filled with corn truffle, Oaxacan cheese, and epazote herb.",
-              "prepTime": "10 mins",
-              "cookTime": "10 mins",
+              "description": "Corn tortillas are filled with savory huitlacoche, epazote, and melty cheese, then toasted until crisp.",
+              "prepTime": "15 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "carne-asada",
               "name": "Carne Asada",
-              "description": "Skirt steak marinated in citrus, garlic, and spices, grilled over high heat and sliced thin for tacos or burritos.",
-              "prepTime": "15 mins",
+              "description": "Thinly sliced grilled halal beef is marinated with citrus, garlic, cilantro, and spices for a bright, savory main dish.",
+              "prepTime": "20 mins",
               "cookTime": "10 mins",
-              "difficulty": "Easy",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
-              "slug": "cochinita-pibil",
-              "name": "Cochinita Pibil",
-              "description": "A Yucatecan tradition of pork marinated in achiote and bitter orange, wrapped in banana leaves and pit-roasted.",
-              "prepTime": "30 mins",
-              "cookTime": "4 hrs",
-              "difficulty": "Hard",
-              "servings": 8
+              "slug": "pollo-pibil",
+              "name": "Pollo Pibil",
+              "description": "Halal chicken thighs are marinated in achiote, citrus, garlic, and warm spices, then slowly baked in banana leaves until tender.",
+              "prepTime": "20 mins",
+              "cookTime": "1 hr 30 mins",
+              "difficulty": "Medium",
+              "servings": 6
             }
           ]
         },
@@ -2449,38 +2449,38 @@
           "recipes": [
             {
               "slug": "pozole",
-              "name": "Pozole Rojo",
-              "description": "A festive Guerreran soup of pork and hominy in a deep red guajillo and ancho chili broth, topped with cabbage and radish.",
-              "prepTime": "30 mins",
-              "cookTime": "2 hrs",
+              "name": "Pozole Rojo de Pollo",
+              "description": "A hearty Mexican soup of tender halal chicken, hominy, and dried chile broth, served with crisp, fresh toppings.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr 15 mins",
               "difficulty": "Medium",
-              "servings": 8
+              "servings": 6
             },
             {
               "slug": "menudo",
               "name": "Menudo",
-              "description": "A bold, slow-simmered tripe stew in a dried red chili broth with hominy, oregano, and a splash of lime.",
+              "description": "A hearty Mexican soup of tender beef tripe and hominy in a rich red chile broth, served with fresh garnishes.",
               "prepTime": "30 mins",
-              "cookTime": "4 hrs",
-              "difficulty": "Hard",
-              "servings": 8
+              "cookTime": "3 hrs 30 mins",
+              "difficulty": "Medium",
+              "servings": 6
             },
             {
               "slug": "sopa-de-lima",
               "name": "Sopa de Lima",
-              "description": "A Yucatecan chicken broth brightened with charred sweet limes and garnished with crispy tortilla strips.",
-              "prepTime": "15 mins",
-              "cookTime": "40 mins",
-              "difficulty": "Easy",
+              "description": "A fragrant Yucatecan chicken soup with citrus, tomato, herbs, and crisp tortilla strips.",
+              "prepTime": "20 mins",
+              "cookTime": "1 hr",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "caldo-de-res",
               "name": "Caldo de Res",
-              "description": "A hearty Mexican beef and vegetable broth with corn on the cob, chayote, and a squeeze of fresh lime.",
-              "prepTime": "20 mins",
-              "cookTime": "2 hrs",
-              "difficulty": "Easy",
+              "description": "A hearty Mexican beef soup with bone-in beef, corn, and tender vegetables in a savory broth.",
+              "prepTime": "25 mins",
+              "cookTime": "2 hrs 15 mins",
+              "difficulty": "Medium",
               "servings": 6
             },
             {
@@ -2495,44 +2495,44 @@
             {
               "slug": "sopa-azteca",
               "name": "Sopa Azteca",
-              "description": "Tortilla soup of crispy fried strips in a smoky tomato-pasilla broth with avocado, sour cream, and cheese.",
-              "prepTime": "15 mins",
-              "cookTime": "30 mins",
-              "difficulty": "Easy",
+              "description": "A rich tomato and chile soup served with crisp tortilla strips, shredded chicken, avocado, and queso fresco.",
+              "prepTime": "20 mins",
+              "cookTime": "45 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "caldo-tlalpeno",
               "name": "Caldo Tlalpeño",
-              "description": "A smoky Mexico City soup of chicken, chickpeas, and chipotle, finished with fresh avocado and lime.",
-              "prepTime": "15 mins",
-              "cookTime": "45 mins",
-              "difficulty": "Easy",
-              "servings": 4
+              "description": "A comforting Mexican chicken soup with chickpeas, vegetables, smoky chipotle, and fresh lime.",
+              "prepTime": "20 mins",
+              "cookTime": "1 hr",
+              "difficulty": "Medium",
+              "servings": 6
             },
             {
               "slug": "birria",
               "name": "Birria de Res",
-              "description": "Jalisco-style beef slow-cooked in a dried chili adobo until falling apart, served in its rich consommé broth.",
-              "prepTime": "30 mins",
+              "description": "Tender halal beef simmers in a rich, gently spiced chile broth with tomatoes, garlic, and warm spices.",
+              "prepTime": "25 mins",
               "cookTime": "3 hrs",
-              "difficulty": "Hard",
-              "servings": 8
+              "difficulty": "Medium",
+              "servings": 6
             },
             {
               "slug": "sopa-de-fideo",
               "name": "Sopa de Fideo",
-              "description": "Toasted thin noodles simmered in a tomato and garlic broth, Mexico's quick and comforting weeknight soup.",
+              "description": "Toasted fideo noodles simmered in a savory tomato, garlic, and halal chicken stock broth.",
               "prepTime": "10 mins",
-              "cookTime": "20 mins",
+              "cookTime": "25 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "crema-de-elote",
               "name": "Crema de Elote",
-              "description": "A velvety sweet corn cream soup blended with butter, epazote, and a swirl of crema for a rich autumn bowl.",
-              "prepTime": "10 mins",
+              "description": "A smooth Mexican sweet-corn soup blended with onion, garlic, and cream.",
+              "prepTime": "15 mins",
               "cookTime": "25 mins",
               "difficulty": "Easy",
               "servings": 4
@@ -2546,26 +2546,26 @@
             {
               "slug": "elote",
               "name": "Elote",
-              "description": "Grilled corn on the cob slathered in crema, rolled in cotija cheese, and dusted with chili powder and lime.",
-              "prepTime": "5 mins",
-              "cookTime": "10 mins",
+              "description": "Grilled Mexican street corn coated with creamy mayonnaise, tangy lime, salty cheese, and chili powder.",
+              "prepTime": "10 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "torta",
               "name": "Torta Ahogada",
-              "description": "A birote bread roll stuffed with carnitas and drowned in a fiery tomato and arbol chili sauce from Guadalajara.",
-              "prepTime": "15 mins",
-              "cookTime": "15 mins",
+              "description": "A crusty roll filled with slow-cooked halal beef and beans, drenched in a tangy tomato and chile sauce.",
+              "prepTime": "25 mins",
+              "cookTime": "2 hrs 30 mins",
               "difficulty": "Medium",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "tostadas",
               "name": "Tostadas de Ceviche",
-              "description": "Crispy fried corn tostadas topped with fresh lime-cured fish, avocado, red onion, and a drizzle of hot sauce.",
-              "prepTime": "20 mins",
+              "description": "Fresh white fish cured in lime juice is tossed with tomato, onion, chile, and cilantro, then served on crisp tostadas with avocado.",
+              "prepTime": "35 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 4
@@ -2591,11 +2591,11 @@
             {
               "slug": "gorditas",
               "name": "Gorditas",
-              "description": "Thick stuffed masa cakes split open and filled with beans, cheese, chicharrón, or salsa for a hearty street bite.",
-              "prepTime": "20 mins",
-              "cookTime": "15 mins",
+              "description": "Thick corn masa cakes are griddled until cooked, split open, and filled with creamy beans, queso fresco, and salsa.",
+              "prepTime": "25 mins",
+              "cookTime": "20 mins",
               "difficulty": "Medium",
-              "servings": 6
+              "servings": 8
             },
             {
               "slug": "tlayudas",
@@ -2609,28 +2609,28 @@
             {
               "slug": "huaraches",
               "name": "Huaraches",
-              "description": "Sandal-shaped thick masa flatbreads topped with refried beans, salsa, avocado, and your choice of protein.",
-              "prepTime": "20 mins",
-              "cookTime": "15 mins",
+              "description": "Oval corn masa cakes filled with savory beans, griddled until crisp, and topped with fresh salsa, lettuce, and queso fresco.",
+              "prepTime": "25 mins",
+              "cookTime": "25 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "tetelas",
               "name": "Tetelas",
-              "description": "Triangular Oaxacan masa pockets stuffed with black beans and cheese, toasted on a comal until golden.",
-              "prepTime": "20 mins",
-              "cookTime": "10 mins",
+              "description": "Triangular Mexican masa parcels filled with seasoned black beans and cheese, toasted on a hot griddle.",
+              "prepTime": "30 mins",
+              "cookTime": "25 mins",
               "difficulty": "Medium",
-              "servings": 4
+              "servings": 8
             },
             {
               "slug": "memelas",
               "name": "Memelas",
-              "description": "Oval masa cakes from Mexico City patted thin and topped with frijoles, salsa, and a crumbling of fresh cheese.",
-              "prepTime": "15 mins",
-              "cookTime": "10 mins",
-              "difficulty": "Easy",
+              "description": "Thick, oval corn cakes are griddled until lightly toasted, then topped with refried black beans, salsa, queso fresco, and onion.",
+              "prepTime": "25 mins",
+              "cookTime": "25 mins",
+              "difficulty": "Medium",
               "servings": 4
             }
           ]
@@ -2642,7 +2642,7 @@
             {
               "slug": "tres-leches",
               "name": "Tres Leches Cake",
-              "description": "A light sponge soaked in three milks—evaporated, condensed, and heavy cream—topped with whipped cream and cinnamon.",
+              "description": "A light sponge cake soaked in three milks and finished with a soft whipped-cream topping.",
               "prepTime": "25 mins",
               "cookTime": "30 mins",
               "difficulty": "Medium",
@@ -2651,10 +2651,10 @@
             {
               "slug": "flan",
               "name": "Flan",
-              "description": "A silky Mexican crème caramel set in a pool of golden caramel sauce, a timeless dessert of Spanish heritage.",
-              "prepTime": "15 mins",
-              "cookTime": "50 mins",
-              "difficulty": "Easy",
+              "description": "A smooth baked custard topped with a thin layer of golden caramel.",
+              "prepTime": "20 mins",
+              "cookTime": "1 hr 10 mins",
+              "difficulty": "Medium",
               "servings": 8
             },
             {
@@ -2687,26 +2687,26 @@
             {
               "slug": "chongos-zamoranos",
               "name": "Chongos Zamoranos",
-              "description": "Tender curd knots simmered slowly in a cinnamon and piloncillo syrup until caramelized and silky in texture.",
+              "description": "Soft milk curds simmered slowly in a sweet cinnamon syrup.",
               "prepTime": "20 mins",
-              "cookTime": "3 hrs",
+              "cookTime": "2 hrs",
               "difficulty": "Medium",
               "servings": 6
             },
             {
               "slug": "gelatinas",
               "name": "Gelatinas de Mosaico",
-              "description": "Colorful mosaic gelatin dessert of layered fruit-flavored cubes suspended in a creamy milk jelly.",
-              "prepTime": "30 mins",
-              "cookTime": "10 mins",
+              "description": "Colorful cubes of fruit-set agar are suspended in a creamy vanilla milk base for a chilled Mexican dessert.",
+              "prepTime": "25 mins",
+              "cookTime": "15 mins",
               "difficulty": "Medium",
               "servings": 8
             },
             {
               "slug": "polvorones",
               "name": "Polvorones",
-              "description": "Crumbly Mexican shortbread cookies made with lard and pecans, dusted in powdered sugar and melt-in-the-mouth.",
-              "prepTime": "15 mins",
+              "description": "Tender Mexican butter cookies with toasted pecans, a hint of cinnamon, and a light dusting of sugar.",
+              "prepTime": "25 mins",
               "cookTime": "15 mins",
               "difficulty": "Easy",
               "servings": 24
@@ -2714,18 +2714,18 @@
             {
               "slug": "mazapan",
               "name": "Mazapán",
-              "description": "A crumbly, melt-in-the-mouth Mexican peanut candy pressed into rounds, iconic at every corner store.",
-              "prepTime": "10 mins",
+              "description": "A crumbly Mexican peanut confection made by grinding roasted peanuts with powdered sugar and pressing the mixture into small rounds.",
+              "prepTime": "20 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
-              "servings": 12
+              "servings": 10
             },
             {
               "slug": "churros-rellenos",
               "name": "Churros Rellenos",
-              "description": "Hollow fried churros piped full of cajeta, Nutella, or pastry cream for an indulgent Mexican street dessert.",
-              "prepTime": "15 mins",
-              "cookTime": "20 mins",
+              "description": "Crisp ridged churros are rolled in cinnamon sugar and filled with a thick, homemade milk caramel.",
+              "prepTime": "20 mins",
+              "cookTime": "1 hr 15 mins",
               "difficulty": "Medium",
               "servings": 6
             }
@@ -2738,83 +2738,83 @@
             {
               "slug": "chilaquiles",
               "name": "Chilaquiles",
-              "description": "Fried tortilla chips briefly simmered in salsa verde or roja, topped with fried eggs, crema, and queso fresco.",
-              "prepTime": "10 mins",
-              "cookTime": "15 mins",
+              "description": "Crisp tortilla pieces simmered briefly in a vibrant salsa and topped with cheese, crema, onion, and fresh cilantro.",
+              "prepTime": "15 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "huevos-rancheros",
               "name": "Huevos Rancheros",
-              "description": "Fried eggs served on warm corn tortillas blanketed with a chunky tomato-chili ranch sauce.",
-              "prepTime": "10 mins",
-              "cookTime": "15 mins",
+              "description": "Crisp corn tortillas topped with fried eggs and a warm, mildly spicy tomato ranchero sauce.",
+              "prepTime": "15 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
               "servings": 2
             },
             {
               "slug": "molletes",
               "name": "Molletes",
-              "description": "Split bolillo rolls spread with refried beans and melted cheese, toasted open-face and served with fresh pico de gallo.",
-              "prepTime": "10 mins",
+              "description": "Toasted bolillo rolls topped with creamy refried beans, melted cheese, and fresh pico de gallo.",
+              "prepTime": "15 mins",
               "cookTime": "10 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "pan-dulce",
               "name": "Pan Dulce",
-              "description": "An assortment of Mexican sweet breads—conchas, cuernos, and polvorones—best enjoyed with a warm café de olla.",
-              "prepTime": "30 mins",
-              "cookTime": "20 mins",
-              "difficulty": "Hard",
+              "description": "Soft, lightly sweet Mexican rolls topped with a crisp, patterned vanilla or cocoa-sugar crust.",
+              "prepTime": "2 hrs 15 mins",
+              "cookTime": "18 mins",
+              "difficulty": "Medium",
               "servings": 12
             },
             {
               "slug": "enfrijoladas",
               "name": "Enfrijoladas",
-              "description": "Corn tortillas dipped in a smooth black bean sauce and folded around chicken or cheese, topped with crema.",
+              "description": "Warm corn tortillas are coated in a smooth black bean sauce and served with fresh cheese, crema, and onion.",
               "prepTime": "15 mins",
-              "cookTime": "15 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "machaca-con-huevo",
               "name": "Machaca con Huevo",
-              "description": "Shredded dried beef scrambled with eggs, tomato, chili, and onion, a hearty Norteño ranch breakfast.",
-              "prepTime": "10 mins",
-              "cookTime": "15 mins",
-              "difficulty": "Easy",
-              "servings": 2
-            },
-            {
-              "slug": "hot-cakes",
-              "name": "Hot Cakes Mexicanos",
-              "description": "Fluffy Mexican-style pancakes served with cajeta syrup, fresh fruit, and a sprinkle of cinnamon sugar.",
+              "description": "Flaked dried beef is sautéed with tomato, onion, and chile, then gently scrambled with eggs.",
               "prepTime": "10 mins",
               "cookTime": "15 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
+              "slug": "hot-cakes",
+              "name": "Hot Cakes Mexicanos",
+              "description": "Fluffy Mexican-style griddle cakes served warm with butter, honey, or fresh fruit.",
+              "prepTime": "10 mins",
+              "cookTime": "20 mins",
+              "difficulty": "Easy",
+              "servings": 4
+            },
+            {
               "slug": "tostadas-con-frijoles",
               "name": "Tostadas con Frijoles",
-              "description": "Crispy corn tostadas piled with warm refried beans, sliced avocado, and a drizzle of salsa for a quick breakfast.",
-              "prepTime": "10 mins",
-              "cookTime": "5 mins",
+              "description": "Crisp corn tortillas topped with creamy refried beans, fresh garnishes, salsa, and crumbled cheese.",
+              "prepTime": "15 mins",
+              "cookTime": "25 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "tamales-de-elote",
               "name": "Tamales de Elote",
-              "description": "Sweet fresh corn tamales steamed in their own husks with a moist, tender masa that needs no filling.",
+              "description": "Soft, lightly sweet tamales made with fresh corn, masa harina, and butter, steamed in corn husks.",
               "prepTime": "30 mins",
               "cookTime": "1 hr",
               "difficulty": "Medium",
-              "servings": 12
+              "servings": 8
             },
             {
               "slug": "cafe-de-olla",
@@ -2834,8 +2834,8 @@
             {
               "slug": "horchata",
               "name": "Horchata",
-              "description": "A chilled rice milk drink blended with cinnamon and vanilla, sweet, creamy, and infinitely refreshing.",
-              "prepTime": "10 mins",
+              "description": "A chilled Mexican rice drink blended with cinnamon, milk, and a touch of vanilla.",
+              "prepTime": "4 hrs 20 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 6
@@ -2852,44 +2852,44 @@
             {
               "slug": "tamarindo-agua",
               "name": "Agua de Tamarindo",
-              "description": "Sweet and sour tamarind pulp dissolved in water, sweetened to taste and served over ice with a chili rim.",
-              "prepTime": "10 mins",
-              "cookTime": "5 mins",
+              "description": "A refreshing Mexican drink made by steeping tamarind pulp, then blending it with water and sugar.",
+              "prepTime": "15 mins",
+              "cookTime": "10 mins",
+              "difficulty": "Easy",
+              "servings": 6
+            },
+            {
+              "slug": "agua-de-limon-chia",
+              "name": "Agua de Limón con Chía",
+              "description": "A refreshing Mexican drink made with fresh lime juice, chia seeds, water, and a touch of sweetness.",
+              "prepTime": "20 mins",
+              "cookTime": "0 mins",
+              "difficulty": "Easy",
+              "servings": 6
+            },
+            {
+              "slug": "agua-de-sandia",
+              "name": "Agua de Sandía (Watermelon Water)",
+              "description": "A refreshing Mexican drink made by blending ripe watermelon with water, lime, and a little sugar.",
+              "prepTime": "15 mins",
+              "cookTime": "0 mins",
+              "difficulty": "Easy",
+              "servings": 6
+            },
+            {
+              "slug": "agua-de-pepino",
+              "name": "Agua de Pepino (Cucumber Lime Water)",
+              "description": "A refreshing Mexican drink made with blended cucumber, fresh lime juice, water, and a touch of sugar.",
+              "prepTime": "15 mins",
+              "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
-              "slug": "margarita",
-              "name": "Margarita",
-              "description": "The iconic Mexican cocktail of blanco tequila, triple sec, and fresh lime shaken and served in a salt-rimmed glass.",
-              "prepTime": "5 mins",
-              "cookTime": "0 mins",
-              "difficulty": "Easy",
-              "servings": 1
-            },
-            {
-              "slug": "michelada",
-              "name": "Michelada",
-              "description": "A savory beer cocktail of Mexican lager, lime juice, hot sauce, and Worcestershire served over ice in a chili-salt rim.",
-              "prepTime": "5 mins",
-              "cookTime": "0 mins",
-              "difficulty": "Easy",
-              "servings": 1
-            },
-            {
-              "slug": "mezcal",
-              "name": "Mezcal",
-              "description": "A smoky artisanal spirit distilled from roasted agave hearts in Oaxaca, sipped neat with an orange and sal de gusano.",
-              "prepTime": "2 mins",
-              "cookTime": "0 mins",
-              "difficulty": "Easy",
-              "servings": 1
-            },
-            {
-              "slug": "tepache",
-              "name": "Tepache",
-              "description": "A mildly fermented pineapple peel drink brewed with piloncillo and cinnamon for a tangy, lightly fizzy refresher.",
-              "prepTime": "15 mins",
+              "slug": "agua-de-pina",
+              "name": "Agua de Piña (Pineapple Water)",
+              "description": "A refreshing Mexican drink made by blending ripe pineapple with water and a touch of lime.",
+              "prepTime": "20 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 6
@@ -2906,20 +2906,20 @@
             {
               "slug": "atole",
               "name": "Atole",
-              "description": "A comforting hot drink of masa, milk, and piloncillo flavored with vanilla or strawberry, served alongside tamales.",
+              "description": "A warm, gently sweet Mexican drink thickened with masa harina and flavored with cinnamon.",
               "prepTime": "5 mins",
-              "cookTime": "10 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
-              "slug": "tequila-sunrise",
-              "name": "Tequila Sunrise",
-              "description": "Tequila and fresh orange juice layered with grenadine for a sunrise gradient, Mexico's most photogenic cocktail.",
+              "slug": "cafe-de-olla",
+              "name": "Café de Olla",
+              "description": "A warmly spiced Mexican coffee sweetened with piloncillo and infused with cinnamon.",
               "prepTime": "5 mins",
-              "cookTime": "0 mins",
+              "cookTime": "10 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 4
             }
           ]
         }
@@ -3332,7 +3332,7 @@
             {
               "slug": "sucuklu-yumurta",
               "name": "Sucuklu Yumurta",
-              "description": "Spiced Turkish sausage slices pan-fried until the fat renders, then eggs cracked in to cook in the spiced fat.",
+              "description": "A Turkish breakfast of gently fried halal beef sucuk with eggs cooked in its spiced oils.",
               "prepTime": "5 mins",
               "cookTime": "10 mins",
               "difficulty": "Easy",
@@ -3462,22 +3462,22 @@
               "servings": 2
             },
             {
-              "slug": "boza",
-              "name": "Boza",
-              "description": "A thick, mildly fermented wheat drink with a sweet-sour taste, served with roasted chickpeas in winter streets.",
+              "slug": "ihlamur",
+              "name": "Ihlamur (Linden Tea)",
+              "description": "A gently floral Turkish herbal tea made by steeping dried linden blossoms in hot water and serving with honey and lemon.",
               "prepTime": "5 mins",
-              "cookTime": "0 mins",
+              "cookTime": "10 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
-              "slug": "raki",
-              "name": "Rakı",
-              "description": "Turkey's national anise spirit mixed with cold water until it turns milky white, sipped alongside meze at dinner.",
-              "prepTime": "2 mins",
-              "cookTime": "0 mins",
+              "slug": "kusburnu-cayi",
+              "name": "Kuşburnu Çayı (Rosehip Tea)",
+              "description": "A tart, fruity Turkish herbal tea made by gently simmering dried rosehips and straining the infusion.",
+              "prepTime": "10 mins",
+              "cookTime": "45 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 4
             },
             {
               "slug": "limonata",
@@ -3523,17 +3523,17 @@
           "recipes": [
             {
               "slug": "boeuf-bourguignon",
-              "name": "Bœuf Bourguignon",
-              "description": "Beef braised low and slow in Burgundy red wine with lardons, pearl onions, and mushrooms until deeply tender.",
-              "prepTime": "30 mins",
-              "cookTime": "3 hrs",
+              "name": "Bœuf Bourguignon (Alcohol-Free)",
+              "description": "Tender halal beef simmers with mushrooms, carrots, pearl onions, and herbs in a rich, savory sauce.",
+              "prepTime": "25 mins",
+              "cookTime": "2 hrs 30 mins",
               "difficulty": "Medium",
               "servings": 6
             },
             {
               "slug": "coq-au-vin",
-              "name": "Coq au Vin",
-              "description": "Chicken slowly braised in red wine with mushrooms, lardons, and thyme until the sauce is glossy and intense.",
+              "name": "Coq au Vin (Alcohol-Free)",
+              "description": "Halal chicken thighs are slowly braised with mushrooms, pearl onions, herbs, grape juice, and savory stock.",
               "prepTime": "25 mins",
               "cookTime": "1 hr 30 mins",
               "difficulty": "Medium",
@@ -3542,10 +3542,10 @@
             {
               "slug": "duck-confit",
               "name": "Duck Confit",
-              "description": "Duck legs cured overnight in salt and herbs then slow-cooked submerged in their own fat until silky and rich.",
+              "description": "Halal duck legs are gently cooked in duck fat until tender, then crisped until the skin is golden.",
               "prepTime": "20 mins",
-              "cookTime": "2 hrs 30 mins",
-              "difficulty": "Hard",
+              "cookTime": "3 hrs 15 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
@@ -3559,12 +3559,12 @@
             },
             {
               "slug": "cassoulet",
-              "name": "Cassoulet",
-              "description": "A slow-baked Languedoc casserole of white beans, duck confit, Toulouse sausages, and pork under a golden crust.",
+              "name": "Cassoulet with Duck and Lamb Sausage",
+              "description": "A hearty baked French casserole of tender white beans, halal duck legs, and browned lamb sausage.",
               "prepTime": "30 mins",
               "cookTime": "3 hrs",
-              "difficulty": "Hard",
-              "servings": 8
+              "difficulty": "Medium",
+              "servings": 6
             },
             {
               "slug": "blanquette-de-veau",
@@ -3578,28 +3578,28 @@
             {
               "slug": "steak-frites",
               "name": "Steak Frites",
-              "description": "Entrecôte steak cooked to a perfect medium-rare in sizzling butter with thyme, served alongside crispy twice-fried chips.",
-              "prepTime": "15 mins",
-              "cookTime": "20 mins",
+              "description": "Seared halal beef steaks served with crisp golden fries and a simple garlic-parsley butter.",
+              "prepTime": "20 mins",
+              "cookTime": "35 mins",
               "difficulty": "Medium",
               "servings": 2
             },
             {
               "slug": "quiche-lorraine",
-              "name": "Quiche Lorraine",
-              "description": "A buttery shortcrust tart filled with a custard of eggs, cream, and smoked lardons, baked until just set.",
-              "prepTime": "20 mins",
-              "cookTime": "40 mins",
+              "name": "Quiche Lorraine with Smoked Beef",
+              "description": "A buttery pastry case filled with smoked beef and a savory egg-and-cream custard.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr 10 mins",
               "difficulty": "Medium",
               "servings": 6
             },
             {
               "slug": "ratatouille",
               "name": "Ratatouille",
-              "description": "A Provençal vegetable braise of aubergine, courgette, tomato, and peppers in olive oil and fresh herbs.",
-              "prepTime": "20 mins",
-              "cookTime": "45 mins",
-              "difficulty": "Easy",
+              "description": "A rustic French vegetable stew of eggplant, zucchini, bell pepper, and tomatoes simmered with olive oil, garlic, and herbs.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
@@ -3629,36 +3629,36 @@
             {
               "slug": "vichyssoise",
               "name": "Vichyssoise",
-              "description": "A silky chilled leek and potato soup enriched with cream and seasoned delicately, topped with fresh chives.",
-              "prepTime": "15 mins",
-              "cookTime": "30 mins",
+              "description": "A smooth, chilled French soup of potatoes and leeks finished with cream and fresh chives.",
+              "prepTime": "20 mins",
+              "cookTime": "35 mins",
               "difficulty": "Easy",
               "servings": 6
             },
             {
               "slug": "pot-au-feu",
               "name": "Pot-au-Feu",
-              "description": "France's emblematic one-pot of beef cuts and root vegetables simmered in broth, served in two distinct courses.",
-              "prepTime": "20 mins",
-              "cookTime": "3 hrs",
+              "description": "A comforting French beef stew of slow-simmered halal beef, marrow bones, root vegetables, and herbs.",
+              "prepTime": "25 mins",
+              "cookTime": "3 hrs 30 mins",
               "difficulty": "Medium",
               "servings": 6
             },
             {
               "slug": "soupe-au-pistou",
               "name": "Soupe au Pistou",
-              "description": "A Provençal vegetable and bean soup finished tableside with a vibrant basil, garlic, and olive oil pistou.",
+              "description": "A hearty Provençal vegetable soup with beans, small pasta, and a fresh basil-and-garlic pistou.",
               "prepTime": "25 mins",
-              "cookTime": "40 mins",
-              "difficulty": "Easy",
+              "cookTime": "1 hr",
+              "difficulty": "Medium",
               "servings": 6
             },
             {
               "slug": "bisque-de-homard",
               "name": "Bisque de Homard",
-              "description": "A luxurious, velvety lobster bisque made from roasted shells, cream, cognac, and a rich shellfish stock.",
-              "prepTime": "30 mins",
-              "cookTime": "50 mins",
+              "description": "A smooth French lobster soup with a rich shellfish broth, tomato, rice, and cream.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr 15 mins",
               "difficulty": "Hard",
               "servings": 4
             },
@@ -3674,29 +3674,29 @@
             {
               "slug": "veloute-de-champignons",
               "name": "Velouté de Champignons",
-              "description": "A silky wild mushroom cream soup made from a classic velouté base, garnished with truffle oil and chervil.",
+              "description": "A smooth French mushroom soup enriched with cream and gently seasoned with nutmeg.",
               "prepTime": "15 mins",
-              "cookTime": "30 mins",
-              "difficulty": "Easy",
+              "cookTime": "35 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "potage-saint-germain",
               "name": "Potage Saint-Germain",
-              "description": "A vibrant green split pea and leek soup finished with butter and served with croûtons and crème fraîche.",
-              "prepTime": "10 mins",
-              "cookTime": "40 mins",
+              "description": "A smooth French soup of green split peas, leek, onion, lettuce, and herbs, finished with cream.",
+              "prepTime": "20 mins",
+              "cookTime": "1 hr 15 mins",
               "difficulty": "Easy",
-              "servings": 4
+              "servings": 6
             },
             {
               "slug": "soupe-de-poisson",
               "name": "Soupe de Poisson",
-              "description": "A robust blended Provençal fish soup strained smooth, served with rouille, grated Gruyère, and grilled croutons.",
-              "prepTime": "20 mins",
-              "cookTime": "45 mins",
+              "description": "A rich French fish soup made with simmered fish, tomatoes, fennel, herbs, and saffron, then strained until smooth.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr",
               "difficulty": "Medium",
-              "servings": 4
+              "servings": 6
             },
             {
               "slug": "soupe-a-la-tomate",
@@ -3723,82 +3723,82 @@
               "servings": 4
             },
             {
-              "slug": "jambon-beurre",
-              "name": "Jambon-Beurre",
-              "description": "A French baguette split and generously buttered, layered with thin slices of quality cooked ham.",
-              "prepTime": "5 mins",
-              "cookTime": "0 mins",
+              "slug": "baguette-poulet-beurre",
+              "name": "Baguette Poulet-Beurre (Chicken and Butter Baguette)",
+              "description": "A crisp French baguette filled with tender seasoned chicken and softened butter.",
+              "prepTime": "15 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 2
             },
             {
               "slug": "frites",
               "name": "Frites",
-              "description": "Double-fried Belgian-style thin chips sold in paper cones from street stands, served with mayonnaise.",
-              "prepTime": "10 mins",
-              "cookTime": "20 mins",
-              "difficulty": "Easy",
+              "description": "Crisp, golden French-style fries with fluffy centers, served hot with a light sprinkle of salt.",
+              "prepTime": "30 mins",
+              "cookTime": "25 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "socca",
               "name": "Socca",
-              "description": "A crispy Niçoise chickpea-flour pancake blistered under a wood fire, broken into rough pieces and seasoned with pepper.",
-              "prepTime": "10 mins",
-              "cookTime": "10 mins",
+              "description": "A thin, crisp-edged chickpea flatbread seasoned with olive oil, salt, pepper, and rosemary.",
+              "prepTime": "40 mins",
+              "cookTime": "8 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "merguez-frites",
               "name": "Merguez Frites",
-              "description": "Spicy North African lamb sausages grilled and served in a baguette with frites and harissa—a Paris street staple.",
-              "prepTime": "5 mins",
-              "cookTime": "15 mins",
-              "difficulty": "Easy",
-              "servings": 2
+              "description": "Spiced halal lamb and beef sausages served with crisp golden fries.",
+              "prepTime": "25 mins",
+              "cookTime": "35 mins",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "galette-bretonne",
               "name": "Galette Bretonne",
-              "description": "A buckwheat crêpe from Brittany filled with ham, Emmental, and a runny egg cooked directly on the galette.",
-              "prepTime": "10 mins",
-              "cookTime": "10 mins",
-              "difficulty": "Easy",
-              "servings": 2
+              "description": "A crisp buckwheat crêpe filled with egg, melted cheese and halal turkey slices.",
+              "prepTime": "15 mins",
+              "cookTime": "20 mins",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "tarte-flambee",
               "name": "Tarte Flambée",
-              "description": "An Alsatian thin-crust flatbread spread with crème fraîche, smoked lardons, and onions, baked at furnace heat.",
-              "prepTime": "20 mins",
+              "description": "A crisp, thin Alsatian-style flatbread topped with a tangy cream mixture, onions, and halal beef.",
+              "prepTime": "25 mins",
               "cookTime": "10 mins",
-              "difficulty": "Easy",
-              "servings": 2
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "pain-au-chocolat",
               "name": "Pain au Chocolat",
-              "description": "A rectangular flaky puff pastry encasing two dark chocolate batons, buttery and warm from the boulangerie oven.",
-              "prepTime": "30 mins",
-              "cookTime": "20 mins",
+              "description": "Flaky, golden French pastries made with buttery laminated dough and filled with dark chocolate.",
+              "prepTime": "3 hrs",
+              "cookTime": "18 mins",
               "difficulty": "Hard",
-              "servings": 8
+              "servings": 12
             },
             {
               "slug": "gaufre-liege",
               "name": "Gaufre de Liège",
-              "description": "A caramelized yeasted Belgian-style waffle studded with pearl sugar, eaten warm from a street iron.",
-              "prepTime": "20 mins",
+              "description": "A rich, yeast-raised Belgian waffle with a soft center and crisp, caramelized pearl sugar.",
+              "prepTime": "1 hr 45 mins",
               "cookTime": "20 mins",
               "difficulty": "Medium",
-              "servings": 6
+              "servings": 8
             },
             {
               "slug": "croissant-street",
               "name": "Croissant",
-              "description": "The icon of French viennoiserie—hundreds of laminated butter layers rolled into a crescent and baked to a shatter.",
-              "prepTime": "60 mins",
+              "description": "Flaky, golden French pastries made from yeasted dough layered with butter.",
+              "prepTime": "5 hrs",
               "cookTime": "20 mins",
               "difficulty": "Hard",
               "servings": 8
@@ -3839,20 +3839,20 @@
             {
               "slug": "mille-feuille",
               "name": "Mille-Feuille",
-              "description": "Crispy puff pastry layers alternating with vanilla pastry cream and topped with fondant icing piped in a feather pattern.",
-              "prepTime": "45 mins",
-              "cookTime": "25 mins",
+              "description": "Crisp layers of puff pastry are filled with vanilla pastry cream and topped with a classic marbled icing.",
+              "prepTime": "40 mins",
+              "cookTime": "30 mins",
               "difficulty": "Hard",
               "servings": 8
             },
             {
               "slug": "eclair",
               "name": "Éclair",
-              "description": "A choux pastry log piped with vanilla or coffee cream and glazed with a smooth chocolate fondant on top.",
-              "prepTime": "30 mins",
-              "cookTime": "25 mins",
+              "description": "Light choux pastry filled with vanilla pastry cream and topped with a smooth chocolate glaze.",
+              "prepTime": "35 mins",
+              "cookTime": "35 mins",
               "difficulty": "Hard",
-              "servings": 10
+              "servings": 12
             },
             {
               "slug": "ile-flottante",
@@ -3866,36 +3866,36 @@
             {
               "slug": "clafoutis",
               "name": "Clafoutis",
-              "description": "A Limousin batter pudding of cherries baked in a thick eggy custard until puffed golden like a sweet Dutch baby.",
-              "prepTime": "10 mins",
-              "cookTime": "35 mins",
+              "description": "A tender baked French custard cake filled with juicy cherries and lightly dusted with powdered sugar.",
+              "prepTime": "15 mins",
+              "cookTime": "40 mins",
               "difficulty": "Easy",
               "servings": 6
             },
             {
               "slug": "paris-brest",
               "name": "Paris-Brest",
-              "description": "A ring of choux pastry split and filled with hazelnut praline mousseline cream, dusted with icing sugar.",
-              "prepTime": "40 mins",
-              "cookTime": "35 mins",
+              "description": "A crisp ring of choux pastry filled with rich praline mousseline cream and topped with toasted almonds.",
+              "prepTime": "45 mins",
+              "cookTime": "45 mins",
               "difficulty": "Hard",
               "servings": 8
             },
             {
               "slug": "madeleines",
               "name": "Madeleines",
-              "description": "Shell-shaped financier cakes with a characteristic hump, baked golden and flavored with lemon zest and browned butter.",
-              "prepTime": "15 mins",
-              "cookTime": "12 mins",
-              "difficulty": "Easy",
+              "description": "Light French shell-shaped cakes with buttery flavor and a hint of lemon.",
+              "prepTime": "1 hr 20 mins",
+              "cookTime": "10 mins",
+              "difficulty": "Medium",
               "servings": 12
             },
             {
               "slug": "profiteroles",
               "name": "Profiteroles",
-              "description": "Choux puffs filled with vanilla ice cream and blanketed in a warm dark chocolate sauce at the table.",
-              "prepTime": "30 mins",
-              "cookTime": "25 mins",
+              "description": "Light choux pastry puffs filled with vanilla pastry cream and topped with warm chocolate sauce.",
+              "prepTime": "35 mins",
+              "cookTime": "35 mins",
               "difficulty": "Medium",
               "servings": 6
             }
@@ -3908,11 +3908,11 @@
             {
               "slug": "tartine",
               "name": "Tartine",
-              "description": "A thick slice of sourdough or baguette toasted and spread with salted butter and fruit confiture.",
-              "prepTime": "5 mins",
+              "description": "A simple French breakfast of crusty bread topped with butter, fruit preserves, honey, and fresh fruit.",
+              "prepTime": "10 mins",
               "cookTime": "5 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 4
             },
             {
               "slug": "pain-perdu",
@@ -3926,17 +3926,17 @@
             {
               "slug": "omelette-fines-herbes",
               "name": "Omelette aux Fines Herbes",
-              "description": "A softly set, barely rolled French omelette flecked with chervil, tarragon, chives, and flat-leaf parsley.",
-              "prepTime": "5 mins",
-              "cookTime": "3 mins",
-              "difficulty": "Medium",
-              "servings": 1
+              "description": "A tender French omelette filled with finely chopped parsley, chives, chervil, and tarragon.",
+              "prepTime": "10 mins",
+              "cookTime": "5 mins",
+              "difficulty": "Easy",
+              "servings": 2
             },
             {
               "slug": "oeufs-a-la-coque",
               "name": "Œufs à la Coque",
-              "description": "Soft-boiled eggs in their shell served in an egg cup with toasted mouillettes for dipping into the runny yolk.",
-              "prepTime": "2 mins",
+              "description": "Soft-boiled eggs with tender whites and runny yolks, served in their shells with buttery strips of toasted bread.",
+              "prepTime": "5 mins",
               "cookTime": "4 mins",
               "difficulty": "Easy",
               "servings": 2
@@ -3953,34 +3953,34 @@
             {
               "slug": "crepes-petit-dejeuner",
               "name": "Crêpes au Sucre",
-              "description": "Light morning crêpes sprinkled with caster sugar and a squeeze of fresh lemon, folded into quarters to eat.",
-              "prepTime": "10 mins",
-              "cookTime": "15 mins",
+              "description": "Thin, tender French crêpes served simply with a dusting of sugar.",
+              "prepTime": "30 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "yaourt-fruits",
               "name": "Yaourt avec Fruits",
-              "description": "Creamy French whole-milk yogurt topped with seasonal fruits and a drizzle of lavender or acacia honey.",
-              "prepTime": "5 mins",
-              "cookTime": "0 mins",
-              "difficulty": "Easy",
-              "servings": 1
-            },
-            {
-              "slug": "viennoiseries",
-              "name": "Viennoiseries",
-              "description": "A morning basket of fresh croissants, pains au chocolat, and pains aux raisins from the local boulangerie.",
-              "prepTime": "5 mins",
+              "description": "Creamy plain yogurt topped with fresh fruit, a drizzle of honey, and crunchy toasted oats.",
+              "prepTime": "15 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
+              "slug": "viennoiseries",
+              "name": "Viennoiseries",
+              "description": "Flaky, golden French-style croissants made with a yeasted dough folded around butter.",
+              "prepTime": "8 hrs",
+              "cookTime": "20 mins",
+              "difficulty": "Hard",
+              "servings": 8
+            },
+            {
               "slug": "cereales-au-lait",
               "name": "Céréales au Lait",
-              "description": "French muesli or granola soaked in cold whole milk with fresh strawberries and a dusting of vanilla sugar.",
+              "description": "A simple French-style breakfast bowl of crunchy cereal served with cold milk and fresh fruit.",
               "prepTime": "5 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
@@ -3989,11 +3989,11 @@
             {
               "slug": "oeuf-cocotte",
               "name": "Œuf Cocotte",
-              "description": "An egg baked in a ramekin with a spoon of cream and herbs until the white just sets around a still-runny yolk.",
-              "prepTime": "5 mins",
-              "cookTime": "12 mins",
+              "description": "Eggs are gently baked in buttered ramekins with cream, then finished with fresh chives.",
+              "prepTime": "10 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             }
           ]
         },
@@ -4004,53 +4004,53 @@
             {
               "slug": "cafe-au-lait",
               "name": "Café au Lait",
-              "description": "Strong drip coffee poured simultaneously with hot steamed milk into a wide bowl, a classic French morning ritual.",
+              "description": "A simple French-style drink of strong brewed coffee blended with hot milk.",
               "prepTime": "5 mins",
               "cookTime": "5 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 2
             },
             {
-              "slug": "champagne",
-              "name": "Champagne",
-              "description": "Prestige sparkling wine from the Champagne region, made by méthode champenoise with Chardonnay and Pinot grapes.",
-              "prepTime": "2 mins",
+              "slug": "sirop-grenadine",
+              "name": "Sirop de Grenadine",
+              "description": "A fragrant French-style pomegranate syrup with a bright sweet-tart flavor, perfect for diluting into a refreshing drink.",
+              "prepTime": "20 mins",
+              "cookTime": "15 mins",
+              "difficulty": "Easy",
+              "servings": 12
+            },
+            {
+              "slug": "citronnade",
+              "name": "Citronnade Maison",
+              "description": "A refreshing French-style lemon drink made with fresh lemon juice, water, and sugar.",
+              "prepTime": "15 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
-              "slug": "kir-royale",
-              "name": "Kir Royale",
-              "description": "A splash of black-currant crème de cassis topped with Champagne for a jewel-red, effervescent aperitif.",
-              "prepTime": "2 mins",
-              "cookTime": "0 mins",
-              "difficulty": "Easy",
-              "servings": 1
-            },
-            {
-              "slug": "pastis",
-              "name": "Pastis",
-              "description": "Provençal anise-and-liquorice spirit diluted with ice-cold water until it turns a cloudy golden, the spirit of Marseille.",
-              "prepTime": "2 mins",
-              "cookTime": "0 mins",
-              "difficulty": "Easy",
-              "servings": 1
-            },
-            {
-              "slug": "cidre-breton",
-              "name": "Cidre Breton",
-              "description": "Breton farmhouse cider pressed from bitter-sweet apples, gently sparkling and dry, served in a ceramic bolée.",
-              "prepTime": "2 mins",
-              "cookTime": "0 mins",
-              "difficulty": "Easy",
-              "servings": 2
-            },
-            {
-              "slug": "bordeaux-rouge",
-              "name": "Bordeaux Rouge",
-              "description": "A classic Cabernet Sauvignon and Merlot blend from Bordeaux, structured and age-worthy with notes of blackcurrant.",
+              "slug": "infusion-verveine",
+              "name": "Infusion de Verveine (Lemon Verbena Tea)",
+              "description": "A delicate herbal infusion of lemon verbena leaves, served warm with honey and a little lemon.",
               "prepTime": "5 mins",
+              "cookTime": "5 mins",
+              "difficulty": "Easy",
+              "servings": 4
+            },
+            {
+              "slug": "jus-de-pomme-petillant",
+              "name": "Jus de Pomme Pétillant (Sparkling Apple Juice)",
+              "description": "Chilled apple juice is mixed with sparkling water and fresh lemon for a crisp, lightly fizzy drink.",
+              "prepTime": "10 mins",
+              "cookTime": "0 mins",
+              "difficulty": "Easy",
+              "servings": 4
+            },
+            {
+              "slug": "citron-presse",
+              "name": "Citron Pressé",
+              "description": "A refreshing French lemon drink served with sugar and cold water to mix to taste.",
+              "prepTime": "15 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 4
@@ -4058,11 +4058,11 @@
             {
               "slug": "diabolo-menthe",
               "name": "Diabolo Menthe",
-              "description": "A refreshing French café drink of bright green mint syrup topped with sparkling lemonade, beloved by schoolchildren.",
-              "prepTime": "2 mins",
-              "cookTime": "0 mins",
+              "description": "A refreshing French drink of mint syrup mixed with chilled sparkling lemonade and served over ice.",
+              "prepTime": "10 mins",
+              "cookTime": "5 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 4
             },
             {
               "slug": "orangina",
@@ -4074,22 +4074,22 @@
               "servings": 1
             },
             {
-              "slug": "grand-marnier",
-              "name": "Grand Marnier",
-              "description": "A French liqueur of cognac and distilled bitter orange peel, sipped neat as a digestif or flambéed over crêpes.",
-              "prepTime": "2 mins",
+              "slug": "orange-pressee",
+              "name": "Orange Pressée",
+              "description": "Freshly squeezed orange juice served chilled, with optional ice and a squeeze of lemon.",
+              "prepTime": "10 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 2
             },
             {
               "slug": "chocolat-chaud",
               "name": "Chocolat Chaud",
-              "description": "Rich Parisian-style hot chocolate made with melted dark chocolate and whole milk, thick, intense, and served in a pot.",
+              "description": "A rich French-style hot chocolate made by gently melting dark chocolate into warm milk.",
               "prepTime": "5 mins",
               "cookTime": "10 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             }
           ]
         }
@@ -4136,11 +4136,11 @@
             {
               "slug": "phat-kaphrao",
               "name": "Phat Kaphrao",
-              "description": "Thailand's beloved basil stir-fry of minced pork or chicken with bird's eye chilies, holy basil, and oyster sauce.",
-              "prepTime": "10 mins",
-              "cookTime": "10 mins",
+              "description": "A spicy Thai stir-fry of minced chicken with holy basil, served with jasmine rice and a crisp fried egg.",
+              "prepTime": "15 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "pad-see-ew",
@@ -4154,20 +4154,20 @@
             {
               "slug": "panang-curry",
               "name": "Panang Curry",
-              "description": "A thick, rich coconut curry with kaffir lime leaves and roasted peanuts ground into the paste for nutty depth.",
-              "prepTime": "15 mins",
-              "cookTime": "20 mins",
+              "description": "Tender halal beef simmers in a rich, mildly sweet coconut curry with peanuts, fragrant lime leaves, and Thai basil.",
+              "prepTime": "20 mins",
+              "cookTime": "1 hr 15 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "larb",
               "name": "Larb",
-              "description": "A Lao-influenced minced meat salad of pork or chicken seasoned with toasted rice powder, lime, fish sauce, and mint.",
-              "prepTime": "15 mins",
+              "description": "A bright Thai minced chicken salad tossed with lime, herbs, chili, and toasted rice powder.",
+              "prepTime": "20 mins",
               "cookTime": "10 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "som-tum",
@@ -4181,20 +4181,20 @@
             {
               "slug": "red-curry",
               "name": "Red Curry",
-              "description": "Duck or pork in a bold red chili coconut curry enriched with bamboo shoots, cherry tomatoes, and Thai basil.",
-              "prepTime": "15 mins",
-              "cookTime": "25 mins",
+              "description": "A fragrant Thai red curry with tender halal chicken, coconut milk, bamboo shoots, Thai eggplant, and fresh basil.",
+              "prepTime": "20 mins",
+              "cookTime": "30 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "khao-pad",
               "name": "Khao Pad",
-              "description": "Thai fried rice stir-fried in a scorching wok with egg, jasmine rice, spring onion, and fish sauce.",
-              "prepTime": "10 mins",
-              "cookTime": "10 mins",
+              "description": "Thai-style fried jasmine rice tossed with halal chicken, egg, garlic, scallions, and savory seasonings.",
+              "prepTime": "20 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             }
           ]
         },
@@ -4205,10 +4205,10 @@
             {
               "slug": "tom-yum-goong",
               "name": "Tom Yum Goong",
-              "description": "A bracing hot-and-sour prawn soup of lemongrass, galangal, kaffir lime, and bird's eye chilies in clear broth.",
-              "prepTime": "15 mins",
+              "description": "A bright, hot-and-sour Thai soup with shrimp, aromatic herbs, mushrooms, lime, and fish sauce.",
+              "prepTime": "20 mins",
               "cookTime": "15 mins",
-              "difficulty": "Easy",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
@@ -4223,45 +4223,45 @@
             {
               "slug": "khao-soi",
               "name": "Khao Soi",
-              "description": "A northern Thai coconut curry noodle soup with braised chicken, fresh egg noodles, and crispy fried noodle topping.",
-              "prepTime": "20 mins",
-              "cookTime": "40 mins",
+              "description": "A rich Northern Thai coconut curry noodle soup with tender chicken, egg noodles, and bright, crunchy garnishes.",
+              "prepTime": "25 mins",
+              "cookTime": "45 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "tom-saap",
               "name": "Tom Saap",
-              "description": "A deeply fragrant spicy pork rib soup with lemongrass, galangal, and roasted dried chilies from Isaan.",
-              "prepTime": "15 mins",
-              "cookTime": "45 mins",
+              "description": "A tangy, spicy Thai soup with tender chicken, aromatic herbs, lime, and toasted rice powder.",
+              "prepTime": "20 mins",
+              "cookTime": "55 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "boat-noodles",
               "name": "Kuai Tiao Ruea",
-              "description": "Dark, intensely flavored boat noodles in a pork blood–enriched broth with pork slices and crispy garlic.",
-              "prepTime": "15 mins",
-              "cookTime": "30 mins",
-              "difficulty": "Hard",
+              "description": "A richly spiced Thai noodle soup with tender beef, rice noodles, crisp greens, and a savory, aromatic broth.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr 15 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "tom-jued",
               "name": "Tom Jued",
-              "description": "A clean, mild clear soup of minced pork, glass noodles, and tofu in a light broth seasoned with white pepper.",
-              "prepTime": "10 mins",
-              "cookTime": "15 mins",
+              "description": "A light Thai clear soup with seasoned chicken, soft tofu, glass noodles, and tender vegetables.",
+              "prepTime": "20 mins",
+              "cookTime": "25 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "gaeng-om",
               "name": "Gaeng Om",
-              "description": "A northern Thai herbal curry stew with minimal coconut milk, packed with fresh dill, lemongrass, and pork ribs.",
-              "prepTime": "20 mins",
-              "cookTime": "40 mins",
+              "description": "A hearty, coconut-free Thai herb stew with tender halal beef, vegetables, dill, and toasted rice.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr 30 mins",
               "difficulty": "Medium",
               "servings": 4
             },
@@ -4277,9 +4277,9 @@
             {
               "slug": "nam-ngiao",
               "name": "Nam Ngiao",
-              "description": "A rich northern Thai noodle soup with pork ribs, fermented soybean, and dried tomato in a spiced broth.",
-              "prepTime": "20 mins",
-              "cookTime": "1 hr",
+              "description": "A Northern Thai noodle soup with tender beef, tomatoes, dried cotton flowers, and a fragrant chili and fermented soybean broth.",
+              "prepTime": "25 mins",
+              "cookTime": "1 hr 45 mins",
               "difficulty": "Medium",
               "servings": 4
             },
@@ -4301,11 +4301,11 @@
             {
               "slug": "mango-sticky-rice",
               "name": "Mango Sticky Rice",
-              "description": "Sweet glutinous rice soaked in salted coconut cream served with slices of ripe yellow Nahm Dok Mai mango.",
-              "prepTime": "10 mins",
-              "cookTime": "30 mins",
+              "description": "Sweet coconut-seasoned glutinous rice is served with ripe mango and a drizzle of creamy coconut sauce.",
+              "prepTime": "20 mins",
+              "cookTime": "25 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "gai-yang",
@@ -4319,20 +4319,20 @@
             {
               "slug": "satay-thai",
               "name": "Satay",
-              "description": "Skewers of turmeric-marinated pork or chicken grilled over charcoal and served with peanut sauce and ajad.",
-              "prepTime": "20 mins",
+              "description": "Tender Thai-style halal chicken skewers are marinated with coconut milk and warm spices, then grilled and served with a rich peanut dipping sauce.",
+              "prepTime": "25 mins",
               "cookTime": "15 mins",
-              "difficulty": "Easy",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "spring-rolls-thai",
               "name": "Poh Pia Thot",
-              "description": "Crispy deep-fried Thai spring rolls stuffed with glass noodles, carrots, and pork, dipped in sweet chili sauce.",
-              "prepTime": "25 mins",
-              "cookTime": "15 mins",
+              "description": "Crisp Thai spring rolls filled with halal chicken, glass noodles, cabbage, carrot, and mushrooms, served with sweet chili sauce.",
+              "prepTime": "30 mins",
+              "cookTime": "20 mins",
               "difficulty": "Medium",
-              "servings": 6
+              "servings": 4
             },
             {
               "slug": "thai-roti",
@@ -4353,12 +4353,12 @@
               "servings": 4
             },
             {
-              "slug": "isaan-sausage",
-              "name": "Sai Krok Isaan",
-              "description": "Fermented sour pork sausages grilled until the skin pops, eaten with fresh ginger, cabbage, and bird's eye chilies.",
-              "prepTime": "5 mins",
-              "cookTime": "15 mins",
-              "difficulty": "Easy",
+              "slug": "neua-yang",
+              "name": "Neua Yang (Thai Grilled Beef)",
+              "description": "Tender Thai-style grilled beef is marinated with garlic, fish sauce, and warm spices, then served with a tangy toasted-rice dipping sauce.",
+              "prepTime": "25 mins",
+              "cookTime": "12 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
@@ -4373,16 +4373,16 @@
             {
               "slug": "thai-crepe",
               "name": "Kanom Bueng",
-              "description": "Crispy Thai crepes spread with sweet coconut or savory foythong cream and folded into half-moons to eat.",
-              "prepTime": "15 mins",
-              "cookTime": "10 mins",
+              "description": "Crisp Thai rice-flour crepes are topped with airy meringue and sweet egg threads or a savory coconut-and-shrimp mixture.",
+              "prepTime": "25 mins",
+              "cookTime": "30 mins",
               "difficulty": "Medium",
-              "servings": 6
+              "servings": 4
             },
             {
-              "slug": "grilled-pork-skewers",
-              "name": "Moo Ping",
-              "description": "Juicy pork shoulder skewers marinated in coconut milk, oyster sauce, and palm sugar, grilled over charcoal.",
+              "slug": "gai-ping",
+              "name": "Gai Ping (Thai Grilled Chicken Skewers)",
+              "description": "Tender halal chicken thighs are marinated with garlic, coriander root, pepper, and Thai seasonings, then grilled on skewers until lightly charred.",
               "prepTime": "20 mins",
               "cookTime": "15 mins",
               "difficulty": "Easy",
@@ -4493,11 +4493,11 @@
             {
               "slug": "jok",
               "name": "Jok",
-              "description": "Thai rice porridge simmered until thick and smooth, topped with minced pork, ginger strips, and a poached egg.",
-              "prepTime": "5 mins",
-              "cookTime": "30 mins",
+              "description": "Jok is a creamy Thai rice porridge topped with seasoned chicken, fresh ginger, scallions, cilantro, and a soft-cooked egg.",
+              "prepTime": "15 mins",
+              "cookTime": "1 hr",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "pa-thong-ko",
@@ -4511,11 +4511,11 @@
             {
               "slug": "kai-jeow",
               "name": "Kai Jeow",
-              "description": "A Thai-style deep-fried omelette that puffs and crisps at the edges, seasoned with fish sauce and eaten over rice.",
-              "prepTime": "5 mins",
+              "description": "A Thai-style omelet fried until puffed and golden, seasoned with fish sauce and served with jasmine rice.",
+              "prepTime": "10 mins",
               "cookTime": "5 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 2
             },
             {
               "slug": "khao-man-gai",
@@ -4529,11 +4529,11 @@
             {
               "slug": "kuai-tiao-breakfast",
               "name": "Kuai Tiao",
-              "description": "Thai noodle soup of rice noodles in clear pork broth with sliced meat, fish balls, and bean sprouts.",
-              "prepTime": "10 mins",
-              "cookTime": "15 mins",
+              "description": "A comforting Thai rice noodle soup with tender chicken, a savory broth, and fresh crunchy toppings.",
+              "prepTime": "20 mins",
+              "cookTime": "35 mins",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "thai-toast",
@@ -4546,21 +4546,21 @@
             },
             {
               "slug": "naem-khao",
-              "name": "Naem Khao",
-              "description": "Crispy rice and sour fermented pork salad rolled into lettuce cups with peanuts, lime, and fresh herbs.",
-              "prepTime": "20 mins",
-              "cookTime": "15 mins",
+              "name": "Naem Khao (Crispy Rice Salad with Chicken)",
+              "description": "Crispy curry-seasoned rice is tossed with tender chicken, fresh herbs, peanuts, ginger, and lime for a bright, crunchy Thai salad.",
+              "prepTime": "25 mins",
+              "cookTime": "35 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "patongko-soy-milk",
               "name": "Pa Thong Ko with Soy Milk",
-              "description": "Crispy fried dough sticks served alongside warm sweetened fresh soy milk—a Sino-Thai breakfast pairing.",
-              "prepTime": "5 mins",
-              "cookTime": "5 mins",
-              "difficulty": "Easy",
-              "servings": 2
+              "description": "Crisp, golden Thai fried dough sticks served with warm soy milk.",
+              "prepTime": "20 mins",
+              "cookTime": "20 mins",
+              "difficulty": "Medium",
+              "servings": 4
             },
             {
               "slug": "sangkaya-toast",
@@ -4650,22 +4650,22 @@
               "servings": 4
             },
             {
-              "slug": "singha-beer",
-              "name": "Singha Beer",
-              "description": "Thailand's flagship lager, a clean and slightly bitter pale ale that pairs effortlessly with spicy Thai dishes.",
-              "prepTime": "2 mins",
-              "cookTime": "0 mins",
+              "slug": "nam-krachiap",
+              "name": "Nam Krachiap (Thai Roselle Drink)",
+              "description": "A tart, ruby-red drink made by simmering roselle calyces with water and sweetening the infusion.",
+              "prepTime": "5 mins",
+              "cookTime": "15 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 6
             },
             {
-              "slug": "mekhong-whisky",
-              "name": "Mekhong Soda",
-              "description": "Thai Mekhong spirit—a blend of rice and sugarcane distillate—mixed with soda, ice, and lime wedge.",
-              "prepTime": "2 mins",
-              "cookTime": "0 mins",
+              "slug": "nam-matoom",
+              "name": "Nam Matoom (Bael Fruit Drink)",
+              "description": "A gently sweet Thai drink made by simmering dried bael fruit with pandan and serving it hot or chilled.",
+              "prepTime": "5 mins",
+              "cookTime": "40 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 6
             },
             {
               "slug": "sala-drink",
@@ -4694,7 +4694,7 @@
             {
               "slug": "peking-duck",
               "name": "Peking Duck",
-              "description": "Air-dried Beijing duck lacquered in maltose syrup and roasted until the skin shatters, served with pancakes and hoisin.",
+              "description": "Crisp-skinned roast duck is served with thin pancakes, hoisin sauce, cucumber, and scallions.",
               "prepTime": "30 mins",
               "cookTime": "2 hrs",
               "difficulty": "Hard",
@@ -4703,56 +4703,56 @@
             {
               "slug": "kung-pao-chicken",
               "name": "Kung Pao Chicken",
-              "description": "Sichuan stir-fry of chicken, peanuts, and dried chilies tossed in a sweet, sour, and numbing huajiao sauce.",
-              "prepTime": "15 mins",
-              "cookTime": "10 mins",
-              "difficulty": "Medium",
-              "servings": 4
-            },
-            {
-              "slug": "mapo-tofu",
-              "name": "Mapo Tofu",
-              "description": "Silken tofu and minced pork simmered in a fiery Sichuan sauce of doubanjiang, fermented black beans, and huajiao pepper.",
-              "prepTime": "10 mins",
-              "cookTime": "15 mins",
-              "difficulty": "Medium",
-              "servings": 4
-            },
-            {
-              "slug": "hong-shao-rou",
-              "name": "Hong Shao Rou",
-              "description": "Melt-in-the-mouth pork belly red-braised in soy sauce, Shaoxing wine, and rock sugar for a lacquered, sticky result.",
-              "prepTime": "15 mins",
-              "cookTime": "1 hr 30 mins",
-              "difficulty": "Medium",
-              "servings": 4
-            },
-            {
-              "slug": "sweet-sour-pork",
-              "name": "Sweet and Sour Pork",
-              "description": "Crispy battered pork tossed with peppers and pineapple in a vivid sweet-sour sauce, a Cantonese classic.",
+              "description": "Tender chicken, roasted peanuts, dried chilies, and Sichuan peppercorns are tossed in a savory, tangy, lightly sweet sauce.",
               "prepTime": "20 mins",
               "cookTime": "15 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
+              "slug": "mapo-tofu",
+              "name": "Mapo Tofu",
+              "description": "Soft tofu and halal ground beef simmer in a savory, spicy bean sauce finished with fragrant Sichuan pepper.",
+              "prepTime": "20 mins",
+              "cookTime": "20 mins",
+              "difficulty": "Medium",
+              "servings": 4
+            },
+            {
+              "slug": "hong-shao-niu-rou",
+              "name": "Hong Shao Niu Rou (Red-Braised Beef)",
+              "description": "Tender beef is slowly braised with ginger, scallions, soy sauce, and warming spices in a savory, gently sweet sauce.",
+              "prepTime": "20 mins",
+              "cookTime": "2 hrs",
+              "difficulty": "Medium",
+              "servings": 4
+            },
+            {
+              "slug": "sweet-sour-chicken",
+              "name": "Sweet and Sour Chicken",
+              "description": "Crispy halal chicken, pineapple, and vegetables are coated in a glossy, tangy-sweet sauce.",
+              "prepTime": "20 mins",
+              "cookTime": "25 mins",
+              "difficulty": "Medium",
+              "servings": 4
+            },
+            {
               "slug": "char-siu",
-              "name": "Char Siu",
-              "description": "Cantonese BBQ pork shoulder marinated in hoisin, soy, and honey, roasted until caramelized and red at the edges.",
-              "prepTime": "15 mins",
-              "cookTime": "40 mins",
-              "difficulty": "Easy",
+              "name": "Chicken Char Siu",
+              "description": "Tender halal chicken thighs are marinated in a sweet, savory sauce with hoisin, garlic, and Chinese five-spice, then roasted until glossy and caramelized.",
+              "prepTime": "20 mins",
+              "cookTime": "35 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "dan-dan-noodles",
               "name": "Dan Dan Noodles",
-              "description": "Sichuan wheat noodles in a sesame and chili oil sauce topped with crispy pork mince and preserved Yibin vegetables.",
-              "prepTime": "15 mins",
-              "cookTime": "15 mins",
+              "description": "Chewy wheat noodles are served with a savory, spicy sesame sauce, halal ground beef, preserved mustard greens, and scallions.",
+              "prepTime": "20 mins",
+              "cookTime": "20 mins",
               "difficulty": "Medium",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "beef-and-broccoli",
@@ -4765,9 +4765,9 @@
             },
             {
               "slug": "lion-head-meatballs",
-              "name": "Lion's Head Meatballs",
-              "description": "Large braised pork meatballs from Yangzhou slow-cooked with Napa cabbage in a light soy broth.",
-              "prepTime": "20 mins",
+              "name": "Lion's Head Meatballs (Beef)",
+              "description": "Tender, generously sized halal beef meatballs are gently braised with napa cabbage in a savory ginger-soy broth.",
+              "prepTime": "25 mins",
               "cookTime": "1 hr",
               "difficulty": "Medium",
               "servings": 4
@@ -4775,10 +4775,10 @@
             {
               "slug": "dim-sum",
               "name": "Dim Sum",
-              "description": "A Cantonese brunch spread of bamboo steamers holding har gow, siu mai, char siu bao, and cheung fun.",
-              "prepTime": "60 mins",
-              "cookTime": "20 mins",
-              "difficulty": "Hard",
+              "description": "Open-topped steamed dumplings filled with halal chicken, shrimp, and fragrant aromatics.",
+              "prepTime": "30 mins",
+              "cookTime": "12 mins",
+              "difficulty": "Medium",
               "servings": 4
             }
           ]
@@ -4790,35 +4790,35 @@
             {
               "slug": "hot-sour-soup",
               "name": "Hot and Sour Soup",
-              "description": "A thick northern Chinese broth of wood ear mushrooms, tofu, bamboo shoots, and egg, sharp with vinegar and white pepper.",
-              "prepTime": "15 mins",
-              "cookTime": "20 mins",
-              "difficulty": "Easy",
+              "description": "A warming Chinese soup with tender chicken, tofu, mushrooms, bamboo shoots, vinegar, and white pepper.",
+              "prepTime": "20 mins",
+              "cookTime": "25 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "wonton-soup",
               "name": "Wonton Soup",
-              "description": "Delicate pork and shrimp wontons poached and served in a clear, fragrant chicken broth with sesame oil.",
+              "description": "Tender wontons filled with halal chicken and shrimp are served in a clear, savory broth with greens.",
               "prepTime": "30 mins",
-              "cookTime": "15 mins",
+              "cookTime": "20 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "egg-drop-soup",
               "name": "Egg Drop Soup",
-              "description": "A light starch-thickened chicken broth into which beaten eggs are streamed in thin ribbons, seasoned with white pepper.",
-              "prepTime": "5 mins",
+              "description": "A light Chinese soup of silky egg ribbons in savory chicken broth, finished with scallions and sesame oil.",
+              "prepTime": "10 mins",
               "cookTime": "10 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
-              "slug": "lotus-root-pork-soup",
-              "name": "Lotus Root and Pork Soup",
-              "description": "Slow-simmered Cantonese tong sui of pork ribs and lotus root cooked for hours until the broth runs sweet and clear.",
-              "prepTime": "15 mins",
+              "slug": "lotus-root-beef-soup",
+              "name": "Lotus Root and Beef Soup",
+              "description": "A gently simmered Chinese soup of tender halal beef, lotus root, peanuts, ginger, and red dates.",
+              "prepTime": "20 mins",
               "cookTime": "2 hrs",
               "difficulty": "Easy",
               "servings": 4
@@ -4826,18 +4826,18 @@
             {
               "slug": "winter-melon-soup",
               "name": "Winter Melon Soup",
-              "description": "Transparent cubes of winter melon and pork ribs simmered in a light broth with dried scallops and ginger.",
-              "prepTime": "15 mins",
-              "cookTime": "45 mins",
+              "description": "Tender winter melon simmers with halal chicken, dried shiitake mushrooms, and ginger in a light, savory broth.",
+              "prepTime": "20 mins",
+              "cookTime": "1 hr",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "chicken-sweetcorn-soup",
               "name": "Chicken and Sweetcorn Soup",
-              "description": "Creamed corn and shredded chicken bound in a silky egg-thickened broth, a Cantonese takeaway staple worldwide.",
-              "prepTime": "10 mins",
-              "cookTime": "15 mins",
+              "description": "A comforting Chinese-style soup with tender chicken, sweetcorn, a silky broth and ribbons of egg.",
+              "prepTime": "15 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
               "servings": 4
             },
@@ -4853,28 +4853,28 @@
             {
               "slug": "fish-head-tofu-soup",
               "name": "Fish Head Tofu Soup",
-              "description": "A milky, gelatinous broth from a pan-fried fish head braised with soft tofu, ginger, and spring onion.",
-              "prepTime": "15 mins",
-              "cookTime": "30 mins",
+              "description": "A comforting Chinese soup of golden-fried fish head simmered with tofu, ginger, and scallions in a savory broth.",
+              "prepTime": "20 mins",
+              "cookTime": "35 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "watercress-soup",
               "name": "Watercress Soup",
-              "description": "A Cantonese restorative of watercress slow-simmered with pork and dried figs to draw out a slightly bitter sweetness.",
-              "prepTime": "10 mins",
-              "cookTime": "1 hr 30 mins",
+              "description": "A comforting Chinese soup of tender watercress, halal chicken, carrots, ginger, and sweet red dates simmered in a light broth.",
+              "prepTime": "15 mins",
+              "cookTime": "1 hr 15 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "eight-treasure-congee",
               "name": "Eight Treasure Congee",
-              "description": "A festive Laba rice porridge of eight grains, legumes, and dried fruits simmered into a nourishing winter bowl.",
-              "prepTime": "15 mins",
-              "cookTime": "1 hr",
-              "difficulty": "Easy",
+              "description": "A gently sweet Chinese rice porridge simmered with beans, nuts, lotus seeds, and dried fruit.",
+              "prepTime": "8 hrs 20 mins",
+              "cookTime": "1 hr 30 mins",
+              "difficulty": "Medium",
               "servings": 6
             }
           ]
@@ -4886,17 +4886,17 @@
             {
               "slug": "jianbing",
               "name": "Jianbing",
-              "description": "Beijing's iconic breakfast crepe of mung bean batter spread thin on a griddle with egg, crispy wonton, and hoisin.",
-              "prepTime": "10 mins",
-              "cookTime": "5 mins",
+              "description": "A savory Chinese street-style crepe made with mung bean and wheat flours, egg, fresh herbs, sweet bean sauce, and a crisp wrapper.",
+              "prepTime": "15 mins",
+              "cookTime": "20 mins",
               "difficulty": "Medium",
-              "servings": 1
+              "servings": 4
             },
             {
               "slug": "xiaolongbao",
               "name": "Xiaolongbao",
-              "description": "Shanghai soup dumplings pleated around pork and gelatinized broth that liquefies into a scalding mouthful when steamed.",
-              "prepTime": "60 mins",
+              "description": "Delicate steamed soup dumplings filled with seasoned halal beef and savory broth.",
+              "prepTime": "1 hr 30 mins",
               "cookTime": "10 mins",
               "difficulty": "Hard",
               "servings": 4
@@ -4904,20 +4904,20 @@
             {
               "slug": "scallion-pancake",
               "name": "Cong You Bing",
-              "description": "Flaky multi-layered Chinese flatbreads made by rolling scallion oil into the dough and pan-frying until crispy.",
-              "prepTime": "20 mins",
-              "cookTime": "10 mins",
+              "description": "Crisp, flaky Chinese scallion pancakes made from layered dough with fresh scallions.",
+              "prepTime": "1 hr 15 mins",
+              "cookTime": "20 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "roujiamo",
               "name": "Roujiamo",
-              "description": "Xi'an's answer to the burger: slow-braised spiced pork chopped and stuffed into a baked flatbread.",
-              "prepTime": "20 mins",
+              "description": "Tender spiced halal beef is chopped with a little braising broth and tucked into crisp, pan-baked Chinese flatbreads.",
+              "prepTime": "30 mins",
               "cookTime": "2 hrs",
-              "difficulty": "Hard",
-              "servings": 4
+              "difficulty": "Medium",
+              "servings": 6
             },
             {
               "slug": "tang-hulu",
@@ -4931,26 +4931,26 @@
             {
               "slug": "baozi",
               "name": "Baozi",
-              "description": "Fluffy steamed buns filled with char siu pork, minced pork, or red bean paste, sold hot from bamboo steamers.",
-              "prepTime": "30 mins",
+              "description": "Soft, steamed Chinese buns filled with seasoned halal chicken, napa cabbage, ginger, and scallions.",
+              "prepTime": "1 hr 30 mins",
               "cookTime": "15 mins",
               "difficulty": "Medium",
-              "servings": 8
+              "servings": 4
             },
             {
               "slug": "sheng-jian-bao",
               "name": "Sheng Jian Bao",
-              "description": "Pan-fried pork and soup buns from Shanghai with a crispy bottom, juicy filling, and a sesame-sprinkled top.",
-              "prepTime": "40 mins",
-              "cookTime": "15 mins",
+              "description": "Pan-fried Chinese buns with a crisp, golden base and a juicy halal beef and scallion filling.",
+              "prepTime": "1 hr",
+              "cookTime": "20 mins",
               "difficulty": "Hard",
               "servings": 4
             },
             {
               "slug": "chuanr",
               "name": "Chuanr",
-              "description": "Cumin and chili-dusted lamb skewers grilled over charcoal, the definitive street snack of Beijing night markets.",
-              "prepTime": "15 mins",
+              "description": "Tender cubes of spiced halal lamb are grilled on skewers with cumin, chili, and a lightly charred edge.",
+              "prepTime": "25 mins",
               "cookTime": "10 mins",
               "difficulty": "Easy",
               "servings": 4
@@ -4967,11 +4967,11 @@
             {
               "slug": "dan-bing",
               "name": "Dan Bing",
-              "description": "A Taiwanese egg crepe spread with soy paste and filled with egg, sausage, or vegetables, rolled into a warm cylinder.",
-              "prepTime": "10 mins",
-              "cookTime": "5 mins",
-              "difficulty": "Easy",
-              "servings": 1
+              "description": "A tender, pan-fried Chinese scallion crepe layered with egg and served with a savory soy dipping sauce.",
+              "prepTime": "30 mins",
+              "cookTime": "15 mins",
+              "difficulty": "Medium",
+              "servings": 4
             }
           ]
         },
@@ -4982,26 +4982,26 @@
             {
               "slug": "tangyuan",
               "name": "Tangyuan",
-              "description": "Glutinous rice balls filled with black sesame or peanut paste, served in a sweet ginger broth at the Lantern Festival.",
-              "prepTime": "20 mins",
-              "cookTime": "10 mins",
+              "description": "Soft glutinous rice balls filled with sweet black sesame and served in a light ginger syrup.",
+              "prepTime": "35 mins",
+              "cookTime": "15 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "egg-tart",
               "name": "Egg Tart",
-              "description": "A flaky pastry shell holding a smooth, barely-set egg custard—a Cantonese bakery staple brought from Portuguese pastéis.",
-              "prepTime": "20 mins",
-              "cookTime": "20 mins",
+              "description": "A crisp, buttery pastry shell filled with smooth baked egg custard.",
+              "prepTime": "1 hr 30 mins",
+              "cookTime": "25 mins",
               "difficulty": "Medium",
               "servings": 12
             },
             {
               "slug": "mango-pudding",
               "name": "Mango Pudding",
-              "description": "Set Hong Kong-style mango jelly served chilled with evaporated milk and fresh mango slices on top.",
-              "prepTime": "10 mins",
+              "description": "A smooth, creamy Chinese-style dessert made with ripe mango, milk, cream, and agar-agar.",
+              "prepTime": "20 mins",
               "cookTime": "5 mins",
               "difficulty": "Easy",
               "servings": 6
@@ -5009,65 +5009,65 @@
             {
               "slug": "sesame-balls",
               "name": "Sesame Balls",
-              "description": "Chewy fried glutinous rice spheres coated in sesame seeds and filled with lotus paste or red bean—a dim sum classic.",
-              "prepTime": "25 mins",
-              "cookTime": "10 mins",
+              "description": "Crisp, golden sesame-coated balls with a chewy glutinous rice shell and sweet red bean filling.",
+              "prepTime": "30 mins",
+              "cookTime": "20 mins",
               "difficulty": "Medium",
-              "servings": 8
+              "servings": 12
             },
             {
               "slug": "mooncake",
               "name": "Mooncake",
-              "description": "A dense pastry filled with lotus seed paste and salted egg yolk, gifted during the Mid-Autumn Festival.",
-              "prepTime": "30 mins",
+              "description": "Golden baked Chinese pastries with tender pastry wrapped around sweet lotus seed paste and salted duck egg yolks.",
+              "prepTime": "50 mins",
               "cookTime": "25 mins",
-              "difficulty": "Hard",
+              "difficulty": "Medium",
               "servings": 8
             },
             {
               "slug": "douhua",
               "name": "Douhua",
-              "description": "Silken tofu pudding set just barely and served in warm ginger syrup or sweet peanut broth as a gentle dessert.",
-              "prepTime": "20 mins",
-              "cookTime": "10 mins",
+              "description": "A silky Chinese soy-milk pudding served warm or chilled with a fragrant ginger syrup.",
+              "prepTime": "15 mins",
+              "cookTime": "15 mins",
               "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "nian-gao",
               "name": "Nian Gao",
-              "description": "Sticky glutinous rice cake eaten at Chinese New Year, pan-fried in egg until golden and chewy outside.",
-              "prepTime": "15 mins",
-              "cookTime": "50 mins",
+              "description": "A soft, chewy Chinese steamed cake made with glutinous rice flour and brown sugar.",
+              "prepTime": "20 mins",
+              "cookTime": "1 hr 30 mins",
               "difficulty": "Medium",
               "servings": 8
             },
             {
               "slug": "almond-jelly",
               "name": "Almond Jelly",
-              "description": "A delicate almond-flavored milk jelly cut into cubes and served chilled in syrup with lychee and mandarin segments.",
-              "prepTime": "10 mins",
-              "cookTime": "5 mins",
+              "description": "A gently sweet, softly set almond-flavored jelly served chilled with fresh fruit.",
+              "prepTime": "15 mins",
+              "cookTime": "10 mins",
               "difficulty": "Easy",
-              "servings": 6
+              "servings": 4
             },
             {
               "slug": "wife-cake",
               "name": "Wife Cake",
-              "description": "A Cantonese flaky pastry with a translucent winter melon and almond paste center, thin-shelled and subtly sweet.",
-              "prepTime": "30 mins",
-              "cookTime": "20 mins",
+              "description": "A flaky Chinese pastry filled with sweet winter melon, toasted glutinous rice flour, and sesame.",
+              "prepTime": "45 mins",
+              "cookTime": "25 mins",
               "difficulty": "Hard",
-              "servings": 8
+              "servings": 10
             },
             {
               "slug": "ba-bao-fan",
               "name": "Ba Bao Fan",
-              "description": "Eight-treasure glutinous rice pudding packed with red dates, lotus seeds, and preserved fruit, steamed in a bowl.",
+              "description": "Sweet glutinous rice is layered with red bean paste, dried fruit, and nuts, then steamed and turned out for serving.",
               "prepTime": "30 mins",
-              "cookTime": "45 mins",
+              "cookTime": "1 hr 15 mins",
               "difficulty": "Medium",
-              "servings": 8
+              "servings": 6
             }
           ]
         },
@@ -5078,63 +5078,63 @@
             {
               "slug": "congee",
               "name": "Congee",
-              "description": "Smooth Cantonese rice porridge slowly cooked until silky, served with century egg, pork slices, and fried dough.",
+              "description": "A gentle Chinese rice porridge simmered until creamy and served with fresh scallions and sesame oil.",
               "prepTime": "5 mins",
-              "cookTime": "1 hr",
+              "cookTime": "1 hr 15 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "you-tiao",
               "name": "You Tiao",
-              "description": "Deep-fried leavened dough sticks puffed and slightly hollow, dipped in warm soy milk or wrapped in rice roll.",
-              "prepTime": "20 mins",
-              "cookTime": "15 mins",
+              "description": "Light, airy Chinese breakfast dough sticks are stretched, pressed together, and deep-fried until crisp and golden.",
+              "prepTime": "2 hrs 20 mins",
+              "cookTime": "20 mins",
               "difficulty": "Medium",
-              "servings": 6
+              "servings": 4
             },
             {
               "slug": "doujiang",
               "name": "Doujiang",
-              "description": "Fresh-pressed hot soy milk served sweet or savory with vinegar and chili, paired with you tiao or shaobing.",
-              "prepTime": "10 mins",
-              "cookTime": "10 mins",
-              "difficulty": "Easy",
+              "description": "Doujiang is a smooth Chinese soy milk served warm or chilled, sweetened to taste.",
+              "prepTime": "8 hrs 15 mins",
+              "cookTime": "25 mins",
+              "difficulty": "Medium",
               "servings": 4
             },
             {
               "slug": "shaobing",
               "name": "Shaobing",
-              "description": "Sesame-encrusted baked flatbreads with flaky layers, eaten plain or stuffed with sweet paste or smoked beef.",
-              "prepTime": "20 mins",
-              "cookTime": "15 mins",
+              "description": "Shaobing is a crisp, flaky Chinese flatbread topped with sesame seeds and made with thin layers of dough.",
+              "prepTime": "30 mins",
+              "cookTime": "20 mins",
               "difficulty": "Medium",
               "servings": 6
             },
             {
               "slug": "zhou",
               "name": "Cantonese Zhou",
-              "description": "A silky congee cooked with pork and preserved egg, finished with julienned ginger and a drizzle of sesame oil.",
-              "prepTime": "10 mins",
-              "cookTime": "1 hr",
+              "description": "A silky rice porridge simmered with ginger and halal chicken, finished with scallions and sesame oil.",
+              "prepTime": "15 mins",
+              "cookTime": "1 hr 15 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "steamed-buns-breakfast",
               "name": "Steamed Milk Buns",
-              "description": "Cloud-soft mantou steamed buns eaten plain with condensed milk or alongside a warm bowl of soy milk.",
-              "prepTime": "25 mins",
+              "description": "Soft, lightly sweet Chinese steamed buns made with milk and wheat flour.",
+              "prepTime": "1 hr 30 mins",
               "cookTime": "15 mins",
-              "difficulty": "Medium",
+              "difficulty": "Easy",
               "servings": 8
             },
             {
               "slug": "red-bean-soup",
               "name": "Red Bean Soup",
-              "description": "Sweet azuki beans slow-simmered with dried tangerine peel and rock sugar into a warming Cantonese morning tong sui.",
-              "prepTime": "10 mins",
-              "cookTime": "1 hr",
+              "description": "A gently sweet Chinese soup of tender adzuki beans, lotus seeds, and fragrant dried tangerine peel.",
+              "prepTime": "8 hrs 15 mins",
+              "cookTime": "1 hr 30 mins",
               "difficulty": "Easy",
               "servings": 4
             },
@@ -5150,20 +5150,20 @@
             {
               "slug": "xifan",
               "name": "Xifan",
-              "description": "Shanghai-style thin rice porridge topped with pickled mustard greens, pork floss, and a drizzle of chili oil.",
+              "description": "A simple Chinese breakfast of soft rice simmered in plenty of water until it becomes a light, comforting porridge.",
               "prepTime": "5 mins",
-              "cookTime": "30 mins",
+              "cookTime": "1 hr",
               "difficulty": "Easy",
-              "servings": 2
+              "servings": 4
             },
             {
               "slug": "jidan-bing",
               "name": "Jidan Bing",
-              "description": "A thin mung bean crepe folded with egg, scallion, and fermented black bean paste for a savory breakfast parcel.",
+              "description": "Jidan bing is a savory, thin Chinese breakfast pancake topped with egg and sliced scallions.",
               "prepTime": "10 mins",
-              "cookTime": "5 mins",
+              "cookTime": "20 mins",
               "difficulty": "Easy",
-              "servings": 1
+              "servings": 4
             }
           ]
         },
@@ -5174,16 +5174,16 @@
             {
               "slug": "pu-erh-tea",
               "name": "Pu-erh Tea",
-              "description": "A deeply earthy aged fermented tea from Yunnan, compressed into cakes and brewed in small clay teapots.",
-              "prepTime": "5 mins",
+              "description": "A deep, earthy Chinese tea brewed from pu-erh leaves and served plain or lightly sweetened.",
+              "prepTime": "2 mins",
               "cookTime": "5 mins",
               "difficulty": "Easy",
-              "servings": 4
+              "servings": 2
             },
             {
               "slug": "jasmine-tea",
               "name": "Jasmine Tea",
-              "description": "Green tea scented with fresh jasmine blossoms layer by layer until the leaves absorb a delicate floral fragrance.",
+              "description": "A fragrant Chinese-style tea brewed from jasmine-scented green tea leaves and served hot.",
               "prepTime": "5 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
@@ -5192,74 +5192,74 @@
             {
               "slug": "bubble-tea",
               "name": "Bubble Tea",
-              "description": "Taiwanese milk tea shaken over ice with chewy tapioca pearls, sipped through a fat straw—a global phenomenon.",
+              "description": "A chilled drink of strong black tea, milk, and chewy tapioca pearls sweetened with brown sugar.",
               "prepTime": "10 mins",
-              "cookTime": "30 mins",
+              "cookTime": "25 mins",
               "difficulty": "Easy",
               "servings": 2
             },
             {
-              "slug": "baijiu",
-              "name": "Baijiu",
-              "description": "China's national spirit distilled from sorghum, fiery and complex, served neat in small ceramic cups at banquets.",
-              "prepTime": "2 mins",
-              "cookTime": "0 mins",
+              "slug": "suanmeitang",
+              "name": "Suanmeitang (Sour Plum Drink)",
+              "description": "A refreshing Chinese drink of tart dried plums, hawthorn, licorice, and citrus peel, gently sweetened with rock sugar.",
+              "prepTime": "10 mins",
+              "cookTime": "1 hr",
               "difficulty": "Easy",
-              "servings": 4
+              "servings": 6
             },
             {
-              "slug": "shaoxing-wine",
-              "name": "Shaoxing Wine",
-              "description": "Aged Chinese rice wine from Zhejiang with a nutty, amber depth used in cooking and sipped warm in winter.",
-              "prepTime": "5 mins",
-              "cookTime": "5 mins",
+              "slug": "winter-melon-tea",
+              "name": "Winter Melon Tea",
+              "description": "A sweet, refreshing Chinese drink made from winter melon simmered with sugar and served chilled.",
+              "prepTime": "20 mins",
+              "cookTime": "1 hr 15 mins",
               "difficulty": "Easy",
-              "servings": 4
+              "servings": 6
             },
             {
               "slug": "chrysanthemum-tea",
               "name": "Chrysanthemum Tea",
-              "description": "Dried chrysanthemum blossoms steeped in hot water with rock sugar for a floral, cooling herbal infusion.",
+              "description": "A fragrant Chinese herbal tea of dried chrysanthemum flowers gently steeped with goji berries, red dates, and a touch of rock sugar.",
               "prepTime": "5 mins",
-              "cookTime": "5 mins",
+              "cookTime": "10 mins",
               "difficulty": "Easy",
               "servings": 4
             },
             {
               "slug": "hong-kong-milk-tea",
               "name": "Hong Kong Milk Tea",
-              "description": "Coarse Ceylon tea blended through a silk stocking filter and combined with evaporated milk for a rich, smooth cup.",
+              "description": "A robust black tea is strained and blended with smooth evaporated milk and sugar for a rich, comforting drink.",
               "prepTime": "5 mins",
               "cookTime": "10 mins",
-              "difficulty": "Medium",
-              "servings": 2
+              "difficulty": "Easy",
+              "servings": 4
             },
             {
               "slug": "longjing-tea",
               "name": "Longjing Tea",
-              "description": "Dragon Well green tea from Hangzhou, flat-panned by hand to stop oxidation, with a fresh chestnut and vegetal note.",
-              "prepTime": "5 mins",
-              "cookTime": "0 mins",
-              "difficulty": "Easy",
-              "servings": 4
-            },
-            {
-              "slug": "lychee-juice",
-              "name": "Lychee Juice",
-              "description": "Chilled fresh lychee blended with a little water and sugar into a fragrant, delicately sweet Asian fruit drink.",
+              "description": "A delicate Chinese green tea brewed from Longjing leaves and hot water.",
               "prepTime": "5 mins",
               "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 2
             },
             {
-              "slug": "chinese-herbal-tea",
-              "name": "Chinese Herbal Tea",
-              "description": "A cooling tong sui brewed from a blend of chrysanthemum, honeysuckle, and dried fruit to clear heat and toxins.",
-              "prepTime": "10 mins",
-              "cookTime": "20 mins",
+              "slug": "lychee-juice",
+              "name": "Lychee Juice",
+              "description": "A refreshing drink made by blending ripe lychees with water, a little sugar, and lime.",
+              "prepTime": "15 mins",
+              "cookTime": "0 mins",
               "difficulty": "Easy",
               "servings": 4
+            },
+            {
+              "slug": "chinese-herbal-tea",
+              "name": "Chinese Herbal Tea",
+              "description": "A gently sweet, fragrant Chinese herbal infusion made with chrysanthemum, honeysuckle, dried citrus peel, and monk fruit.",
+              "prepTime": "10 mins",
+              "cookTime": "35 mins",
+              "difficulty": "Easy",
+              "servings": 6
             }
           ]
         }

@@ -1,39 +1,37 @@
 {
   "slug": "senbei",
   "name": "Senbei",
-  "description": "Traditional Japanese rice crackers baked and brushed with soy sauce, sesame, or nori for a savory crunch.",
-  "prepTime": "10 mins",
-  "cookTime": "20 mins",
+  "description": "Crisp Japanese rice crackers lightly seasoned with soy sauce and sesame.",
+  "prepTime": "25 mins",
+  "cookTime": "45 mins",
   "difficulty": "Medium",
-  "servings": 10,
+  "servings": 12,
   "ingredients": [
-    "700g pork loin",
-    "2 cups short-grain rice",
-    "2 tbsp minced garlic",
-    "1 tsp cracked black pepper",
-    "2 tbsp toasted sesame oil",
-    "200g bean sprouts",
-    "a handful of fresh chives, chopped",
-    "bonito flakes, to taste",
-    "400ml chicken stock",
-    "2 tsp wasabi paste",
-    "1 cup carrots, sliced",
-    "a drizzle of sake"
+    "250 g rice flour",
+    "180 ml hot water",
+    "2 g fine salt",
+    "30 ml halal-certified soy sauce",
+    "5 g sugar",
+    "15 g toasted sesame seeds",
+    "5 ml neutral oil, for greasing"
   ],
   "instructions": [
-    "Prepare the panko breadcrumbs base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the thinly sliced beef, napa cabbage, grated fresh ginger, and wasabi paste, mixing well so everything is evenly seasoned.",
-    "Heat toasted sesame oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the panko breadcrumbs until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the thinly sliced beef mixture until cooked through and lightly charred at the edges, about 20 mins.",
-    "Assemble by layering the panko breadcrumbs with the filling, a spoonful of sake, and a scattering of shiso leaves."
+    "Heat the oven to 160°C (320°F). Lightly grease a baking sheet with the neutral oil.",
+    "Mix the rice flour and salt in a bowl. Gradually pour in the hot water, stirring until a dough forms.",
+    "Knead the dough until smooth, then work in the sesame seeds.",
+    "Divide the dough into 12 portions. Flatten each into a thin round, about 8 cm wide, and arrange on the baking sheet.",
+    "Bake for 30–35 minutes, turning the crackers once, until dry and lightly golden.",
+    "Stir together the soy sauce and sugar. Brush a thin layer over each cracker.",
+    "Return the crackers to the oven for 5–8 minutes, until crisp and the glaze is dry.",
+    "Cool completely on a rack before serving."
   ],
   "tips": [
-    "Keep the toasted sesame oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Flatten the dough evenly so the crackers bake at the same rate.",
+    "Let the crackers cool fully; they crisp further as they cool.",
+    "Store cooled crackers in an airtight container to keep them crisp."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

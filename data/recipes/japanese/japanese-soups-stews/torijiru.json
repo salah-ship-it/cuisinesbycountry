@@ -1,0 +1,40 @@
+{
+  "slug": "torijiru",
+  "name": "Torijiru (Chicken Miso Soup)",
+  "description": "A hearty Japanese soup of halal chicken, root vegetables, and miso in a savory kombu and bonito broth.",
+  "prepTime": "20 mins",
+  "cookTime": "35 mins",
+  "difficulty": "Medium",
+  "servings": 4,
+  "ingredients": [
+    "300 g halal chicken thighs, cut into bite-size pieces",
+    "150 g daikon, peeled and sliced into half-moons",
+    "100 g carrot, sliced",
+    "100 g burdock root, scrubbed and thinly sliced",
+    "150 g taro, peeled and cut into chunks",
+    "1.2 L water",
+    "1 piece kombu, about 8 g",
+    "10 g dried bonito flakes",
+    "1 tbsp sesame oil",
+    "70 g plain rice miso",
+    "2 spring onions, thinly sliced"
+  ],
+  "instructions": [
+    "Soak the sliced burdock in a bowl of water for 5 minutes, then drain.",
+    "Place the water and kombu in a pot and warm over medium-low heat. Remove the kombu just before the water boils, add the bonito flakes, simmer for 2 minutes, then strain the broth.",
+    "Heat the sesame oil in the pot over medium heat. Add the chicken and cook, turning, until the outside is no longer raw.",
+    "Add the daikon, carrot, burdock, and taro. Stir for 2 minutes.",
+    "Pour in the broth and bring to a gentle boil. Skim the surface, lower the heat, and simmer for 20–25 minutes, until the vegetables are tender and the chicken is cooked through.",
+    "Turn off the heat. Stir the miso with a ladleful of hot broth in a small bowl until smooth, then mix it back into the pot.",
+    "Warm gently without boiling, ladle into bowls, and top with spring onions."
+  ],
+  "tips": [
+    "Cut the vegetables into similar-sized pieces so they cook evenly.",
+    "Add the miso off the heat to preserve its mellow flavor.",
+    "For a stronger broth, let the kombu steep in the water for 20 minutes before heating."
+  ],
+  "cuisineName": "Japanese Cuisine",
+  "categoryName": "Soups & Stews",
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
+}

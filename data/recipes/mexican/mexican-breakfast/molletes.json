@@ -1,39 +1,39 @@
 {
   "slug": "molletes",
   "name": "Molletes",
-  "description": "Split bolillo rolls spread with refried beans and melted cheese, toasted open-face and served with fresh pico de gallo.",
-  "prepTime": "10 mins",
+  "description": "Toasted bolillo rolls topped with creamy refried beans, melted cheese, and fresh pico de gallo.",
+  "prepTime": "15 mins",
   "cookTime": "10 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "700g chicken thighs",
-    "1 cup bolillo rolls",
-    "a handful of rehydrated dried chilies",
-    "2 tsp dried oregano",
-    "1/4 cup olive oil",
-    "2 ripe tomatoes, chopped",
-    "a handful of fresh oregano, chopped",
-    "a drizzle of pickled red onions",
-    "400ml beef stock",
-    "1 1/2 tsp ground cumin"
+    "2 bolillo rolls (about 300 g / 10½ oz), halved lengthwise",
+    "400 g (14 oz) cooked pinto beans, drained",
+    "1 tbsp (15 ml) olive oil",
+    "60 ml (¼ cup) water",
+    "150 g (5 oz) halal-certified shredded queso Oaxaca or Monterey Jack",
+    "2 ripe tomatoes (about 250 g / 9 oz), finely diced",
+    "¼ small white onion (about 40 g / 1½ oz), finely diced",
+    "2 tbsp chopped fresh cilantro",
+    "1 tbsp (15 ml) lime juice",
+    "¼ tsp salt, plus more to taste"
   ],
   "instructions": [
-    "Gather and prep the corn tortillas and ground beef, measuring everything out so it is ready to go.",
-    "Heat lard in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the rehydrated dried chilies and red bell peppers, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the ground beef, season with ground cinnamon, and cook until just done, about 10 mins.",
-    "Warm the corn tortillas alongside, turning once, until heated through and lightly toasted.",
-    "Plate the corn tortillas and spoon the cooked mixture over the top.",
-    "Drizzle with toasted pumpkin seeds and finish with a sprinkle of epazote.",
-    "Serve immediately while everything is warm."
+    "Combine the tomatoes, onion, cilantro, lime juice, and salt in a bowl. Set aside while you prepare the molletes.",
+    "Warm the olive oil in a saucepan over medium heat. Add the beans and water, then mash until creamy but still slightly textured.",
+    "Cook the beans for 4–5 minutes, stirring often, until hot and thick. Add a little water if they become too thick.",
+    "Heat the oven to 220°C (425°F). Place the bolillo halves cut-side up on a baking tray.",
+    "Toast the rolls for 3 minutes, then spread each half with the warm beans and top with shredded cheese.",
+    "Bake for 4–6 minutes, until the cheese is melted and bubbling.",
+    "Spoon pico de gallo over the molletes and serve warm."
   ],
   "tips": [
-    "Prep the corn tortillas and ground beef the night before to make busy mornings much easier.",
-    "A squeeze of citrus or a sprinkle of epazote just before serving brightens up the whole plate.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast."
+    "Mash the beans with a potato masher for a smooth spread, or leave them chunkier for more texture.",
+    "For extra-crisp rolls, toast them until lightly golden before adding the beans.",
+    "Drain excess juice from the pico de gallo before spooning it over the cheese."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

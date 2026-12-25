@@ -1,37 +1,37 @@
 {
   "slug": "scallion-pancake",
   "name": "Cong You Bing",
-  "description": "Flaky multi-layered Chinese flatbreads made by rolling scallion oil into the dough and pan-frying until crispy.",
-  "prepTime": "20 mins",
-  "cookTime": "10 mins",
+  "description": "Crisp, flaky Chinese scallion pancakes made from layered dough with fresh scallions.",
+  "prepTime": "1 hr 15 mins",
+  "cookTime": "20 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "600g pork belly",
-    "2 cups glutinous rice",
-    "2 tbsp minced garlic",
-    "1 1/2 tsp white pepper",
-    "2 tbsp neutral vegetable oil",
-    "a generous handful of scallions",
-    "a handful of fresh cilantro, chopped",
-    "a drizzle of oyster sauce",
-    "1 cup chicken stock",
-    "2 tsp star anise"
+    "300 g all-purpose flour (2 1/2 cups)",
+    "180 ml just-boiled water (3/4 cup)",
+    "40 ml room-temperature water (2 tbsp plus 2 tsp)",
+    "1/2 tsp fine salt",
+    "4 scallions, finely sliced",
+    "3 tbsp neutral cooking oil, plus more for cooking",
+    "1 tbsp all-purpose flour, for the oil paste"
   ],
   "instructions": [
-    "Prepare the jasmine rice base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the large prawns, bean sprouts, sliced scallion whites, and five-spice powder, mixing well so everything is evenly seasoned.",
-    "Heat neutral vegetable oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the jasmine rice until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the large prawns mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the jasmine rice with the filling, a spoonful of black vinegar, and a scattering of scallion greens."
+    "Put the flour and salt in a bowl. Stir in the just-boiled water, then add the room-temperature water gradually, mixing until a shaggy dough forms.",
+    "Knead the dough on a lightly floured surface for about 5 minutes, until smooth. Cover and rest for 30 minutes.",
+    "Mix the 3 tablespoons of oil with the remaining 1 tablespoon of flour to make a loose paste.",
+    "Divide the dough into 4 pieces. Roll each piece into a thin rectangle, brush with oil paste, and scatter with sliced scallions.",
+    "Roll each rectangle up tightly from a long edge, then coil it into a spiral and tuck the end underneath. Cover and rest for 10 minutes.",
+    "Flatten each spiral gently, then roll into a round about 18 cm (7 inches) wide.",
+    "Heat a lightly oiled skillet over medium heat. Cook each pancake for 2 to 3 minutes per side, turning as needed, until golden and crisp.",
+    "Rest briefly, cut into wedges, and serve warm."
   ],
   "tips": [
-    "Double the black vinegar so you have plenty for dipping — it tends to disappear fast.",
-    "Keep the neutral vegetable oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Add the room-temperature water a little at a time; the dough should be soft and workable, not sticky.",
+    "Keep the dough pieces covered while shaping so they do not dry out.",
+    "Cook over medium heat to crisp the layers without browning the outside too quickly."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

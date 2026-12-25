@@ -1,35 +1,35 @@
 {
   "slug": "okayu",
   "name": "Okayu",
-  "description": "Gentle Japanese rice porridge simmered until silky soft, topped with pickled plum, sesame, and spring onion.",
-  "prepTime": "5 mins",
-  "cookTime": "30 mins",
+  "description": "A gentle Japanese rice porridge simmered until soft and creamy, served with simple savory toppings.",
+  "prepTime": "10 mins",
+  "cookTime": "50 mins",
   "difficulty": "Easy",
   "servings": 2,
   "ingredients": [
-    "1 kg pork loin",
-    "1 cup nori sheets",
-    "a handful of minced garlic",
-    "2 tsp wasabi paste",
-    "2 tbsp neutral vegetable oil",
-    "200g carrots",
-    "a handful of fresh shiso leaves, chopped",
-    "a drizzle of soy sauce",
-    "400ml chicken stock"
+    "150 g (¾ cup) Japanese short-grain rice",
+    "900 ml (3¾ cups) water",
+    "¼ tsp fine salt, or to taste",
+    "2 salt-cured umeboshi, pitted",
+    "2 tbsp thinly sliced scallions",
+    "1 tsp toasted sesame seeds",
+    "1 sheet nori, cut into thin strips"
   ],
   "instructions": [
-    "Gather and prep the short-grain rice and sushi-grade tuna, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and shiitake mushrooms, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the sushi-grade tuna, season with wasabi paste, and cook until just done, about 30 mins.",
-    "Warm the short-grain rice alongside, turning once, until heated through and lightly toasted.",
-    "Plate the short-grain rice and spoon the cooked mixture over the top."
+    "Rinse the rice in a bowl of cold water, swirling gently, then drain. Repeat until the water is mostly clear.",
+    "Put the rice and water in a heavy-based saucepan and leave to soak for 20 minutes.",
+    "Bring to a gentle boil over medium heat, stirring once to keep the rice from sticking.",
+    "Cover partially, reduce the heat to low, and simmer gently for 40–45 minutes. Avoid stirring as it cooks.",
+    "When the grains are very soft and the porridge is creamy, stir in the salt.",
+    "Spoon into bowls and top with umeboshi, scallions, sesame seeds, and nori."
   ],
   "tips": [
-    "Prep the short-grain rice and sushi-grade tuna the night before to make busy mornings much easier.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast."
+    "Keep the heat low once the porridge starts simmering so the rice cooks evenly without scorching.",
+    "For a thinner porridge, stir in a little hot water just before serving.",
+    "Add the toppings at the table so each person can season their bowl to taste."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

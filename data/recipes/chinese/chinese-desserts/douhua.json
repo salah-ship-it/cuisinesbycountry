@@ -1,38 +1,35 @@
 {
   "slug": "douhua",
   "name": "Douhua",
-  "description": "Silken tofu pudding set just barely and served in warm ginger syrup or sweet peanut broth as a gentle dessert.",
-  "prepTime": "20 mins",
-  "cookTime": "10 mins",
+  "description": "A silky Chinese soy-milk pudding served warm or chilled with a fragrant ginger syrup.",
+  "prepTime": "15 mins",
+  "cookTime": "15 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "1 kg chicken thighs",
-    "1 cup glutinous rice",
-    "a handful of sliced scallion whites",
-    "1/2 tsp chili oil",
-    "2 tbsp neutral vegetable oil",
-    "1 cup napa cabbage, sliced",
-    "a handful of fresh scallion greens, chopped",
-    "a generous spoonful of toasted sesame seeds",
-    "1 cup water",
-    "2 tsp five-spice powder"
+    "1 litre (4 cups plus 3 tablespoons) unsweetened soy milk",
+    "2 g (about ½ teaspoon) food-grade calcium sulfate",
+    "30 ml (2 tablespoons) cool water",
+    "100 g (½ cup) brown sugar",
+    "120 ml (½ cup) water",
+    "20 g (about 1-inch piece) fresh ginger, thinly sliced",
+    "1 small pinch of salt"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with toasted sesame oil.",
-    "In a large bowl, whisk together the steamed buns and star anise until evenly combined.",
-    "In a separate bowl, blend the soy sauce with the pork stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 10 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with cilantro or a dusting of toasted sesame seeds."
+    "Stir the calcium sulfate into 30 ml cool water until evenly mixed, then pour it into a heatproof serving bowl.",
+    "Heat the soy milk in a saucepan over medium heat, stirring gently, until steaming and just below a simmer, about 85–90°C (185–195°F). Do not let it boil.",
+    "Pour the hot soy milk into the bowl in one steady stream. Do not stir or move the bowl.",
+    "Cover loosely and leave undisturbed for 20–30 minutes, until softly set.",
+    "Meanwhile, combine the brown sugar, 120 ml water, ginger, and salt in a small saucepan. Simmer for 5–7 minutes, stirring until the sugar dissolves and the syrup is fragrant.",
+    "Spoon the set pudding gently into bowls and serve with warm ginger syrup, or chill both before serving."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "Bring your soy sauce to room temperature before mixing for a smoother, more even texture."
+    "Use plain soy milk with a high soy-protein content for the best set; some low-protein varieties may stay runny.",
+    "Measure the calcium sulfate carefully and use food-grade material; too much can make the pudding grainy.",
+    "Keep the bowl still while the pudding sets for a smooth, delicate texture."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

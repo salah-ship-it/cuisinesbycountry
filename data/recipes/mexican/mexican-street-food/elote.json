@@ -1,40 +1,35 @@
 {
   "slug": "elote",
   "name": "Elote",
-  "description": "Grilled corn on the cob slathered in crema, rolled in cotija cheese, and dusted with chili powder and lime.",
-  "prepTime": "5 mins",
-  "cookTime": "10 mins",
+  "description": "Grilled Mexican street corn coated with creamy mayonnaise, tangy lime, salty cheese, and chili powder.",
+  "prepTime": "10 mins",
+  "cookTime": "15 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "1 kg pork shoulder",
-    "300g corn tortillas",
-    "2 tsp finely chopped white onion",
-    "1 1/2 tsp chili powder",
-    "2 tbsp neutral vegetable oil",
-    "200g jalapeños",
-    "a handful of fresh oregano, chopped",
-    "a drizzle of Mexican crema",
-    "500ml chicken stock",
-    "2 tsp smoked paprika",
-    "a generous handful of white onions",
-    "salsa verde, for serving"
+    "4 ears corn, husks removed",
+    "60 g mayonnaise (¼ cup)",
+    "60 g halal-certified cotija cheese, finely crumbled (½ cup)",
+    "1 lime, cut into wedges",
+    "1 tsp chili powder",
+    "2 tbsp chopped fresh cilantro",
+    "¼ tsp salt, or to taste"
   ],
   "instructions": [
-    "Prepare the corn tortillas base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the black beans, avocado, rehydrated dried chilies, and ground cinnamon, mixing well so everything is evenly seasoned.",
-    "Heat lard in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the corn tortillas until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the black beans mixture until cooked through and lightly charred at the edges, about 10 mins.",
-    "Assemble by layering the corn tortillas with the filling, a spoonful of Mexican crema, and a scattering of oregano.",
-    "Add a final touch of toasted pumpkin seeds for extra flavor and texture."
+    "Preheat a grill to medium-high heat.",
+    "Grill the corn, turning occasionally, until tender and lightly charred on all sides, about 10–15 minutes.",
+    "Let the corn cool just enough to handle.",
+    "Spread mayonnaise evenly over each ear of corn.",
+    "Sprinkle with cotija cheese and chili powder.",
+    "Add cilantro and salt to taste, then serve with lime wedges."
   ],
   "tips": [
-    "Keep the lard hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Turn the corn often for even charring without scorching.",
+    "If grilling is unavailable, broil the corn and turn it occasionally until lightly browned.",
+    "For easier handling, insert a sturdy skewer into the base of each cooked ear."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

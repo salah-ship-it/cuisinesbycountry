@@ -1,39 +1,36 @@
 {
   "slug": "anmitsu",
   "name": "Anmitsu",
-  "description": "A classic Japanese dessert bowl of agar jelly cubes, red bean paste, mochi, and fruit drizzled with kuromitsu syrup.",
+  "description": "A Japanese dessert of chilled agar cubes served with sweet red bean paste, fruit, peas, and dark brown sugar syrup.",
   "prepTime": "20 mins",
   "cookTime": "10 mins",
   "difficulty": "Easy",
   "servings": 4,
   "ingredients": [
-    "700g pork loin",
-    "400g ramen noodles",
-    "2 tbsp sliced scallion whites",
-    "a pinch of white sesame seeds",
-    "2 tbsp toasted sesame oil",
-    "200g daikon radish",
-    "a handful of fresh shiso leaves, chopped",
-    "pickled ginger, to taste",
-    "2 cups chicken stock",
-    "a pinch of wasabi paste",
-    "200g napa cabbage"
+    "4 g agar-agar powder (about 1½ tsp)",
+    "500 ml water (2 cups)",
+    "50 g granulated sugar (¼ cup)",
+    "100 g dark brown sugar (½ cup, packed)",
+    "60 ml water (¼ cup), for the syrup",
+    "200 g sweetened azuki bean paste (about ¾ cup)",
+    "200 g mixed fresh fruit, cut into bite-size pieces (about 1½ cups)",
+    "80 g cooked green peas (½ cup), chilled"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with neutral vegetable oil.",
-    "In a large bowl, whisk together the soba noodles and shichimi togarashi until evenly combined.",
-    "In a separate bowl, blend the toasted sesame oil with the water until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 10 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly.",
-    "Garnish with mitsuba or a dusting of mirin.",
-    "Slice or portion into servings and serve."
+    "Whisk the agar-agar powder into 500 ml cold water in a saucepan and let it stand for 2 minutes.",
+    "Bring the mixture to a boil over medium heat, stirring until the agar dissolves. Simmer for 2 minutes, then stir in the granulated sugar until dissolved.",
+    "Pour into a shallow dish and cool until set. Refrigerate until cold, then cut into bite-size cubes.",
+    "Combine the dark brown sugar and 60 ml water in a small saucepan. Heat gently, stirring until the sugar dissolves, then simmer for 2 minutes. Cool the syrup.",
+    "Divide the agar cubes among four serving bowls. Add the fruit and chilled peas.",
+    "Top each bowl with a spoonful of azuki bean paste and drizzle with the cooled syrup."
   ],
   "tips": [
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Stir the agar mixture while heating so it dissolves evenly and sets smoothly.",
+    "Chill the agar cubes, fruit, and peas before serving for a refreshing dessert.",
+    "Keep the syrup separate until serving so each person can add the amount they like."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

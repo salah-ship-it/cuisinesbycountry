@@ -1,37 +1,41 @@
 {
   "slug": "torta-della-nonna",
   "name": "Torta della Nonna",
-  "description": "Grandmother's tart of tender shortcrust pastry filled with lemon pastry cream and topped with pine nuts.",
-  "prepTime": "30 mins",
-  "cookTime": "35 mins",
+  "description": "A crisp, buttery pastry tart filled with smooth vanilla-lemon custard and topped with pine nuts and powdered sugar.",
+  "prepTime": "35 mins",
+  "cookTime": "50 mins",
   "difficulty": "Medium",
   "servings": 8,
   "ingredients": [
-    "600g pancetta",
-    "1 cup spaghetti",
-    "2 tsp minced garlic",
-    "1 tsp cracked black pepper",
-    "2 tbsp unsalted butter",
-    "a generous handful of yellow onions",
-    "a handful of fresh rosemary, chopped",
-    "a drizzle of lemon zest",
-    "500ml vegetable stock",
-    "2 tsp grated nutmeg"
+    "300 g (2½ cups) all-purpose flour",
+    "150 g (⅔ cup) cold unsalted butter, cubed",
+    "220 g (1 cup plus 2 tablespoons) granulated sugar, divided",
+    "1 large egg and 1 egg yolk, for the pastry",
+    "4 large egg yolks, for the custard",
+    "500 ml (2 cups) whole milk",
+    "40 g (⅓ cup) cornstarch",
+    "1 vanilla bean, split and scraped",
+    "1 lemon, finely zested",
+    "¼ teaspoon fine salt",
+    "30 g (¼ cup) pine nuts",
+    "15 g (2 tablespoons) powdered sugar"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with extra-virgin olive oil.",
-    "In a large bowl, whisk together the spaghetti and fennel seeds until evenly combined.",
-    "In a separate bowl, blend the pine nuts with the vegetable stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 35 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "To make the pastry, combine the flour, 120 g sugar, and salt. Rub in the cold butter until the mixture resembles coarse crumbs, then mix in the egg and egg yolk just until a dough forms.",
+    "Shape the dough into a disc, wrap, and chill for 30 minutes. Heat the oven to 180°C (350°F).",
+    "Warm the milk with the vanilla bean and lemon zest in a saucepan until steaming. Remove from the heat and let it infuse for 10 minutes, then remove the vanilla pod.",
+    "Whisk the 4 egg yolks with the remaining 100 g sugar and cornstarch. Gradually whisk in the warm milk, return the mixture to the saucepan, and cook over medium-low heat, whisking, until thick and smooth. Transfer to a bowl, cover the surface, and cool.",
+    "Roll out about two-thirds of the pastry and line a 24 cm (9½-inch) tart tin. Trim the edges and prick the base lightly with a fork.",
+    "Spread the cooled custard evenly in the pastry shell. Roll out the remaining dough, lay it over the filling, and seal the edges. Trim away excess pastry.",
+    "Scatter the pine nuts over the top and bake for 45–50 minutes, until the pastry is golden. Cool completely in the tin, then dust with powdered sugar before serving."
   ],
   "tips": [
-    "Resist opening the oven door too early — a sudden change in temperature can cause the dessert to sink or crack.",
-    "Bring your pine nuts to room temperature before mixing for a smoother, more even texture.",
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting."
+    "Keep the pastry cool and handle it as little as possible for a tender, crisp crust.",
+    "Let the custard cool before filling the tart so the pastry stays firm.",
+    "Toast the pine nuts briefly in a dry pan first for a deeper flavor, taking care not to brown them too much."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

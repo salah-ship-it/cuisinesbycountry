@@ -1,37 +1,41 @@
 {
   "slug": "kaab-el-ghazal",
   "name": "Kaab el Ghazal",
-  "description": "Delicate crescent-shaped gazelle horn pastries filled with almond paste and orange blossom water.",
+  "description": "Delicate crescent-shaped Moroccan pastries filled with fragrant almond paste and finished with a light dusting of sugar.",
   "prepTime": "45 mins",
-  "cookTime": "15 mins",
-  "difficulty": "Hard",
+  "cookTime": "20 mins",
+  "difficulty": "Medium",
   "servings": 20,
   "ingredients": [
-    "700g chickpeas",
-    "300g vermicelli noodles",
-    "1 tbsp finely chopped red onion",
-    "2 tsp sweet paprika",
-    "2 tbsp smen (preserved butter)",
-    "2 zucchini, chopped",
-    "a handful of fresh mint, chopped",
-    "honey, for serving",
-    "2 cups chicken stock",
-    "2 tsp ras el hanout",
-    "1 cup ripe tomatoes, sliced"
+    "250 g (2 cups) blanched almonds",
+    "150 g (¾ cup) caster sugar",
+    "1 tsp ground cinnamon",
+    "2 tbsp unsalted butter, melted",
+    "1 tbsp orange blossom water, plus extra for shaping",
+    "1 egg yolk",
+    "250 g (2 cups) plain flour",
+    "½ tsp salt",
+    "2 tbsp neutral oil",
+    "120 ml (½ cup) warm water, approximately",
+    "Icing sugar, for dusting"
   ],
   "instructions": [
-    "Prepare the flatbread base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the merguez sausage, butternut squash, sliced shallots, and saffron threads, mixing well so everything is evenly seasoned.",
-    "Heat olive oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the flatbread until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the merguez sausage mixture until cooked through and lightly charred at the edges, about 15 mins.",
-    "Assemble by layering the flatbread with the filling, a spoonful of pitted dates, and a scattering of cilantro."
+    "Grind the almonds and caster sugar together until finely ground. Mix in the cinnamon, melted butter, and 1 tablespoon orange blossom water to form a smooth, pliable paste.",
+    "Divide the almond paste into small portions and roll each into a thin log about 7 cm long. Set aside.",
+    "Combine the flour and salt in a bowl. Add the oil, egg yolk, and remaining orange blossom water, then gradually mix in enough warm water to make a smooth, soft dough.",
+    "Knead the dough for 5 minutes until supple. Cover and rest for 20 minutes.",
+    "Roll the dough very thin on a lightly oiled surface. Cut it into strips wide enough to wrap around the almond logs.",
+    "Place an almond log along one edge of each strip. Fold the dough over it, press out air, and seal the edge firmly.",
+    "Curve each filled strip into a crescent and trim away excess dough. Place on a lined baking tray and prick each pastry once or twice with a fine needle.",
+    "Bake at 180°C (350°F) for 15–20 minutes, until set and just lightly golden. Cool completely and dust lightly with icing sugar."
   ],
   "tips": [
-    "Keep the olive oil hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature.",
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling."
+    "Keep the dough covered while shaping so it stays soft and easy to roll.",
+    "Roll the pastry very thin and seal the seam firmly to keep the crescents neat during baking.",
+    "Bake only until lightly golden; overbaking can make the almond filling dry."
   ],
   "cuisineName": "Moroccan Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇲🇦"
+  "countryFlag": "🇲🇦",
+  "updatedAt": "2026-12-25"
 }

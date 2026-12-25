@@ -1,38 +1,38 @@
 {
   "slug": "focaccia",
   "name": "Focaccia Genovese",
-  "description": "Pillowy olive oil flatbread dimpled by hand and sprinkled with coarse sea salt and fresh rosemary.",
-  "prepTime": "20 mins",
-  "cookTime": "25 mins",
-  "difficulty": "Easy",
+  "description": "A soft, olive-oil-rich Ligurian flatbread topped with crisp salt and characteristic dimples.",
+  "prepTime": "2 hrs 30 mins",
+  "cookTime": "20 mins",
+  "difficulty": "Medium",
   "servings": 8,
   "ingredients": [
-    "400g sea bass fillets",
-    "300g ciabatta bread",
-    "2 tbsp sliced shallots",
-    "a pinch of cracked black pepper",
-    "3 tbsp unsalted butter",
-    "1 cup eggplant, sliced",
-    "a handful of fresh rosemary, chopped",
-    "extra-virgin olive oil, to taste",
-    "400ml whole milk",
-    "a pinch of grated nutmeg"
+    "500 g (4 cups) bread flour",
+    "300 ml (1¼ cups) lukewarm water",
+    "7 g (2¼ tsp) instant yeast",
+    "10 g (2 tsp) sugar",
+    "10 g (1¾ tsp) fine salt",
+    "40 ml (2 tbsp plus 2 tsp) extra-virgin olive oil, divided",
+    "30 ml (2 tbsp) water, for the topping",
+    "5 g (1 tsp) coarse sea salt, for the topping"
   ],
   "instructions": [
-    "Prepare the arborio rice base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the guanciale, zucchini, sliced shallots, and grated nutmeg, mixing well so everything is evenly seasoned.",
-    "Heat extra-virgin olive oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the arborio rice until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the guanciale mixture until cooked through and lightly charred at the edges, about 25 mins.",
-    "Assemble by layering the arborio rice with the filling, a spoonful of balsamic vinegar, and a scattering of rosemary.",
-    "Add a final touch of mascarpone for extra flavor and texture.",
-    "Serve immediately while hot, with extra balsamic vinegar on the side for dipping or drizzling."
+    "Combine the flour, yeast, and sugar in a large bowl. Add the lukewarm water and mix until a rough dough forms.",
+    "Add the fine salt and 20 ml of the olive oil. Knead for 8–10 minutes, until the dough is smooth and elastic.",
+    "Cover the bowl and let the dough rise in a warm place until doubled, about 1½ hours.",
+    "Oil a 30 x 40 cm (12 x 16 in) baking tray with some of the remaining olive oil. Transfer the dough to the tray and gently stretch it toward the edges. Rest for 20 minutes, then stretch again if needed.",
+    "Cover and let the dough rise in the tray for 30–40 minutes, until puffy. Heat the oven to 220°C (425°F).",
+    "Whisk the topping water with 10 ml of the remaining olive oil. Press deep dimples all over the dough with your fingertips, then pour the mixture across the surface.",
+    "Drizzle with the last of the olive oil and sprinkle evenly with coarse sea salt.",
+    "Bake for 18–22 minutes, until golden. Cool briefly on a rack before serving."
   ],
   "tips": [
-    "Serve immediately for the best contrast between a crisp exterior and a warm, tender filling.",
-    "Double the balsamic vinegar so you have plenty for dipping — it tends to disappear fast."
+    "Use well-oiled hands when stretching and dimpling the dough to keep it from sticking.",
+    "For an evenly risen crumb, let the dough become noticeably puffy in the tray before baking.",
+    "Serve warm or at room temperature, ideally on the day it is baked."
   ],
   "cuisineName": "Italian Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇮🇹"
+  "countryFlag": "🇮🇹",
+  "updatedAt": "2026-12-25"
 }

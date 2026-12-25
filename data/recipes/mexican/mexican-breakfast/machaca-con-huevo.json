@@ -1,35 +1,37 @@
 {
   "slug": "machaca-con-huevo",
   "name": "Machaca con Huevo",
-  "description": "Shredded dried beef scrambled with eggs, tomato, chili, and onion, a hearty Norteño ranch breakfast.",
+  "description": "Flaked dried beef is sautéed with tomato, onion, and chile, then gently scrambled with eggs.",
   "prepTime": "10 mins",
   "cookTime": "15 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "1 kg black beans",
-    "2 cups white rice",
-    "2 tbsp rehydrated dried chilies",
-    "a pinch of ground cinnamon",
-    "3 tbsp lard",
-    "a generous handful of ripe tomatoes",
-    "a handful of fresh epazote, chopped",
-    "pickled red onions, to taste"
+    "150 g (5 oz) halal dried shredded beef (machaca)",
+    "8 large eggs",
+    "1 medium tomato, diced (about 150 g / 5 oz)",
+    "½ medium white onion, finely diced (about 75 g / 2½ oz)",
+    "1 serrano chile, finely chopped, or to taste",
+    "1 tbsp (15 ml) vegetable oil",
+    "60 ml (¼ cup) warm water, as needed",
+    "¼ tsp ground black pepper"
   ],
   "instructions": [
-    "Gather and prep the white rice and cured chorizo, measuring everything out so it is ready to go.",
-    "Heat neutral vegetable oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the minced garlic and avocado, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the cured chorizo, season with ground cumin, and cook until just done, about 15 mins.",
-    "Warm the white rice alongside, turning once, until heated through and lightly toasted.",
-    "Plate the white rice and spoon the cooked mixture over the top.",
-    "Drizzle with salsa verde and finish with a sprinkle of epazote."
+    "If the machaca is very dry or salty, briefly rinse it and soak it in warm water for 5 minutes. Drain well and flake into small pieces.",
+    "Crack the eggs into a bowl and whisk until combined.",
+    "Heat the oil in a skillet over medium heat. Add the onion and serrano chile and cook for 2–3 minutes, until softened.",
+    "Add the tomato and cook for 2 minutes, stirring, until it begins to soften.",
+    "Stir in the machaca and black pepper. Cook for 2–3 minutes; add a splash of warm water if the mixture seems dry.",
+    "Pour in the eggs and stir gently until softly set, about 3–4 minutes.",
+    "Remove from the heat while the eggs are still tender and serve warm."
   ],
   "tips": [
-    "Prep the white rice and cured chorizo the night before to make busy mornings much easier.",
-    "A squeeze of citrus or a sprinkle of epazote just before serving brightens up the whole plate."
+    "Taste the machaca before seasoning, since some varieties are already salty.",
+    "For a milder dish, remove the serrano chile’s seeds or leave it out.",
+    "Warm the machaca gently so it stays tender rather than becoming tough."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

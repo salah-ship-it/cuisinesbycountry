@@ -1,40 +1,40 @@
 {
   "slug": "chilaquiles",
   "name": "Chilaquiles",
-  "description": "Fried tortilla chips briefly simmered in salsa verde or roja, topped with fried eggs, crema, and queso fresco.",
-  "prepTime": "10 mins",
-  "cookTime": "15 mins",
+  "description": "Crisp tortilla pieces simmered briefly in a vibrant salsa and topped with cheese, crema, onion, and fresh cilantro.",
+  "prepTime": "15 mins",
+  "cookTime": "20 mins",
   "difficulty": "Easy",
-  "servings": 2,
+  "servings": 4,
   "ingredients": [
-    "500g white fish fillets",
-    "2 cups bolillo rolls",
-    "2 tbsp finely chopped white onion",
-    "1 tsp ground cumin",
-    "2 tbsp neutral vegetable oil",
-    "200g avocado",
-    "a handful of fresh cilantro, chopped",
-    "pickled red onions, to taste",
-    "400ml beef stock",
-    "1/2 tsp dried oregano",
-    "a generous handful of white onions",
-    "a generous spoonful of lime wedges"
+    "12 corn tortillas, cut into wedges (about 300 g)",
+    "45 ml (3 tbsp) neutral oil, divided",
+    "500 g (about 1 lb) ripe tomatoes, quartered",
+    "2 jalapeño peppers, stemmed and halved",
+    "1 small white onion, divided",
+    "2 garlic cloves, peeled",
+    "120 ml (½ cup) water",
+    "½ tsp fine salt, or to taste",
+    "100 g (3½ oz) queso fresco, crumbled",
+    "120 ml (½ cup) Mexican crema or sour cream",
+    "2 tbsp chopped fresh cilantro",
+    "1 ripe avocado, sliced (optional)"
   ],
   "instructions": [
-    "Gather and prep the corn tortillas and black beans, measuring everything out so it is ready to go.",
-    "Heat lard in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the finely chopped white onion and red bell peppers, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the black beans, season with chili powder, and cook until just done, about 15 mins.",
-    "Warm the corn tortillas alongside, turning once, until heated through and lightly toasted.",
-    "Plate the corn tortillas and spoon the cooked mixture over the top.",
-    "Drizzle with Mexican crema and finish with a sprinkle of oregano.",
-    "Serve immediately while everything is warm."
+    "Heat the oven to 200°C (400°F). Arrange the tortilla wedges on a baking sheet, brush or toss with 30 ml (2 tbsp) oil, and bake for 12–16 minutes, turning once, until crisp and lightly golden.",
+    "While the tortillas bake, heat the remaining 15 ml (1 tbsp) oil in a skillet over medium heat. Add the tomatoes, jalapeños, garlic, and half the onion. Cook, turning occasionally, until softened and lightly charred, about 8–10 minutes.",
+    "Transfer the cooked vegetables to a blender with the water and salt. Blend until smooth, taking care with the hot mixture.",
+    "Pour the salsa into a large skillet and simmer for 5–7 minutes, stirring occasionally, until slightly thickened. Taste and adjust the salt.",
+    "Add the crisp tortilla wedges and gently toss to coat. Simmer for 1–2 minutes for crisp-tender chilaquiles, or a little longer if you prefer them softer.",
+    "Divide among plates and top with queso fresco, crema, the remaining onion thinly sliced, cilantro, and avocado if using."
   ],
   "tips": [
-    "A squeeze of citrus or a sprinkle of oregano just before serving brightens up the whole plate.",
-    "Prep the corn tortillas and black beans the night before to make busy mornings much easier."
+    "For the crispiest result, bake the tortillas until fully dry and golden before adding them to the salsa.",
+    "Keep the tortilla wedges in the salsa only briefly if you like them crisp; simmer longer for a softer texture.",
+    "Adjust the salsa's heat by removing the jalapeño seeds or adding another jalapeño."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

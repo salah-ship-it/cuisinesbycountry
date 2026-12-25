@@ -1,36 +1,40 @@
 {
   "slug": "pan-dulce",
   "name": "Pan Dulce",
-  "description": "An assortment of Mexican sweet breads—conchas, cuernos, and polvorones—best enjoyed with a warm café de olla.",
-  "prepTime": "30 mins",
-  "cookTime": "20 mins",
-  "difficulty": "Hard",
+  "description": "Soft, lightly sweet Mexican rolls topped with a crisp, patterned vanilla or cocoa-sugar crust.",
+  "prepTime": "2 hrs 15 mins",
+  "cookTime": "18 mins",
+  "difficulty": "Medium",
   "servings": 12,
   "ingredients": [
-    "700g white fish fillets",
-    "400g corn tortillas",
-    "a handful of minced garlic",
-    "1/2 tsp chili powder",
-    "1/4 cup olive oil",
-    "200g red bell peppers",
-    "a handful of fresh oregano, chopped",
-    "a generous spoonful of pickled red onions",
-    "400ml beef stock"
+    "500 g (4 cups) all-purpose flour, plus extra for shaping",
+    "100 g (½ cup) granulated sugar",
+    "7 g (2¼ tsp) instant yeast",
+    "5 g (1 tsp) fine salt",
+    "180 ml (¾ cup) warm whole milk",
+    "2 large eggs, at room temperature",
+    "75 g (5 tbsp) unsalted butter, softened",
+    "5 ml (1 tsp) vanilla powder",
+    "100 g (½ cup) unsalted butter, softened, for the topping",
+    "100 g (¾ cup) powdered sugar",
+    "120 g (1 cup) all-purpose flour, for the topping",
+    "10 g (2 tbsp) unsweetened cocoa powder"
   ],
   "instructions": [
-    "Gather and prep the bolillo rolls and pork shoulder, measuring everything out so it is ready to go.",
-    "Heat olive oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the rehydrated dried chilies and white onions, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the pork shoulder, season with ground cinnamon, and cook until just done, about 20 mins.",
-    "Warm the bolillo rolls alongside, turning once, until heated through and lightly toasted.",
-    "Plate the bolillo rolls and spoon the cooked mixture over the top."
+    "In a large bowl, combine the flour, granulated sugar, yeast, and salt. Add the warm milk and eggs, and mix until a shaggy dough forms.",
+    "Knead in 75 g softened butter a little at a time, then knead for 8–10 minutes until the dough is smooth and elastic. Cover and let rise in a warm place until doubled, about 1–1½ hours.",
+    "Make the topping by beating 100 g softened butter with the powdered sugar until smooth. Mix in 120 g flour to form a soft paste. Divide it in half and mix the cocoa powder into one portion.",
+    "Divide the risen dough into 12 equal pieces and shape into balls. Place on a lined baking sheet, leaving space between them. Cover and let rise until puffy, about 30–40 minutes.",
+    "Divide each topping portion into six pieces, flatten each into a thin disk, and place one disk on each dough ball. Lightly press the topping into place and score shell patterns with a knife.",
+    "Bake at 180°C (350°F) for 16–18 minutes, until the rolls are lightly golden. Cool on the baking sheet for 10 minutes before serving."
   ],
   "tips": [
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast.",
-    "Keep the heat moderate so the pork shoulder cooks through gently without drying out or turning rubbery.",
-    "A squeeze of citrus or a sprinkle of cilantro just before serving brightens up the whole plate."
+    "Keep the topping soft but not greasy; chill it briefly if it becomes difficult to handle.",
+    "Score the topping gently so the blade does not cut into the dough.",
+    "For evenly sized rolls, weigh the dough and divide it into 12 portions."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

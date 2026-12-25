@@ -1,38 +1,41 @@
 {
   "slug": "roujiamo",
   "name": "Roujiamo",
-  "description": "Xi'an's answer to the burger: slow-braised spiced pork chopped and stuffed into a baked flatbread.",
-  "prepTime": "20 mins",
+  "description": "Tender spiced halal beef is chopped with a little braising broth and tucked into crisp, pan-baked Chinese flatbreads.",
+  "prepTime": "30 mins",
   "cookTime": "2 hrs",
-  "difficulty": "Hard",
-  "servings": 4,
+  "difficulty": "Medium",
+  "servings": 6,
   "ingredients": [
-    "400g whole duck",
-    "400g steamed buns",
-    "2 tbsp crushed Sichuan peppercorns",
-    "1 tsp doubanjiang (chili bean paste)",
-    "1/4 cup neutral vegetable oil",
-    "2 carrots, chopped",
-    "a handful of fresh scallion greens, chopped",
-    "a generous spoonful of toasted sesame seeds",
-    "500ml pork stock",
-    "1 1/2 tsp star anise",
-    "1 cup napa cabbage, sliced",
-    "a drizzle of Shaoxing wine"
+    "700 g halal beef chuck, cut into large chunks (1½ lb)",
+    "400 g plain flour (3⅓ cups)",
+    "240 ml warm water (1 cup)",
+    "4 g instant yeast (1¼ tsp)",
+    "8 g salt (1¼ tsp), divided",
+    "15 ml neutral oil (1 tbsp)",
+    "25 g fresh ginger, sliced (about 1 oz)",
+    "2 scallions, cut into pieces",
+    "45 ml light soy sauce (3 tbsp)",
+    "15 ml dark soy sauce (1 tbsp)",
+    "10 g sugar (2½ tsp)",
+    "1.2 L water or beef stock (5 cups)",
+    "1 star anise, 1 small cinnamon stick, 1 tsp fennel seeds, ½ tsp Sichuan peppercorns, and 1 bay leaf"
   ],
   "instructions": [
-    "Prepare the jasmine rice base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the chicken thighs, carrots, minced garlic, and chili oil, mixing well so everything is evenly seasoned.",
-    "Heat toasted sesame oil in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the jasmine rice until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the chicken thighs mixture until cooked through and lightly charred at the edges, about 2 hrs.",
-    "Assemble by layering the jasmine rice with the filling, a spoonful of toasted sesame oil, and a scattering of chives."
+    "Mix the flour, yeast, and 5 g of the salt in a bowl. Gradually add the warm water and knead until a smooth, firm dough forms, about 8 minutes. Cover and let rise until puffy, about 1 hour.",
+    "Put the beef, ginger, scallions, soy sauces, sugar, spices, remaining salt, and water or stock in a pot. Bring to a boil, skim the surface, then cover and simmer gently until the beef is very tender, about 1½–2 hours.",
+    "Remove the beef and strain the braising liquid. Chop the beef finely, mixing in a few spoonfuls of the liquid to keep it juicy. Keep the remaining liquid warm for serving.",
+    "Divide the dough into 6 pieces. Roll each into a 20 cm (8 in) rope, coil it into a spiral, then flatten and roll into a round about 12 cm (5 in) wide.",
+    "Heat a heavy skillet over medium-low heat and lightly brush with oil. Cook the rounds in batches, covered, for about 5 minutes per side, until cooked through and golden in spots.",
+    "Split each flatbread while still warm, leaving one edge joined. Fill generously with chopped beef and serve with a little warm braising liquid on the side."
   ],
   "tips": [
-    "Double the toasted sesame oil so you have plenty for dipping — it tends to disappear fast.",
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on."
+    "Keep the dough rounds covered while shaping and cooking so they do not dry out.",
+    "For especially juicy filling, moisten the chopped beef with braising liquid a spoonful at a time.",
+    "Freeze extra strained braising liquid in small portions to add flavor to future soups or stews."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

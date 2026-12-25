@@ -1,38 +1,41 @@
 {
   "slug": "menudo",
   "name": "Menudo",
-  "description": "A bold, slow-simmered tripe stew in a dried red chili broth with hominy, oregano, and a splash of lime.",
+  "description": "A hearty Mexican soup of tender beef tripe and hominy in a rich red chile broth, served with fresh garnishes.",
   "prepTime": "30 mins",
-  "cookTime": "4 hrs",
-  "difficulty": "Hard",
-  "servings": 8,
+  "cookTime": "3 hrs 30 mins",
+  "difficulty": "Medium",
+  "servings": 6,
   "ingredients": [
-    "500g pork shoulder",
-    "300g corn tortillas",
-    "1 tbsp finely chopped white onion",
-    "1 1/2 tsp dried oregano",
-    "1/4 cup lard",
-    "200g white onions",
-    "a handful of fresh oregano, chopped",
-    "a drizzle of salsa verde",
-    "1 cup chicken stock",
-    "a pinch of ground cinnamon"
+    "1.2 kg halal beef tripe, cleaned and cut into bite-size pieces",
+    "500 g halal beef shank",
+    "2.5 litres water",
+    "1 large white onion, halved",
+    "6 garlic cloves, peeled",
+    "5 dried guajillo chiles, stemmed and seeded",
+    "2 dried ancho chiles, stemmed and seeded",
+    "800 g canned hominy, drained and rinsed",
+    "2 tsp dried Mexican oregano",
+    "2 tsp salt, plus more to taste",
+    "1 small bunch fresh cilantro, chopped",
+    "4 limes, cut into wedges"
   ],
   "instructions": [
-    "Heat olive oil in a large pot over medium heat and cook the finely chopped white onion and minced garlic gently until soft and fragrant.",
-    "Stir in the chili powder and ground cinnamon, toasting briefly until the kitchen fills with their aroma.",
-    "Add the chicken thighs and ripe tomatoes, stirring well to coat everything in the spiced base.",
-    "Pour in the chicken stock, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the chicken thighs is tender, about 4 hrs.",
-    "Stir in the corn tortillas and continue simmering for a few minutes more, until heated through.",
-    "Finish with the toasted pumpkin seeds and adjust the seasoning to taste.",
-    "Ladle into bowls, scatter over the oregano, and serve piping hot."
+    "Rinse the tripe well under cold water. Place it and the beef shank in a large pot with the water, one onion half, four garlic cloves, and salt.",
+    "Bring to a boil, skim any foam from the surface, then reduce the heat. Cover partially and simmer gently for about 3 hours, until the tripe is tender.",
+    "Meanwhile, place the guajillo and ancho chiles in a bowl and cover with boiling water. Soak for 20 minutes, until softened.",
+    "Drain the chiles and blend them with the remaining onion half, two garlic cloves, and about 250 ml of the tripe broth until smooth.",
+    "Strain the chile mixture into the pot. Add the hominy and oregano, then simmer uncovered for 30 minutes.",
+    "Remove the beef shank, discard the bone, shred the meat, and return it to the pot. Taste and adjust the salt.",
+    "Serve hot, garnished with chopped cilantro and lime wedges."
   ],
   "tips": [
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving.",
-    "This freezes well; portion into containers and reheat gently on the stovetop for a quick meal later."
+    "Keep the soup at a gentle simmer so the tripe becomes tender without breaking apart.",
+    "For a smoother broth, strain the blended chile mixture before adding it to the pot.",
+    "Serve lime wedges on the side so each person can season their bowl to taste."
   ],
   "cuisineName": "Mexican Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇲🇽"
+  "countryFlag": "🇲🇽",
+  "updatedAt": "2026-12-25"
 }

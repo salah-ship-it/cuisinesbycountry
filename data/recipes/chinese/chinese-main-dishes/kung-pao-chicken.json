@@ -1,38 +1,41 @@
 {
   "slug": "kung-pao-chicken",
   "name": "Kung Pao Chicken",
-  "description": "Sichuan stir-fry of chicken, peanuts, and dried chilies tossed in a sweet, sour, and numbing huajiao sauce.",
-  "prepTime": "15 mins",
-  "cookTime": "10 mins",
+  "description": "Tender chicken, roasted peanuts, dried chilies, and Sichuan peppercorns are tossed in a savory, tangy, lightly sweet sauce.",
+  "prepTime": "20 mins",
+  "cookTime": "15 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "500g large prawns",
-    "300g glutinous rice",
-    "2 tsp grated fresh ginger",
-    "a pinch of chili oil",
-    "3 tbsp neutral vegetable oil",
-    "1 cup bok choy, sliced",
-    "a handful of fresh scallion greens, chopped",
-    "a generous spoonful of soy sauce",
-    "2 cups chicken stock",
-    "1 1/2 tsp doubanjiang (chili bean paste)",
-    "2 scallions, chopped"
+    "600 g halal chicken thighs, cut into bite-size pieces (1⅓ lb)",
+    "2 tbsp soy sauce, divided",
+    "2 tsp cornstarch, divided",
+    "2 tbsp Chinese black vinegar",
+    "1 tbsp sugar",
+    "3 tbsp chicken stock",
+    "2 tbsp neutral oil",
+    "8 dried red chilies, cut into pieces and seeds removed to taste",
+    "1 tsp Sichuan peppercorns, lightly crushed",
+    "3 garlic cloves, finely chopped",
+    "2 tsp fresh ginger, finely chopped",
+    "100 g roasted unsalted peanuts (¾ cup)",
+    "4 scallions, cut into 2 cm pieces (¾ in)"
   ],
   "instructions": [
-    "Pat the chicken thighs dry, season generously with salt, pepper, and doubanjiang (chili bean paste), and let it sit for a few minutes to absorb the flavors.",
-    "Heat toasted sesame oil in a wide pan or heavy pot over medium-high heat and sear the chicken thighs until browned on all sides, then remove and set aside.",
-    "In the same pan, gently cook the crushed Sichuan peppercorns and minced garlic over medium heat until softened and fragrant, about 4-5 minutes.",
-    "Stir in the chili oil and shiitake mushrooms, cooking for a few more minutes so the spices bloom and coat the vegetables.",
-    "Return the chicken thighs to the pan, pour in the water, and bring everything to a gentle simmer.",
-    "Cover and cook over low heat until the chicken thighs is tender and cooked through, roughly 10 mins.",
-    "Stir in the Shaoxing wine, taste, and adjust the seasoning with salt and pepper as needed."
+    "Toss the chicken with 1 tbsp soy sauce and 1 tsp cornstarch. Set aside for 10 minutes.",
+    "In a small bowl, stir together the remaining soy sauce and cornstarch with the black vinegar, sugar, and chicken stock.",
+    "Heat the oil in a wok or large skillet over medium-high heat. Add the dried chilies and Sichuan peppercorns; stir-fry briefly until fragrant.",
+    "Add the chicken in a single layer and stir-fry until browned and cooked through, about 5–7 minutes.",
+    "Add the garlic, ginger, and scallions. Stir-fry for about 30 seconds, then pour in the sauce and toss until it thickens and coats the chicken.",
+    "Stir in the peanuts and serve hot."
   ],
   "tips": [
-    "A squeeze of lemon or a final scattering of cilantro just before serving brightens up all the deep, slow-cooked flavors.",
-    "Avoid crowding the pan when searing the chicken thighs; work in batches so it browns instead of steaming."
+    "Adjust the number of chilies to suit your preferred heat level.",
+    "Prepare the sauce before cooking so it can be added quickly to the hot pan.",
+    "Serve with steamed rice to soak up the sauce."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Main Dishes",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

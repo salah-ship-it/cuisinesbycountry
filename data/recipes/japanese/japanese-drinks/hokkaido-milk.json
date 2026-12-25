@@ -1,37 +1,34 @@
 {
   "slug": "hokkaido-milk",
   "name": "Hokkaido Milk",
-  "description": "Creamy, rich whole milk from Hokkaido dairy farms, revered across Japan for its exceptional sweetness and body.",
-  "prepTime": "2 mins",
-  "cookTime": "0 mins",
+  "description": "A rich, lightly sweetened milk drink made with whole milk, cream, and milk powder.",
+  "prepTime": "5 mins",
+  "cookTime": "5 mins",
   "difficulty": "Easy",
-  "servings": 1,
+  "servings": 4,
   "ingredients": [
-    "1 kg firm tofu",
-    "2 cups ramen noodles",
-    "2 tsp sliced scallion whites",
-    "a pinch of shichimi togarashi",
-    "1/4 cup toasted sesame oil",
-    "200g bean sprouts",
-    "a handful of fresh chives, chopped",
-    "a drizzle of bonito flakes",
-    "1 cup chicken stock",
-    "1 tsp white sesame seeds"
+    "750 ml (3 cups plus 2 tbsp) whole milk",
+    "125 ml (½ cup) heavy cream",
+    "30 g (⅓ cup) whole milk powder",
+    "30 g (2 tbsp) granulated sugar",
+    "60 ml (¼ cup) water",
+    "1 vanilla bean, split and scraped"
   ],
   "instructions": [
-    "Combine the ramen noodles and dashi stock in a saucepan, blender, or pitcher, stirring well.",
-    "Add the shichimi togarashi and sake, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 0 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with bonito flakes, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot."
+    "Whisk the milk powder and water together in a small saucepan until smooth.",
+    "Add the sugar and vanilla seeds and pod, then warm over low heat, stirring until the sugar dissolves.",
+    "Pour in the milk and cream and heat gently until steaming, but do not let the mixture boil.",
+    "Remove the vanilla pod and let the milk cool to room temperature.",
+    "Transfer to a covered jug and chill until cold.",
+    "Stir well and serve chilled."
   ],
   "tips": [
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours.",
-    "If serving warm, gently reheat just before pouring rather than letting it come to a boil.",
-    "Adjust the sweetness gradually, tasting as you go — you can always add more bonito flakes, but you cannot take it away."
+    "For an especially smooth drink, strain it before chilling.",
+    "Shake or stir the milk before serving, as the cream may settle.",
+    "Adjust the sweetness to taste while the mixture is warm."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

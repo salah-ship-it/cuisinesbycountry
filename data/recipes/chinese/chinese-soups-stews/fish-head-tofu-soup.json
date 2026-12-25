@@ -1,40 +1,39 @@
 {
   "slug": "fish-head-tofu-soup",
   "name": "Fish Head Tofu Soup",
-  "description": "A milky, gelatinous broth from a pan-fried fish head braised with soft tofu, ginger, and spring onion.",
-  "prepTime": "15 mins",
-  "cookTime": "30 mins",
+  "description": "A comforting Chinese soup of golden-fried fish head simmered with tofu, ginger, and scallions in a savory broth.",
+  "prepTime": "20 mins",
+  "cookTime": "35 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "700g chicken thighs",
-    "1 cup wonton wrappers",
-    "1 tbsp minced garlic",
-    "2 tsp five-spice powder",
-    "1/4 cup neutral vegetable oil",
-    "200g bok choy",
-    "a handful of fresh scallion greens, chopped",
-    "a generous spoonful of soy sauce",
-    "400ml pork stock",
-    "1/2 tsp white pepper",
-    "2 napa cabbage, chopped",
-    "a generous spoonful of black vinegar"
+    "1 large fish head, about 700 g (1½ lb), cleaned and halved",
+    "400 g (14 oz) firm tofu, cut into cubes",
+    "2 tbsp (30 ml) neutral oil",
+    "30 g (1 oz) fresh ginger, sliced",
+    "3 scallions, cut into 5 cm (2 in) lengths",
+    "1.5 litres (6 cups) fish stock or water",
+    "150 g (5 oz) napa cabbage, cut into bite-size pieces",
+    "1 tsp fine salt, or to taste",
+    "¼ tsp ground white pepper",
+    "2 tbsp chopped cilantro leaves"
   ],
   "instructions": [
-    "Heat neutral vegetable oil in a large pot over medium heat and cook the grated fresh ginger and sliced scallion whites gently until soft and fragrant.",
-    "Stir in the white pepper and doubanjiang (chili bean paste), toasting briefly until the kitchen fills with their aroma.",
-    "Add the ground pork and bean sprouts, stirring well to coat everything in the spiced base.",
-    "Pour in the water, scraping up any browned bits from the bottom of the pot, and bring to a boil.",
-    "Reduce the heat, cover, and let everything simmer gently until the ground pork is tender, about 30 mins.",
-    "Stir in the glutinous rice and continue simmering for a few minutes more, until heated through.",
-    "Finish with the toasted sesame seeds and adjust the seasoning to taste."
+    "Pat the fish head dry and season it lightly with a pinch of salt.",
+    "Heat the oil in a large pot over medium-high heat. Fry the fish head for 4–5 minutes per side, until well browned.",
+    "Add the ginger and scallions and cook for about 1 minute, stirring gently.",
+    "Pour in the stock or water and bring to a boil. Skim any foam from the surface.",
+    "Lower the heat and simmer uncovered for 20 minutes, until the broth is fragrant and the fish is cooked through.",
+    "Add the tofu and napa cabbage. Simmer gently for 5–7 minutes, taking care not to break up the tofu.",
+    "Season with salt and white pepper, then scatter cilantro over the soup before serving."
   ],
   "tips": [
-    "Taste and adjust the seasoning right at the end — the water reduces as it simmers, concentrating the flavor.",
-    "Letting the pot rest for 10 minutes off the heat allows the flavors to deepen before serving.",
-    "Skim off any foam that rises during the first few minutes of simmering for a clearer, cleaner broth."
+    "Ask the fishmonger to clean and halve the fish head, and check carefully for any remaining gills.",
+    "Brown the fish well before adding the liquid for a richer broth.",
+    "Keep the soup at a gentle simmer after adding the tofu to help it hold its shape."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Soups & Stews",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

@@ -1,35 +1,35 @@
 {
   "slug": "hojicha",
   "name": "Hojicha",
-  "description": "Roasted green tea with a warm, caramel-like fragrance and low caffeine, perfect as a calming evening drink.",
-  "prepTime": "5 mins",
-  "cookTime": "0 mins",
+  "description": "A gently roasted Japanese green tea brewed with hot water and served plain or with optional milk and sweetness.",
+  "prepTime": "2 mins",
+  "cookTime": "5 mins",
   "difficulty": "Easy",
   "servings": 2,
   "ingredients": [
-    "1 kg chicken thighs",
-    "400g panko breadcrumbs",
-    "a handful of sliced scallion whites",
-    "a pinch of cracked black pepper",
-    "1/4 cup toasted sesame oil",
-    "1 cup daikon radish, sliced",
-    "a handful of fresh mitsuba, chopped",
-    "bonito flakes, to taste"
+    "10 g hojicha tea leaves (about 2 tablespoons)",
+    "400 ml water (1⅔ cups)",
+    "100 ml milk, optional (scant ½ cup)",
+    "1 teaspoon honey, optional",
+    "1 teaspoon sugar, optional",
+    "4 ice cubes, optional for serving cold"
   ],
   "instructions": [
-    "Combine the soba noodles and chicken stock in a saucepan, blender, or pitcher, stirring well.",
-    "Add the shichimi togarashi and sake, stirring gently so their flavor infuses the mixture.",
-    "Heat gently over low heat (or blend, or steep, depending on the drink) until well combined and fragrant, about 0 mins.",
-    "Strain through a fine sieve to remove any solids, if needed.",
-    "Sweeten to taste with bonito flakes, adjusting gradually until the balance feels right.",
-    "Chill in the refrigerator, or pour straight over ice, depending on whether it is served cold or hot.",
-    "Garnish with mitsuba just before serving."
+    "Bring the water to about 90°C (194°F), or let freshly boiled water cool for a few minutes.",
+    "Place the hojicha leaves in a teapot or heatproof jug.",
+    "Pour the hot water over the leaves and steep for 1 to 2 minutes.",
+    "Strain the tea into two cups.",
+    "For a richer drink, add a splash of milk to each cup.",
+    "Stir in honey or sugar to taste, if desired.",
+    "To serve cold, pour the brewed tea over ice."
   ],
   "tips": [
-    "Make a big batch and keep it chilled in the fridge — the flavor often deepens after a few hours.",
-    "Adjust the sweetness gradually, tasting as you go — you can always add more bonito flakes, but you cannot take it away."
+    "Steep briefly for a mellow flavor; a longer brew can taste more intense.",
+    "Warm the cups with hot water before brewing to help the tea stay warm.",
+    "For iced hojicha, brew it a little stronger so the ice does not dilute the flavor."
   ],
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Drinks",
-  "countryFlag": "🇯🇵"
+  "countryFlag": "🇯🇵",
+  "updatedAt": "2026-12-25"
 }

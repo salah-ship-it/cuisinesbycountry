@@ -1,35 +1,43 @@
 {
   "slug": "naem-khao",
-  "name": "Naem Khao",
-  "description": "Crispy rice and sour fermented pork salad rolled into lettuce cups with peanuts, lime, and fresh herbs.",
-  "prepTime": "20 mins",
-  "cookTime": "15 mins",
+  "name": "Naem Khao (Crispy Rice Salad with Chicken)",
+  "description": "Crispy curry-seasoned rice is tossed with tender chicken, fresh herbs, peanuts, ginger, and lime for a bright, crunchy Thai salad.",
+  "prepTime": "25 mins",
+  "cookTime": "35 mins",
   "difficulty": "Medium",
   "servings": 4,
   "ingredients": [
-    "600g large prawns",
-    "400g rice vermicelli",
-    "a handful of sliced lemongrass",
-    "1 tsp ground turmeric",
-    "1/4 cup neutral vegetable oil",
-    "1 cup Thai bird's eye chilies, sliced",
-    "a handful of fresh cilantro, chopped",
-    "a drizzle of tamarind paste"
+    "500 g (about 3 cups) cooked jasmine rice, chilled",
+    "250 g halal chicken thighs, finely chopped",
+    "2 tbsp Thai red curry paste, checked for halal ingredients",
+    "1 large egg",
+    "50 g (about 1 cup) unsweetened desiccated coconut",
+    "2 tbsp neutral oil, plus more for frying",
+    "1 tbsp fish sauce",
+    "1 tsp sugar",
+    "2 shallots, thinly sliced",
+    "2 tbsp finely chopped fresh ginger",
+    "3 tbsp chopped roasted peanuts",
+    "3 spring onions, thinly sliced",
+    "½ cup chopped fresh coriander and mint",
+    "1 lime, cut into wedges"
   ],
   "instructions": [
-    "Gather and prep the rice noodles and firm tofu, measuring everything out so it is ready to go.",
-    "Heat coconut oil in a non-stick pan over medium heat until warm but not smoking.",
-    "Add the torn kaffir lime leaves and cherry tomatoes, cooking gently until softened, about 3-4 minutes.",
-    "Stir in the firm tofu, season with ground turmeric, and cook until just done, about 15 mins.",
-    "Warm the rice noodles alongside, turning once, until heated through and lightly toasted.",
-    "Plate the rice noodles and spoon the cooked mixture over the top.",
-    "Drizzle with tamarind paste and finish with a sprinkle of cilantro."
+    "In a bowl, mix the chilled rice with the curry paste, egg, coconut, and sugar until evenly coated.",
+    "Shape the rice mixture into 8 firm balls, pressing them together so they hold their shape.",
+    "Heat a generous layer of oil in a deep skillet over medium heat. Fry the rice balls in batches, turning carefully, until crisp and deeply golden all over, about 8–10 minutes per batch. Drain on a rack or paper towels.",
+    "While the rice fries, heat 2 tablespoons oil in a pan over medium heat. Cook the chicken, stirring and breaking it up, until fully cooked through, about 6–8 minutes. Stir in the fish sauce and remove from the heat.",
+    "Let the rice balls cool briefly, then break them into bite-size pieces in a large bowl.",
+    "Add the cooked chicken, shallots, ginger, peanuts, spring onions, coriander, and mint. Toss gently to combine.",
+    "Serve promptly with lime wedges for squeezing over the salad."
   ],
   "tips": [
-    "Prep the rice noodles and firm tofu the night before to make busy mornings much easier.",
-    "Make a double batch — leftovers reheat beautifully for a quick weekday breakfast."
+    "Cold, slightly dry rice makes firmer balls that crisp well.",
+    "Keep the oil at a steady medium heat so the rice browns evenly without becoming greasy.",
+    "Mix in the herbs just before serving to keep them fresh and fragrant."
   ],
   "cuisineName": "Thai Cuisine",
   "categoryName": "Breakfast",
-  "countryFlag": "🇹🇭"
+  "countryFlag": "🇹🇭",
+  "updatedAt": "2026-12-25"
 }

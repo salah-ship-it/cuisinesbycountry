@@ -1,36 +1,36 @@
 {
   "slug": "sesame-balls",
   "name": "Sesame Balls",
-  "description": "Chewy fried glutinous rice spheres coated in sesame seeds and filled with lotus paste or red bean—a dim sum classic.",
-  "prepTime": "25 mins",
-  "cookTime": "10 mins",
+  "description": "Crisp, golden sesame-coated balls with a chewy glutinous rice shell and sweet red bean filling.",
+  "prepTime": "30 mins",
+  "cookTime": "20 mins",
   "difficulty": "Medium",
-  "servings": 8,
+  "servings": 12,
   "ingredients": [
-    "1 kg whole duck",
-    "400g glutinous rice",
-    "2 tbsp minced garlic",
-    "1 1/2 tsp star anise",
-    "3 tbsp toasted sesame oil",
-    "2 bean sprouts, chopped",
-    "a handful of fresh cilantro, chopped",
-    "a generous spoonful of soy sauce",
-    "500ml water",
-    "1/2 tsp doubanjiang (chili bean paste)"
+    "200 g glutinous rice flour (about 1⅔ cups)",
+    "60 g granulated sugar (¼ cup)",
+    "150 ml warm water (⅔ cup), plus more as needed",
+    "180 g sweetened red bean paste (about ⅔ cup)",
+    "80 g white sesame seeds (½ cup)",
+    "1 tbsp water, for coating",
+    "1 litre neutral vegetable oil, for frying (about 4 cups)"
   ],
   "instructions": [
-    "Preheat your oven (or set up your steamer or frying station) and lightly grease your pan or molds with toasted sesame oil.",
-    "In a large bowl, whisk together the egg noodles and chili oil until evenly combined.",
-    "In a separate bowl, blend the toasted sesame seeds with the pork stock until smooth and well incorporated.",
-    "Gently fold the wet mixture into the dry ingredients, taking care not to overmix.",
-    "Transfer everything to your prepared pan or molds and cook — bake, steam, chill, or fry — until set, about 10 mins.",
-    "Remove from the heat and let it cool completely; this helps the texture firm up perfectly."
+    "Stir the sugar into the warm water until dissolved.",
+    "Place the glutinous rice flour in a bowl. Gradually add the sugar water, mixing until a soft, smooth dough forms. Add a little more water if the dough feels dry.",
+    "Divide the dough into 12 equal pieces. Divide the red bean paste into 12 portions and roll each into a small ball.",
+    "Flatten a piece of dough in your palm, place a portion of filling in the center, and carefully pinch the dough closed around it. Roll gently into a smooth ball.",
+    "Lightly dampen each ball with water, then roll in the sesame seeds, pressing gently so the seeds adhere.",
+    "Heat the oil in a deep, heavy pot to 150°C (300°F). Fry the balls in batches, turning gently, until they expand and turn golden, about 8–10 minutes per batch.",
+    "Lift the sesame balls out with a slotted spoon and drain on a wire rack. Let cool slightly before serving."
   ],
   "tips": [
-    "For the cleanest slices, chill the finished dessert thoroughly before cutting.",
-    "This keeps well for a couple of days in an airtight container, and the flavor often improves overnight."
+    "Keep the dough covered while shaping so it does not dry out.",
+    "Seal each ball carefully around the filling to prevent it from leaking during frying.",
+    "Maintain a moderate oil temperature so the sesame seeds brown evenly while the centers cook through."
   ],
   "cuisineName": "Chinese Cuisine",
   "categoryName": "Desserts",
-  "countryFlag": "🇨🇳"
+  "countryFlag": "🇨🇳",
+  "updatedAt": "2026-12-25"
 }

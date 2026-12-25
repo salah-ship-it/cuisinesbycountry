@@ -1,38 +1,44 @@
 {
   "slug": "merguez-frites",
   "name": "Merguez Frites",
-  "description": "Spicy North African lamb sausages grilled and served in a baguette with frites and harissa—a Paris street staple.",
-  "prepTime": "5 mins",
-  "cookTime": "15 mins",
-  "difficulty": "Easy",
-  "servings": 2,
+  "description": "Spiced halal lamb and beef sausages served with crisp golden fries.",
+  "prepTime": "25 mins",
+  "cookTime": "35 mins",
+  "difficulty": "Medium",
+  "servings": 4,
   "ingredients": [
-    "500g beef chuck",
-    "2 cups puff pastry",
-    "2 tbsp sliced shallots",
-    "1 1/2 tsp fresh thyme",
-    "2 tbsp extra-virgin olive oil",
-    "1 cup button mushrooms, sliced",
-    "a handful of fresh parsley, chopped",
-    "crème fraîche, to taste",
-    "500ml dry red wine",
-    "a pinch of bay leaves",
-    "200g pearl onions"
+    "500 g halal ground lamb (1.1 lb)",
+    "300 g halal ground beef (10.5 oz)",
+    "2 garlic cloves, finely grated",
+    "2 tsp sweet paprika",
+    "1 tsp ground cumin",
+    "1 tsp ground coriander",
+    "½ tsp ground fennel",
+    "½ tsp cayenne pepper, or to taste",
+    "1 tbsp harissa",
+    "1 tsp fine salt",
+    "2 tbsp cold water",
+    "1 kg floury potatoes, peeled (2.2 lb)",
+    "1.5 litres neutral oil, for frying (6 cups)",
+    "½ tsp fine salt, for the fries"
   ],
   "instructions": [
-    "Prepare the egg noodles base and set it aside to rest while you get the filling ready.",
-    "In a bowl, combine the duck legs, shallots, minced garlic, and fresh thyme, mixing well so everything is evenly seasoned.",
-    "Heat unsalted butter in a skillet, wok, or on a griddle over medium-high heat until shimmering.",
-    "Cook the egg noodles until lightly golden on each side, then transfer to a warm plate.",
-    "Fry, grill, or steam the duck legs mixture until cooked through and lightly charred at the edges, about 15 mins.",
-    "Assemble by layering the egg noodles with the filling, a spoonful of lemon zest, and a scattering of chervil.",
-    "Add a final touch of unsalted butter for extra flavor and texture."
+    "Cut the potatoes into fries. Rinse under cold water until it runs mostly clear, then soak for 20 minutes.",
+    "Combine the ground lamb, ground beef, garlic, paprika, cumin, coriander, fennel, cayenne, harissa, salt, and cold water. Mix until evenly blended and slightly tacky.",
+    "Shape the mixture into 8 evenly sized sausage-shaped logs. Refrigerate while preparing the fries.",
+    "Drain the potatoes and dry them thoroughly with a clean towel.",
+    "Heat the oil in a heavy pot to 150°C (300°F). Fry the potatoes in batches for 5–6 minutes, until soft but not browned. Drain on a rack.",
+    "Raise the oil temperature to 180°C (350°F). Fry the potatoes in batches for 2–4 minutes, until golden and crisp. Drain and season with salt.",
+    "Meanwhile, cook the merguez in a lightly oiled skillet over medium heat for 10–12 minutes, turning regularly, until browned and cooked through.",
+    "Serve the merguez hot with the fries."
   ],
   "tips": [
-    "Prep all your fillings and toppings before you start cooking, since this dish comes together quickly once the heat is on.",
-    "Keep the unsalted butter hot but not smoking — a thermometer helps you nail the perfect frying or grilling temperature."
+    "Keep the meat mixture and shaped sausages cold so they hold together during cooking.",
+    "Dry the potatoes thoroughly before frying to reduce splattering and help them crisp.",
+    "Fry the potatoes in small batches so the oil temperature stays steady."
   ],
   "cuisineName": "French Cuisine",
   "categoryName": "Street Food",
-  "countryFlag": "🇫🇷"
+  "countryFlag": "🇫🇷",
+  "updatedAt": "2026-12-25"
 }
