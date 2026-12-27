@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Blog posts are read from data/blog on the live site too (see src/lib/blog.ts).
+  outputFileTracingIncludes: { "/**": ["./data/blog/**/*"] },
   async redirects() {
     // Recipes replaced with halal versions under a new address (Dec 2026).
     return [

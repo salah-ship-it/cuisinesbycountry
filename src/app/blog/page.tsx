@@ -2,6 +2,9 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getPublishedPosts, publishedAt } from '@/lib/blog';
 
+// Re-checked every 5 minutes on the live site, so a post appears within minutes of its publishAt time without a rebuild.
+export const revalidate = 300;
+
 export const metadata: Metadata = {
   title: 'Blog: World Food Guides, Dish Stories and Techniques',
   description: 'Guides to world cuisines, the stories behind classic dishes, and cooking techniques explained step by step.',

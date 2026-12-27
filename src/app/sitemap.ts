@@ -2,6 +2,9 @@ import type { MetadataRoute } from 'next';
 import { getCuisines } from '@/lib/taxonomy';
 import { getPublishedPosts, publishedAt } from '@/lib/blog';
 
+// Re-checked every 5 minutes on the live site, so a post appears within minutes of its publishAt time without a rebuild.
+export const revalidate = 300;
+
 const SITE_URL = 'https://cuisinesbycountry.com';
 
 export default function sitemap(): MetadataRoute.Sitemap {

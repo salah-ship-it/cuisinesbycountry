@@ -25,15 +25,13 @@ export function publishedAt(post: BlogPost): string {
   return post.publishAt ?? `${post.date}T00:00:00+00:00`;
 }
 
+// Throws if the folder can't be read, so a failed re-check on the live site keeps
+// the last good page instead of replacing it with an empty one.
 function readAll(): BlogPost[] {
-  try {
-    return fs
-      .readdirSync(BLOG_DIR)
-      .filter((f) => f.endsWith('.json'))
-      .map((f) => JSON.parse(fs.readFileSync(path.join(BLOG_DIR, f), 'utf-8')) as BlogPost);
-  } catch {
-    return [];
-  }
+  return fs
+    .readdirSync(BLOG_DIR)
+    .filter((f) => f.endsWith('.json'))
+    .map((f) => JSON.parse(fs.readFileSync(path.join(BLOG_DIR, f), 'utf-8')) as BlogPost);
 }
 
 /** Published posts only (publishAt in the past), newest first. */

@@ -5,7 +5,10 @@ import ArticleBody from '@/components/ArticleBody';
 import { getPublishedPost, getPublishedPosts, publishedAt } from '@/lib/blog';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
 
-export const dynamicParams = false;
+// Posts scheduled after the last build render on first request once their time has passed.
+export const dynamicParams = true;
+// Re-checked every 5 minutes on the live site, so a post appears within minutes of its publishAt time without a rebuild.
+export const revalidate = 300;
 
 export async function generateStaticParams() {
   return getPublishedPosts().map((p) => ({ slug: p.slug }));
