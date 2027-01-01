@@ -31,5 +31,9 @@
   "cuisineName": "Indian Cuisine",
   "categoryName": "Drinks",
   "countryFlag": "🇮🇳",
-  "updatedAt": "2026-12-25"
+  "updatedAt": "2026-12-25",
+  "images": {
+    "dish": "/illustrations/recipes/indian/lassi-dish.webp",
+    "ingredients": "/illustrations/recipes/indian/lassi-ingredients.webp"
+  }
 }

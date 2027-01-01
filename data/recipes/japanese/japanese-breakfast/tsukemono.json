@@ -32,5 +32,9 @@
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Breakfast",
   "countryFlag": "🇯🇵",
-  "updatedAt": "2026-12-25"
+  "updatedAt": "2026-12-25",
+  "images": {
+    "dish": "/illustrations/recipes/japanese/tsukemono-dish.webp",
+    "ingredients": "/illustrations/recipes/japanese/tsukemono-ingredients.webp"
+  }
 }

@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getCuisine, getCuisines } from '@/lib/taxonomy';
@@ -16,6 +17,8 @@ type RecipeDetail = {
   instructions: string[];
   tips?: string[];
   updatedAt?: string;
+  // Watercolor illustrations in /public, added a few recipes a day (Jan 2027).
+  images?: { dish?: string; ingredients?: string };
 };
 
 function getRecipeDetail(
@@ -72,6 +75,10 @@ export async function generateMetadata({
 
   const title = `${recipe.name} Recipe - Authentic ${cuisine.name}`;
   const description = `${recipe.description} Prep time: ${recipe.prepTime}, cook time: ${recipe.cookTime}.`;
+  const dishImage = getRecipeDetail(slug, categorySlug, recipeSlug)?.images?.dish;
+  const ogImages = dishImage
+    ? [{ url: dishImage, width: 1024, height: 1024, alt: `Illustration of ${recipe.name}` }]
+    : undefined;
 
   return {
     title,
@@ -84,11 +91,13 @@ export async function generateMetadata({
       description,
       url: `/cuisine/${cuisine.slug}/${category.slug}/${recipe.slug}`,
       type: 'article',
+      ...(ogImages ? { images: ogImages } : {}),
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
+      ...(dishImage ? { images: [dishImage] } : {}),
     },
   };
 }
@@ -107,6 +116,8 @@ export default async function RecipePage({
   if (!recipe) notFound();
 
   const recipeDetail = getRecipeDetail(slug, categorySlug, recipeSlug);
+  const dishImage = recipeDetail?.images?.dish;
+  const ingredientsImage = recipeDetail?.images?.ingredients;
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -119,6 +130,9 @@ export default async function RecipePage({
     recipeCuisine: cuisine.name,
     recipeCategory: category.name,
     keywords: recipe.difficulty,
+    ...(dishImage
+      ? { image: [`https://cuisinesbycountry.com${dishImage}`] }
+      : {}),
     ...(recipeDetail ? { recipeIngredient: recipeDetail.ingredients } : {}),
     ...(recipeDetail?.updatedAt
       ? {
@@ -201,6 +215,21 @@ export default async function RecipePage({
           </div>
         </div>
 
+        {/* Dish illustration */}
+        {dishImage && (
+          <figure className="overflow-hidden rounded-2xl border border-orange-100 bg-[#f7f1e6] shadow-sm">
+            <Image
+              src={dishImage}
+              alt={`Watercolor illustration of ${recipe.name}, ${cuisine.name} ${category.name.toLowerCase()}`}
+              width={1024}
+              height={1024}
+              priority
+              sizes="(max-width: 768px) 100vw, 720px"
+              className="mx-auto h-auto w-full max-w-xl"
+            />
+          </figure>
+        )}
+
         {/* Description */}
         <section>
           <p className="text-stone-700 leading-relaxed text-base">
@@ -213,6 +242,19 @@ export default async function RecipePage({
           <h2 className="text-xl font-bold text-stone-800 mb-4">
             Ingredients
           </h2>
+          {ingredientsImage && (
+            <figure className="mb-4 overflow-hidden rounded-2xl border border-orange-100 bg-[#f7f1e6] shadow-sm">
+              <Image
+                src={ingredientsImage}
+                alt={`Illustrated ingredients for ${recipe.name}`}
+                width={1024}
+                height={1024}
+                loading="lazy"
+                sizes="(max-width: 768px) 100vw, 720px"
+                className="mx-auto h-auto w-full max-w-md"
+              />
+            </figure>
+          )}
           {recipeDetail ? (
             <ul className="rounded-2xl border border-orange-100 bg-white px-6 py-5 shadow-sm space-y-2.5">
               {recipeDetail.ingredients.map((ingredient, index) => (

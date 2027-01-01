@@ -31,5 +31,9 @@
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Soups & Stews",
   "countryFlag": "🇯🇵",
-  "updatedAt": "2026-12-25"
+  "updatedAt": "2026-12-25",
+  "images": {
+    "dish": "/illustrations/recipes/japanese/miso-soup-dish.webp",
+    "ingredients": "/illustrations/recipes/japanese/miso-soup-ingredients.webp"
+  }
 }

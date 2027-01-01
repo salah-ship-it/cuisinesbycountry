@@ -37,5 +37,9 @@
   "cuisineName": "Indian Cuisine",
   "categoryName": "Main Dishes",
   "countryFlag": "🇮🇳",
-  "updatedAt": "2026-12-25"
+  "updatedAt": "2026-12-25",
+  "images": {
+    "dish": "/illustrations/recipes/indian/tandoori-chicken-dish.webp",
+    "ingredients": "/illustrations/recipes/indian/tandoori-chicken-ingredients.webp"
+  }
 }

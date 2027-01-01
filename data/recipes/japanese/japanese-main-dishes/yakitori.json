@@ -33,5 +33,9 @@
   "cuisineName": "Japanese Cuisine",
   "categoryName": "Main Dishes",
   "countryFlag": "🇯🇵",
-  "updatedAt": "2026-12-25"
+  "updatedAt": "2026-12-25",
+  "images": {
+    "dish": "/illustrations/recipes/japanese/yakitori-dish.webp",
+    "ingredients": "/illustrations/recipes/japanese/yakitori-ingredients.webp"
+  }
 }
