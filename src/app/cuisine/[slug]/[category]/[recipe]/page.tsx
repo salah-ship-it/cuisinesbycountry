@@ -220,10 +220,11 @@ export default async function RecipePage({
           <figure className="overflow-hidden rounded-2xl border border-orange-100 bg-[#f7f1e6] shadow-sm">
             <Image
               src={dishImage}
-              alt={`Watercolor illustration of ${recipe.name}, ${cuisine.name} ${category.name.toLowerCase()}`}
+              alt={`Watercolor illustration of ${recipe.name}`}
               width={1024}
               height={1024}
               priority
+              unoptimized
               sizes="(max-width: 768px) 100vw, 720px"
               className="mx-auto h-auto w-full max-w-xl"
             />
@@ -250,6 +251,7 @@ export default async function RecipePage({
                 width={1024}
                 height={1024}
                 loading="lazy"
+                unoptimized
                 sizes="(max-width: 768px) 100vw, 720px"
                 className="mx-auto h-auto w-full max-w-md"
               />
